@@ -1,0 +1,129 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Option A — Chairside sketch</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  @font-face { font-family: "Kalam"; font-weight: 700; src: url("/node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Kalam"; font-weight: 400; src: url("/node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "PHand"; src: url("/node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2") format("woff2"); }
+  :root { --ink: #20242E; --red: #DE3A2C; --blue: #2B63C9; --pencil: #8B919B; --hl: rgba(255, 221, 51, .82); }
+  .frame { background-color: #FBF9F2;
+    background-image: linear-gradient(rgba(96, 148, 196, .20) 2px, transparent 2px), linear-gradient(90deg, rgba(96, 148, 196, .20) 2px, transparent 2px);
+    background-size: 54px 54px; background-position: 0 14px; color: var(--ink); border-right: 2px solid #ddd; }
+  .frame::after { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(120, 100, 60, .13) 100%); pointer-events: none; }
+  svg.art path { stroke-linecap: round; stroke-linejoin: round; }
+  .hd { left: 72px; top: 146px; font: 400 42px/1 "Kalam"; color: var(--pencil); transform: rotate(-1.2deg); transform-origin: 0 50%; }
+  .hd b { color: var(--ink); font-weight: 700; }
+  .h { font: 700 100px/1.08 "Kalam"; letter-spacing: -.01em; transform-origin: 0 50%; }
+  .hl { background: linear-gradient(transparent 30%, var(--hl) 30%, var(--hl) 86%, transparent 86%); padding: 0 .12em; margin: 0 -.12em; border-radius: 10px 30px 14px 26px; }
+  .note { font: 400 50px/1.12 "PHand"; transform-origin: 0 50%; }
+  .red { color: var(--red); } .blue { color: var(--blue); } .pencil { color: var(--pencil); }
+  .cap { left: 0; right: 0; top: 1424px; text-align: center; font: 800 52px/1 "InterV"; letter-spacing: -.015em; color: var(--ink); }
+  .cap span { display: inline-block; padding: 18px 30px 20px; }
+  .cap mark { background: var(--hl); color: var(--ink); padding: 2px 10px 4px; margin: 0 -6px; border-radius: 8px 16px 10px 14px; }
+</style>
+
+<div class="row">
+  <!-- 1 · hook -->
+  <section class="frame" id="f1">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd">root canal myths &nbsp;<b>#1</b></div>
+    <div class="abs h red" style="left:76px;top:272px;font-size:70px;transform:rotate(-2deg)">the myth:</div>
+    <div class="abs h" style="left:136px;top:452px;font-size:156px;line-height:1.0;transform:rotate(-1deg)">“Nothing<br>hurts like<br>a root<br>canal.”</div>
+    <div class="abs note pencil" style="left:370px;top:1206px;transform:rotate(-2deg)">(everybody’s heard this one)</div>
+    <div class="abs cap"><span>nothing <mark>hurts</mark> like a root canal.</span></div>
+  </section>
+
+  <!-- 2 · explainer -->
+  <section class="frame" id="f2">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd">root canal myths &nbsp;<b>#1</b></div>
+    <div class="abs h" style="left:72px;top:262px;transform:rotate(-.8deg)">It’s the toothache<br>that came <span class="hl">before.</span></div>
+    <div class="abs note blue" style="left:60px;top:612px;transform:rotate(-2deg)">hard, rigid walls</div>
+    <div class="abs h red" style="left:60px;top:730px;font-size:60px;transform:rotate(-1.5deg)">inflamed nerve</div>
+    <div class="abs note" style="left:60px;top:1010px;transform:rotate(-1deg)">nowhere to swell<br>&rarr; pressure builds<br>&rarr; <b class="red" style="font:700 84px/1 Kalam;vertical-align:-10px">PAIN</b></div>
+    <div class="abs cap"><span>an <mark>inflamed</mark> nerve, trapped inside</span></div>
+  </section>
+
+  <!-- 3 · evidence -->
+  <section class="frame" id="f3">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd">root canal myths &nbsp;<b>#1</b></div>
+    <div class="abs h" style="left:72px;top:262px;transform:rotate(-.8deg)">What the research<br>actually <span class="hl">found:</span></div>
+    <div class="abs h red" style="left:76px;top:484px;font-size:132px;transform:rotate(-2deg)">8 in 10</div>
+    <div class="abs note" style="left:548px;top:504px;transform:rotate(-1deg)">had tooth pain<br><span class="pencil">before treatment</span></div>
+    <div class="abs note blue" style="left:176px;top:916px;transform:rotate(-1.5deg)">one week after the root canal:</div>
+    <div class="abs h blue" style="left:76px;top:984px;font-size:132px;transform:rotate(-2deg)">1 in 10</div>
+    <div class="abs note" style="left:520px;top:1040px;transform:rotate(-1deg)">still had pain</div>
+    <div class="abs note pencil" style="left:76px;top:1352px;font-size:34px">72 studies pooled — Pak &amp; White, J Endod 2011</div>
+    <div class="abs cap"><span>one week later? about <mark>1 in 10.</mark></span></div>
+  </section>
+</div>
+
+<script src="/node_modules/roughjs/bundled/rough.js"></script>
+<script type="module">
+  import { OUTER, DEJ, PULP } from '/src/tooth.js';
+  const INK = '#20242E', RED = '#DE3A2C', BLUE = '#2B63C9', PENCIL = '#8B919B', PAPER = '#FBF9F2';
+  const NS = 'http://www.w3.org/2000/svg';
+  const art = (id) => { const svg = document.querySelector(`#${id} svg.art`); return { svg, rc: rough.svg(svg) }; };
+  const g = (svg, t) => { const e = document.createElementNS(NS, 'g'); if (t) e.setAttribute('transform', t); svg.appendChild(e); return e; };
+  const pen = (o = {}) => ({ stroke: INK, strokeWidth: 6, roughness: 1.3, bowing: 1.4, seed: 11, ...o });
+  const arrow = (rc, into, pts, o = {}) => {
+    into.appendChild(rc.curve(pts, pen({ strokeWidth: 5, roughness: .9, ...o })));
+    const [x2, y2] = pts[pts.length - 1], [x1, y1] = pts[pts.length - 2]; const a = Math.atan2(y2 - y1, x2 - x1), L = 30;
+    [-.5, .5].forEach((d) => into.appendChild(rc.line(x2, y2, x2 - L * Math.cos(a + d), y2 - L * Math.sin(a + d), pen({ strokeWidth: 5, roughness: .7, ...o }))));
+  };
+  const header = (rc, svg) => svg.appendChild(rc.line(70, 204, 486, 198, pen({ stroke: PENCIL, strokeWidth: 3, roughness: 1 })));
+  const capbox = (rc, svg, w) => svg.insertBefore(rc.rectangle(540 - w / 2, 1412, w, 100, pen({ strokeWidth: 4, fill: '#FFFFFF', fillStyle: 'solid', roughness: 1.1, seed: 5 })), svg.firstChild);
+
+  /* ── frame 1 */
+  { const { svg, rc } = art('f1'); header(rc, svg);
+    svg.appendChild(rc.line(78, 356, 372, 346, pen({ stroke: RED, strokeWidth: 6 }))); svg.appendChild(rc.line(84, 372, 360, 364, pen({ stroke: RED, strokeWidth: 4, seed: 3 })));
+    // speech bubble
+    svg.appendChild(rc.path('M124,410 Q72,414 72,470 L72,1056 Q72,1106 126,1106 L196,1106 L168,1186 L320,1106 L954,1106 Q1008,1106 1008,1054 L1008,466 Q1008,410 952,410 Z', pen({ strokeWidth: 7, fill: '#FFFFFF', fillStyle: 'solid', roughness: 1.6 })));
+    // squiggle under "hurts"
+    svg.appendChild(rc.curve([[140, 766], [200, 752], [260, 772], [320, 754], [380, 774], [440, 756], [486, 766]], pen({ stroke: RED, strokeWidth: 8, roughness: .8 })));
+    // worried little tooth
+    const t = g(svg, 'translate(84,1166) scale(.25)');
+    t.appendChild(rc.path(OUTER, pen({ strokeWidth: 18, fill: '#FFFFFF', fillStyle: 'solid', roughness: 3.2 })));
+    t.appendChild(rc.circle(240, 250, 34, pen({ strokeWidth: 12, fill: INK, fillStyle: 'solid', roughness: 2 }))); t.appendChild(rc.circle(360, 250, 34, pen({ strokeWidth: 12, fill: INK, fillStyle: 'solid', roughness: 2 })));
+    t.appendChild(rc.curve([[236, 366], [270, 336], [300, 362], [330, 336], [366, 366]], pen({ strokeWidth: 14, roughness: 2 })));
+    [[246, 1196, 286, 1170], [258, 1246, 306, 1240], [246, 1296, 290, 1316]].forEach(([a, b, c, d]) => svg.appendChild(rc.line(a, b, c, d, pen({ stroke: RED, strokeWidth: 6 }))));
+    
+    capbox(rc, svg, 880);
+  }
+
+  /* ── frame 2 */
+  { const { svg, rc } = art('f2'); header(rc, svg);
+    const T = g(svg, 'translate(470,522) scale(.95)');
+    T.appendChild(rc.rectangle(30, 392, 540, 408, pen({ stroke: PENCIL, strokeWidth: 3, fill: '#B8B09C', fillStyle: 'hachure', hachureGap: 15, fillWeight: 1.6, hachureAngle: -41 })));
+    T.appendChild(rc.path('M30,404 L30,354 Q30,330 56,330 L108,330 Q134,330 142,310 L458,310 Q466,330 492,330 L544,330 Q570,330 570,354 L570,404 Z', pen({ stroke: '#C9584F', strokeWidth: 3, fill: '#F0A29C', fillStyle: 'zigzag', hachureGap: 7, fillWeight: 2.4, roughness: 1 })));
+    T.appendChild(rc.path(OUTER, pen({ strokeWidth: 7, fill: PAPER, fillStyle: 'solid', roughness: 1.5 })));
+    T.appendChild(rc.path(DEJ, pen({ strokeWidth: 3.5, roughness: 1 })));
+    T.appendChild(rc.path(PULP, pen({ stroke: RED, strokeWidth: 5, fill: RED, fillStyle: 'cross-hatch', hachureGap: 9, fillWeight: 2.6, roughness: 1 })));
+    // pain marks above the crown
+    [[[150, 62], [132, 22], [166, 12], [150, -34]], [[300, 92], [284, 52], [318, 44], [300, -4]], [[452, 62], [470, 22], [436, 12], [454, -34]]].forEach((p) => T.appendChild(rc.linearPath(p, pen({ stroke: RED, strokeWidth: 8, roughness: .8 }))));
+    // pressure arrows inside the chamber
+    arrow(rc, svg, [[440, 660], [510, 668], [578, 706]], { stroke: BLUE });
+    arrow(rc, svg, [[492, 778], [590, 776], [690, 800]], { stroke: RED });
+    svg.appendChild(rc.line(170, 1226, 330, 1220, pen({ stroke: RED, strokeWidth: 6 }))); svg.appendChild(rc.line(176, 1240, 322, 1236, pen({ stroke: RED, strokeWidth: 4, seed: 4 })));
+    capbox(rc, svg, 900);
+  }
+
+  /* ── frame 3 */
+  { const { svg, rc } = art('f3'); header(rc, svg);
+    const person = (x, y, color, fill) => {
+      const o = pen({ stroke: color, strokeWidth: 6, roughness: 1.1, seed: Math.round(x) });
+      svg.appendChild(rc.circle(x, y, 50, fill ? { ...o, fill: color, fillStyle: 'hachure', hachureGap: 6, fillWeight: 2.4 } : o));
+      svg.appendChild(rc.line(x, y + 26, x, y + 96, o)); svg.appendChild(rc.line(x - 28, y + 52, x + 28, y + 52, o));
+      svg.appendChild(rc.line(x, y + 96, x - 24, y + 152, o)); svg.appendChild(rc.line(x, y + 96, x + 24, y + 152, o));
+    };
+    for (let i = 0; i < 10; i++) person(120 + i * 93, 716, i < 8 ? RED : PENCIL, i < 8);
+    for (let i = 0; i < 10; i++) person(120 + i * 93, 1178, i < 1 ? RED : BLUE, i < 1);
+    // ring around the eight
+    svg.appendChild(rc.path('M88,676 Q70,790 96,884 Q420,906 814,884 Q838,780 810,676 Q440,650 88,676 Z', pen({ stroke: RED, strokeWidth: 4, roughness: 1.8, seed: 21 })));
+    arrow(rc, svg, [[128, 916], [108, 944], [126, 978]], { stroke: BLUE, strokeWidth: 6 });
+    capbox(rc, svg, 880);
+  }
+  window.__done = true;
+</script>

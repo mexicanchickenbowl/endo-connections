@@ -1,0 +1,7 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #111; }
+.row { display: flex; gap: 0; width: 3240px; height: 1920px; }
+.frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; flex: none; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+.frame > svg.art { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.abs { position: absolute; white-space: nowrap; }
+@font-face { font-family: "InterV"; font-weight: 100 900; src: url("/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2-variations"); }

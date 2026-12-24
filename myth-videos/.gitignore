@@ -1,0 +1,9 @@
+node_modules/
+build/
+# rendered output: only the style-option mockups are tracked for now
+out/*
+!out/styles/
+out/styles/*.png
+# rebuilt from audio/vo_takes with: python3 tools/prep_vo.py <video id> <take>
+audio/vo/*.wav
+__pycache__/

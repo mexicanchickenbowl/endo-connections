@@ -1,0 +1,980 @@
+{
+"id": "v5",
+"take": 1,
+"duration": 65.04,
+"voEnd": 61.96,
+"words": [
+{
+"text": "\"I",
+"scene": 0,
+"s": 0.5,
+"e": 0.66
+},
+{
+"text": "don't",
+"scene": 0,
+"s": 0.66,
+"e": 0.82
+},
+{
+"text": "need",
+"scene": 0,
+"s": 0.82,
+"e": 0.98
+},
+{
+"text": "a",
+"scene": 0,
+"s": 0.98,
+"e": 1.14
+},
+{
+"text": "root",
+"scene": 0,
+"s": 1.14,
+"e": 1.32
+},
+{
+"text": "canal.",
+"scene": 0,
+"s": 1.32,
+"e": 1.66
+},
+{
+"text": "I'll",
+"scene": 0,
+"s": 2.02,
+"e": 2.22
+},
+{
+"text": "just",
+"scene": 0,
+"s": 2.22,
+"e": 2.38
+},
+{
+"text": "take",
+"scene": 0,
+"s": 2.38,
+"e": 2.6
+},
+{
+"text": "antibiotics.\"",
+"scene": 0,
+"s": 2.6,
+"e": 3.14
+},
+{
+"text": "Here's",
+"scene": 1,
+"s": 4.54,
+"e": 4.74
+},
+{
+"text": "why",
+"scene": 1,
+"s": 4.74,
+"e": 4.9
+},
+{
+"text": "that",
+"scene": 1,
+"s": 4.9,
+"e": 5.12
+},
+{
+"text": "doesn't",
+"scene": 1,
+"s": 5.12,
+"e": 5.5
+},
+{
+"text": "work.",
+"scene": 1,
+"s": 5.5,
+"e": 5.84
+},
+{
+"text": "Antibiotics",
+"scene": 2,
+"s": 6.8,
+"e": 7.38
+},
+{
+"text": "travel",
+"scene": 2,
+"s": 7.38,
+"e": 7.78
+},
+{
+"text": "through",
+"scene": 2,
+"s": 7.78,
+"e": 8.14
+},
+{
+"text": "your",
+"scene": 2,
+"s": 8.14,
+"e": 8.34
+},
+{
+"text": "bloodstream.",
+"scene": 2,
+"s": 8.34,
+"e": 8.84
+},
+{
+"text": "But",
+"scene": 2,
+"s": 9.28,
+"e": 9.54
+},
+{
+"text": "when",
+"scene": 2,
+"s": 9.54,
+"e": 9.68
+},
+{
+"text": "the",
+"scene": 2,
+"s": 9.68,
+"e": 9.88
+},
+{
+"text": "nerve",
+"scene": 2,
+"s": 9.88,
+"e": 10.08
+},
+{
+"text": "inside",
+"scene": 2,
+"s": 10.08,
+"e": 10.46
+},
+{
+"text": "a",
+"scene": 2,
+"s": 10.46,
+"e": 10.66
+},
+{
+"text": "tooth",
+"scene": 2,
+"s": 10.66,
+"e": 10.88
+},
+{
+"text": "dies,",
+"scene": 2,
+"s": 10.88,
+"e": 11.28
+},
+{
+"text": "its",
+"scene": 2,
+"s": 11.74,
+"e": 11.88
+},
+{
+"text": "blood",
+"scene": 2,
+"s": 11.88,
+"e": 12.14
+},
+{
+"text": "supply",
+"scene": 2,
+"s": 12.14,
+"e": 12.54
+},
+{
+"text": "dies",
+"scene": 2,
+"s": 12.54,
+"e": 12.86
+},
+{
+"text": "with",
+"scene": 2,
+"s": 12.86,
+"e": 13.14
+},
+{
+"text": "it.",
+"scene": 2,
+"s": 13.14,
+"e": 13.42
+},
+{
+"text": "The",
+"scene": 2,
+"s": 13.86,
+"e": 13.96
+},
+{
+"text": "bacteria",
+"scene": 2,
+"s": 13.96,
+"e": 14.36
+},
+{
+"text": "are",
+"scene": 2,
+"s": 14.36,
+"e": 14.74
+},
+{
+"text": "sealed",
+"scene": 2,
+"s": 14.74,
+"e": 15.16
+},
+{
+"text": "inside",
+"scene": 2,
+"s": 15.16,
+"e": 15.6
+},
+{
+"text": "the",
+"scene": 2,
+"s": 15.6,
+"e": 15.82
+},
+{
+"text": "tooth \u2014",
+"scene": 2,
+"s": 15.82,
+"e": 16.16
+},
+{
+"text": "where",
+"scene": 2,
+"s": 16.4,
+"e": 16.66
+},
+{
+"text": "the",
+"scene": 2,
+"s": 16.66,
+"e": 16.78
+},
+{
+"text": "medicine",
+"scene": 2,
+"s": 16.78,
+"e": 17.16
+},
+{
+"text": "can't",
+"scene": 2,
+"s": 17.16,
+"e": 17.64
+},
+{
+"text": "reach",
+"scene": 2,
+"s": 17.64,
+"e": 17.8
+},
+{
+"text": "them.",
+"scene": 2,
+"s": 17.8,
+"e": 18.1
+},
+{
+"text": "So",
+"scene": 3,
+"s": 18.8,
+"e": 19.04
+},
+{
+"text": "even",
+"scene": 3,
+"s": 19.04,
+"e": 19.32
+},
+{
+"text": "if",
+"scene": 3,
+"s": 19.32,
+"e": 19.5
+},
+{
+"text": "things",
+"scene": 3,
+"s": 19.5,
+"e": 19.74
+},
+{
+"text": "calm",
+"scene": 3,
+"s": 19.74,
+"e": 20.02
+},
+{
+"text": "down",
+"scene": 3,
+"s": 20.02,
+"e": 20.32
+},
+{
+"text": "for",
+"scene": 3,
+"s": 20.32,
+"e": 20.56
+},
+{
+"text": "a",
+"scene": 3,
+"s": 20.56,
+"e": 20.7
+},
+{
+"text": "while,",
+"scene": 3,
+"s": 20.7,
+"e": 20.92
+},
+{
+"text": "the",
+"scene": 3,
+"s": 21.28,
+"e": 21.44
+},
+{
+"text": "source",
+"scene": 3,
+"s": 21.44,
+"e": 21.74
+},
+{
+"text": "is",
+"scene": 3,
+"s": 21.74,
+"e": 22.02
+},
+{
+"text": "still",
+"scene": 3,
+"s": 22.02,
+"e": 22.38
+},
+{
+"text": "there.",
+"scene": 3,
+"s": 22.38,
+"e": 22.74
+},
+{
+"text": "And",
+"scene": 3,
+"s": 22.94,
+"e": 23.26
+},
+{
+"text": "the",
+"scene": 3,
+"s": 23.26,
+"e": 23.36
+},
+{
+"text": "infection",
+"scene": 3,
+"s": 23.36,
+"e": 23.78
+},
+{
+"text": "can",
+"scene": 3,
+"s": 23.78,
+"e": 24.1
+},
+{
+"text": "come",
+"scene": 3,
+"s": 24.1,
+"e": 24.3
+},
+{
+"text": "back.",
+"scene": 3,
+"s": 24.3,
+"e": 24.66
+},
+{
+"text": "That's",
+"scene": 4,
+"s": 25.36,
+"e": 25.7
+},
+{
+"text": "why",
+"scene": 4,
+"s": 25.7,
+"e": 25.84
+},
+{
+"text": "the",
+"scene": 4,
+"s": 25.84,
+"e": 25.98
+},
+{
+"text": "American",
+"scene": 4,
+"s": 25.98,
+"e": 26.42
+},
+{
+"text": "Dental",
+"scene": 4,
+"s": 26.42,
+"e": 26.74
+},
+{
+"text": "Association",
+"scene": 4,
+"s": 26.74,
+"e": 27.4
+},
+{
+"text": "recommends",
+"scene": 4,
+"s": 27.4,
+"e": 28.1
+},
+{
+"text": "against",
+"scene": 4,
+"s": 28.1,
+"e": 28.64
+},
+{
+"text": "antibiotics",
+"scene": 4,
+"s": 28.64,
+"e": 29.44
+},
+{
+"text": "for",
+"scene": 4,
+"s": 29.44,
+"e": 29.76
+},
+{
+"text": "most",
+"scene": 4,
+"s": 29.76,
+"e": 30.0
+},
+{
+"text": "toothaches.",
+"scene": 4,
+"s": 30.0,
+"e": 30.76
+},
+{
+"text": "The",
+"scene": 4,
+"s": 31.06,
+"e": 31.3
+},
+{
+"text": "real",
+"scene": 4,
+"s": 31.3,
+"e": 31.56
+},
+{
+"text": "fix",
+"scene": 4,
+"s": 31.56,
+"e": 31.88
+},
+{
+"text": "is",
+"scene": 4,
+"s": 31.88,
+"e": 32.22
+},
+{
+"text": "treating",
+"scene": 4,
+"s": 32.22,
+"e": 32.52
+},
+{
+"text": "the",
+"scene": 4,
+"s": 32.52,
+"e": 32.74
+},
+{
+"text": "tooth",
+"scene": 4,
+"s": 32.74,
+"e": 33.0
+},
+{
+"text": "itself \u2014",
+"scene": 4,
+"s": 33.0,
+"e": 33.44
+},
+{
+"text": "like",
+"scene": 4,
+"s": 33.9,
+"e": 34.02
+},
+{
+"text": "a",
+"scene": 4,
+"s": 34.02,
+"e": 34.14
+},
+{
+"text": "root",
+"scene": 4,
+"s": 34.14,
+"e": 34.3
+},
+{
+"text": "canal,",
+"scene": 4,
+"s": 34.3,
+"e": 34.6
+},
+{
+"text": "which",
+"scene": 4,
+"s": 34.96,
+"e": 35.08
+},
+{
+"text": "physically",
+"scene": 4,
+"s": 35.08,
+"e": 35.52
+},
+{
+"text": "removes",
+"scene": 4,
+"s": 35.52,
+"e": 36.12
+},
+{
+"text": "the",
+"scene": 4,
+"s": 36.12,
+"e": 36.28
+},
+{
+"text": "bacteria.",
+"scene": 4,
+"s": 36.28,
+"e": 36.78
+},
+{
+"text": "Antibiotics",
+"scene": 5,
+"s": 37.48,
+"e": 38.12
+},
+{
+"text": "DO",
+"scene": 5,
+"s": 38.12,
+"e": 38.56
+},
+{
+"text": "matter",
+"scene": 5,
+"s": 38.56,
+"e": 38.92
+},
+{
+"text": "when",
+"scene": 5,
+"s": 38.92,
+"e": 39.18
+},
+{
+"text": "an",
+"scene": 5,
+"s": 39.18,
+"e": 39.3
+},
+{
+"text": "infection",
+"scene": 5,
+"s": 39.3,
+"e": 39.7
+},
+{
+"text": "is",
+"scene": 5,
+"s": 39.7,
+"e": 39.92
+},
+{
+"text": "spreading \u2014",
+"scene": 5,
+"s": 39.92,
+"e": 40.3
+},
+{
+"text": "think",
+"scene": 5,
+"s": 40.9,
+"e": 41.06
+},
+{
+"text": "fever,",
+"scene": 5,
+"s": 41.06,
+"e": 41.54
+},
+{
+"text": "or",
+"scene": 5,
+"s": 41.54,
+"e": 41.9
+},
+{
+"text": "swelling",
+"scene": 5,
+"s": 41.9,
+"e": 42.28
+},
+{
+"text": "in",
+"scene": 5,
+"s": 42.28,
+"e": 42.5
+},
+{
+"text": "your",
+"scene": 5,
+"s": 42.5,
+"e": 42.64
+},
+{
+"text": "face.",
+"scene": 5,
+"s": 42.64,
+"e": 42.92
+},
+{
+"text": "Even",
+"scene": 5,
+"s": 43.56,
+"e": 43.78
+},
+{
+"text": "then,",
+"scene": 5,
+"s": 43.78,
+"e": 44.1
+},
+{
+"text": "they",
+"scene": 5,
+"s": 44.34,
+"e": 44.48
+},
+{
+"text": "work",
+"scene": 5,
+"s": 44.48,
+"e": 44.68
+},
+{
+"text": "alongside",
+"scene": 5,
+"s": 44.68,
+"e": 45.26
+},
+{
+"text": "treatment,",
+"scene": 5,
+"s": 45.26,
+"e": 45.98
+},
+{
+"text": "not",
+"scene": 5,
+"s": 46.22,
+"e": 46.48
+},
+{
+"text": "instead",
+"scene": 5,
+"s": 46.48,
+"e": 46.94
+},
+{
+"text": "of",
+"scene": 5,
+"s": 46.94,
+"e": 47.1
+},
+{
+"text": "it.",
+"scene": 5,
+"s": 47.1,
+"e": 47.26
+},
+{
+"text": "And",
+"scene": 5,
+"s": 47.68,
+"e": 47.8
+},
+{
+"text": "every",
+"scene": 5,
+"s": 47.8,
+"e": 48.2
+},
+{
+"text": "unnecessary",
+"scene": 5,
+"s": 48.2,
+"e": 48.76
+},
+{
+"text": "course",
+"scene": 5,
+"s": 48.76,
+"e": 49.42
+},
+{
+"text": "adds",
+"scene": 5,
+"s": 49.42,
+"e": 49.84
+},
+{
+"text": "to",
+"scene": 5,
+"s": 49.84,
+"e": 50.06
+},
+{
+"text": "antibiotic",
+"scene": 5,
+"s": 50.06,
+"e": 50.62
+},
+{
+"text": "resistance.",
+"scene": 5,
+"s": 50.62,
+"e": 51.24
+},
+{
+"text": "So",
+"scene": 6,
+"s": 51.94,
+"e": 52.24
+},
+{
+"text": "antibiotics",
+"scene": 6,
+"s": 52.24,
+"e": 52.94
+},
+{
+"text": "can't",
+"scene": 6,
+"s": 52.94,
+"e": 53.66
+},
+{
+"text": "cure",
+"scene": 6,
+"s": 53.66,
+"e": 53.88
+},
+{
+"text": "an",
+"scene": 6,
+"s": 53.88,
+"e": 54.12
+},
+{
+"text": "infected",
+"scene": 6,
+"s": 54.12,
+"e": 54.5
+},
+{
+"text": "tooth.",
+"scene": 6,
+"s": 54.5,
+"e": 54.98
+},
+{
+"text": "Treating",
+"scene": 6,
+"s": 55.6,
+"e": 55.86
+},
+{
+"text": "the",
+"scene": 6,
+"s": 55.86,
+"e": 56.0
+},
+{
+"text": "tooth",
+"scene": 6,
+"s": 56.0,
+"e": 56.26
+},
+{
+"text": "can.",
+"scene": 6,
+"s": 56.26,
+"e": 56.62
+},
+{
+"text": "And",
+"scene": 7,
+"s": 57.32,
+"e": 57.94
+},
+{
+"text": "if",
+"scene": 7,
+"s": 57.94,
+"e": 58.06
+},
+{
+"text": "you",
+"scene": 7,
+"s": 58.06,
+"e": 58.2
+},
+{
+"text": "have",
+"scene": 7,
+"s": 58.2,
+"e": 58.36
+},
+{
+"text": "a",
+"scene": 7,
+"s": 58.36,
+"e": 58.5
+},
+{
+"text": "toothache",
+"scene": 7,
+"s": 58.5,
+"e": 58.9
+},
+{
+"text": "with",
+"scene": 7,
+"s": 58.9,
+"e": 59.08
+},
+{
+"text": "fever",
+"scene": 7,
+"s": 59.08,
+"e": 59.48
+},
+{
+"text": "or",
+"scene": 7,
+"s": 59.48,
+"e": 59.74
+},
+{
+"text": "facial",
+"scene": 7,
+"s": 59.74,
+"e": 60.12
+},
+{
+"text": "swelling,",
+"scene": 7,
+"s": 60.12,
+"e": 60.58
+},
+{
+"text": "get",
+"scene": 7,
+"s": 60.94,
+"e": 61.1
+},
+{
+"text": "seen",
+"scene": 7,
+"s": 61.1,
+"e": 61.38
+},
+{
+"text": "right",
+"scene": 7,
+"s": 61.38,
+"e": 61.66
+},
+{
+"text": "away.",
+"scene": 7,
+"s": 61.66,
+"e": 61.96
+}
+],
+"scenes": [
+{
+"id": "hook",
+"first": 0.5,
+"last": 3.14
+},
+{
+"id": "pivot",
+"first": 4.54,
+"last": 5.84
+},
+{
+"id": "blood",
+"first": 6.8,
+"last": 18.1
+},
+{
+"id": "return",
+"first": 18.8,
+"last": 24.66
+},
+{
+"id": "ada",
+"first": 25.36,
+"last": 36.78
+},
+{
+"id": "when",
+"first": 37.48,
+"last": 51.24
+},
+{
+"id": "truth",
+"first": 51.94,
+"last": 56.62
+},
+{
+"id": "cta",
+"first": 57.32,
+"last": 61.96
+}
+]
+}

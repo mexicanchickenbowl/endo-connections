@@ -1,0 +1,114 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Option C — Two-ink print poster</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  @font-face { font-family: "ArchivoV"; font-weight: 100 900; font-stretch: 62% 125%; src: url("/node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2") format("woff2-variations"); }
+  :root { --paper: #EFE8D8; --blue: #2538A8; --red: #F04A36; }
+  .frame { background: var(--paper); color: var(--blue); border-right: 2px solid #bbb; }
+  .ink { filter: url(#ink); mix-blend-mode: multiply; }
+  .hd { left: 72px; right: 72px; top: 146px; display: flex; justify-content: space-between; align-items: flex-end; font: 800 28px/1 "ArchivoV"; font-stretch: 100%; letter-spacing: .1em; text-transform: uppercase; padding-bottom: 20px; border-bottom: 10px solid var(--blue); }
+  .h { font-family: "ArchivoV"; font-stretch: 62%; font-weight: 900; text-transform: uppercase; line-height: .86; letter-spacing: -.004em; }
+  .lab { font-family: "ArchivoV"; font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1.2; letter-spacing: .1em; text-transform: uppercase; }
+  .red { color: var(--red); }
+  .off { transform: translate(5px, 4px); }
+  .tab { background: var(--red); color: var(--paper); padding: 13px 20px 11px; }
+  .cap { left: 0; right: 0; top: 1420px; text-align: center; font-family: "ArchivoV"; font-stretch: 75%; font-weight: 800; font-size: 54px; line-height: 1; letter-spacing: .01em; text-transform: uppercase; color: var(--paper); }
+  .cap span { display: inline-block; padding: 17px 26px 15px; background: var(--blue); }
+  .cap mark { background: var(--red); color: var(--paper); padding: 4px 10px 2px; margin: 0 -4px; }
+  .grain { position: absolute; inset: 0; width: 1080px; height: 1920px; mix-blend-mode: multiply; opacity: .32; pointer-events: none; }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="ink" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.05" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.4 0 0 0 2.95" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="2"/><feColorMatrix type="matrix" values="0 0 0 0 .55  0 0 0 0 .5  0 0 0 0 .42  0 0 0 .9 -.25"/></filter>
+    <pattern id="dotsRed" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="7.5" cy="7.5" r="4.9" fill="#F04A36"/></pattern>
+    <pattern id="dotsRedL" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="7.5" cy="7.5" r="3.3" fill="#F04A36"/></pattern>
+    <pattern id="dotsBlue" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="6.5" cy="6.5" r="2.5" fill="#2538A8"/></pattern>
+    <pattern id="hatch" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="17" height="5" fill="#2538A8"/></pattern>
+  </defs>
+</svg>
+
+<div class="row">
+  <!-- 1 · hook -->
+  <section class="frame" id="f1">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd ink"><span>Root canal myths</span><span>Nº 1 of 5</span></div>
+    <div class="abs lab tab ink" style="left:72px;top:268px">The myth</div>
+    <div class="abs h ink" style="left:66px;top:372px;font-size:206px">“Nothing<br><span style="opacity:0">hurts</span> like<br>a root<br>canal.”</div>
+    <div class="abs h ink red off" style="left:66px;top:372px;font-size:206px"><span style="opacity:0">“Nothing</span><br>hurts</div>
+    <div class="abs lab ink" style="left:76px;top:1226px;font-size:34px">You’ve heard it<br>a hundred times.</div>
+    <div class="abs cap"><span>nothing <mark>hurts</mark> like a root canal.</span></div>
+    <svg class="grain"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+  </section>
+
+  <!-- 2 · explainer -->
+  <section class="frame" id="f2">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd ink"><span>Root canal myths</span><span>Nº 1 of 5</span></div>
+    <div class="abs h ink" style="left:68px;top:268px;font-size:120px">It’s the toothache<br>that came <span style="opacity:0">before.</span></div>
+    <div class="abs h ink red off" style="left:68px;top:268px;font-size:120px"><span style="opacity:0">It’s the toothache<br>that came </span>before.</div>
+    <div class="abs lab ink" style="left:76px;top:620px">Rigid walls</div>
+    <div class="abs lab ink red" style="left:76px;top:806px">Inflamed<br>nerve</div>
+    <div class="abs h ink" style="left:72px;top:1064px;font-size:74px;line-height:.94">No room<br>to swell.<br>Pressure<br>builds.</div>
+    <div class="abs cap"><span>an <mark>inflamed</mark> nerve, trapped inside</span></div>
+    <svg class="grain"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+  </section>
+
+  <!-- 3 · evidence -->
+  <section class="frame" id="f3">
+    <svg class="art" viewBox="0 0 1080 1920"></svg>
+    <div class="abs hd ink"><span>Root canal myths</span><span>Nº 1 of 5</span></div>
+    <div class="abs h ink" style="left:68px;top:268px;font-size:120px">What the research<br><span style="opacity:0">actually</span> found.</div>
+    <div class="abs h ink red off" style="left:68px;top:268px;font-size:120px"><span style="opacity:0">What the research</span><br>actually</div>
+    <div class="abs lab ink" style="left:76px;top:548px">Before treatment</div>
+    <div class="abs h ink red" style="left:64px;top:592px;font-size:300px">8<span style="font-size:.42em;margin:0 .16em"> in </span>10</div>
+    <div class="abs h ink" style="left:668px;top:612px;font-size:84px;line-height:.92">had<br>tooth<br>pain</div>
+    <div class="abs lab ink" style="left:76px;top:980px">One week after the root canal</div>
+    <div class="abs h ink" style="left:64px;top:1024px;font-size:300px">1<span style="font-size:.42em;margin:0 .16em"> in </span>10</div>
+    <div class="abs h ink" style="left:668px;top:1044px;font-size:84px;line-height:.92">still<br>had<br>pain</div>
+    <div class="abs lab ink" style="left:76px;top:1368px;font-size:21px;letter-spacing:.08em">72 studies pooled — Pak &amp; White, J Endod 2011</div>
+    <div class="abs cap"><span>one week later? about <mark>1 in 10.</mark></span></div>
+    <svg class="grain"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+  </section>
+</div>
+
+<script type="module">
+  import { OUTER, ENAMEL, PULP } from '/src/tooth.js';
+  const NS = 'http://www.w3.org/2000/svg', BLUE = '#2538A8', RED = '#F04A36', PAPER = '#EFE8D8';
+  const el = (svg, html, cls = 'ink') => { const g = document.createElementNS(NS, 'g'); g.setAttribute('class', cls); g.innerHTML = html; svg.appendChild(g); return g; };
+
+  /* ── frame 1: halftone sun + tooth silhouette, overprinted */
+  { const svg = document.querySelector('#f1 svg.art');
+    el(svg, `<circle cx="838" cy="1224" r="178" fill="url(#dotsRed)"/>`);
+    el(svg, `<g transform="translate(676,1040) rotate(9 150 200) scale(.42)"><path d="${OUTER}" fill="${BLUE}"/></g>`);
+  }
+
+  /* ── frame 2: two-ink cross-section */
+  { const svg = document.querySelector('#f2 svg.art');
+    const TX = 440, TY = 548, S = .96, x = (v) => TX + v * S, y = (v) => TY + v * S;
+    el(svg, `<g transform="translate(${TX},${TY}) scale(${S})"><rect x="14" y="396" width="572" height="400" fill="url(#hatch)"/></g>`);
+    el(svg, `<g transform="translate(${TX},${TY}) scale(${S})"><path d="M14,404 L14,354 Q14,330 40,330 L108,330 Q134,330 142,310 L458,310 Q466,330 492,330 L560,330 Q586,330 586,354 L586,404 Z" fill="url(#dotsRed)"/></g>`);
+    el(svg, `<g transform="translate(${TX},${TY}) scale(${S})"><path d="${OUTER}" fill="${PAPER}" stroke="${BLUE}" stroke-width="11" stroke-linejoin="round"/></g>`, '');
+    el(svg, `<g transform="translate(${TX},${TY}) scale(${S})"><path d="${ENAMEL}" fill="url(#dotsBlue)" stroke="${BLUE}" stroke-width="6" stroke-linejoin="round"/><path d="${OUTER}" fill="none" stroke="${BLUE}" stroke-width="11" stroke-linejoin="round"/></g>`);
+    el(svg, `<g transform="translate(${TX + 6},${TY + 5}) scale(${S})"><path d="${PULP}" fill="${RED}"/></g>`);
+    // pain marks
+    el(svg, `<g transform="translate(${TX + 6},${TY + 5}) scale(${S})" fill="${RED}"><path d="M286,70 L300,-40 L314,70 Z"/><path d="M150,40 L104,-56 L176,26 Z"/><path d="M450,40 L496,-56 L424,26 Z"/></g>`);
+    // leaders
+    el(svg, `<path d="M300,636 H${x(128)}" stroke="${BLUE}" stroke-width="5" fill="none"/><circle cx="${x(134)}" cy="636" r="11" fill="${BLUE}"/>`);
+    el(svg, `<path d="M286,838 H${x(250)}" stroke="${RED}" stroke-width="5" fill="none"/><circle cx="${x(256)}" cy="838" r="11" fill="${RED}"/>`);
+  }
+
+  /* ── frame 3: rules + rows of ten */
+  { const svg = document.querySelector('#f3 svg.art');
+    const row = (yy, n) => Array.from({ length: 10 }, (_, i) => i < n ? `<circle cx="${102 + i * 74}" cy="${yy}" r="30" fill="${RED}"/>` : `<circle cx="${102 + i * 74}" cy="${yy}" r="26.5" fill="none" stroke="${BLUE}" stroke-width="7"/>`).join('');
+    el(svg, row(900, 8)); el(svg, row(1320, 1));
+    el(svg, `<rect x="72" y="950" width="936" height="10" fill="${BLUE}"/>`);
+  }
+  window.__done = true;
+</script>

@@ -1,0 +1,40 @@
+import { createContext } from './lib.js';
+
+const params = new URLSearchParams(location.search);
+const vid = params.get('v') || 'v1';
+const stage = document.getElementById('stage');
+
+try {
+  const [content, timing] = await Promise.all([
+    fetch('/content/videos.json').then((r) => r.json()),
+    fetch(`/content/timing/${vid}.json`).then((r) => r.json()),
+  ]);
+  const video = content.videos.find((v) => v.id === vid);
+  gsap.registerPlugin(MotionPathPlugin, DrawSVGPlugin, CustomEase);
+  gsap.ticker.lagSmoothing(0);
+  await Promise.all([
+    document.fonts.load('800 100px Fraunces'), document.fonts.load('italic 700 100px Fraunces'),
+    document.fonts.load('700 40px InterV'), document.fonts.load('500 24px JBMono'),
+  ]);
+  await document.fonts.ready;
+
+  const ctx = createContext({ stage, video, timing, series: content.series });
+  const mod = await import(`./scenes/${vid}.js`);
+  mod.default(ctx);
+  ctx.finish();
+  ctx.seek(parseFloat(params.get('t') || '0'));
+
+  window.__seek = (t) => ctx.seek(t);
+  window.__meta = { id: vid, slug: video.slug, duration: ctx.D, fps: 30, sfx: ctx.sfxCues };
+  window.__ready = true;
+
+  // optional live preview: ?play=1 scales the stage to the window and plays with the mixed audio if present
+  if (params.get('play')) {
+    const fit = () => { const s = Math.min(innerWidth / 1080, innerHeight / 1920); stage.style.transform = `scale(${s})`; };
+    fit(); addEventListener('resize', fit);
+    const t0 = performance.now(); const loop = () => { ctx.seek(((performance.now() - t0) / 1000) % ctx.D); requestAnimationFrame(loop); }; loop();
+  }
+} catch (e) {
+  window.__error = String(e && e.stack || e);
+  document.body.insertAdjacentHTML('beforeend', `<pre style="position:fixed;inset:0;color:#f66;background:#000;font:20px monospace;padding:40px;white-space:pre-wrap;z-index:9999">${window.__error}</pre>`);
+}

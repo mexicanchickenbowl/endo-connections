@@ -1,0 +1,855 @@
+{
+"id": "v1",
+"take": 2,
+"voDuration": 48.64,
+"words": [
+{
+"text": "You've",
+"scene": 0,
+"s": 0.0,
+"e": 0.24
+},
+{
+"text": "heard",
+"scene": 0,
+"s": 0.24,
+"e": 0.38
+},
+{
+"text": "it",
+"scene": 0,
+"s": 0.38,
+"e": 0.58
+},
+{
+"text": "a",
+"scene": 0,
+"s": 0.58,
+"e": 0.76
+},
+{
+"text": "hundred",
+"scene": 0,
+"s": 0.76,
+"e": 1.1
+},
+{
+"text": "times:",
+"scene": 0,
+"s": 1.1,
+"e": 1.64
+},
+{
+"text": "nothing",
+"scene": 0,
+"s": 2.36,
+"e": 2.6
+},
+{
+"text": "hurts",
+"scene": 0,
+"s": 2.6,
+"e": 2.94
+},
+{
+"text": "like",
+"scene": 0,
+"s": 2.94,
+"e": 3.26
+},
+{
+"text": "a",
+"scene": 0,
+"s": 3.26,
+"e": 3.4
+},
+{
+"text": "root",
+"scene": 0,
+"s": 3.4,
+"e": 3.54
+},
+{
+"text": "canal.",
+"scene": 0,
+"s": 3.54,
+"e": 3.9
+},
+{
+"text": "But",
+"scene": 1,
+"s": 4.7,
+"e": 4.96
+},
+{
+"text": "that's",
+"scene": 1,
+"s": 4.96,
+"e": 5.28
+},
+{
+"text": "not",
+"scene": 1,
+"s": 5.28,
+"e": 5.54
+},
+{
+"text": "what",
+"scene": 1,
+"s": 5.54,
+"e": 5.74
+},
+{
+"text": "the",
+"scene": 1,
+"s": 5.74,
+"e": 5.88
+},
+{
+"text": "evidence",
+"scene": 1,
+"s": 5.88,
+"e": 6.24
+},
+{
+"text": "shows.",
+"scene": 1,
+"s": 6.24,
+"e": 6.64
+},
+{
+"text": "The",
+"scene": 2,
+"s": 7.4,
+"e": 7.46
+},
+{
+"text": "pain",
+"scene": 2,
+"s": 7.46,
+"e": 7.72
+},
+{
+"text": "people",
+"scene": 2,
+"s": 7.72,
+"e": 8.02
+},
+{
+"text": "remember",
+"scene": 2,
+"s": 8.02,
+"e": 8.58
+},
+{
+"text": "usually",
+"scene": 2,
+"s": 8.58,
+"e": 9.06
+},
+{
+"text": "isn't",
+"scene": 2,
+"s": 9.06,
+"e": 9.64
+},
+{
+"text": "the",
+"scene": 2,
+"s": 9.64,
+"e": 9.8
+},
+{
+"text": "treatment.",
+"scene": 2,
+"s": 9.8,
+"e": 10.22
+},
+{
+"text": "It's",
+"scene": 2,
+"s": 10.7,
+"e": 10.94
+},
+{
+"text": "the",
+"scene": 2,
+"s": 10.94,
+"e": 11.12
+},
+{
+"text": "toothache",
+"scene": 2,
+"s": 11.12,
+"e": 11.58
+},
+{
+"text": "that",
+"scene": 2,
+"s": 11.58,
+"e": 11.8
+},
+{
+"text": "came",
+"scene": 2,
+"s": 11.8,
+"e": 11.98
+},
+{
+"text": "before \u2014",
+"scene": 2,
+"s": 11.98,
+"e": 12.46
+},
+{
+"text": "an",
+"scene": 2,
+"s": 13.06,
+"e": 13.2
+},
+{
+"text": "inflamed",
+"scene": 2,
+"s": 13.2,
+"e": 13.68
+},
+{
+"text": "nerve,",
+"scene": 2,
+"s": 13.68,
+"e": 14.14
+},
+{
+"text": "trapped",
+"scene": 2,
+"s": 14.14,
+"e": 14.68
+},
+{
+"text": "inside",
+"scene": 2,
+"s": 14.68,
+"e": 15.12
+},
+{
+"text": "a",
+"scene": 2,
+"s": 15.12,
+"e": 15.3
+},
+{
+"text": "hard",
+"scene": 2,
+"s": 15.3,
+"e": 15.58
+},
+{
+"text": "tooth,",
+"scene": 2,
+"s": 15.58,
+"e": 15.96
+},
+{
+"text": "with",
+"scene": 2,
+"s": 15.96,
+"e": 16.32
+},
+{
+"text": "nowhere",
+"scene": 2,
+"s": 16.32,
+"e": 16.68
+},
+{
+"text": "to",
+"scene": 2,
+"s": 16.68,
+"e": 16.96
+},
+{
+"text": "swell.",
+"scene": 2,
+"s": 16.96,
+"e": 17.22
+},
+{
+"text": "A",
+"scene": 3,
+"s": 17.72,
+"e": 17.88
+},
+{
+"text": "root",
+"scene": 3,
+"s": 17.88,
+"e": 18.08
+},
+{
+"text": "canal",
+"scene": 3,
+"s": 18.08,
+"e": 18.4
+},
+{
+"text": "removes",
+"scene": 3,
+"s": 18.4,
+"e": 18.86
+},
+{
+"text": "that",
+"scene": 3,
+"s": 18.86,
+"e": 19.16
+},
+{
+"text": "inflamed",
+"scene": 3,
+"s": 19.16,
+"e": 19.6
+},
+{
+"text": "tissue.",
+"scene": 3,
+"s": 19.6,
+"e": 20.04
+},
+{
+"text": "And",
+"scene": 3,
+"s": 20.37,
+"e": 20.68
+},
+{
+"text": "with",
+"scene": 3,
+"s": 20.68,
+"e": 20.82
+},
+{
+"text": "modern",
+"scene": 3,
+"s": 20.82,
+"e": 21.14
+},
+{
+"text": "numbing,",
+"scene": 3,
+"s": 21.14,
+"e": 21.58
+},
+{
+"text": "the",
+"scene": 3,
+"s": 21.78,
+"e": 21.98
+},
+{
+"text": "procedure",
+"scene": 3,
+"s": 21.98,
+"e": 22.34
+},
+{
+"text": "is",
+"scene": 3,
+"s": 22.34,
+"e": 22.62
+},
+{
+"text": "typically",
+"scene": 3,
+"s": 22.62,
+"e": 22.96
+},
+{
+"text": "no",
+"scene": 3,
+"s": 22.96,
+"e": 23.34
+},
+{
+"text": "worse",
+"scene": 3,
+"s": 23.34,
+"e": 23.58
+},
+{
+"text": "than",
+"scene": 3,
+"s": 23.58,
+"e": 23.84
+},
+{
+"text": "getting",
+"scene": 3,
+"s": 23.84,
+"e": 24.04
+},
+{
+"text": "a",
+"scene": 3,
+"s": 24.04,
+"e": 24.22
+},
+{
+"text": "filling.",
+"scene": 3,
+"s": 24.22,
+"e": 24.44
+},
+{
+"text": "The",
+"scene": 4,
+"s": 24.94,
+"e": 25.06
+},
+{
+"text": "numbers",
+"scene": 4,
+"s": 25.06,
+"e": 25.36
+},
+{
+"text": "back",
+"scene": 4,
+"s": 25.36,
+"e": 25.64
+},
+{
+"text": "it",
+"scene": 4,
+"s": 25.64,
+"e": 25.8
+},
+{
+"text": "up.",
+"scene": 4,
+"s": 25.8,
+"e": 26.12
+},
+{
+"text": "Across",
+"scene": 4,
+"s": 26.12,
+"e": 26.78
+},
+{
+"text": "72",
+"scene": 4,
+"s": 26.78,
+"e": 27.34
+},
+{
+"text": "studies,",
+"scene": 4,
+"s": 27.34,
+"e": 28.02
+},
+{
+"text": "about",
+"scene": 4,
+"s": 28.52,
+"e": 28.64
+},
+{
+"text": "8",
+"scene": 4,
+"s": 28.66,
+"e": 28.94,
+"interp": true
+},
+{
+"text": "in",
+"scene": 4,
+"s": 28.96,
+"e": 29.18
+},
+{
+"text": "10",
+"scene": 4,
+"s": 29.18,
+"e": 29.44
+},
+{
+"text": "patients",
+"scene": 4,
+"s": 29.44,
+"e": 29.92
+},
+{
+"text": "had",
+"scene": 4,
+"s": 29.92,
+"e": 30.16
+},
+{
+"text": "pain",
+"scene": 4,
+"s": 30.16,
+"e": 30.44
+},
+{
+"text": "before",
+"scene": 4,
+"s": 30.44,
+"e": 30.82
+},
+{
+"text": "treatment.",
+"scene": 4,
+"s": 30.82,
+"e": 31.32
+},
+{
+"text": "One",
+"scene": 4,
+"s": 31.82,
+"e": 31.98
+},
+{
+"text": "week",
+"scene": 4,
+"s": 31.98,
+"e": 32.14
+},
+{
+"text": "later?",
+"scene": 4,
+"s": 32.14,
+"e": 32.5
+},
+{
+"text": "About",
+"scene": 4,
+"s": 32.94,
+"e": 33.14
+},
+{
+"text": "1",
+"scene": 4,
+"s": 33.16,
+"e": 33.34,
+"interp": true
+},
+{
+"text": "in",
+"scene": 4,
+"s": 33.36,
+"e": 33.54
+},
+{
+"text": "10.",
+"scene": 4,
+"s": 33.54,
+"e": 33.74
+},
+{
+"text": "Some",
+"scene": 5,
+"s": 34.14,
+"e": 34.38
+},
+{
+"text": "tenderness",
+"scene": 5,
+"s": 34.38,
+"e": 34.9
+},
+{
+"text": "for",
+"scene": 5,
+"s": 34.9,
+"e": 35.1
+},
+{
+"text": "a",
+"scene": 5,
+"s": 35.1,
+"e": 35.22
+},
+{
+"text": "few",
+"scene": 5,
+"s": 35.22,
+"e": 35.38
+},
+{
+"text": "days",
+"scene": 5,
+"s": 35.38,
+"e": 35.62
+},
+{
+"text": "is",
+"scene": 5,
+"s": 35.62,
+"e": 35.86
+},
+{
+"text": "normal,",
+"scene": 5,
+"s": 35.86,
+"e": 36.26
+},
+{
+"text": "and",
+"scene": 5,
+"s": 36.26,
+"e": 36.7
+},
+{
+"text": "it",
+"scene": 5,
+"s": 36.7,
+"e": 36.8
+},
+{
+"text": "usually",
+"scene": 5,
+"s": 36.8,
+"e": 37.16
+},
+{
+"text": "eases",
+"scene": 5,
+"s": 37.16,
+"e": 37.56
+},
+{
+"text": "with",
+"scene": 5,
+"s": 37.56,
+"e": 37.84
+},
+{
+"text": "over-the-counter",
+"scene": 5,
+"s": 37.84,
+"e": 38.42
+},
+{
+"text": "pain",
+"scene": 5,
+"s": 38.42,
+"e": 38.78
+},
+{
+"text": "relievers.",
+"scene": 5,
+"s": 38.78,
+"e": 39.3
+},
+{
+"text": "So",
+"scene": 6,
+"s": 39.68,
+"e": 39.88
+},
+{
+"text": "a",
+"scene": 6,
+"s": 39.88,
+"e": 40.12
+},
+{
+"text": "root",
+"scene": 6,
+"s": 40.12,
+"e": 40.3
+},
+{
+"text": "canal",
+"scene": 6,
+"s": 40.3,
+"e": 40.58
+},
+{
+"text": "doesn't",
+"scene": 6,
+"s": 40.58,
+"e": 41.06
+},
+{
+"text": "cause",
+"scene": 6,
+"s": 41.06,
+"e": 41.4
+},
+{
+"text": "the",
+"scene": 6,
+"s": 41.4,
+"e": 41.64
+},
+{
+"text": "pain.",
+"scene": 6,
+"s": 41.64,
+"e": 41.96
+},
+{
+"text": "It",
+"scene": 6,
+"s": 42.24,
+"e": 42.5
+},
+{
+"text": "ends",
+"scene": 6,
+"s": 42.5,
+"e": 42.84
+},
+{
+"text": "it.",
+"scene": 6,
+"s": 42.84,
+"e": 43.16
+},
+{
+"text": "If",
+"scene": 7,
+"s": 43.48,
+"e": 43.58
+},
+{
+"text": "a",
+"scene": 7,
+"s": 43.58,
+"e": 43.72
+},
+{
+"text": "tooth",
+"scene": 7,
+"s": 43.72,
+"e": 43.92
+},
+{
+"text": "is",
+"scene": 7,
+"s": 43.92,
+"e": 44.1
+},
+{
+"text": "keeping",
+"scene": 7,
+"s": 44.1,
+"e": 44.3
+},
+{
+"text": "you",
+"scene": 7,
+"s": 44.3,
+"e": 44.52
+},
+{
+"text": "up",
+"scene": 7,
+"s": 44.52,
+"e": 44.68
+},
+{
+"text": "at",
+"scene": 7,
+"s": 44.68,
+"e": 44.82
+},
+{
+"text": "night,",
+"scene": 7,
+"s": 44.82,
+"e": 45.1
+},
+{
+"text": "don't",
+"scene": 7,
+"s": 45.5,
+"e": 45.74
+},
+{
+"text": "wait.",
+"scene": 7,
+"s": 45.74,
+"e": 46.02
+},
+{
+"text": "See",
+"scene": 7,
+"s": 46.44,
+"e": 46.62
+},
+{
+"text": "your",
+"scene": 7,
+"s": 46.62,
+"e": 46.78
+},
+{
+"text": "dentist",
+"scene": 7,
+"s": 46.78,
+"e": 47.12
+},
+{
+"text": "or",
+"scene": 7,
+"s": 47.12,
+"e": 47.48
+},
+{
+"text": "an",
+"scene": 7,
+"s": 47.48,
+"e": 47.58
+},
+{
+"text": "endodontist.",
+"scene": 7,
+"s": 47.58,
+"e": 48.34
+}
+],
+"scenes": [
+{
+"id": "hook",
+"first": 0.0,
+"last": 3.9
+},
+{
+"id": "pivot",
+"first": 4.7,
+"last": 6.64
+},
+{
+"id": "cause",
+"first": 7.4,
+"last": 17.22
+},
+{
+"id": "treat",
+"first": 17.72,
+"last": 24.44
+},
+{
+"id": "stat",
+"first": 24.94,
+"last": 33.74
+},
+{
+"id": "after",
+"first": 34.14,
+"last": 39.3
+},
+{
+"id": "truth",
+"first": 39.68,
+"last": 43.16
+},
+{
+"id": "cta",
+"first": 43.48,
+"last": 48.34
+}
+]
+}

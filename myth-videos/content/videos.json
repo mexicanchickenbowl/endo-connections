@@ -1,0 +1,75 @@
+{
+  "series": "Root Canal Myths",
+  "videos": [
+    {
+      "id": "v1", "num": 1, "slug": "root-canals-are-painful",
+      "myth": "Root canals are painful.",
+      "scenes": [
+        {"id": "hook",   "text": "You've heard it a hundred times: nothing hurts like a root canal."},
+        {"id": "pivot",  "text": "But that's not what the evidence shows."},
+        {"id": "cause",  "text": "The pain people remember usually isn't the treatment. It's the toothache that came before — an inflamed nerve, trapped inside a hard tooth, with nowhere to swell."},
+        {"id": "treat",  "text": "A root canal removes that inflamed tissue. And with modern numbing, the procedure is typically no worse than getting a filling."},
+        {"id": "stat",   "text": "The numbers back it up. Across 72 studies, about 8 in 10 patients had pain before treatment. One week later? About 1 in 10."},
+        {"id": "after",  "text": "Some tenderness for a few days is normal, and it usually eases with over-the-counter pain relievers."},
+        {"id": "truth",  "text": "So a root canal doesn't cause the pain. It ends it."},
+        {"id": "cta",    "text": "If a tooth is keeping you up at night, don't wait. See your dentist or an endodontist."}
+      ]
+    },
+    {
+      "id": "v2", "num": 2, "slug": "root-canals-make-you-sick",
+      "myth": "Root canals make you sick.",
+      "scenes": [
+        {"id": "hook",   "text": "Maybe you've seen it online: root canals cause disease in the rest of your body. Heart disease. Arthritis. Even cancer."},
+        {"id": "pivot",  "text": "That idea is about a hundred years old."},
+        {"id": "origin", "text": "In the 1920s, a dentist named Weston Price claimed that treated teeth leak bacteria and make people sick. It was called the focal infection theory — and countless teeth were pulled because of it."},
+        {"id": "retest", "text": "But when researchers repeated the work with better methods, his results didn't hold up. By the 1950s, the theory had been largely abandoned."},
+        {"id": "verdict","text": "A century later, the verdict is the same: there is no valid scientific evidence that a root canal treated tooth causes disease elsewhere in the body."},
+        {"id": "real",   "text": "What CAN harm your health is the opposite — an infected tooth left untreated. That infection can spread. A root canal is how it gets removed."},
+        {"id": "truth",  "text": "So the treatment isn't the threat. The untreated infection is."},
+        {"id": "cta",    "text": "If you need a root canal, don't let a hundred-year-old myth talk you out of it."}
+      ]
+    },
+    {
+      "id": "v3", "num": 3, "slug": "just-pull-the-tooth",
+      "myth": "Just pull the tooth.",
+      "scenes": [
+        {"id": "hook",   "text": "\"Why go through a root canal? Just pull the tooth.\""},
+        {"id": "pivot",  "text": "It sounds simpler. Usually, it isn't."},
+        {"id": "gap",    "text": "Pulling a tooth leaves a gap. Neighboring teeth can drift. The bone underneath starts to shrink. And chewing gets harder."},
+        {"id": "replace","text": "To fix that, you need a replacement — usually an implant or a bridge. That means more procedures, more time, and usually more cost."},
+        {"id": "stat",   "text": "Meanwhile, saving the tooth works. In a study of more than 1.4 million root canal treated teeth, 97% were still in place eight years later."},
+        {"id": "compare","text": "And compared with dental implants? Survival is about the same — but in one study, implants needed follow-up treatment more often."},
+        {"id": "truth",  "text": "Implants are a great option when a tooth can't be saved. But nothing works quite like your own tooth."},
+        {"id": "cta",    "text": "So before you pull it, ask if it can be saved."}
+      ]
+    },
+    {
+      "id": "v4", "num": 4, "slug": "no-pain-no-problem",
+      "myth": "No pain means no problem.",
+      "scenes": [
+        {"id": "hook",   "text": "The toothache was awful. Then one day, it just… stopped. So the tooth healed itself, right?"},
+        {"id": "pivot",  "text": "Not necessarily."},
+        {"id": "dies",   "text": "When the nerve inside a tooth is badly inflamed or infected, it can die. And a dead nerve can't send pain signals. The pain fades — but the bacteria stay."},
+        {"id": "silent", "text": "From there, infection can quietly spread into the bone around the root. In one study, about 40% of teeth with a dead nerve and infection at the root had never caused that classic toothache."},
+        {"id": "common", "text": "And it's common. A worldwide analysis found that about half of adults have at least one tooth with this kind of inflammation at the root — often with no symptoms at all."},
+        {"id": "xray",   "text": "That's why dentists don't go by pain alone. X-rays and simple tests can catch a problem before it flares into swelling or an abscess."},
+        {"id": "truth",  "text": "So no pain doesn't always mean no problem."},
+        {"id": "cta",    "text": "If a bad toothache suddenly disappears, get it checked anyway."}
+      ]
+    },
+    {
+      "id": "v5", "num": 5, "slug": "antibiotics-will-fix-it",
+      "myth": "Antibiotics will fix it.",
+      "scenes": [
+        {"id": "hook",   "text": "\"I don't need a root canal. I'll just take antibiotics.\""},
+        {"id": "pivot",  "text": "Here's why that doesn't work."},
+        {"id": "blood",  "text": "Antibiotics travel through your bloodstream. But when the nerve inside a tooth dies, its blood supply dies with it. The bacteria are sealed inside the tooth — where the medicine can't reach them."},
+        {"id": "return", "text": "So even if things calm down for a while, the source is still there. And the infection can come back."},
+        {"id": "ada",    "text": "That's why the American Dental Association recommends against antibiotics for most toothaches. The real fix is treating the tooth itself — like a root canal, which physically removes the bacteria."},
+        {"id": "when",   "text": "Antibiotics DO matter when an infection is spreading — think fever, or swelling in your face. Even then, they work alongside treatment, not instead of it. And every unnecessary course adds to antibiotic resistance."},
+        {"id": "truth",  "text": "So antibiotics can't cure an infected tooth. Treating the tooth can."},
+        {"id": "cta",    "text": "And if you have a toothache with fever or facial swelling, get seen right away."}
+      ]
+    }
+  ]
+}
