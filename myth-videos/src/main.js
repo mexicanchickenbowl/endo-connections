@@ -13,8 +13,8 @@ try {
   gsap.registerPlugin(MotionPathPlugin, DrawSVGPlugin, CustomEase);
   gsap.ticker.lagSmoothing(0);
   await Promise.all([
-    document.fonts.load('800 100px Fraunces'), document.fonts.load('italic 700 100px Fraunces'),
-    document.fonts.load('700 40px InterV'), document.fonts.load('500 24px JBMono'),
+    document.fonts.load('700 100px Kalam'), document.fonts.load('400 40px Kalam'),
+    document.fonts.load('400 50px PHand'), document.fonts.load('800 52px InterV'),
   ]);
   await document.fonts.ready;
 

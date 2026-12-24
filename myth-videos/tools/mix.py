@@ -21,6 +21,10 @@ SFX = {                  # take, time of the hit inside the file (s), peak level
     'stamp':  ('stamp_2.mp3', 0.14, -8.5),
     'pop':    ('pop_1.mp3', 0.03, -16.0),
     'ding':   ('ding_1.mp3', 0.06, -15.0),
+    'scribble': ('scribble_2.mp3', 0.27, -23.0),   # one pencil stroke
+    'write':  ('write_1.mp3', 0.28, -24.0),        # a second or so of handwriting
+    'marker': ('marker_1.mp3', 0.17, -21.0),       # highlighter swipe
+    'page':   ('page_1.mp3', 0.50, -14.0),         # turning to a fresh sheet
 }
 
 
@@ -79,9 +83,11 @@ def main(vid):
     vo = np.repeat(vo, 2, axis=1)
 
     # music: start on a bar line so that the track's own ending lands on the end card
-    music = load(f'{ROOT}/audio/music/bed.mp3', 2)
+    # (a video longer than the track gets the track slowed by a few percent rather than a silent ending)
+    rate = min(1.0, MUSIC_END / (D + 1.0)); end = MUSIC_END / rate
+    music = load(f'{ROOT}/audio/music/bed.mp3', 2, f'atempo={rate:.5f}' if rate < 1 else None)
     period, phase = beat_grid(music)
-    want = MUSIC_END - D
+    want = end - D
     start = phase + round((want - phase) / (4 * period)) * 4 * period
     if start < 0: start += 4 * period
     seg = music[int(start * SR):int(start * SR) + N]

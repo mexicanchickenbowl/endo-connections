@@ -114,50 +114,26 @@ export function createContext({ stage, video, timing, series }) {
     scenes.forEach((sc, i) => {
       sc.t1 = i < scenes.length - 1 ? scenes[i + 1].t0 : D;
       header(sc); decor(sc);
-      const T = sc.def.in ?? 'up', d = sc.def.inDur ?? .62;
+      const T = sc.def.in ?? 'up', d = sc.def.inDur ?? .6;
       if (i === 0) { sc.el.style.visibility = 'visible'; }
       else {
+        // a fresh sheet slides over the previous one
         tl.set(sc.el, { visibility: 'visible' }, sc.t0);
-        const full = 'inset(0% 0% 0% 0%)';
-        const from = { up: 'inset(100% 0% 0% 0%)', down: 'inset(0% 0% 100% 0%)', left: 'inset(0% 0% 0% 100%)', right: 'inset(0% 100% 0% 0%)' }[T];
-        if (from) tl.fromTo(sc.el, { clipPath: from }, { clipPath: full, duration: d, ease: 'expo.inOut' }, sc.t0);
-        else if (T === 'circle') { const [x, y] = sc.def.origin ?? [540, 960]; tl.fromTo(sc.el, { clipPath: `circle(0% at ${x}px ${y}px)` }, { clipPath: `circle(125% at ${x}px ${y}px)`, duration: d + .15, ease: 'power3.inOut' }, sc.t0); }
+        const from = { up: { yPercent: 104 }, down: { yPercent: -104 }, left: { xPercent: 106 }, right: { xPercent: -106 } }[T];
+        if (from) tl.fromTo(sc.el, from, { xPercent: 0, yPercent: 0, duration: d, ease: 'expo.out' }, sc.t0);
         else if (T === 'fade') tl.fromTo(sc.el, { opacity: 0 }, { opacity: 1, duration: d, ease: 'power1.inOut' }, sc.t0);
-        if (T !== 'cut' && sc.def.sfx !== false) sfx('whoosh', sc.t0 + .08, .8);
-        tl.set(scenes[i - 1].el, { visibility: 'hidden' }, sc.t0 + d + .2);
+        if (T !== 'cut' && sc.def.sfx !== false) sfx('page', sc.t0 + .02, 1);
+        tl.set(scenes[i - 1].el, { visibility: 'hidden' }, sc.t0 + d + .1);
       }
     });
     return scenes;
   }
 
   function header(sc) {
-    sc.el.appendChild($(`<div class="hdr"><div class="brand"><svg viewBox="0 0 28 33"><path d="${GLYPH}" fill="currentColor"/></svg><span>${series}</span></div><div class="no">Nº ${video.num}</div></div>`));
+    sc.el.appendChild($(`<div class="hdr">${series.toLowerCase()} <b>#${video.num}</b></div>`));
     sc.el.appendChild($(`<div class="prog"><i></i></div>`));
   }
-
-  function decor(sc) {
-    const bg = sc.bg, t0 = sc.t0, t1 = sc.t1 + 1;
-    const orb = (x, y, d, color, o = 1) => { const e = $(`<div class="orb" style="left:${x - d / 2}px;top:${y - d / 2}px;width:${d}px;height:${d}px;background:${color};opacity:${o}"></div>`); bg.appendChild(e); return e; };
-    if (sc.theme === 'paper') {
-      bg.appendChild($('<div class="dots"></div>'));
-      const a = orb(930, 420, 760, 'var(--paper-2)'), b = orb(90, 1500, 620, 'var(--paper-2)');
-      A.drift(tl, a, t0, t1, { x: 40, y: -20 }, { x: -60, y: 50 }); A.drift(tl, b, t0, t1, { x: -20, y: 30 }, { x: 50, y: -40 });
-    } else if (sc.theme === 'myth') {
-      const a = orb(940, 300, 900, 'var(--myth-deep)', .55), b = orb(60, 1560, 760, 'var(--myth-deep)', .45);
-      A.drift(tl, a, t0, t1, { x: 60, y: -30 }, { x: -70, y: 60 }); A.drift(tl, b, t0, t1, { x: -30, y: 40 }, { x: 60, y: -50 });
-    } else if (sc.theme === 'ink' || sc.theme === 'night') {
-      const a = orb(880, 520, 980, sc.theme === 'ink' ? '#20224A' : '#101B36', .9), b = orb(120, 1480, 700, sc.theme === 'ink' ? '#1B1D3D' : '#0E1830', .9);
-      A.drift(tl, a, t0, t1, { x: 50, y: -40 }, { x: -60, y: 40 }); A.drift(tl, b, t0, t1, { x: -40, y: 20 }, { x: 40, y: -40 });
-      bg.appendChild($('<div class="dots" style="opacity:.5"></div>'));
-    } else if (sc.theme === 'fact') {
-      [520, 820, 1120, 1420].forEach((d, k) => { const e = $(`<div class="rings" style="left:${540 - d / 2}px;top:${760 - d / 2}px;width:${d}px;height:${d}px;opacity:${.9 - k * .16}"></div>`); bg.appendChild(e);
-        A.drift(tl, e, t0, t1, { scale: 1 }, { scale: 1.12 }); });
-      orb(960, 1620, 700, 'var(--fact-deep)', .6);
-    } else if (sc.theme === 'sepia') {
-      const a = orb(900, 380, 820, '#DCCBA5', .9), b = orb(120, 1540, 640, '#DCCBA5', .8);
-      A.drift(tl, a, t0, t1, { x: 40, y: -20 }, { x: -50, y: 40 }); A.drift(tl, b, t0, t1, { x: -20, y: 20 }, { x: 40, y: -30 });
-    }
-  }
+  function decor() {}
 
   /* captions ------------------------------------------------------------- */
   const caps = $('<div id="caps"></div>');
@@ -209,7 +185,7 @@ export function createContext({ stage, video, timing, series }) {
   function grain() {
     const c = document.createElement('canvas'); c.width = 540; c.height = 960; const g = c.getContext('2d');
     const img = g.createImageData(540, 960); const r = rng(1234);
-    for (let i = 0; i < img.data.length; i += 4) { const v = 226 + r() * 29; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; }
+    for (let i = 0; i < img.data.length; i += 4) { const v = 232 + r() * 23; img.data[i] = img.data[i + 1] = img.data[i + 2] = v; img.data[i + 3] = 255; }
     g.putImageData(img, 0, 0);
     stage.appendChild($(`<div class="grain" style="background:url(${c.toDataURL('image/png')}) 0 0/1080px 1920px"></div>`));
     stage.appendChild($('<div class="vignette"></div>'));
