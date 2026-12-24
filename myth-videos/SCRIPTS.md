@@ -28,7 +28,7 @@ exactly as recorded, what each beat is there to do, and the sources shown on scr
 9. **A last line built to be repeated.** Each takeaway is a two-part contrast: "doesn't cause the pain — ends it",
    "pull later — can't put back".
 10. **Colour carries meaning.** Red pen is the myth or the problem. Blue pen is the fix and the evidence. The yellow
-    highlighter is used only on the takeaway.
+    highlighter only ever touches true statements — the opening fact, the key finding, the takeaway — never the myth.
 
 Each myth is also a different *kind* of disagreement, so each gets a different kind of argument: #1 is about cause
 (what actually hurts), #2 about evidence (was it ever shown), #3 about a choice and its consequences, #4 about what a
@@ -78,7 +78,7 @@ sign means (is "no pain" proof of health), #5 about mechanism (how the medicine 
 | And it sounds plausible: bacteria hiding in a treated tooth, causing illness somewhere else — heart disease, arthritis, even cancer. | Validation: it does sound plausible. The list of diseases is shown in red as the claim's content, never as fact. |
 | It traces back to the 1920s, when a dentist named Weston Price claimed that treated teeth leak bacteria and make people sick. Countless teeth were pulled because of it. | The origin story, with a name and a date. "Countless teeth were pulled" shows the myth has a cost of its own. |
 | But when other researchers repeated his work with better methods, the results didn't hold up. By the 1950s, the theory had been largely abandoned. | Not authority but method: others repeated the work with better methods and it didn't hold up. Science correcting itself is more persuasive than science pulling rank. |
-| A century later, the verdict hasn't changed: there is no valid scientific evidence that a root canal treated tooth causes disease anywhere else in the body. | The verdict, worded as carefully as the source words it. This is the only highlighted line before the takeaway. |
+| A century later, the verdict hasn't changed: there is no valid scientific evidence that a root canal treated tooth causes disease anywhere else in the body. | The verdict, worded as carefully as the source words it. Highlighted on screen, like the takeaway. |
 | Here's what IS true: a tooth infection left alone can spread. But that's the reason to treat it. A root canal removes the infection — and you keep your tooth. | Concede and turn: yes, a tooth infection left alone can spread — which is the argument *for* treatment. |
 | So the treatment isn't the threat. The untreated infection is. | Two-part contrast that swaps the villain. |
 | Next time someone says root canals are toxic, ask one question: where's the evidence from this century? And don't let a hundred-year-old myth make your decision. | Inoculation. The viewer leaves with a question that works on the next version of the claim too, and the decision stays theirs. |

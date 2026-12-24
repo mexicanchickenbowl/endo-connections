@@ -82,14 +82,14 @@ def main(vid):
     vo *= db(VO_LUFS - lufs(vo)[0])
     vo = np.repeat(vo, 2, axis=1)
 
-    # music: start on a bar line so that the track's own ending lands on the end card
-    # (a video longer than the track gets the track slowed by a few percent rather than a silent ending)
-    rate = min(1.0, MUSIC_END / (D + 1.0)); end = MUSIC_END / rate
-    music = load(f'{ROOT}/audio/music/bed.mp3', 2, f'atempo={rate:.5f}' if rate < 1 else None)
-    period, phase = beat_grid(music)
-    want = end - D
-    start = phase + round((want - phase) / (4 * period)) * 4 * period
-    if start < 0: start += 4 * period
+    # music: start on a bar line, and stretch the bed by a percent or two so that its own ending lands on the last frame
+    music = load(f'{ROOT}/audio/music/bed.mp3', 2)
+    period, phase = beat_grid(music); bar = 4 * period
+    fit = lambda s: (MUSIC_END - s) / (D + .15)                # playback rate that makes the track end with the video
+    start = min((phase + k * bar for k in range(4) if phase + k * bar >= 0), key=lambda s: abs(fit(s) - 1))
+    rate = fit(start)
+    if abs(rate - 1) > .002: music = load(f'{ROOT}/audio/music/bed.mp3', 2, f'atempo={rate:.5f}')
+    start /= rate
     seg = music[int(start * SR):int(start * SR) + N]
     seg = np.pad(seg, ((0, N - len(seg)), (0, 0)))
     seg *= db(VO_LUFS - lufs(seg)[0])                       # bring the bed to narration loudness, then shape it
@@ -127,7 +127,7 @@ def main(vid):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{ROOT}/build/{vid}.video.mp4', '-i', wav, '-map', '0:v', '-map', '1:a',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-movflags', '+faststart',
                     '-metadata', f"title=Root Canal Myths Nº {v['num']}: {v['myth']}", '-t', f'{D:.3f}', out], check=True)
-    print(f"{vid}: music from {start:.2f}s (beat {period:.4f}s, {60 / period:.1f} bpm) · {len(meta['sfx'])} sfx · mix {fi:.1f} LUFS, peak {ftp:.1f} dBFS → {out}")
+    print(f"{vid}: music from {start:.2f}s at {rate:.3f}× ({60 / period * rate:.1f} bpm) · {len(meta['sfx'])} sfx · mix {fi:.1f} LUFS, peak {ftp:.1f} dBFS → {out}")
     # report stems for QA
     for name, x in (('vo', vo), ('bed', bed), ('fx', fx)):
         print(f"   {name:4s} {lufs(x * db(OUT_LUFS - i))[0]:6.1f} LUFS")

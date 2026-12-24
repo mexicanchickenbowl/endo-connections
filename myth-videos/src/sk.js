@@ -89,7 +89,9 @@ export function sketch(ctx, sc) {
   const noise = (name, at, gain) => { if (heard.every((x) => Math.abs(x - at) > .42)) { ctx.sfx(name, at, gain); heard.push(at); } };
   const stroke = (p, t, d) => { tl.set(p, { autoAlpha: 1 }, Math.max(0, t - .001)); tl.fromTo(p, { strokeDashoffset: +p.dataset.len }, { strokeDashoffset: 0, duration: Math.max(.05, d), ease: 'power1.inOut' }, t); };
   /** draw a shape (or several, one after another) starting at `at`, over `dur` seconds in total */
-  S.draw = (node, at, dur = .6, o = {}) => {
+  // anything scheduled outside its own page's time on screen is almost always a cue that matched the wrong phrase
+  const chk = (at, what) => { const t = Array.isArray(at) ? [at[0], at[at.length - 1]] : [at]; t.forEach((x) => { if (x < sc.t0 - .3 || x > sc.t1 + .05) console.error(`[${ctx.video.id}] ${what} at ${x.toFixed(2)}s is outside its page (${sc.t0.toFixed(2)}–${sc.t1.toFixed(2)}s)`); }); };
+  S.draw = (node, at, dur = .6, o = {}) => { chk(at, 'draw');
     const ls = [].concat(node).flatMap(leaves);
     const len = ls.map((g) => Math.max(60, +g.lastElementChild.dataset.len || 100));
     const total = len.reduce((a, b) => a + b, 0); let t = at;
@@ -106,19 +108,19 @@ export function sketch(ctx, sc) {
     if (!o.quiet) noise(dur > 1.1 ? 'write' : 'scribble', at, o.gain ?? .8);
     return at + dur;
   };
-  S.hide = (node, at, dur = .3) => { tl.to([].concat(node), { autoAlpha: 0, duration: dur, ease: 'power1.in' }, at); };
+  S.hide = (node, at, dur = .3) => { chk(at, 'hide'); tl.to([].concat(node), { autoAlpha: 0, duration: dur, ease: 'power1.in' }, at); };
   S.fadeIn = (node, at, dur = .4) => { [].concat(node).forEach((n) => { n.querySelectorAll('path').forEach((p) => { gsap.set(p, { autoAlpha: 1 }); p.style.strokeDasharray = 'none'; }); }); tl.fromTo([].concat(node), { autoAlpha: 0 }, { autoAlpha: 1, duration: dur, ease: 'power1.out' }, at); };
   S.pop = (node, at, o = {}) => { tl.fromTo(node, { scale: o.from ?? .6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: o.dur ?? .45, ease: 'back.out(2)', transformOrigin: '50% 50%' }, at); };
 
   /* ── handwriting ──────────────────────────────────────────────────────── */
   S.t = (src, x, y, cls = 'h', o = {}) => { const el = hand(src, cls + (o.w ? ' ctr' : '')); P(el, x, y, `transform:rotate(${o.rot ?? -1}deg);${o.w ? `width:${o.w}px;` : ''}${o.style ?? ''}`); sc.add(el); return el; };
   /** write the words on; `times` is one start time (then `step` s per word) or an array of per-word times (narration cues) */
-  S.write = (el, times, o = {}) => {
+  S.write = (el, times, o = {}) => { chk(times, `write “${el.textContent.slice(0, 24)}”`);
     const ws = [...el.querySelectorAll('.w')]; const step = o.step ?? .1, lead = o.lead ?? .08, T = [];
     ws.forEach((w, i) => {
       const t = Array.isArray(times) ? times[Math.min(i, times.length - 1)] + (i >= times.length ? (i - times.length + 1) * step : 0) : times + i * step;
       T.push(t);
-      tl.fromTo(w, { clipPath: 'inset(-40% 105% -40% -14%)' }, { clipPath: 'inset(-40% -14% -40% -14%)', duration: o.dur ?? .24, ease: 'power1.out' }, Math.max(0, t - lead));
+      tl.fromTo(w, { clipPath: 'inset(-40% 114% -40% -14%)' }, { clipPath: 'inset(-40% -14% -40% -14%)', duration: o.dur ?? .24, ease: 'power1.out' }, Math.max(0, t - lead));
     });
     el.querySelectorAll('.hl').forEach((h) => {
       const hw = [...h.querySelectorAll('.w')]; const t = T[ws.indexOf(hw[hw.length - 1])] + (o.hlDelay ?? .22);
@@ -152,7 +154,7 @@ export function sketch(ctx, sc) {
     }
     return S.write(el, T, o);
   };
-  S.show = (el, at, dur = .4) => { tl.fromTo(el, { autoAlpha: 0 }, { autoAlpha: 1, duration: dur, ease: 'power1.out' }, at); };
+  S.show = (el, at, dur = .4) => { chk(at, `show “${el.textContent.slice(0, 24)}”`); tl.fromTo(el, { autoAlpha: 0 }, { autoAlpha: 1, duration: dur, ease: 'power1.out' }, at); };
   S.word = (el, text, nth = 1) => { let c = 0; return [...el.querySelectorAll('.w')].find((w) => w.textContent.replace(/[^\w’']/g, '').toLowerCase() === text.toLowerCase() && ++c === nth); };
 
   /* ── marks made on existing words ─────────────────────────────────────── */

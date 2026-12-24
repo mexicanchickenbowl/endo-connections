@@ -56,8 +56,8 @@ export default function build(ctx) {
     S.hide(T.red, cue('it can die') + .1, .7); S.draw(T.grey, cue('it can die') + .1, .8);
     S.say(S.t('…it can die.', 60, 800, 'h xs', { rot: -2 }), 'it can die');
     S.say(S.t('a dead nerve|can’t send|pain signals.', 60, 900, 'note big', { rot: -1.5 }), 'a dead nerve can’t');
-    S.hide([...zaps, l1], cue('The pain fades') + .1, .8);
-    S.show(S.t('~the pain fades.~', 640, 448, 'note', { rot: -2 }), cue('The pain fades') + .3);
+    S.hide([...zaps, l1], cue('The pain fades'), .35);
+    S.show(S.t('~the pain fades.~', 640, 448, 'note', { rot: -2 }), cue('The pain fades') + .45);
     T.germs.forEach((g, i) => S.draw(g, cue('The bacteria stay') + i * .06, .16, { quiet: i % 4 > 0 }));
     S.say(S.t('*The bacteria|stay.*', 60, 1130, 'h xs', { rot: -2 }), 'The bacteria stay');
   }
