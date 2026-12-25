@@ -1,29 +1,30 @@
 #!/usr/bin/env python3
-import os, sys
-from slides import *
+# -*- coding: utf-8 -*-
+"""Build the carousel:  python3 build.py all   |   python3 build.py 5 9
+Writes wanted_slide_NN.png and Endo_Most_Wanted_Carousel.pdf (run get_fonts.sh once first)."""
+import sys
+from kit import *
 import content as C
+import slides as S
 
-OUT = os.path.dirname(os.path.abspath(__file__))
-only = sys.argv[1] if len(sys.argv) > 1 else None
+ORDER = sorted(C.ORGANISMS, key=lambda o: -o["rank"])        # count down: 10 ... 1
 
-jobs = [("01", lambda: title_slide(C.TITLE)),
-        ("02", lambda: briefing_slide(C.BRIEFING, 2))]
-for i, o in enumerate(C.ORGANISMS):
-    jobs.append((f"{i+3:02d}", (lambda o=o, n=i+3: organism_slide(o, n))))
-jobs.append(("13", lambda: closing_slide(C.CLOSING, 13)))
 
-imgs = []
-for num, fn in jobs:
-    if only and only != num and only != "all":
-        continue
-    img = fn()
-    p = os.path.join(OUT, f"wanted_slide_{num}.png")
-    img.save(p, "PNG")
-    imgs.append((num, p, img))
-    print("  rendered", os.path.basename(p))
+def make(n):
+    if n == 1: return S.title_slide(n)
+    if n == 2: return S.briefing_slide(n)
+    if n == S.TOTAL: return S.closing_slide(n)
+    return S.organism_slide(ORDER[n - 3], n)
 
-if (only in (None, "all")) and len(imgs) == 13:
-    pdf = os.path.join(OUT, "Endo_Most_Wanted_Carousel.pdf")
-    ims = [i[2] for i in imgs]
-    ims[0].save(pdf, "PDF", save_all=True, append_images=ims[1:], resolution=150)
-    print("  PDF ->", pdf)
+
+if __name__ == "__main__":
+    args = sys.argv[1:] or ["all"]
+    todo = range(1, S.TOTAL + 1) if args == ["all"] else [int(a) for a in args]
+    for n in todo:
+        img, info = make(n)
+        finish(img, "wanted_slide_%02d.png" % n)
+        print("slide %02d" % n, info)
+    if args == ["all"]:
+        pages = [Image.open("wanted_slide_%02d.png" % n).convert("RGB") for n in range(1, S.TOTAL + 1)]
+        pages[0].save("Endo_Most_Wanted_Carousel.pdf", save_all=True, append_images=pages[1:], resolution=150)
+        print("pdf written")

@@ -13,7 +13,7 @@ SS = 2                         # supersample
 W = H = 1080
 CANVAS = (W * SS, H * SS)
 
-EXTRA = os.environ.get("BEI_FONTS", os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts"))   # run get_fonts.sh once
+EXTRA = os.environ.get("BEI_FONTS", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts"))   # run ../get_fonts.sh once
 BASE = "/mnt/skills/examples/canvas-design/canvas-fonts"
 MICRO = chr(0xB5)
 
