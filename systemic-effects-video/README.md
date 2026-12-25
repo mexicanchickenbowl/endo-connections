@@ -44,6 +44,10 @@ Every frame is drawn from code (`src/`): an SVG stage, rough.js strokes, one pau
 that the renderer seeks frame by frame. Drawings are cued to the narration's word timestamps, so
 re-recording a clip and re-running the three commands re-syncs the picture.
 
+Each clip's script is in `audio/sN.words.json` (`prompt`). Terms the voice misreads are sent as IPA
+between slashes: endothelin is `/ˌɛndoʊˈθiːlɪn/` (en-doh-THEE-lin). Captions show the written form
+(`endothelin-1`, `ICAM-1`), mapped in `src/caption-cues.js`.
+
 ## Why this style
 
 - Whiteboard animation improved retention and engagement over the same content as audio, text or

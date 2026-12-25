@@ -1,6 +1,9 @@
 // Groups the narration's word timestamps into caption lines. Shared by the page (burned-in
 // captions on the vertical cut) and build-audio.mjs (the .srt sidecar).
-const text = (ws) => ws.map((w) => w.text).join(' ');
+// The script spells some terms the way they are said; captions show the written form.
+const WRITTEN = [[/^endothelin-one\b/i, 'endothelin-1'], [/^I-CAM-one\b/i, 'ICAM-1']];
+const shown = (t) => WRITTEN.reduce((x, [re, to]) => x.replace(re, to), t);
+const text = (ws) => ws.map((w) => shown(w.text)).join(' ');
 
 // Wrap one sentence into lines of at most maxLen characters, balanced so no line is a lone word.
 function wrap(words, maxLen) {
