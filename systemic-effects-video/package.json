@@ -1,0 +1,26 @@
+{
+  "name": "systemic-effects-video",
+  "version": "1.0.0",
+  "description": "Narrated whiteboard data-explainer on the systemic effects of treating apical periodontitis",
+  "scripts": {
+    "timings": "node build-timings.mjs",
+    "render": "node render.mjs --theme whiteboard --mode full --out out/silent.mp4 --workers 4",
+    "mux": "node build-audio.mjs --video out/silent.mp4 --out out/final.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/architects-daughter": "^6.0.0",
+    "@fontsource/caveat": "^6.0.0",
+    "@fontsource/caveat-brush": "^6.0.0",
+    "@fontsource/gochi-hand": "^6.0.0",
+    "@fontsource/kalam": "^6.0.0",
+    "@fontsource/patrick-hand": "^6.0.0",
+    "@fontsource/permanent-marker": "^6.0.0",
+    "@fontsource/source-serif-4": "^6.0.0",
+    "gsap": "^3.15.1",
+    "roughjs": "^4.6.6"
+  },
+  "private": true
+}

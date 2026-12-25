@@ -1,0 +1,15 @@
+@font-face { font-family: "Patrick Hand"; src: url("../node_modules/@fontsource/patrick-hand/files/patrick-hand-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Caveat Brush"; src: url("../node_modules/@fontsource/caveat-brush/files/caveat-brush-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Caveat"; src: url("../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Kalam"; src: url("../node_modules/@fontsource/kalam/files/kalam-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Kalam"; src: url("../node_modules/@fontsource/kalam/files/kalam-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "Gochi Hand"; src: url("../node_modules/@fontsource/gochi-hand/files/gochi-hand-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Architects Daughter"; src: url("../node_modules/@fontsource/architects-daughter/files/architects-daughter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Permanent Marker"; src: url("../node_modules/@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; src: url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Source Serif 4"; src: url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Source Serif 4"; src: url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+html, body { margin: 0; padding: 0; background: #000; overflow: hidden; }
+#stage { display: block; width: 1920px; height: 1080px; }
+#stage text { user-select: none; }
