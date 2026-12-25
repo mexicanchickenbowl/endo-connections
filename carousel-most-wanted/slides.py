@@ -4,6 +4,7 @@ Slide composers for the B.E.I. Most Wanted carousel.
 Layout only — all copy lives in content.py
 """
 from engine import *
+from micro import micrograph
 
 TOTAL = 13
 
@@ -12,94 +13,77 @@ TOTAL = 13
 #  ORGANISM "WANTED" SLIDE
 # ══════════════════════════════════════════════════════════════════
 def organism_slide(o, idx):
+    """v3 — full-bleed evidence band with the name overlaid, then stats, then charges."""
     img = Image.new("RGB", (W, H), FILE_BG)
     d = ImageDraw.Draw(img)
     header(d, idx, TOTAL)
 
-    M = 58                      # page margin
-    RIGHT = W - M
+    M, RIGHT = 58, W - 58
+    BAND_T, BAND_H = 86, 300
+    BAND_B = BAND_T + BAND_H
 
-    # ── rank tab + cartel badge ───────────────────────────────────
-    y = 96
-    tab_w = 150
-    d.rectangle([M, y, M + tab_w, y + 40], fill=RED)
-    tracked(d, (M + 16, y + 11), f"NO. {o['rank']:02d}", f_mono_lg, WHITE, 2)
+    # ── full-bleed micrograph band ────────────────────────────────
+    band = micrograph(o["morph"], W, seed=o["rank"] * 7 + 3, height=BAND_H, ss=2)
 
-    # genus "cartel" badge, right aligned
+    # scrim so the overlaid name always has something to sit on
+    scrim = Image.new("L", (W, BAND_H), 0)
+    sd = ImageDraw.Draw(scrim)
+    for i in range(BAND_H):
+        t = i / BAND_H
+        sd.line([(0, i), (W, i)], fill=int(236 * max(0.0, (t - 0.30) / 0.70) ** 1.5))
+    band = Image.composite(Image.new("RGB", (W, BAND_H), "#070C12"), band, scrim)
+    img.paste(band, (0, BAND_T))
+
+    d.line([(0, BAND_T), (W, BAND_T)], fill="#223445", width=2)
+    d.line([(0, BAND_B), (W, BAND_B)], fill="#223445", width=2)
+    d.rectangle([0, BAND_B - 3, 196, BAND_B + 1], fill=FAMILY_ACCENT.get(o["cartel"], AMBER))
+
+    # rank tab, top-left over the image
+    d.rectangle([0, BAND_T + 20, M + 112, BAND_T + 64], fill=RED)
+    tracked(d, (M, BAND_T + 30), f"NO. {o['rank']:02d}", f_lbl, WHITE, 2.4)
+
+    # cartel badge, top-right over the image
+    acc = FAMILY_ACCENT.get(o["cartel"], AMBER)
     badge = o["cartel"].upper()
-    bw = tracked_w(d, badge, f_mono, 2.4) + 32
-    rrect(d, [RIGHT - bw, y + 2, RIGHT, y + 38], 4, None, RULE, 1)
-    tracked(d, (RIGHT - bw + 16, y + 11), badge, f_mono, GREY, 2.4)
+    bw = tracked_w(d, badge, f_mono, 2.2) + 34
+    rrect(d, [RIGHT - bw, BAND_T + 21, RIGHT, BAND_T + 63], 4, "#0B141C", acc, 1)
+    tracked(d, (RIGHT - bw + 17, BAND_T + 32), badge, f_mono, acc, 2.2)
 
-    # ── species name (always one line — verified to fit) ──────────
-    name_font = f_name if d.textlength(o["name"], font=f_name) <= (W - 2 * M) else f_name_sm
-    d.text((M, 136), o["name"], font=name_font, fill=WHITE)
+    # species name + alias, overlaid at the foot of the band
+    nf = f_nameXL if d.textlength(o["name"], font=f_nameXL) <= (W - 2 * M) else f_nameL
 
-    # ── alias ─────────────────────────────────────────────────────
-    tracked(d, (M, 252), f'A.K.A.  "{o["alias"].upper()}"', f_mono_lg, AMBER, 2.6)
-    dashed_h(d, M, RIGHT, 294, RULE)
+    d.text((M, BAND_B - 132), o["name"], font=nf, fill=WHITE)
+    tracked(d, (M + 3, BAND_B - 32), o["alias"].upper(), f_alias, AMBER, 3.0)
 
-    # ── mugshot + stats row ───────────────────────────────────────
-    top, MUG = 312, 262
-    img.paste(mugshot(o["morph"], (0, 0, MUG, MUG), seed=o["rank"] * 7), (M, top))
-    if o.get("stamp"):
-        st = stamp(o["stamp"], RED, -13, pad=(16, 8), font=f_mono_sm, border=3)
-        img.paste(st, (M + MUG - st.width - 8, top + MUG - st.height - 8), st)
+    # ── stat row: rating | prevalence ─────────────────────────────
+    sy = BAND_B + 30
+    LEFT_R, cx0 = 420, 452
+    d.line([(436, sy + 2), (436, sy + 160)], fill=RULE, width=1)
 
-    # evidence placard under the mugshot — three stacked lines
-    tracked(d, (M, top + MUG + 8), f"EVIDENCE  B.E.I.-{o['case']}", f_cap, GREY_DIM, 1.2)
-    tracked(d, (M, top + MUG + 26), o["gram"], f_cap, GREY_DIM, 1.2)
-    tracked(d, (M, top + MUG + 44), "SIZE  " + o["size"], f_cap, GREY_DIM, 1.2)
+    section_label(d, M, sy, "VIRULENCE RATING", AMBER, LEFT_R)
+    d.text((M - 4, sy + 26), str(o["score"]), font=f_statL, fill=RED)
+    swn = d.textlength(str(o["score"]), font=f_statL)
+    d.text((M - 4 + swn + 6, sy + 62), "/10", font=f_mono_lg, fill=GREY)
+    threat_meter(d, M, sy + 116, o["score"], w=LEFT_R - M, h=20, show_scale=False)
 
-    cx0 = M + MUG + 36                     # right column origin
-    cy = top
+    section_label(d, cx0, sy, "DETECTED IN", CYAN, RIGHT)
+    d.text((cx0 - 4, sy + 26), o["prev_stat"], font=f_statL, fill=WHITE)
+    multiline(d, o["prev_label"], (cx0, sy + 114), f_copy_sm, "#9FB2C0",
+              RIGHT - cx0, lh=33, max_lines=2)
 
-    # VIRULENCE RATING
-    section_label(d, cx0, cy, "VIRULENCE RATING", AMBER, RIGHT)
-    score_txt = str(o["score"])
-    d.text((cx0 - 4, cy + 22), score_txt, font=f_score, fill=RED)
-    sw = d.textlength(score_txt, font=f_score)
-    d.text((cx0 + sw + 4, cy + 72), "/10", font=f_sub, fill=GREY_DIM)
-    multiline(d, o["score_note"], (cx0 + sw + 74, cy + 32), f_body_sm, GREY,
-              RIGHT - (cx0 + sw + 74), lh=28, max_lines=3)
-
-    threat_meter(d, cx0, cy + 122, o["score"], w=RIGHT - cx0, h=20, show_scale=False)
-    dashed_h(d, cx0, RIGHT, cy + 164, RULE)
-
-    # LAST DETECTED
-    section_label(d, cx0, cy + 182, "LAST DETECTED", CYAN, RIGHT)
-    d.text((cx0 - 3, cy + 204), o["prev_stat"], font=f_stat, fill=WHITE)
-    pw = d.textlength(o["prev_stat"], font=f_stat)
-    multiline(d, o["prev_label"], (cx0 + pw + 16, cy + 214), f_body_sm, GREY,
-              RIGHT - (cx0 + pw + 16), lh=26, max_lines=2)
-    tracked_fit(d, (cx0, cy + 288), o["prev_cite"], GREY_DIM, RIGHT - cx0, base=16, floor=12)
-
-    # ── lower dossier sections ────────────────────────────────────
-    y = top + MUG + 68
+    # ── charges ───────────────────────────────────────────────────
+    y = 614
     hairline(d, M, y, RIGHT, RULE)
-    y += 20
-
-    sections = [
-        ("WANTED FOR", o["charges"], RED),
-        ("KNOWN WEAPONS", o["weapons"], AMBER),
-    ]
-    for label, body, color in sections:
+    y += 22
+    for label, body, color, maxl in (("WANTED FOR", o["charges"], RED, 2),
+                                     ("KNOWN WEAPONS", o["weapons"], AMBER, 2),
+                                     ("HOW TO STOP IT", o["apprehension"], GREEN, 2)):
         section_label(d, M, y, label, color, RIGHT)
-        y += 30
-        y = multiline(d, body, (M, y), f_body, "#D7DEE4", W - 2 * M, lh=33, max_lines=2)
-        y += 16
+        y = multiline(d, body, (M, y + 26), f_copy, "#DDE5EB", W - 2 * M,
+                      lh=38, max_lines=maxl) + 12
 
-    # APPREHENSION — green strip
-    strip_h = 92
-    y = H - 86 - strip_h - 14
-    rrect(d, [M, y, RIGHT, y + strip_h], 6, PANEL)
-    d.rectangle([M, y, M + 5, y + strip_h], fill=GREEN)
-    section_label(d, M + 22, y + 16, "APPREHENSION", GREEN)
-    multiline(d, o["apprehension"], (M + 22, y + 44), f_body_sm, "#CBD6DE",
-              RIGHT - M - 44, lh=28, max_lines=2)
-
-    footer(d, idx - 1, TOTAL, o.get("foot", ""))
-    return vignette(add_grain(img, 4, seed=o["rank"]), 0.4)
+    footer(d, idx - 1, TOTAL, o["prev_cite"])
+    return vignette(add_grain(img, 3, seed=o["rank"]), 0.34)
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -108,65 +92,59 @@ def organism_slide(o, idx):
 def title_slide(t):
     img = Image.new("RGB", (W, H), FILE_BG)
     d = ImageDraw.Draw(img)
-
     d.rectangle([0, 0, W, 7], fill=RED)
     d.rectangle([0, H - 7, W, H], fill=RED)
 
-    M = 70
-    RIGHT = W - M
+    M, RIGHT = 58, W - 58
+    tracked(d, (M, 44), "BUREAU OF ENDODONTIC INVESTIGATION", f_mono, GREY, 2.2)
+    tracked(d, (0, 44), "FILE 01/13", f_mono, AMBER, 2.2, anchor_right=RIGHT)
+    hairline(d, M, 82, RIGHT, RULE)
 
-    # top bureau line
-    tracked(d, (M, 46), "BUREAU OF ENDODONTIC INVESTIGATION", f_mono, GREY, 2.2)
-    tracked(d, (0, 46), "FILE 01/13", f_mono, AMBER, 2.2, anchor_right=RIGHT)
-    hairline(d, M, 84, RIGHT, RULE)
+    # ── full-bleed lineup band with the title burned into it ──────
+    BT, BH = 100, 322
+    band = micrograph("fusiform", W, seed=91, height=BH, ss=2)
+    scrim = Image.new("L", (W, BH), 0)
+    sd = ImageDraw.Draw(scrim)
+    for i in range(BH):
+        tt = i / BH
+        sd.line([(0, i), (W, i)], fill=int(242 * max(0.0, (tt - 0.18) / 0.82) ** 1.3))
+    band = Image.composite(Image.new("RGB", (W, BH), "#070C12"), band, scrim)
+    img.paste(band, (0, BT))
+    d.line([(0, BT), (W, BT)], fill="#223445", width=2)
+    d.line([(0, BT + BH), (W, BT + BH)], fill="#223445", width=2)
 
-    # big red banner
-    y = 112
-    d.rectangle([M, y, RIGHT, y + 98], fill=RED)
-    txt = "MOST WANTED"
-    tw = tracked_w(d, txt, f_display, 10)
-    tracked(d, ((W - tw) / 2, y + 7), txt, f_display, WHITE, 10)
+    sub = "DIVISION OF MICROBIAL CRIMES"
+    sw = tracked_w(d, sub, f_mono, 4.0)
+    tracked(d, ((W - sw) / 2, BT + 34), sub, f_mono, AMBER, 4.0)
 
-    # headline — two lines with real leading
-    y += 128
-    d.text((W / 2, y), "THE 10 MOST VIRULENT BACTERIA", font=f_name_sm, fill=WHITE, anchor="ma")
-    y += 74
-    d.text((W / 2, y), "IN ENDODONTIC INFECTIONS", font=f_name_sm, fill=AMBER, anchor="ma")
+    # "MOST WANTED" — largest size that still fits the margins
+    txt, avail = "MOST WANTED", W - 2 * M
+    for size in range(172, 90, -2):
+        fnt = F("BigShoulders-Bold.ttf", size)
+        tr = size * 0.062
+        if tracked_w(d, txt, fnt, tr) <= avail:
+            break
+    tw = tracked_w(d, txt, fnt, tr)
+    tracked(d, ((W - tw) / 2, BT + BH - 30 - 0.95 * size), txt, fnt, WHITE, tr)
 
-    y += 92
-    dashed_h(d, M, RIGHT, y, RULE)
+    # ── headline ──────────────────────────────────────────────────
+    y = 456
+    d.text((W / 2, y), "THE 10 MOST VIRULENT BACTERIA", font=f_nameL, fill=WHITE, anchor="ma")
+    d.text((W / 2, y + 84), "IN ENDODONTIC INFECTIONS", font=f_nameL, fill=RED, anchor="ma")
 
-    # mugshot strip — a lineup of 5 silhouettes
-    y += 24
-    strip = ["fusiform", "coccobacillus_dark", "spirochete", "diplococcus", "cocci_cluster"]
-    tile = 178
-    gap = (W - 2 * M - len(strip) * tile) / (len(strip) - 1)
-    for i, m in enumerate(strip):
-        img.paste(mugshot(m, (0, 0, tile, tile), seed=i + 11), (int(M + i * (tile + gap)), y))
+    dashed_h(d, M, RIGHT, 640, RULE)
+    multiline(d, t["blurb"], (M, 664), f_copy_sm, "#C4D0DA", W - 2 * M, lh=38, max_lines=3)
 
-    y += tile + 12
-    tracked(d, (M, y), "SUSPECT LINEUP / PARTIAL", f_mono_xs, GREY_DIM, 1.8)
-    tracked(d, (0, y), "RANKED 1" + chr(0x2013) + "10 BY VIRULENCE", f_mono_xs, GREY_DIM, 1.8,
-            anchor_right=RIGHT)
+    # classification + CTA
+    yy = 818
+    rrect(d, [M, yy, RIGHT, yy + 62], 6, PANEL)
+    d.rectangle([M, yy, M + 6, yy + 62], fill=RED)
+    multiline(d, t["classification"], (M + 22, yy + 18), f_body_sm, "#9FB2C0",
+              RIGHT - M - 44, lh=26, max_lines=1)
 
-    # blurb
-    y += 62
-    hairline(d, M, y, RIGHT, RULE)
-    y += 20
-    multiline(d, t["blurb"], (M, y), f_body_sm, "#C9D3DB", W - 2 * M, lh=31, max_lines=3)
-
-    # classification strip
-    yy = H - 190
-    rrect(d, [M, yy, RIGHT, yy + 56], 6, PANEL)
-    d.rectangle([M, yy, M + 5, yy + 56], fill=RED)
-    multiline(d, t["classification"], (M + 20, yy + 15), f_tiny, GREY,
-              RIGHT - M - 40, lh=24, max_lines=1)
-
-    # CTA
-    rrect(d, [M, H - 118, RIGHT, H - 62], 6, PANEL)
-    d.rectangle([M, H - 118, M + 5, H - 62], fill=AMBER)
-    tracked(d, (M + 22, H - 100), "SWIPE TO VIEW THE FILE  " + chr(0x2192),
-            f_mono_lg, AMBER, 2.4)
+    rrect(d, [M, H - 148, RIGHT, H - 86], 6, PANEL)
+    d.rectangle([M, H - 148, M + 6, H - 86], fill=AMBER)
+    tracked(d, (M + 22, H - 130), "SWIPE TO VIEW THE FILE  " + chr(0x2192), f_lbl, AMBER, 2.6)
     return vignette(add_grain(img, 4, seed=1), 0.4)
 
 
@@ -179,44 +157,31 @@ def briefing_slide(b, idx):
     header(d, idx, TOTAL, right_stamp="CASE BRIEFING")
 
     M, RIGHT = 58, W - 58
-    d.text((M, 100), b["title"], font=f_name, fill=WHITE)
-    tracked(d, (M, 214), b["kicker"], f_mono_lg, AMBER, 2.4)
-    dashed_h(d, M, RIGHT, 254, RULE)
+    d.text((M, 100), b["title"], font=f_nameXL, fill=WHITE)
+    tracked(d, (M + 3, 226), b["kicker"].upper(), f_alias, AMBER, 3.0)
+    dashed_h(d, M, RIGHT, 282, RULE)
 
-    # scoring criteria
-    y = 276
+    y = 304
     section_label(d, M, y, "HOW THE RANKING WAS BUILT", AMBER, RIGHT)
-    y += 32
+    y += 34
     for crit, desc in b["criteria"]:
-        d.rectangle([M, y + 6, M + 4, y + 26], fill=RED)
-        d.text((M + 18, y), crit, font=f_body_b, fill=WHITE)
-        cw = d.textlength(crit, font=f_body_b)
-        multiline(d, desc, (M + 18 + cw + 12, y + 2), f_body_sm, GREY,
-                  RIGHT - (M + 18 + cw + 12), lh=27, max_lines=1)
-        y += 40
-    dashed_h(d, M, RIGHT, y + 8, RULE)
+        d.rectangle([M, y + 8, M + 5, y + 32], fill=RED)
+        d.text((M + 20, y), crit, font=f_copy_b, fill=WHITE)
+        cw = d.textlength(crit, font=f_copy_b)
+        multiline(d, desc, (M + 20 + cw + 14, y + 3), f_copy_sm, "#93A6B4",
+                  RIGHT - (M + 20 + cw + 14), lh=30, max_lines=1)
+        y += 54
+    dashed_h(d, M, RIGHT, y + 6, RULE)
 
-    # the families — the empty 6th cell carries the bureau's note
-    y = 496
+    y = 572
     section_label(d, M, y, "THE FAMILIES", CYAN, RIGHT)
     y += 34
-    colw = (RIGHT - M - 22) / 2
-    CARD_H, PITCH = 120, 132
-    cells = [(f, dsc, AMBER, False) for f, dsc in b["families"]]
-    cells.append(("NOTE FROM THE BUREAU", b["note"], RED, True))
-
-    for i, (head, desc, color, is_note) in enumerate(cells):
-        col, row = i % 2, i // 2
-        x = M + col * (colw + 22)
-        yy = y + row * PITCH
-        rrect(d, [x, yy, x + colw, yy + CARD_H], 6, PANEL)
-        d.rectangle([x, yy, x + 4, yy + CARD_H], fill=color)
-        if is_note:
-            section_label(d, x + 16, yy + 14, head, color)
-        else:
-            multiline(d, head, (x + 16, yy + 12), f_body_sm_b, color, colw - 32,
-                      lh=26, max_lines=1)
-        multiline(d, desc, (x + 16, yy + 44), f_tiny, GREY, colw - 32, lh=24, max_lines=3)
+    for fam, members in b["families"]:
+        d.rectangle([M, y + 8, M + 5, y + 32], fill=AMBER)
+        d.text((M + 20, y), fam, font=f_copy_b, fill=AMBER)
+        multiline(d, members, (M + 20, y + 38), f_copy_sm, "#93A6B4",
+                  RIGHT - M - 20, lh=30, max_lines=1)
+        y += 74
 
     footer(d, idx - 1, TOTAL, b.get("foot", ""))
     return vignette(add_grain(img, 4, seed=2), 0.4)
@@ -231,35 +196,30 @@ def closing_slide(c, idx):
     header(d, idx, TOTAL, right_stamp="CASE CLOSED")
 
     M, RIGHT = 58, W - 58
-    d.text((M, 100), c["title"], font=f_name, fill=WHITE)
-    tracked(d, (M, 214), c["kicker"], f_mono_lg, AMBER, 2.4)
-    dashed_h(d, M, RIGHT, 254, RULE)
-    y = 278
+    d.text((M, 100), c["title"], font=f_nameXL, fill=WHITE)
+    tracked(d, (M + 3, 226), c["kicker"].upper(), f_alias, AMBER, 3.0)
+    dashed_h(d, M, RIGHT, 282, RULE)
 
-    for i, (head, body) in enumerate(c["points"]):
-        d.rectangle([M, y, M + 46, y + 46], fill=RED)
-        d.text((M + 23, y + 23), str(i + 1), font=f_sub, fill=WHITE, anchor="mm")
-        d.text((M + 64, y - 2), head, font=f_body_b, fill=WHITE)
-        yy = multiline(d, body, (M + 64, y + 30), f_body_sm, GREY,
-                       RIGHT - M - 64, lh=27, max_lines=2)
-        y = max(y + 72, yy + 14)
+    y = 304
+    for i, (head_, body) in enumerate(c["points"]):
+        d.rectangle([M, y + 2, M + 44, y + 44], fill=RED)
+        d.text((M + 22, y + 23), str(i + 1), font=f_sub, fill=WHITE, anchor="mm")
+        d.text((M + 62, y - 2), head_, font=f_copy_b, fill=WHITE)
+        multiline(d, body, (M + 62, y + 38), f_copy_sm, "#93A6B4",
+                  RIGHT - M - 62, lh=34, max_lines=2)
+        y += 112
 
-    # known associates
-    y += 2
-    dashed_h(d, M, RIGHT, y, RULE)
-    y += 20
-    section_label(d, M, y, "KNOWN ASSOCIATES / STILL AT LARGE", CYAN, RIGHT)
-    y += 30
-    multiline(d, c["associates"], (M, y), f_body_sm, "#B9C6D0", W - 2 * M, lh=28, max_lines=3)
+    dashed_h(d, M, RIGHT, y - 10, RULE)
+    section_label(d, M, y + 12, "KNOWN ASSOCIATES / STILL AT LARGE", CYAN, RIGHT)
+    multiline(d, c["associates"], (M, y + 42), f_copy_sm, "#93A6B4",
+              W - 2 * M, lh=34, max_lines=2)
 
-    # CTA
-    strip_h = 108
-    yy = H - 86 - strip_h - 10
-    rrect(d, [M, yy, RIGHT, yy + strip_h], 6, PANEL)
-    d.rectangle([M, yy, M + 5, yy + strip_h], fill=AMBER)
-    tracked(d, (M + 22, yy + 16), c["cta"], f_mono_lg, AMBER, 2.4)
-    multiline(d, c["credit"], (M + 22, yy + 50), f_tiny, GREY_DIM, RIGHT - M - 44,
-              lh=25, max_lines=2)
+    yy = H - 160
+    rrect(d, [M, yy, RIGHT, yy + 74], 6, PANEL)
+    d.rectangle([M, yy, M + 6, yy + 74], fill=AMBER)
+    tracked(d, (M + 22, yy + 14), c["cta"], f_lbl, AMBER, 2.6)
+    multiline(d, c["credit"], (M + 22, yy + 44), f_tiny, GREY_DIM, RIGHT - M - 44,
+              lh=24, max_lines=1)
 
     footer(d, idx - 1, TOTAL, c.get("foot", ""))
     return vignette(add_grain(img, 4, seed=13), 0.4)

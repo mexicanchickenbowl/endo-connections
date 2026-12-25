@@ -29,6 +29,27 @@ f_name_sm   = F("BigShoulders-Bold.ttf", 62)
 f_score     = F("BigShoulders-Bold.ttf", 104)
 f_stat      = F("BigShoulders-Bold.ttf", 80)
 f_cap       = F("GeistMono-Regular.ttf", 15)
+# ── phone-legible scale (v2) ───────────────────────────────────────
+f_nameXL    = F("BigShoulders-Bold.ttf", 94)
+f_nameL     = F("BigShoulders-Bold.ttf", 76)
+f_badge     = F("BigShoulders-Bold.ttf", 92)
+f_statXL    = F("BigShoulders-Bold.ttf", 124)
+f_statL     = F("BigShoulders-Bold.ttf", 88)
+
+# ── each crime family gets its own accent, matched to its micrograph ──
+FAMILY_ACCENT = {
+    "Firmicutes Mob":          "#E0A33E",   # amber
+    "Bacteroidetes Syndicate": "#B37ECA",   # violet, as the pigmented cells render
+    "Fusobacterium Family":    "#63B4DA",   # cyan
+    "Spirochaete Cartel":      "#5FC79A",   # green
+    "Actinobacteria Crew":     "#D2A961",   # warm gold, as the filaments render
+}
+f_alias     = F("GeistMono-Bold.ttf", 28)
+f_lbl       = F("GeistMono-Bold.ttf", 24)
+f_cite      = F("GeistMono-Regular.ttf", 20)
+f_copy      = F("InstrumentSans-Regular.ttf", 32)
+f_copy_b    = F("InstrumentSans-Bold.ttf", 32)
+f_copy_sm   = F("InstrumentSans-Regular.ttf", 29)
 f_sub       = F("BigShoulders-Bold.ttf", 46)
 f_mono_lg   = F("GeistMono-Bold.ttf", 30)
 f_mono      = F("GeistMono-Bold.ttf", 22)
@@ -193,11 +214,11 @@ def header(d, case_no, total, right_stamp=None):
 def footer(d, idx, total, note=None):
     hairline(d, 58, H - 86, W - 58, RULE)
     # position ticks
-    tick_w, gap = 16, 8
+    tick_w, gap = 12, 7
     tw = total * tick_w + (total - 1) * gap
     if note:   # must stop short of the ticks
-        tracked_fit(d, (58, H - 70), note, GREY_DIM, (W - 58 - tw) - 58 - 24,
-                    base=16, floor=11)
+        tracked_fit(d, (58, H - 72), note, GREY_DIM, (W - 58 - tw) - 58 - 26,
+                    base=20, floor=15)
     x = W - 58 - tw
     for i in range(total):
         c = RED if i == idx else RULE

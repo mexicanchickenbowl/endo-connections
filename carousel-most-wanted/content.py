@@ -21,7 +21,7 @@ TITLE = {
     "blurb": "Ten organisms, ranked 1-10 for virulence. Every rap sheet is built from "
              "PubMed-indexed primary literature - detection rates, documented virulence "
              "factors and treatment survival, with the PMID on every slide.",
-    "classification": "FOR EDUCATIONAL USE - RANKINGS ARE A TEACHING COMPOSITE, NOT A VALIDATED INDEX",
+    "classification": "EDUCATIONAL USE - A TEACHING COMPOSITE, NOT A VALIDATED INDEX",
 }
 
 BRIEFING = {
@@ -34,21 +34,17 @@ BRIEFING = {
         ("SURVIVAL", "whether it is still there after you have finished"),
     ],
     "families": [
-        ("THE FIRMICUTES MOB",
-         "Enterococcus, Parvimonas, Streptococcus, Filifactor, Dialister. The biggest "
-         "family in this file."),
-        ("THE BACTEROIDETES SYNDICATE",
-         "Porphyromonas, Prevotella, Tannerella. Black-pigmented anaerobes trading in "
-         "proteases and LPS."),
-        ("THE FUSOBACTERIUM FAMILY",
-         "Fusobacterium. The coaggregation bridge that holds the whole biofilm together."),
-        ("THE SPIROCHAETE CARTEL",
-         "Treponema. Motile and corkscrew-shaped. Nearly invisible to culture, obvious by PCR."),
-        ("THE ACTINOBACTERIA CREW",
-         "Actinomyces, Cutibacterium. Slow, filamentous, and willing to live outside the canal."),
+        ("FIRMICUTES MOB",
+         "Enterococcus, Streptococcus, Parvimonas, Filifactor, Dialister."),
+        ("BACTEROIDETES SYNDICATE",
+         "Porphyromonas, Prevotella, Tannerella. Black-pigmented."),
+        ("FUSOBACTERIUM FAMILY",
+         "Fusobacterium. One suspect - and it runs the whole biofilm."),
+        ("SPIROCHAETE CARTEL",
+         "Treponema. Motile, corkscrew-shaped, nearly invisible to culture."),
+        ("ACTINOBACTERIA CREW",
+         "Actinomyces, Cutibacterium. Slow and filamentous."),
     ],
-    "note": "No single percentage is 'the' prevalence. Method, denominator and country all "
-            "change the answer.",
 }
 
 # ─────────────────────────────────────────────────────────────────────
@@ -65,12 +61,9 @@ ORGANISMS = [
         score_note="Rare - but the only suspect that operates outside the canal.",
         prev_stat="85%", prev_label="of extraradicular biofilms, where it is the dominant member",
         prev_cite="WANG 2012, J ENDOD" + DOT + "PCR-DGGE" + DOT + "n=13" + DOT + "PMID 22703660",
-        charges="Apical actinomycosis. Lesions that will not heal after technically sound "
-                "treatment, because the infection is no longer inside the canal.",
-        weapons="Forms cohesive colonies that persist in periapical tissue. No molecular "
-                "mechanism has been characterised - its case rests on where it is found.",
-        apprehension="Intracanal disinfection cannot reach it. Apical surgery. But keep it in "
-                     "proportion: extraradicular biofilm was found in only 6% of 106 roots.",
+        charges="Apical actinomycosis - lesions that will not heal after technically sound treatment.",
+        weapons="Forms cohesive colonies that survive out in the periapical tissue. No mechanism characterised.",
+        apprehension="Surgery. Irrigants cannot reach it - but it is rare.",
         foot="RICUCCI & SIQUEIRA 2010" + DOT + "PMID 20647081",
     ),
 
@@ -83,12 +76,9 @@ ORGANISMS = [
         score_note="Sits apically, and turns up in abscesses when the numbers are high.",
         prev_stat="71%", prev_label="of apical root segments - 2nd most prevalent taxon there",
         prev_cite=RC + " 2010, J ENDOD" + DOT + "CHECKERBOARD" + DOT + "n=17" + DOT + "PMID 20850664",
-        charges="One of only four taxa significantly more frequent in acute abscesses at high "
-                "load - above 100,000 cells - rather than by mere presence.",
-        weapons="Mechanism not characterised in endodontic infection. The genus earns its place "
-                "on prevalence and apical position, not on proven biology.",
-        apprehension="Readily killed by sodium hypochlorite. Note the family feud: P. nigrescens "
-                     "is actually MORE frequent in asymptomatic teeth than in abscesses.",
+        charges="Turns up in acute abscesses - but only when present in high numbers, not merely present.",
+        weapons="Mechanism uncharacterised. It earns its place on prevalence and apical position alone.",
+        apprehension="Hypochlorite. Commoner still in teeth that do not hurt.",
         foot="BLACK-PIGMENTED" + DOT + RC + " & SIQUEIRA 2018" + DOT + "PMID 29293651",
     ),
 
@@ -101,12 +91,9 @@ ORGANISMS = [
         score_note="Unknown to the culture era. A prime suspect once PCR arrived.",
         prev_stat="46%", prev_label="of primary infections, rising to 57% in asymptomatic lesions",
         prev_cite="SIQUEIRA & " + RC + " 2003" + DOT + "NESTED PCR" + DOT + "n=50" + DOT + "PMID 12823804",
-        charges="Primary and persistent infection, found in 27-48% of root-filled teeth. Missed "
-                "entirely by decades of culture-based surveys.",
-        weapons="Resists oxidative stress that kills its neighbours, and actively modulates both "
-                "the host cell proteome and the surrounding microbial community.",
-        apprehension="No special treatment resistance - standard chemomechanical debridement. "
-                     "Its significance is how often it is quietly present.",
+        charges="Primary and persistent infection. Invisible to forty years of culture-based surveys.",
+        weapons="Shrugs off oxidative stress that kills its neighbours, and reshapes the community around it.",
+        apprehension="No special resistance - routine debridement does it.",
         foot="ARUNI 2014, J DENT RES" + DOT + "PMID 24898946",
     ),
 
@@ -119,12 +106,9 @@ ORGANISMS = [
         score_note="The organism most likely to still be there when you fill.",
         prev_stat="47%", prev_label="survive chemomechanical prep - and 47% survive calcium hydroxide",
         prev_cite=RC + " & SIQUEIRA 2010, J ENDOD" + DOT + "RT-PCR" + DOT + "n=15" + DOT + "PMID 20003934",
-        charges="Outlasting treatment. The top surviving taxon at both stages, and with "
-                "Fusobacterium one of the two dominant genera in retreatment sequencing.",
-        weapons="Chemical survival rather than toxin biology. Being facultative, it tolerates "
-                "irrigation and medication far better than the strict anaerobes around it.",
-        apprehension="Irrigant time, volume and activation - not another dressing. At high load "
-                     "it is one of four taxa linked to acute abscess.",
+        charges="Outlasting you. The top survivor after preparation, and again after the dressing comes out.",
+        weapons="Chemical survival, not toxins. Being facultative, irrigant and calcium hydroxide trouble it least.",
+        apprehension="Irrigant time, volume and activation - not a redressing.",
         foot="GENUS-LEVEL PROBE" + DOT + "NOT ANGINOSUS-SPECIFIC" + DOT + "PMID 29293651",
     ),
 
@@ -137,12 +121,9 @@ ORGANISMS = [
         score_note="The strongest, most reproducible symptom record in the whole file.",
         prev_stat="51%", prev_label="of acute abscesses - and 51% of persistent infections too",
         prev_cite=RC + " & SIQUEIRA 2018" + DOT + "GOMES 2008" + DOT + "PMID 29293651 / 18436030",
-        charges="Pain (P<0.01), tenderness to percussion (P<0.001), swelling (P<0.01) and a "
-                "history of pain (P<0.01). The one that tracks with how the tooth feels.",
-        weapons="No characterised mechanism. It is convicted on epidemiology: consistently high "
-                "prevalence, high load, and the most repeatable symptom links on record.",
-        apprehension="Standard disinfection. Its presence should raise your expectation of a "
-                     "symptomatic course - but 'causes flare-ups' is not supported.",
+        charges="Pain, tenderness to percussion and swelling - the strongest symptom record in this file.",
+        weapons="No characterised mechanism. Convicted on epidemiology: high prevalence, high load, real symptoms.",
+        apprehension="Routine disinfection - but expect a symptomatic course.",
         foot="GOMES 2004, ORAL MICROBIOL IMMUNOL" + DOT + "PMID 14871344",
     ),
 
@@ -155,12 +136,9 @@ ORGANISMS = [
         score_note="The highest detection rate of any organism in this file.",
         prev_stat="81%", prev_label="of primary infections - no suspect here is detected more often",
         prev_cite="SIQUEIRA & " + RC + " 2005, J CLIN MICROBIOL" + DOT + "n=21" + DOT + "PMID 16000454",
-        charges="Being everywhere and never being noticed. Fastidious enough that culture-based "
-                "surveys missed it for decades.",
-        weapons="Never operates alone - always found in mixed infection alongside Treponema, "
-                "Porphyromonas and Fusobacterium. Mechanism uncharacterised.",
-        apprehension="No known treatment resistance. Note it is equally common in symptomatic "
-                     "and asymptomatic teeth - high prevalence is not the same as high harm.",
+        charges="Being everywhere and going unnoticed. Culture-based surveys missed it entirely for decades.",
+        weapons="Never works alone - always alongside Treponema, Porphyromonas and Fusobacterium.",
+        apprehension="No known resistance. Just as common in painless teeth.",
         foot="MOLECULAR-ERA SUSPECT" + DOT + "SIQUEIRA & " + RC + " 2003" + DOT + "PMID 12877258",
     ),
 
@@ -173,12 +151,9 @@ ORGANISMS = [
         score_note="Motile, corkscrew, and built to drive through tissue.",
         prev_stat="79%", prev_label="of acute apical abscesses; spirochaetal DNA in 89% of them",
         prev_cite="SIQUEIRA & " + RC + " 2004" + DOT + "NESTED PCR" + DOT + "n=19" + DOT + "PMID 15327648",
-        charges="Acute apical abscess. One of only four taxa significantly more frequent in "
-                "abscesses at high load, and linked to tenderness to percussion.",
-        weapons="Dentilisin, a chymotrypsin-like outer-sheath protease. Msp pore-forming outer "
-                "sheath protein. Periplasmic flagella drive it through tissue.",
-        apprehension="Fragile outside its niche and easily killed by irrigants. The difficulty "
-                     "is reaching it in tubules and isthmuses, not killing it.",
+        charges="Acute apical abscess - significantly more frequent there once the load gets high.",
+        weapons="Dentilisin protease, Msp pore-forming sheath protein, and flagella that drive it through tissue.",
+        apprehension="Easily killed - the hard part is reaching the tubules.",
         foot="ISHIHARA & OKUDA 1999" + DOT + "PMID 10585538",
     ),
 
@@ -191,12 +166,9 @@ ORGANISMS = [
         score_note="The most famous name in endodontics - and the most overstated.",
         prev_stat="77%", prev_label="of persistent infections by PCR - but only 5% of acute abscesses",
         prev_cite="SIQUEIRA & " + RC + " 2004" + DOT + RC + " 2004" + DOT + "PMID 14716262 / 15107642",
-        charges="Persistent and secondary infection, with roughly 7-fold higher odds of being "
-                "found in a treated canal than an untreated one. It is a poor primary pathogen.",
-        weapons="Ace collagen-binding adhesin in 100% of failure-case isolates, efaA 95%, "
-                "gelatinase 75%, esp 70%. Invades dentinal tubules to a depth of 400 microns.",
-        apprehension="CORRECTION: it survives to pH 11.1 but is KILLED at pH 11.5, via a proton "
-                     "pump - the usual 'resists pH 11.5' line is backwards.",
+        charges="Persistent infection. Roughly seven times likelier in a treated canal than an untreated one.",
+        weapons="Ace adhesin in 100% of failure isolates, gelatinase in 75%. Invades tubules to 400 microns.",
+        apprehension="CORRECTION: killed at pH 11.5 - the usual claim is backwards.",
         foot="EVANS 2002" + DOT + "PMID 11985673" + DOT + "BARBOSA-RIBEIRO 2016" + DOT + "PMID 27221594",
     ),
 
@@ -209,12 +181,9 @@ ORGANISMS = [
         score_note="The most prevalent taxon in primary infection - and culture barely sees it.",
         prev_stat="59%", prev_label="of primary infections - the most prevalent of all 40 taxa tested",
         prev_cite=RC + " & SIQUEIRA 2018, PLOS ONE" + DOT + "n=128" + DOT + "PMID 29293651",
-        charges="Purulent exudate in root-filled teeth, and significantly higher load in acute "
-                "abscesses. Its periodontal cousin P. gingivalis takes most of the blame.",
-        weapons="LPS-driven cytokine activation, capsule, outer membrane proteins and "
-                "proteinases. Induces purulent infection in animals, especially in mixed culture.",
-        apprehension="Highly susceptible to sodium hypochlorite. The real lesson: culture finds "
-                     "it in 5% of canals, molecular methods in 59-79%. A 12-fold blind spot.",
+        charges="Purulent exudate, and far higher numbers in acute abscesses. P. gingivalis takes the blame.",
+        weapons="LPS-driven cytokine activation, capsule and proteinases. Causes pus in mixed infection.",
+        apprehension="Hypochlorite. Culture sees 5%, molecular methods 59-79%.",
         foot="CULTURE 5%" + DOT + "GOMES 2004" + DOT + "PMID 14871344",
     ),
 
@@ -227,12 +196,9 @@ ORGANISMS = [
         score_note="Without this one, the rest of the organisation never assembles.",
         prev_stat="60%", prev_label="of acute apical abscesses - the single most prevalent taxon",
         prev_cite=RC + " & SIQUEIRA 2018, PLOS ONE" + DOT + "n=55" + DOT + "PMID 29293651",
-        charges="Running the biofilm. It bridges early and late colonisers, survives prep in "
-                "40% of cases, and tops retreatment sequencing.",
-        weapons="FadA adhesin and invasin drives attachment to and invasion of host cells. "
-                "Fap2 lectin adhesin. Coaggregates with almost every oral species.",
-        apprehension="Not individually tough - but 40% of cases still carry it after preparation, "
-                     "and dismantling the community it built is the whole point of debridement.",
+        charges="Running the biofilm. It bridges early and late colonisers, and survives prep in 40% of cases.",
+        weapons="FadA adhesin invades host cells. Fap2 lectin coaggregates with almost every oral species.",
+        apprehension="Not tough alone - breaking up its community is the job.",
         foot="HAN 2015" + DOT + "PMID 25576662" + DOT + "ZANDI 2018" + DOT + "PMID 29306533",
     ),
 ]
@@ -245,20 +211,13 @@ CLOSING = {
          "None of 40 taxa was linked to abscess by mere presence. Only four were - and only "
          "at loads above 100,000 cells. (PMID 29293651)"),
         ("THE METHOD CHANGES THE ANSWER",
-         "Same samples, three methods, three different rates. Same lab and primers, Brazil vs "
-         "South Korea, different again. Always ask how a number was produced."),
+         "Same samples, three methods, three different rates. Always ask how a number was produced."),
         ("THE FAMOUS ONE IS OVERSTATED",
-         "E. faecalis is killed at pH 11.5, not resistant to it, and sequencing puts "
-         "Streptococcus and Fusobacterium above it in retreatment. (PMIDs 11985673, 29306533)"),
+         "It is killed at pH 11.5, and sequencing puts Streptococcus and Fusobacterium above it. (PMIDs 11985673, 29306533)"),
         ("SOME OF THEM SURVIVE YOU",
-         "Streptococcus persisted in 47% of canals after preparation and 47% after calcium "
-         "hydroxide. Disinfection is the treatment, not a step in it. (PMID 20003934)"),
+         "Streptococcus persisted in 47% of canals after preparation and 47% after calcium hydroxide. (PMID 20003934)"),
     ],
-    "associates": "Olsenella uli (74% of chronic lesions), Pseudoramibacter alactolyticus (the "
-                  "most prevalent taxon in the apical canal), Tannerella forsythia, "
-                  "Cutibacterium acnes - and Candida albicans, found in 8.2% of infections, far "
-                  "less often than it is taught.",
+    "associates": "Olsenella uli (74% of chronic lesions), Pseudoramibacter alactolyticus, Tannerella forsythia - and Candida albicans, in only 8.2%.",
     "cta": "SAVE THIS FILE  /  SHARE WITH YOUR TEAM",
-    "credit": "Compiled from PubMed-indexed primary literature; PMIDs cited throughout. "
-              "Virulence ratings are a teaching composite, not a validated index.",
+    "credit": "PubMed-indexed primary literature. PMIDs on every slide.",
 }
