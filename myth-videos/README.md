@@ -11,6 +11,8 @@ Five stand-alone, patient-facing videos (vertical 1080Ã—1920, 30 fps, about 66â€
 | 4 | "No pain means no problem." | `out/04-no-pain-no-problem.mp4` |
 | 5 | "Antibiotics will fix it." | `out/05-antibiotics-will-fix-it.mp4` |
 
+Post captions for each video are in [CAPTIONS.md](CAPTIONS.md); subtitle files sit beside the videos as `out/*.srt`.
+
 The narration, the reasoning behind each beat, and the sources are in [SCRIPTS.md](SCRIPTS.md).
 
 ## How a video is made
