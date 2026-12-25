@@ -4,6 +4,12 @@ A 3 min 45 s narrated whiteboard data-explainer (1920×1080, 30 fps) on what hap
 blood markers after endodontic treatment.
 
 - Final video: `renders/endo-systemic-effects-whiteboard.mp4` (captions embedded; also `renders/captions.srt`)
+- Vertical 9:16 for Instagram (1080×1920, captions burned in, layouts redrawn for the tall frame):
+  - `renders/endo-systemic-effects-reel-9x16.mp4`: 2 min 58 s. Leaves out the metabolism scene and the
+    sources card so it stays inside Instagram's 3-minute limit for recommending a Reel to non-followers.
+  - `renders/endo-systemic-effects-vertical-9x16.mp4`: the full 3 min 46 s.
+  - `renders/instagram-caption.txt`: post caption with the references (the Reel cut points to it).
+  - `renders/reel-cover.png`: cover frame.
 - Style comparison (whiteboard / editorial / dark, same chart): `renders/style-comparison.mp4`
 - Literature note on persistent lesions and CRP: `RESEARCH-NOTE-persistent-lesions.md`
 
@@ -16,7 +22,19 @@ npm install
 node build-timings.mjs                      # audio/*.mp3 + word timestamps -> src/timings.json
 node render.mjs --theme whiteboard --mode full --out out/silent.mp4 --workers 4
 node build-audio.mjs --video out/silent.mp4 --out out/final.mp4
+
+# vertical 9:16, full length
+node render.mjs --theme whiteboard --mode full --format portrait --out out/vertical-silent.mp4 --workers 4
+node build-audio.mjs --video out/vertical-silent.mp4 --out out/vertical.mp4 --burned
+
+# vertical 9:16, under 3 minutes
+node build-timings.mjs --cut=reel           # -> src/timings-reel.json
+node render.mjs --theme whiteboard --mode full --format portrait --cut reel --out out/reel-silent.mp4 --workers 4
+node build-audio.mjs --video out/reel-silent.mp4 --out out/reel.mp4 --timings src/timings-reel.json --name reel --burned
 ```
+
+The vertical layouts are in `src/full-portrait.js`. They keep the top 250 px and the bottom 430 px
+clear for the Reels header, caption and buttons; add `--captions 0` to render without burned-in captions.
 
 Needs Node, Playwright with Chromium, and ffmpeg. `--theme editorial` or `--theme dark` renders
 the same scenes in the other two styles (label spacing was tuned for the whiteboard fonts, so those

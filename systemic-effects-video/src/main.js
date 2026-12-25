@@ -4,6 +4,8 @@ import { sceneCRP } from './scene-crp.js';
 const q = new URLSearchParams(location.search);
 const theme = q.get('theme') || 'whiteboard';
 const mode = q.get('mode') || 'full';
+const format = q.get('format') || 'landscape';   // landscape 1920x1080 | portrait 1080x1920
+const cut = q.get('cut') || 'full';               // full | reel (under 3 minutes)
 
 async function loadFonts() {
   const faces = ['40px "Patrick Hand"', '40px "Caveat Brush"', '700 40px "Caveat"', '40px "Kalam"', '700 40px "Kalam"',
@@ -17,7 +19,11 @@ async function loadFonts() {
 async function main() {
   await loadFonts();
   const svg = document.getElementById('stage');
-  const b = new Board(svg, theme);
+  const size = format === 'portrait' ? { w: 1080, h: 1920 } : { w: 1920, h: 1080 };
+  svg.setAttribute('viewBox', `0 0 ${size.w} ${size.h}`);
+  svg.setAttribute('width', size.w); svg.setAttribute('height', size.h);
+  svg.style.width = size.w + 'px'; svg.style.height = size.h + 'px';
+  const b = new Board(svg, theme, size);
   if (mode === 'sample') {
     b.scene('crp', 0, 16, (bb) => {
       sceneCRP(bb);
@@ -26,8 +32,8 @@ async function main() {
       bb.fade(tag, 0, 0.01);
     }, { last: true });
   } else {
-    const { buildFull } = await import('./full.js');
-    await buildFull(b);
+    const { buildFull } = await import(format === 'portrait' ? './full-portrait.js' : './full.js');
+    await buildFull(b, { timings: cut === 'full' ? 'timings.json' : `timings-${cut}.json`, cut, captions: q.get('captions') !== '0' });
   }
   b.finalize();
   window.board = b;

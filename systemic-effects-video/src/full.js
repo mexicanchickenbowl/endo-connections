@@ -7,7 +7,7 @@ import { tooth, person, liver, heart, miniArrow, check } from './shapes.js';
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9.%'-]/g, '').replace(/\.+$/, '');
 window.MISSING = [];
 
-function cuer(scene) {
+export function cuer(scene) {
   const W = scene.words.map((w) => ({ t: norm(w.text), start: w.start }));
   return (phrase, nth = 1) => {
     const p = phrase.split(/\s+/).filter(Boolean).map((x) => ({ w: norm(x), pre: x.endsWith('*') }));
@@ -20,7 +20,7 @@ function cuer(scene) {
   };
 }
 
-const note = (b, x, y, str, at, o = {}) => {
+export const note = (b, x, y, str, at, o = {}) => {
   const t = b.text(x, y, str, Object.assign({ kind: 'note', size: 23, fill: b.T.ink2 }, o));
   b.fade(t, at, 0.5, { to: 0.95 });
   return t;
@@ -473,8 +473,8 @@ function sources(b) {
   b.fade(d, 1.6, 0.5);
 }
 
-export async function buildFull(b) {
-  const tm = await (await fetch('timings.json')).json();
+export async function buildFull(b, opts = {}) {
+  const tm = await (await fetch(opts.timings || 'timings.json')).json();
   const fns = { s1, s2, s3, s4, s5, s6, s7, s8, sources };
   const only = new URLSearchParams(location.search).get('only');
   tm.scenes.forEach((S, i) => {

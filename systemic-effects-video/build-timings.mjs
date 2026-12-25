@@ -6,9 +6,16 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const LEAD = 0.5;
-const TAIL = { s1: 1.5, s2: 1.0, s3: 1.6, s4: 2.4, s5: 1.5, s6: 1.4, s7: 2.3, s8: 2.2 };
-const ids = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'];
+const CUT = (process.argv.find((a) => a.startsWith('--cut=')) || '--cut=full').split('=')[1];
+// full: every scene plus the sources card.  reel: under 3 minutes for Instagram's recommendation
+// limit, so it drops the metabolism scene and the sources card and tightens the pauses.
+const CUTS = {
+  full: { lead: 0.5, tail: { s1: 1.5, s2: 1.0, s3: 1.6, s4: 2.4, s5: 1.5, s6: 1.4, s7: 2.3, s8: 2.2 }, ids: ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'], sources: 8, out: 'src/timings.json' },
+  reel: { lead: 0.35, tail: { s1: 0.9, s2: 0.7, s3: 1.0, s4: 1.7, s5: 0.9, s7: 1.6, s8: 1.4 }, ids: ['s1', 's2', 's3', 's4', 's5', 's7', 's8'], sources: 0, out: 'src/timings-reel.json' },
+};
+const C = CUTS[CUT];
+if (!C) throw new Error('unknown cut ' + CUT);
+const LEAD = C.lead, TAIL = C.tail, ids = C.ids;
 let t = 0;
 const scenes = ids.map((id) => {
   const mp3 = path.join(ROOT, 'audio', id + '.mp3');
@@ -18,7 +25,6 @@ const scenes = ids.map((id) => {
   t += s.dur;
   return s;
 });
-scenes.push({ id: 'sources', start: +t.toFixed(3), lead: 0, dur: 8, words: [] });
-t += 8;
-fs.writeFileSync(path.join(ROOT, 'src/timings.json'), JSON.stringify({ total: +t.toFixed(3), scenes }, null, 1));
-console.log(scenes.map((s) => `${s.id} start ${s.start} dur ${s.dur}`).join('\n'), '\ntotal', t.toFixed(2));
+if (C.sources) { scenes.push({ id: 'sources', start: +t.toFixed(3), lead: 0, dur: C.sources, words: [] }); t += C.sources; }
+fs.writeFileSync(path.join(ROOT, C.out), JSON.stringify({ cut: CUT, total: +t.toFixed(3), scenes }, null, 1));
+console.log(scenes.map((s) => `${s.id} start ${s.start} dur ${s.dur}`).join('\n'), '\ntotal', t.toFixed(2), '->', C.out);

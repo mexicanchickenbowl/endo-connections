@@ -1,0 +1,22 @@
+Half of adults have at least one tooth with apical periodontitis, and most feel nothing. When the tooth is treated, does anything change in the rest of the body?
+
+In small before-and-after studies, hs-CRP fell after root canal treatment (pooled: 2.26 to 1.28 mg/L at 6 months), and markers of endothelial function improved. The honest part: no controlled trial yet, not every study agrees, and a 2026 meta-analysis rated the certainty of the evidence as very low. Not proof, but a consistent signal worth studying properly.
+
+Educational summary of published research, not medical advice. Narration: synthetic voice.
+
+References
+1. Tibúrcio-Machado 2021, Int Endod J. doi:10.1111/iej.13467
+2. Georgiou 2019, J Endod. doi:10.1016/j.joen.2019.07.017
+3. Poornima 2021, Int Endod J. doi:10.1111/iej.13444
+4. Kumar 2022, J Endod. doi:10.1016/j.joen.2022.05.003
+5. Bhardwaj 2025, Cureus. doi:10.7759/cureus.87723
+6. Jakovljevic 2025, Int Endod J. doi:10.1111/iej.14164
+7. Bergandi 2019, J Endod. doi:10.1016/j.joen.2019.01.018
+8. Chauhan 2023, Clin Oral Investig. doi:10.1007/s00784-023-05183-z
+9. Bakhsh 2022, Int Endod J. doi:10.1111/iej.13786
+10. Garrido 2024, Int Endod J. doi:10.1111/iej.14029
+11. González-Quintanilla 2026, Clin Oral Investig. doi:10.1007/s00784-026-07322-8
+12. Silva Araújo 2026, Clin Oral Investig. doi:10.1007/s00784-026-06857-0
+Full cut only: Zhang 2025, J Transl Med. doi:10.1186/s12967-025-07110-0; Al-Abdulla 2023, Int Endod J. doi:10.1111/iej.13979
+
+#endodontics #rootcanal #apicalperiodontitis #oralsystemichealth #dentistry

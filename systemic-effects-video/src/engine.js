@@ -42,12 +42,13 @@ export const THEMES = {
   },
 };
 
-const REST = { x: 2250, y: 1420 };
 let uid = 0;
 
 export class Board {
-  constructor(svg, themeName) {
+  constructor(svg, themeName, size = {}) {
     this.svg = svg;
+    this.W = size.w ?? W; this.H = size.h ?? H;   // stage size: 1920x1080, or 1080x1920 for the vertical cut
+    this.REST = { x: this.W + 330, y: this.H + 340 };
     this.T = THEMES[themeName] || THEMES.whiteboard;
     this.tl = gsap.timeline({ paused: true });
     this.rc = rough.svg(svg);
@@ -62,7 +63,7 @@ export class Board {
   }
 
   _setup() {
-    const T = this.T, svg = this.svg;
+    const T = this.T, svg = this.svg, W = this.W, H = this.H;
     this.defs = el('defs', {}, svg);
     if (T.glow) {
       const f = el('filter', { id: 'glow', filterUnits: 'userSpaceOnUse', x: 0, y: 0, width: W, height: H }, this.defs);
@@ -91,6 +92,7 @@ export class Board {
     }
     this.sceneLayer = el('g', {}, svg);
     this.handLayer = el('g', {}, svg);
+    this.topLayer = el('g', {}, svg);   // captions and other overlays that sit above the hand
     if (T.hand) this._buildHand();
   }
 
@@ -335,7 +337,7 @@ export class Board {
     const skin = '#f0c4a0', skinD = '#d9a47c', line = '#4a3426';
     const st = { stroke: line, 'stroke-width': 3, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
     // sleeve + wrist (behind everything)
-    el('path', Object.assign({ d: 'M318 52 L372 -34 L1180 330 L1120 470 Z', fill: '#2c3e5c' }, st), inner);
+    el('path', Object.assign({ d: 'M318 52 L372 -34 L2796 1058 L2724 1306 Z', fill: '#2c3e5c' }, st), inner);
     el('path', Object.assign({ d: 'M300 44 L362 -44 L404 -22 L340 70 Z', fill: '#e9edf3' }, st), inner);
     // back of hand
     el('path', Object.assign({ d: 'M176 -30 C226 -62 300 -58 352 -30 C372 -8 352 56 322 78 C286 100 226 104 188 84 C160 66 150 6 176 -30 Z', fill: skin }, st), inner);
@@ -354,11 +356,11 @@ export class Board {
     el('path', Object.assign({ d: 'M250 -40 C214 -40 150 -30 112 -22 C92 -18 92 6 112 8 C150 8 216 2 252 -4 C274 -10 272 -38 250 -40 Z', fill: skin }, st), inner);
     el('path', { d: 'M106 -12 C100 -10 100 0 106 2', fill: 'none', stroke: line, 'stroke-width': 2, 'stroke-linecap': 'round', opacity: 0.55 }, inner);
     this.hand = g;
-    g.setAttribute('transform', `translate(${REST.x} ${REST.y})`);
+    g.setAttribute('transform', `translate(${this.REST.x} ${this.REST.y})`);
   }
 
   _handAt(t) {
-    const segs = this.pen;
+    const segs = this.pen, REST = this.REST;
     let cur = null, prev = null, next = null;
     for (const s of segs) {
       if (t >= s.t0 && t <= s.t1) { if (!cur || s.t0 >= cur.t0) cur = s; }
@@ -395,7 +397,7 @@ export class Board {
     for (const f of this.tickers) f(t);
     if (this.hand) {
       const p = this._handAt(t);
-      const rot = (p.x - 960) / 960 * 4;
+      const rot = (p.x - this.W / 2) / (this.W / 2) * 4;
       this.hand.setAttribute('transform', `translate(${p.x.toFixed(2)} ${p.y.toFixed(2)}) rotate(${rot.toFixed(2)})`);
       if (p.color && p.color !== 'none') {
         this.markerNib.setAttribute('fill', p.color); this.markerBand.setAttribute('fill', p.color); this.markerCap.setAttribute('fill', p.color);
