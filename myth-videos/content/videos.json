@@ -14,15 +14,21 @@
     },
     {
      "id": "myth",
-     "text": "You've heard it: nothing hurts like a root canal. And decades ago, that may have been true."
+     "text": "You've heard the joke: \"I'd rather have a root canal.\" But think about when people get one."
+    },
+    {
+     "id": "already",
+     "text": "They're already hurting.",
+     "hold": 0.3
     },
     {
      "id": "cause",
-     "text": "But the pain people remember is the toothache — a swollen nerve, trapped inside a tooth that can't stretch."
+     "text": "The pain they remember is the toothache — a swollen nerve, trapped inside a tooth that can't stretch."
     },
     {
      "id": "analogy",
-     "text": "The root canal is what takes that nerve out. Blaming it for the pain is like blaming the firefighter for the fire. It just shows up when things are at their worst."
+     "text": "The root canal takes that nerve out. Blaming it for the pain is like blaming the firefighter for the fire.",
+     "hold": 0.5
     },
     {
      "id": "stat",
@@ -31,7 +37,7 @@
     },
     {
      "id": "during",
-     "text": "And during it, you're numb. With modern anesthetic, it's typically no worse than getting a filling."
+     "text": "And during it? You're numbed first. If you feel anything, say so — your dentist can add more."
     },
     {
      "id": "honest",
@@ -44,7 +50,7 @@
     },
     {
      "id": "cta",
-     "text": "If a tooth is keeping you up at night, don't wait it out. See your dentist or an endodontist."
+     "text": "If a tooth is keeping you up at night, don't wait it out. See your dentist, or an endodontist — a root canal specialist."
     }
    ]
   },
@@ -61,11 +67,11 @@
     },
     {
      "id": "plausible",
-     "text": "And it sounds plausible: bacteria hiding in a treated tooth, causing illness somewhere else — heart disease, arthritis, even cancer."
+     "text": "And it sounds reasonable: bacteria hiding in a treated tooth, quietly making the rest of you sick."
     },
     {
      "id": "origin",
-     "text": "It traces back to the 1920s, when a dentist named Weston Price claimed that treated teeth leak bacteria and make people sick. Countless teeth were pulled because of it."
+     "text": "It traces back to the 1920s, and a dentist named Weston Price. His idea caught on — and countless teeth were pulled because of it."
     },
     {
      "id": "retest",
@@ -73,12 +79,12 @@
     },
     {
      "id": "verdict",
-     "text": "A century later, the verdict hasn't changed: there is no valid scientific evidence that a root canal treated tooth causes disease anywhere else in the body.",
+     "text": "A century later, there is still no valid scientific evidence that a root canal treated tooth causes disease anywhere else in the body.",
      "hold": 0.5
     },
     {
      "id": "real",
-     "text": "Here's what IS true: a tooth infection left alone can spread. But that's the reason to treat it. A root canal removes the infection — and you keep your tooth."
+     "text": "Here's what IS true: a tooth infection left alone can spread. That's the reason to treat it. A root canal removes the infection — and you keep your tooth."
     },
     {
      "id": "truth",
@@ -87,7 +93,7 @@
     },
     {
      "id": "cta",
-     "text": "Next time someone says root canals are toxic, ask one question: where's the evidence from this century? And don't let a hundred-year-old myth make your decision."
+     "text": "Next time someone says root canals are toxic, ask one question: where's the evidence from this century?"
     }
    ]
   },
@@ -108,11 +114,11 @@
     },
     {
      "id": "gap",
-     "text": "But a missing tooth isn't the end of the story. The teeth beside the gap can drift. The bone that held it starts to shrink. And chewing gets harder."
+     "text": "But a missing tooth isn't the end of the story. The teeth beside the gap can drift. The bone that held it starts to shrink. And chewing can get harder."
     },
     {
      "id": "replace",
-     "text": "To fix that, you need a replacement — an implant or a bridge. That means more procedures, more months, and usually more money."
+     "text": "Filling that gap means an implant or a bridge: more procedures, more months, and usually more money."
     },
     {
      "id": "stat",
@@ -121,7 +127,7 @@
     },
     {
      "id": "compare",
-     "text": "And implants? They're a great option when a tooth can't be saved. Survival is about the same — but in one study, implants needed follow-up treatment more often."
+     "text": "And implants? They're a great option when a tooth can't be saved. They last about as long — but in one study, they needed follow-up treatment more often."
     },
     {
      "id": "truth",
@@ -155,12 +161,12 @@
     },
     {
      "id": "silent",
-     "text": "From there, infection can quietly spread into the bone around the root. In one study, about 4 in 10 teeth like this had never caused a classic toothache.",
+     "text": "From there, infection can spread quietly into the bone. In one study, about 4 in 10 teeth like this had never caused a classic toothache.",
      "hold": 0.4
     },
     {
      "id": "common",
-     "text": "And it's common. Worldwide, about half of adults have at least one tooth with inflammation at the root — often with no symptoms."
+     "text": "And it's common. In studies worldwide, about half of adults had at least one tooth with inflammation at the root."
     },
     {
      "id": "xray",
@@ -173,7 +179,7 @@
     },
     {
      "id": "cta",
-     "text": "If a bad toothache suddenly disappears, get it checked anyway."
+     "text": "If a bad toothache suddenly disappears, get it checked anyway. And don't skip check-ups just because nothing hurts."
     }
    ]
   },
@@ -194,24 +200,24 @@
     },
     {
      "id": "blood",
-     "text": "But antibiotics travel through your bloodstream. And when the nerve inside a tooth dies, its blood supply dies with it. The bacteria are sealed inside — and the medicine has no road in.",
+     "text": "But antibiotics travel through your blood. When the nerve inside a tooth dies, its blood supply dies with it. The bacteria are sealed inside — and the medicine has no road in.",
      "hold": 0.45
     },
     {
      "id": "return",
-     "text": "So even if things calm down for a while, the source is still there. And the infection can come back."
+     "text": "Things may calm down for a while. But the source is still there, and it can come back."
     },
     {
      "id": "ada",
-     "text": "That's why the American Dental Association recommends against antibiotics for most toothaches. The real fix is treating the tooth itself — a root canal physically removes the bacteria."
+     "text": "That's why the American Dental Association recommends against antibiotics for most toothaches: little benefit, and real risks."
+    },
+    {
+     "id": "fix",
+     "text": "The real fix is treating the tooth itself — physically removing the bacteria."
     },
     {
      "id": "when",
-     "text": "Antibiotics DO matter when an infection is spreading — think fever, or swelling in your face. Even then, they work alongside treatment, not instead of it."
-    },
-    {
-     "id": "cost",
-     "text": "And antibiotics you don't need aren't harmless. Every extra course adds to antibiotic resistance."
+     "text": "Antibiotics DO matter when an infection is spreading — fever, or swelling in your face. That needs care right away. Even then, they work alongside treatment, not instead of it."
     },
     {
      "id": "truth",
@@ -220,9 +226,14 @@
     },
     {
      "id": "cta",
-     "text": "If a prescription is the whole plan, ask: what about the tooth? And with fever or facial swelling, get seen right away."
+     "text": "If a prescription is the whole plan, ask one question: what about the tooth?"
     }
    ]
   }
- ]
+ ],
+ "narrator": {
+  "voice": "Brian – Conversational Voice Over",
+  "voice_id": "bKrvJaCHEqucAEpSzACi",
+  "model": "eleven_v4"
+ }
 }

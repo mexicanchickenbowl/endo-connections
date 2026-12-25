@@ -1,5 +1,5 @@
 // Myth #2 — "Root canals make you sick."
-// Argument: date the claim (older than penicillin), grant that it sounds plausible, show it was re-tested and dropped,
+// Argument: date the claim (older than penicillin), grant that it sounds reasonable, show it was re-tested and dropped,
 // state the verdict, concede what IS true (untreated infection spreads) and turn it into the reason to treat,
 // then hand the viewer one question that works on the next scary claim too.
 import { sketch, C } from '../sk.js';
@@ -29,21 +29,17 @@ export default function build(ctx) {
   /* 2 — say why it feels true before taking it apart */
   { const S = sketch(ctx, p2), t0 = p2.t0, rc = S.rc;
     const k = S.t('*the claim:*', 76, 262, 'h sm', { rot: -2 }); S.write(k, t0 + .3, { step: .12 }); S.underline(k, t0 + .7, { double: true, quiet: true, k: .95 });
-    S.say(S.t('~(and it sounds plausible)~', 420, 286, 'note', { rot: -2 }), 'it sounds plausible');
+    S.say(S.t('~(and it sounds reasonable)~', 420, 286, 'note', { rot: -2 }), 'it sounds reasonable');
     const T = S.tooth(60, 540, .56, { jaw: false });
     S.draw([T.body, T.dej, T.fill, T.cap], t0 + .5, 1.4, { quiet: true });
     T.germs.forEach((g, i) => S.draw(g, cue('bacteria hiding') + i * .07, .16, { quiet: i % 4 > 0 }));
     S.say(S.t('bacteria hiding|in a treated tooth…', 60, 1024, 'note', { rot: -1.5 }), 'bacteria hiding in');
-    S.say(S.t('~…causing illness|somewhere else:~', 470, 440, 'note', { rot: -1.5 }), 'causing illness somewhere');
-    const from = [384, 770], to = [[510, 640], [510, 850], [510, 1060]];
-    to.forEach((p, i) => S.draw(S.arrow([from, [(from[0] + p[0]) / 2, (from[1] + p[1]) / 2 - 16], p], { c: C.red, w: 4 }), cue('causing illness') + .1 + i * .15, .3, { quiet: i > 0 }));
-    const hx = 580, hy = 640;
-    S.draw(S.path(`M${hx},${hy - 20} C${hx - 38},${hy - 70} ${hx - 108},${hy - 20} ${hx},${hy + 68} C${hx + 108},${hy - 20} ${hx + 38},${hy - 70} ${hx},${hy - 20} Z`, { c: C.red, w: 5, r: 1, fill: C.red, gap: 8, fw: 2.2 }), cue('heart disease') - .1, .5);
-    S.write(S.t('*heart disease*', 660, 604, 'note big', { rot: -1.5 }), cue('heart disease'), { quiet: true });
-    S.draw([S.line(548, 806, 600, 846, { c: C.red, w: 12 }), S.line(604, 866, 588, 926, { c: C.red, w: 12 }), S.ell(540, 800, 26, 26, { c: C.red, w: 5 }), S.ell(604, 856, 30, 30, { c: C.red, w: 5 }), S.ell(586, 932, 26, 26, { c: C.red, w: 5 })], cue('arthritis') - .1, .5);
-    S.write(S.t('*arthritis*', 660, 814, 'note big', { rot: -1.5 }), cue('arthritis'), { quiet: true });
-    S.draw([S.ell(580, 1066, 92, 78, { c: C.red, w: 5, r: 2.6, fill: C.red, gap: 9, fw: 2 }), S.ell(532, 1010, 22, 22, { c: C.red, w: 4 }), S.ell(640, 1118, 26, 24, { c: C.red, w: 4 })], cue('even cancer') - .1, .5);
-    S.write(S.t('*even cancer*', 660, 1030, 'note big', { rot: -1.5 }), cue('even cancer'), { quiet: true });
+    S.say(S.t('~…quietly making|the rest of you sick.~', 470, 440, 'note', { rot: -1.5 }), 'quietly making');
+    // the rest of you: a figure, with the bacteria supposedly travelling to it
+    S.draw(S.person(812, 650, C.ink, false, { k: 2.6 }), cue('quietly making') - .5, .7);
+    const from = [384, 770], to = [[690, 690], [690, 830], [700, 960]];
+    to.forEach((p, i) => S.draw(S.arrow([from, [(from[0] + p[0]) / 2, (from[1] + p[1]) / 2 - 16], p], { c: C.red, w: 4 }), cue('quietly making') + .1 + i * .15, .3, { quiet: i > 0 }));
+    [[812, 650], [800, 770], [760, 786], [826, 850], [784, 980], [864, 786]].forEach(([x, y], i) => S.draw(S.ell(x, y, 26, 26, { c: '#8E1F16', w: 3, r: 1.4, fill: C.red, fs: 'solid' }), cue('rest of you') + i * .09, .16, { quiet: i % 3 > 0 }));
   }
 
   /* 3 — where it came from */
@@ -54,8 +50,8 @@ export default function build(ctx) {
       S.path('M132,894 Q146,790 246,780 Q346,790 360,894', { w: 6 }), S.shape([[214, 760], [246, 776], [214, 792]], { w: 4, fill: C.ink, gap: 4 }), S.shape([[278, 760], [246, 776], [278, 792]], { w: 4, fill: C.ink, gap: 4 })], cue('a dentist') - .05, .9);
     S.say(S.t('Weston Price', 100, 906, 'note big', { rot: -1.5 }), 'Weston Price');
     S.show(S.t('~dentist~', 102, 972, 'note sm', { rot: 0 }), cue('Weston Price') + .4);
-    S.draw(S.bubble(452, 540, 560, 290, [404, 700]), cue('claimed that') - .15, .6);
-    S.say(S.t('*“treated teeth|leak bacteria and|make people sick.”*', 492, 572, 'note big', { rot: -1 }), 'treated teeth leak');
+    S.draw(S.bubble(452, 560, 560, 224, [404, 690]), cue('His idea') - .35, .5);
+    S.write(S.t('*“treated teeth|make people sick.”*', 492, 596, 'note big', { rot: -1 }), cue('His idea') - .1, { step: .1 });
     const xs = [0, 1, 2, 3, 4, 5].map((i) => 84 + i * 160);
     xs.forEach((x, i) => S.draw(S.mini(x, 1060, .17), cue('Countless teeth') - .15 + i * .1, .25, { quiet: i % 3 > 0 }));
     xs.forEach((x, i) => S.draw(S.cross(x + 51, 1130, 46), cue('pulled') - .05 + i * .08, .16, { quiet: i % 3 > 0 }));
@@ -80,8 +76,7 @@ export default function build(ctx) {
   /* 5 — the verdict, in full, with the key phrase marked */
   { const S = sketch(ctx, p5), t0 = p5.t0;
     S.say(S.t('A century later,', 72, 262), 'A century later');
-    S.say(S.t('the verdict hasn’t changed:', 76, 388, 'note big', { rot: -1 }), 'the verdict hasn’t');
-    S.say(S.t('There is ^no valid|scientific evidence^|that a root canal|treated tooth causes|disease anywhere else|in the body.', 72, 500, 'h sm'), 'there is no valid');
+    S.say(S.t('there is still ^no valid|scientific evidence^|that a root canal|treated tooth causes|disease anywhere else|in the body.', 72, 430, 'h sm'), 'there is still no');
     S.draw(S.buddy(96, 1076, .32, 'happy'), cue('causes disease') - .2, .7);
     S.draw(S.check(330, 1230, 1.5), cueEnd('body') + .05, .4);
     S.show(S.t('~American Association of Endodontists,|Root Canal Safety fact sheet~', 500, 1262, 'note xs', { rot: 0 }), t0 + 3.2);
@@ -98,7 +93,7 @@ export default function build(ctx) {
     S.draw([T.lesL, T.lesR], cue('can spread') - .15, .6);
     const sp = [[[T.x(150), T.y(800)], [T.x(84), T.y(846)]], [[T.x(182), T.y(846)], [T.x(160), T.y(916)]], [[T.x(450), T.y(800)], [T.x(516), T.y(846)]], [[T.x(418), T.y(846)], [T.x(440), T.y(916)]]].map((p) => S.arrow(p, { c: C.red, w: 4, head: 20 }));
     S.draw(sp, cue('spread') + .05, .5);
-    S.say(S.t('_but that’s the reason|to treat it._', 60, 716, 'note big', { rot: -1.5 }), 'But that’s the reason');
+    S.say(S.t('_that’s the reason|to treat it._', 60, 716, 'note big', { rot: -1.5 }), 'That’s the reason');
     S.hide([...T.germs, T.grey, ...sp], cue('removes') - .1, .5);
     S.draw([T.fill, T.cap], cue('removes') + .1, .8);
     S.hide([T.lesL, T.lesR], cue('removes') + .5, 1.1);
@@ -109,13 +104,12 @@ export default function build(ctx) {
   { const S = sketch(ctx, p7);
     S.say(S.t('The treatment|isn’t the *threat.*', 72, 262), 'So the treatment');
     S.say(S.t('^The untreated|infection is.^', 72, 484), 'The untreated infection');
-    S.draw(S.bubble(72, 748, 420, 190, [150, 990]), cue('Next time') - .1, .5);
-    S.say(S.t('*“root canals|are toxic!”*', 112, 764, 'note big', { rot: -1.5 }), 'root canals are toxic');
-    S.say(S.t('ask one question:', 546, 812, 'note big', { rot: -2 }), 'ask one question');
-    S.draw(S.arrow([[760, 900], [770, 950], [730, 990]], { c: C.blue }), cue('question') + .2, .3, { quiet: true });
-    const q = S.t('_“Where’s the evidence|from this century?”_', 72, 1010, 'h sm'); S.say(q, 'where’s the evidence');
+    S.draw(S.bubble(72, 790, 420, 190, [150, 1040]), cue('Next time') - .1, .5);
+    S.say(S.t('*“root canals|are toxic!”*', 112, 806, 'note big', { rot: -1.5 }), 'root canals are toxic');
+    S.say(S.t('ask one question:', 546, 854, 'note big', { rot: -2 }), 'ask one question');
+    S.draw(S.arrow([[760, 942], [770, 996], [730, 1040]], { c: C.blue }), cue('question') + .2, .3, { quiet: true });
+    const q = S.t('_“Where’s the evidence|from this century?”_', 72, 1066, 'h sm'); S.say(q, 'where’s the evidence');
     S.underline(S.word(q, 'century'), cueEnd('century', 2) + .1, { c: C.blue, double: true });
-    S.say(S.t('don’t let a 100-year-old myth|make your decision.', 76, 1218, 'note big', { rot: -1 }), 'don’t let a');
   }
 
   /* 8 — last frame: the fact */

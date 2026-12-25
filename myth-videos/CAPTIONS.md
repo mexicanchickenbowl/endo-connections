@@ -13,11 +13,11 @@ already have captions on screen, so use one or the other, not both.
 ```
 The worst part of a root canal usually happens before you sit in the chair.
 
-The pain people remember is the toothache: a swollen nerve trapped inside a tooth that can't stretch. The root canal is what takes that nerve out. Blaming it for the pain is like blaming the firefighter for the fire.
+Think about when people get one: they're already hurting. The pain they remember is the toothache, a swollen nerve trapped inside a tooth that can't stretch. The root canal takes that nerve out. Blaming it for the pain is like blaming the firefighter for the fire.
 
-Across 72 studies, about 8 in 10 patients were in pain before treatment. One week after, about 1 in 10. A few sore days afterward are common and usually mild.
+Across 72 studies, about 8 in 10 patients were in pain before treatment. One week after, about 1 in 10. During it, you're numbed first, and if you feel anything you can say so. A few sore days afterward are common and usually mild.
 
-If a tooth is keeping you up at night, don't wait it out. See your dentist or an endodontist.
+If a tooth is keeping you up at night, don't wait it out. See your dentist, or an endodontist (a root canal specialist).
 
 Root Canal Myths, 1 of 5
 Source: Pak & White, J Endod 2011
@@ -75,9 +75,9 @@ If a smoke alarm goes quiet in the middle of a fire, the fire isn't out. The ala
 
 A tooth can do the same thing. The nerve inside it is the alarm. When it's badly inflamed or infected, it can die, and a dead nerve can't send pain signals. The pain fades. The bacteria stay.
 
-It's common, too. Worldwide, about half of adults have at least one tooth with inflammation at the root, often with no symptoms. A dentist can usually spot it on an X-ray before it flares up.
+It's common, too. In studies worldwide, about half of adults had at least one tooth with inflammation at the root. A dentist can usually spot it on an X-ray before it flares up.
 
-If a bad toothache suddenly disappears, get it checked anyway.
+If a bad toothache suddenly disappears, get it checked anyway. And don't skip check-ups just because nothing hurts.
 
 Root Canal Myths, 4 of 5
 Source: Tibúrcio-Machado et al., Int Endod J 2021
@@ -93,15 +93,15 @@ General education, not personal dental advice.
 ```
 Antibiotics can't reach the inside of a dead tooth.
 
-They travel through your bloodstream. When the nerve inside a tooth dies, its blood supply dies with it, so the bacteria are sealed inside and the medicine has no road in. Things may calm down for a while, but the source is still there.
+They travel through your blood. When the nerve inside a tooth dies, its blood supply dies with it, so the bacteria are sealed inside and the medicine has no road in. Things may calm down for a while, but the source is still there.
 
-That's why the American Dental Association recommends against antibiotics for most toothaches. The real fix is treating the tooth itself.
+That's why the American Dental Association recommends against antibiotics for most toothaches. The real fix is treating the tooth itself. Antibiotics do matter when an infection is spreading: fever, or swelling in your face, needs care right away.
 
-If a prescription is the whole plan, ask: what about the tooth? And with fever or swelling in your face, get seen right away.
+If a prescription is the whole plan, ask one question: what about the tooth?
 
 Root Canal Myths, 5 of 5
 Source: Lockhart et al., J Am Dent Assoc 2019 (ADA guideline)
 General education, not personal dental advice.
 
-#antibiotics #toothache #rootcanal #dentalmyths #endodontics #antibioticresistance #oralhealth
+#antibiotics #toothache #rootcanal #dentalmyths #endodontics #dentalinfection #oralhealth
 ```

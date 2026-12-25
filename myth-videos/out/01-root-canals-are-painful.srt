@@ -1,101 +1,103 @@
 1
-00:00:00,570 --> 00:00:02,340
+00:00:00,500 --> 00:00:02,280
 The worst part of a
 root canal usually
 
 2
-00:00:02,380 --> 00:00:05,250
+00:00:02,320 --> 00:00:04,910
 happens before you
 ever sit in the chair.
 
 3
-00:00:05,840 --> 00:00:08,830
-You’ve heard it: nothing
-hurts like a root canal.
+00:00:05,640 --> 00:00:08,370
+You’ve heard the joke: "I’d
+rather have a root canal."
 
 4
-00:00:09,080 --> 00:00:11,590
-And decades ago, that
-may have been true.
+00:00:08,440 --> 00:00:10,550
+But think about when people get one.
 
 5
-00:00:11,920 --> 00:00:14,810
-But the pain people
-remember is the toothache
+00:00:10,920 --> 00:00:12,450
+They’re already hurting.
 
 6
-00:00:14,940 --> 00:00:18,690
-a swollen nerve, trapped inside
-a tooth that can’t stretch.
+00:00:13,020 --> 00:00:16,440
+The pain they remember is the
+toothache — a swollen nerve,
 
 7
-00:00:19,040 --> 00:00:21,530
-The root canal is what
-takes that nerve out.
+00:00:16,480 --> 00:00:19,010
+trapped inside a tooth
+that can’t stretch.
 
 8
-00:00:21,920 --> 00:00:25,430
+00:00:19,490 --> 00:00:21,510
+The root canal takes that nerve out.
+
+9
+00:00:21,720 --> 00:00:25,210
 Blaming it for the pain is like
 blaming the firefighter for the fire.
 
-9
-00:00:25,520 --> 00:00:27,930
-It just shows up when
-things are at their worst.
-
 10
-00:00:28,350 --> 00:00:29,530
+00:00:25,980 --> 00:00:26,690
 The numbers agree.
 
 11
-00:00:29,920 --> 00:00:34,910
+00:00:26,730 --> 00:00:32,160
 Across 72 studies, about 8 in 10
 patients were in pain before treatment.
 
 12
-00:00:35,100 --> 00:00:36,210
+00:00:32,290 --> 00:00:33,320
 One week after?
 
 13
-00:00:36,360 --> 00:00:37,550
+00:00:33,410 --> 00:00:34,620
 About 1 in 10.
 
 14
-00:00:38,520 --> 00:00:40,250
-And during it, you’re numb.
+00:00:35,590 --> 00:00:36,610
+And during it?
 
 15
-00:00:40,480 --> 00:00:44,130
-With modern anesthetic, it’s typically
-no worse than getting a filling.
+00:00:36,650 --> 00:00:37,860
+You’re numbed first.
 
 16
-00:00:44,420 --> 00:00:45,810
-Will it be sore afterward?
+00:00:38,010 --> 00:00:41,400
+If you feel anything, say so
+— your dentist can add more.
 
 17
-00:00:46,200 --> 00:00:48,680
-Often, for a few days — usually mild,
+00:00:41,810 --> 00:00:43,200
+Will it be sore afterward?
 
 18
-00:00:48,720 --> 00:00:51,970
+00:00:43,350 --> 00:00:45,690
+Often, for a few days — usually mild,
+
+19
+00:00:45,730 --> 00:00:48,820
 and usually handled by
 over-the-counter pain relievers.
 
-19
-00:00:52,240 --> 00:00:54,560
+20
+00:00:49,260 --> 00:00:51,650
 So a root canal doesn’t
 cause the pain.
 
-20
-00:00:54,600 --> 00:00:55,720
+21
+00:00:51,690 --> 00:00:52,760
 It ends it.
 
-21
-00:00:56,340 --> 00:00:59,490
+22
+00:00:53,380 --> 00:00:56,000
 If a tooth is keeping you up
 at night, don’t wait it out.
 
-22
-00:00:59,540 --> 00:01:01,910
-See your dentist or an endodontist.
+23
+00:00:56,040 --> 00:01:00,050
+See your dentist, or an endodontist
+— a root canal specialist.

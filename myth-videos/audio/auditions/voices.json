@@ -1,0 +1,16 @@
+{
+ "about": "The same 66-word passage read by ten ElevenLabs voices (model eleven_v4, one take each), to compare narrators by ear. The videos use brian.",
+ "passage": "The worst part of a root canal usually happens before you ever sit in the chair. The pain people remember is the toothache — a swollen nerve, trapped inside a tooth that can't stretch. Across 72 studies, about 8 in 10 patients were in pain before treatment. One week after? About 1 in 10. So if a tooth is keeping you up at night, don't wait it out.",
+ "voices": {
+  "brian.mp3":    {"name": "Brian – Conversational Voice Over", "voice_id": "bKrvJaCHEqucAEpSzACi", "seconds": 22.1, "used": true},
+  "olive.mp3":    {"name": "Olive Lark", "voice_id": "MhYVsEu6Sf1YdDhCRTmn", "seconds": 22.8},
+  "courtney.mp3": {"name": "Courtney", "voice_id": "xd8j2LFPw16XKmJ5qeBK", "seconds": 22.9},
+  "ryan.mp3":     {"name": "Ryan", "voice_id": "GQQpeRnV5mCWTgxKhGo5", "seconds": 23.3},
+  "jenna.mp3":    {"name": "Jenna – Clear Healthcare Educator (the previous narrator)", "voice_id": "332kujZw1ryYrnmOyJJY", "seconds": 23.6},
+  "jack.mp3":     {"name": "Jack", "voice_id": "8AePZ99p9Tvj3x5NxgSg", "seconds": 24.0},
+  "nate.mp3":     {"name": "Nate", "voice_id": "5OhY6eII5od0GRAOSINf", "seconds": 24.0},
+  "ava.mp3":      {"name": "Ava", "voice_id": "Qm3vYqvY6yNUsbo2dIyn", "seconds": 24.1},
+  "hazel.mp3":    {"name": "Hazel X", "voice_id": "YyqkX0AHv8W5D1vxG9lR", "seconds": 24.5},
+  "emily.mp3":    {"name": "Emily", "voice_id": "bLk7eGxsHh3NWYiwW4h2", "seconds": 25.1}
+ }
+}

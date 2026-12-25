@@ -53,12 +53,12 @@ export default function build(ctx) {
     S.draw(S.path(`M456,${y0 + 96} Q540,${y0 + 200} 624,${y0 + 96} Z`, { c: C.red, w: 5, r: 1.2, fill: C.paper, fs: 'solid' }), cue('starts to shrink') - .2, .7);
     S.draw(S.arrow([[540, 1196], [544, 1090], [540, 990]], { c: C.red }), cue('shrink') - .1, .35, { quiet: true });
     S.say(S.t('*the bone shrinks*', 360, 1196, 'note big', { rot: -1.5 }), 'The bone that held it starts to shrink', { reach: 3 });
-    S.say(S.t('…and chewing gets harder.', 76, 1296, 'note big', { rot: -1 }), 'And chewing gets');
+    S.say(S.t('…and chewing can get harder.', 76, 1296, 'note big', { rot: -1 }), 'And chewing can get');
   }
 
   /* 4 — the fix for the fix */
   { const S = sketch(ctx, p4), t0 = p4.t0;
-    S.say(S.t('To fix that, you|need a replacement:', 72, 262, 'h sm'), 'To fix that');
+    S.say(S.t('Filling that gap|means…', 72, 262, 'h sm'), 'Filling that gap');
     // implant
     S.draw(jaw(S, 110, 700, 320, 190), t0 + .4, .6, { quiet: true });
     const implant = [S.shape([[236, 660], [304, 660], [294, 856], [246, 856]], { w: 5, fill: C.white, fs: 'solid' }), ...[700, 730, 760, 790, 820].map((y) => S.line(234, y, 306, y + 10, { w: 4 })),
@@ -96,9 +96,9 @@ export default function build(ctx) {
   { const S = sketch(ctx, p6), t0 = p6.t0;
     S.say(S.t('And implants?', 72, 262), 'And implants');
     S.say(S.t('_A great option_ — when|a tooth can’t be saved.', 76, 388, 'note big', { rot: -1 }), 'They’re a great option');
-    S.draw(S.line(72, 566, 1000, 560, { c: C.pencil, w: 3 }), cue('Survival') - .4, .4, { quiet: true });
-    S.write(S.t('~survival:~', 76, 590, 'note'), cue('Survival') - .1, { quiet: true });
-    S.say(S.t('about the same.', 300, 572, 'h sm'), 'about the same');
+    S.draw(S.line(72, 566, 1000, 560, { c: C.pencil, w: 3 }), cue('They last') - .4, .4, { quiet: true });
+    S.write(S.t('~they last~', 76, 590, 'note'), cue('They last') - .1, { quiet: true });
+    S.say(S.t('about as long.', 300, 572, 'h sm'), 'about as long');
     S.say(S.t('~needed follow-up treatment:~', 76, 740, 'note'), 'needed follow-up treatment');
     S.write(S.t('_saved tooth_', 76, 838, 'note big', { rot: -1.5 }), cue('needed') - .2, { quiet: true });
     S.draw(S.rect(360, 846, 3.6 * 28, 62, { c: C.blue, w: 5, fill: C.blue, gap: 7, fw: 2.4 }), cue('needed') + .1, .35);

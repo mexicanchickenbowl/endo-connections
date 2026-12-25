@@ -1,13 +1,14 @@
 // Myth #1 — "Root canals are painful."
-// Argument: the pain people fear belongs to the toothache, not the treatment (a misattribution, made sticky by the
-// firefighter analogy), backed by one "x in 10" statistic, an honest concession about soreness, and one small ask.
+// Argument: the pain people fear belongs to the toothache, not the treatment (a misattribution: "think about when
+// people get one"), made sticky by the firefighter analogy, backed by one "x in 10" statistic, a promise of control
+// in the chair, an honest concession about soreness, and one small ask.
 import { sketch, C } from '../sk.js';
 
 export default function build(ctx) {
   const { cue, cueEnd, timing } = ctx;
   const [p1, p2, p3, p4, p5, p6, p7, p8, p9] = ctx.plan([
     { ids: 'hook' },
-    { ids: 'myth' },
+    { ids: ['myth', 'already'] },                  // the joke, the question, and its answer on one sheet
     { ids: 'cause' },                              // stays through "takes that nerve out"
     { at: cue('Blaming it') - .5, in: 'left' },
     { ids: 'stat' },
@@ -32,23 +33,21 @@ export default function build(ctx) {
     S.write(S.t('~the chair~', 600, y + 22, 'note'), cue('chair') - .05, { quiet: true });
   }
 
-  /* 2 — the myth, flagged as a myth, with the concession that it used to be fair */
+  /* 2 — the joke everyone knows, then the question that undoes it */
   { const S = sketch(ctx, p2), t0 = p2.t0;
-    const k = S.t('*the myth:*', 76, 262, 'h sm', { rot: -2 }); S.write(k, t0 + .3, { step: .12 });
+    const k = S.t('*the joke:*', 76, 262, 'h sm', { rot: -2 }); S.write(k, t0 + .3, { step: .12 });
     S.underline(k, t0 + .7, { double: true, quiet: true, k: .95 });
-    S.draw(S.path('M124,410 Q72,414 72,470 L72,1056 Q72,1106 126,1106 L196,1106 L168,1186 L320,1106 L954,1106 Q1008,1106 1008,1054 L1008,466 Q1008,410 952,410 Z',
-      { w: 7, r: 1.6, fill: C.white, fs: 'solid', layer: 'under' }), cue('You\'ve heard') - .15, .9);
-    const q = S.t('“Nothing|hurts like|a root|canal.”', 136, 452, 'h xl'); S.say(q, 'nothing hurts like');
-    const b = S.box(S.word(q, 'hurts')), sy = b.b - 6;
-    S.draw(S.curve([0, 1, 2, 3, 4, 5, 6].map((i) => [b.x + 4 + i * (b.w - 8) / 6, sy + (i % 2 ? -10 : 8)]), { c: C.red, w: 8, r: .8 }), cue('like a root') + .05, .45);
-    S.draw(S.buddy(84, 1166, .25, 'worried'), cue('heard it') - .05, .7);
-    S.draw([[246, 1196, 286, 1170], [258, 1246, 306, 1240], [246, 1296, 290, 1316]].map(([x1, y1, x2, y2]) => S.line(x1, y1, x2, y2, { c: C.red })), cueEnd('canal', 2) + .1, .3);
-    S.say(S.t('~(decades ago, that|may have been true.)~', 372, 1212, 'note', { rot: -2 }), 'decades ago');
+    S.draw(S.bubble(72, 404, 936, 478, [150, 964], { w: 7 }), cue('You\'ve heard') - .15, .9);
+    S.say(S.t('“I’d rather|have a|root canal.”', 136, 446, 'h lg'), 'I’d rather have');
+    S.draw(S.buddy(66, 972, .22, 'happy'), cue('heard the joke') - .05, .7);
+    S.say(S.t('But think about|^when^ people get one.', 296, 996, 'note big', { rot: -1.5 }), 'But think about');
+    const a = S.t('*They’re already hurting.*', 72, 1206, 'h sm', { rot: -1.5 }); S.say(a, 'They’re already hurting');
+    S.underline(a, cueEnd('already hurting') + .1, { double: true });
   }
 
   /* 3 — fill the gap: where the pain really comes from, then what the treatment does about it */
   { const S = sketch(ctx, p3), t0 = p3.t0;
-    const h = S.t('The pain people|remember is the|*toothache.*', 72, 262); S.say(h, 'the pain people remember');
+    const h = S.t('The pain they|remember is the|*toothache.*', 72, 262); S.say(h, 'The pain they remember');
     S.underline(S.word(h, 'toothache'), cueEnd('toothache') + .2, { double: true });
     const T = S.tooth(470, 650, .9);
     S.draw(T.base, t0 + .3, 1.5, { quiet: true });
@@ -58,11 +57,11 @@ export default function build(ctx) {
     const zaps = [S.zap(T.x(150), T.y(58)), S.zap(T.x(300), T.y(84)), S.zap(T.x(452), T.y(58))]; S.draw(zaps, cue('trapped') - .1, .5);
     const l2 = S.t('trapped inside|walls that|can’t stretch', 60, 664, 'note', { rot: -1.5 }); S.say(l2, 'trapped inside');
     const a2 = S.arrow([[340, 716], [430, 720], [T.x(104), T.y(176)]]); S.draw(a2, cue('stretch') - .1, .4);
-    // "The root canal is what takes that nerve out."
+    // "The root canal takes that nerve out."
     S.draw(T.empty, cue('takes that') - .3, .3, { quiet: true });
-    S.hide([l1, a1], cue('The root canal is what') - .25, .3);
+    S.hide([l1, a1], cue('The root canal takes') - .25, .3);
     S.hide([T.red, ...zaps, l2, a2], cue('takes that') - .05, .5);
-    const l3 = S.t('_the root canal|takes that|nerve out._', 60, 1010, 'h xs', { rot: -2 }); S.say(l3, 'The root canal is what');
+    const l3 = S.t('_the root canal|takes that|nerve out._', 60, 1010, 'h xs', { rot: -2 }); S.say(l3, 'The root canal takes');
     S.draw(S.arrow([[380, 1130], [430, 1150], [T.x(212), T.y(540)]], { c: C.blue }), cue('nerve out') + .15, .4);
   }
 
@@ -83,7 +82,6 @@ export default function build(ctx) {
     S.write(S.t('_the root canal_', 640, g + 14, 'note big', { rot: -1.5 }), cue('firefighter') + .45, { step: .1, quiet: true });
     S.draw([S.curve([[694, 1040], [600, 912], [448, 872]], { c: C.blue, w: 6, r: 1.4 }), S.curve([[692, 1052], [596, 958], [440, 934]], { c: C.blue, w: 5, r: 1.4 }),
       S.ell(424, 900, 20, 28, { c: C.blue, w: 4 }), S.ell(404, 960, 16, 24, { c: C.blue, w: 4 }), S.ell(462, 836, 16, 22, { c: C.blue, w: 4 })], cue('the fire') - .15, .7);
-    S.say(S.t('it just shows up when things are at their worst.', 76, 1306, 'note', { rot: -1 }), 'It just shows up');
   }
 
   /* 5 — the evidence, as people rather than percentages */
@@ -96,24 +94,34 @@ export default function build(ctx) {
     S.draw(S.path('M88,676 Q70,790 96,884 Q420,906 814,884 Q838,780 810,676 Q440,650 88,676 Z', { c: C.red, w: 4, r: 1.8 }), cueEnd('treatment') + .05, .6);
     S.say(S.t('_one week after the root canal:_', 176, 916, 'note', { rot: -1.5 }), 'One week after');
     S.draw(S.arrow([[128, 916], [108, 944], [126, 978]], { c: C.blue, w: 6 }), cue('One week') - .1, .3, { quiet: true });
-    S.people(120, 1178, (i) => i < 1 ? [C.red, true] : [C.blue, false]).forEach((p, i) => S.draw(p, cue('About', 2) - .1 + i * .06, .28, { quiet: i % 5 > 0 }));
+    S.people(120, 1178, (i) => i < 1 ? [C.red, true] : [C.blue, false]).forEach((p, i) => S.draw(p, cue('About 1 in') - .1 + i * .06, .28, { quiet: i % 5 > 0 }));
     S.say(S.t('_1 in 10_', 76, 984, 'h num', { rot: -2 }), '1 in 10');
     S.write(S.t('still in pain', 520, 1040, 'note'), cueEnd('1 in 10') + .1, { quiet: true });
     S.show(S.t('~Pak &amp; White, J Endod 2011 — systematic review~', 76, 1352, 'note xs', { rot: 0 }), t0 + 1.8);
   }
 
-  /* 6 — what it actually feels like in the chair */
-  { const S = sketch(ctx, p6), t0 = p6.t0, rc = S.rc;
-    S.say(S.t('During it?|_You’re numb._', 72, 262, 'h lg'), 'during it');
-    const A = S.tooth(96, 640, .52, { jaw: false }), B = S.tooth(668, 640, .52, { jaw: false });
-    S.draw([A.body, A.dej, A.fill, A.cap], t0 + .5, 1.3, { quiet: true });
-    S.write(S.t('a root canal', 124, 1084, 'note big', { rot: -2 }), t0 + 1.5, { quiet: true });
-    S.say(S.t('~with modern anesthetic:~', 76, 1196, 'note'), 'With modern anesthetic');
-    const filling = B.add(rc.path('M214,96 Q300,150 386,96 L372,196 Q300,232 228,196 Z', S.o({ c: C.blue, w: 5, r: 1, fill: C.blue, fs: 'cross-hatch', gap: 7, fw: 2.4 })));
-    S.draw([B.body, B.dej, B.empty, filling], cue('typically') - .5, 1.0);
-    S.draw([S.curve([[466, 830], [504, 794], [546, 836], [588, 798], [626, 824]], { w: 6, r: .5, single: true }), S.curve([[466, 886], [504, 850], [546, 892], [588, 854], [626, 880]], { w: 6, r: .5, single: true })], cue('no worse') - .1, .4);
-    S.write(S.t('a filling', 742, 1084, 'note big', { rot: -2 }), cue('filling') - .25, { quiet: true });
-    S.say(S.t('typically no worse than a filling.', 76, 1256, 'note big'), 'typically no worse');
+  /* 6 — in the chair: numb first, and the patient stays in control */
+  { const S = sketch(ctx, p6), t0 = p6.t0;
+    S.say(S.t('During it?|_You’re numbed first._', 72, 262, 'h', { style: 'font-size:92px' }), 'during it');
+    const T = S.tooth(96, 576, .52);
+    S.draw(T.base, t0 + .4, 1.2, { quiet: true });
+    S.draw(T.empty, t0 + .5, .3, { quiet: true });
+    // the anesthetic syringe (blue: the fix), needle at the gum beside the tooth
+    const tip = [T.x(520), T.y(400)], u = [.819, -.574], n = [.574, .819];
+    const at = (a, b = 0) => [tip[0] + a * u[0] + b * n[0], tip[1] + a * u[1] + b * n[1]];
+    const syringe = [S.line(...at(0), ...at(112), { c: C.blue, w: 4 }),
+      S.shape([at(110, 26), at(110, -26), at(330, -26), at(330, 26)], { c: C.blue, w: 5, fill: C.blue, gap: 9, fw: 2 }),
+      S.line(...at(330, 46), ...at(330, -46), { c: C.blue, w: 7 }), S.line(...at(330), ...at(430), { c: C.blue, w: 6 }), S.line(...at(430, 34), ...at(430, -34), { c: C.blue, w: 8 })];
+    S.draw(syringe, cue('numbed') - .25, .7);
+    S.draw(S.ell(T.x(300), T.y(250), 372, 330, { c: C.blue, w: 5, r: 2.2 }), cue('first') - .05, .5);
+    S.write(S.t('_numb_', 168, 1000, 'note big', { rot: -2 }), cue('first') + .2, { quiet: true });
+    // the patient raises a hand
+    S.draw([S.person(892, 742, C.ink, false, { k: 1.5 }), S.line(934, 820, 968, 742, { w: 6 }), S.ell(972, 728, 22, 26, { w: 5 })], cue('If you feel') - .2, .6);
+    S.draw(S.bubble(744, 596, 268, 84, [884, 692], { w: 5 }), cue('say so') - .25, .4);
+    S.write(S.t('“I feel that.”', 768, 612, 'note sm', { rot: -1 }), cue('say so') - .1, { quiet: true });
+    S.say(S.t('If you feel anything,|_say so._', 76, 1100, 'h sm'), 'If you feel anything');
+    S.draw([S.line(566, 798, 634, 796, { c: C.blue, w: 9 }), S.line(601, 764, 599, 832, { c: C.blue, w: 9 })], cue('add more') - .1, .3);
+    S.say(S.t('your dentist can add more.', 76, 1292, 'note big'), 'your dentist can add');
   }
 
   /* 7 — the honest part: two-sided messages are the ones people believe */
@@ -137,12 +145,12 @@ export default function build(ctx) {
   { const S = sketch(ctx, p8);
     S.say(S.t('A root canal|doesn’t *cause*|the pain.', 72, 262, 'h lg'), 'So a root canal');
     S.say(S.t('^It ends it.^', 72, 664, 'h xl'), 'It ends it');
-    S.draw(S.path('M168,912 a78,78 0 1,0 84,128 a62,62 0 1,1 -84,-128 Z', { c: C.pencil, w: 5, r: 1, fill: C.pencil, gap: 8, fw: 2 }), cue('If a tooth') - .15, .5);
-    S.draw(S.buddy(282, 912, .2, 'worried'), cue('tooth is') - .1, .5);
-    S.say(S.t('tooth keeping you|up at night?', 446, 918, 'note big', { rot: -1.5 }), 'tooth is keeping');
-    S.say(S.t('_Don’t wait it out._', 72, 1106), 'don’t wait it out');
-    S.draw(S.arrow([[84, 1298], [112, 1294], [150, 1296]], { c: C.blue, w: 6 }), cue('See your') - .15, .3, { quiet: true });
-    S.say(S.t('see your dentist|or an endodontist.', 176, 1232, 'h xs'), 'See your dentist');
+    S.draw(S.path('M168,872 a78,78 0 1,0 84,128 a62,62 0 1,1 -84,-128 Z', { c: C.pencil, w: 5, r: 1, fill: C.pencil, gap: 8, fw: 2 }), cue('If a tooth') - .15, .5);
+    S.draw(S.buddy(282, 872, .2, 'worried'), cue('tooth is') - .1, .5);
+    S.say(S.t('tooth keeping you|up at night?', 446, 878, 'note big', { rot: -1.5 }), 'tooth is keeping');
+    S.say(S.t('_Don’t wait it out._', 72, 1058), 'don’t wait it out');
+    S.draw(S.arrow([[84, 1232], [112, 1228], [150, 1230]], { c: C.blue, w: 6 }), cue('See your') - .15, .3, { quiet: true });
+    S.say(S.t('see your dentist,|or an endodontist —|_a root canal specialist._', 176, 1182, 'h xs'), 'See your dentist');
   }
 
   /* 9 — last frame: the fact, not the myth */

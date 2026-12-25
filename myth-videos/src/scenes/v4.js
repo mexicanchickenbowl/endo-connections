@@ -64,12 +64,12 @@ export default function build(ctx) {
 
   /* 4 — quiet spread, and how often it is silent */
   { const S = sketch(ctx, p4), t0 = p4.t0;
-    S.say(S.t('Infection can|*quietly spread*|into the bone.', 72, 262, 'h sm'), 'infection can quietly spread');
+    S.say(S.t('Infection can|*spread quietly*|into the bone.', 72, 262, 'h sm'), 'infection can spread quietly');
     const T = S.tooth(56, 548, .6, { deep: true });
     S.draw([...T.base, T.grey], t0 + .3, 1.2, { quiet: true });
     T.germs.forEach((g, i) => S.draw(g, t0 + 1.2 + i * .04, .12, { quiet: true }));
-    S.draw([T.lesL, T.lesR], cue('spread into') - .1, .7);
-    S.draw([[[T.x(150), T.y(800)], [T.x(80), T.y(850)]], [[T.x(450), T.y(800)], [T.x(520), T.y(850)]]].map((p) => S.arrow(p, { c: C.red, w: 4, head: 20 })), cue('the bone around') - .1, .4);
+    S.draw([T.lesL, T.lesR], cue('spread quietly') - .1, .7);
+    S.draw([[[T.x(150), T.y(800)], [T.x(80), T.y(850)]], [[T.x(450), T.y(800)], [T.x(520), T.y(850)]]].map((p) => S.arrow(p, { c: C.red, w: 4, head: 20 })), cue('into the bone') - .1, .4);
     S.say(S.t('~in one study, about~', 470, 560, 'note', { rot: -1.5 }), 'In one study about');
     S.say(S.t('*4 in 10*', 470, 620, 'h num', { rot: -2 }), '4 in 10');
     S.say(S.t('teeth like this had|*never* caused a|classic toothache.', 470, 780, 'note big', { rot: -1 }), 'teeth like this had');
@@ -81,13 +81,12 @@ export default function build(ctx) {
   /* 5 — it is common */
   { const S = sketch(ctx, p5);
     S.say(S.t('And it’s common.', 72, 262), 'And it’s common');
-    S.say(S.t('~worldwide,~', 80, 378, 'note', { rot: -1 }), 'Worldwide');
+    S.say(S.t('~in studies worldwide,~', 80, 378, 'note', { rot: -1 }), 'In studies worldwide');
     S.say(S.t('*about half*', 76, 462, 'h num', { rot: -2 }), 'about half');
     S.say(S.t('of adults', 730, 516, 'note big', { rot: -1.5 }), 'of adults');
     S.people(120, 700, (i) => i < 5 ? [C.red, true] : [C.pencil, false]).forEach((p, i) => S.draw(p, cue('about half') + .1 + i * .075, .3, { quiet: i % 5 > 0 }));
-    S.say(S.t('have at least one tooth with|inflammation at the root —', 76, 900, 'note big', { rot: -1 }), 'have at least one');
-    S.say(S.t('*often with no symptoms.*', 76, 1062, 'h sm'), 'often with no symptoms');
-    S.show(S.t('~Tibúrcio-Machado et al., Int Endod J 2021 — systematic review~', 76, 1250, 'note xs', { rot: 0 }), cue('Worldwide') + .4);
+    S.say(S.t('had at least one tooth with|*inflammation at the root.*', 76, 920, 'h xs', { rot: -1 }), 'had at least one');
+    S.show(S.t('~Tibúrcio-Machado et al., Int Endod J 2021 — systematic review~', 76, 1130, 'note xs', { rot: 0 }), cue('worldwide') + .4);
   }
 
   /* 6 — the way out: it can be found */
@@ -105,11 +104,12 @@ export default function build(ctx) {
 
   /* 7 — truth (closing the ring on "no alarm") and one specific action */
   { const S = sketch(ctx, p7);
-    S.say(S.t('No pain doesn’t|always mean|no problem.', 72, 262), 'So no pain doesn’t');
-    S.say(S.t('^Sometimes it just|means no alarm.^', 72, 600), 'Sometimes it just');
-    S.draw([...S.alarm(850, 846, .62), ...S.cross(850, 884, 16, { c: C.ink, w: 5 })], cue('no alarm') - .2, .6);
-    S.say(S.t('if a bad toothache|suddenly disappears —', 76, 900, 'note big', { rot: -1 }), 'If a bad toothache');
-    S.say(S.t('_Get it checked|anyway._', 72, 1060, 'h lg'), 'get it checked');
+    S.say(S.t('No pain doesn’t|always mean|no problem.', 72, 262, 'h sm'), 'So no pain doesn’t');
+    S.say(S.t('^Sometimes it just|means no alarm.^', 72, 532), 'Sometimes it just');
+    S.draw([...S.alarm(900, 842, .62), ...S.cross(900, 880, 16, { c: C.ink, w: 5 })], cue('no alarm') - .2, .6);
+    S.say(S.t('if a bad toothache|suddenly disappears —', 76, 812, 'note big', { rot: -1 }), 'If a bad toothache');
+    S.say(S.t('_Get it checked|anyway._', 72, 964, 'h lg'), 'get it checked');
+    S.say(S.t('and don’t skip check-ups|just because nothing hurts.', 76, 1246, 'note big', { rot: -1 }), 'And don’t skip');
   }
 
   /* 8 — last frame: the fact */

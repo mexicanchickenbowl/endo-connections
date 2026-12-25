@@ -1,6 +1,6 @@
 # Root Canal Myths — five short explainers
 
-Five stand-alone, patient-facing videos (vertical 1080×1920, 30 fps, about 66–72 s each), drawn in a hand-sketched
+Five stand-alone, patient-facing videos (vertical 1080×1920, 30 fps, about 62–69 s each), drawn in a hand-sketched
 "chairside" style: pen on graph paper, handwriting, one highlighter.
 
 | # | Myth | File |
@@ -13,7 +13,10 @@ Five stand-alone, patient-facing videos (vertical 1080×1920, 30 fps, about 66�
 
 Post captions for each video are in [CAPTIONS.md](CAPTIONS.md); subtitle files sit beside the videos as `out/*.srt`.
 
-The narration, the reasoning behind each beat, and the sources are in [SCRIPTS.md](SCRIPTS.md).
+The narration, the reasoning behind each beat, and the sources are in [SCRIPTS.md](SCRIPTS.md)
+(rebuilt from `content/videos.json` by `python3 tools/scripts_md.py`).
+
+The narrator is the ElevenLabs voice "Brian – Conversational Voice Over" (model `eleven_v4`), at its natural speed.
 
 ## How a video is made
 
@@ -33,7 +36,7 @@ tools/mix.py                 narration + music + pencil sounds → out/<nn>-<slu
 
 ```bash
 npm install                                  # fonts, GSAP, rough.js (Playwright + Chromium and ffmpeg must be available)
-python3 tools/prep_vo.py v1 2                # take 2; v2: "v2 2 1.09", v3: "v3 2", v4: "v4 2", v5: "v5 1 1.10"
+python3 tools/prep_vo.py v1 1                # take 1 for v1, v2, v3 and v5; take 2 for v4 ("v4 2")
 node tools/render.mjs still v1 5 20 40       # check frames at 5 s, 20 s, 40 s → out/stills/
 node tools/render.mjs video v1 3             # full render with 3 workers (about 3.5 minutes)
 python3 tools/mix.py v1                      # → out/01-root-canals-are-painful.mp4

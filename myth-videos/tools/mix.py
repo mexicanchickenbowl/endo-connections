@@ -86,7 +86,7 @@ def main(vid):
     music = load(f'{ROOT}/audio/music/bed.mp3', 2)
     period, phase = beat_grid(music); bar = 4 * period
     fit = lambda s: (MUSIC_END - s) / (D + .15)                # playback rate that makes the track end with the video
-    start = min((phase + k * bar for k in range(4) if phase + k * bar >= 0), key=lambda s: abs(fit(s) - 1))
+    start = min((phase + k * bar for k in range(12) if phase + k * bar >= 0), key=lambda s: abs(fit(s) - 1))
     rate = fit(start)
     if abs(rate - 1) > .002: music = load(f'{ROOT}/audio/music/bed.mp3', 2, f'atempo={rate:.5f}')
     start /= rate
