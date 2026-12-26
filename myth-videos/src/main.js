@@ -19,7 +19,7 @@ try {
   ]);
   await document.fonts.ready;
 
-  // look: paper (graph pad, the default) · plain (no grid) · dark (blackboard, no grid) · dark-grid
+  // look: plain (paper, no grid) · paper (graph-paper pad) · dark (blackboard, no grid) · dark-grid; the series' own is set in videos.json
   const theme = params.get('theme') || content.theme || 'paper';
   if (theme.startsWith('dark')) { setPalette(DARK); stage.classList.add('theme-dark'); }
   if (theme === 'plain' || theme === 'dark') stage.classList.add('no-grid');

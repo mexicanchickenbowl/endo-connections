@@ -4,7 +4,7 @@
 //   node tools/render.mjs sheet <vid> <every seconds>    → contact sheets across the whole video
 //   node tools/render.mjs pages <vid> [dir]              → one still per page, taken just before the page turns (everything drawn)
 //   node tools/render.mjs video <vid> [workers]          → build/<vid>.video.mp4 (silent) + build/<vid>.meta.json
-// THEME=plain|dark|dark-grid before any of these renders another look (default: the graph-paper pad)
+// THEME=paper|plain|dark|dark-grid before any of these renders another look (default: "theme" in content/videos.json)
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 import http from 'node:http';
