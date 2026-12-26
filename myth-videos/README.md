@@ -40,6 +40,7 @@ npm install                                  # fonts, GSAP, rough.js (Playwright
 python3 tools/prep_vo.py v1 2                # take 2 for v1, v2 and v5; take 1 for v3 and v4
 node tools/render.mjs still v1 5 20 40       # check frames at 5 s, 20 s, 40 s → out/stills/
 node tools/render.mjs pages v1               # one still per page, taken just before it turns (everything drawn)
+THEME=plain node tools/render.mjs pages v1   # try another look: plain (no grid), dark (blackboard), dark-grid; default is the graph-paper pad
 node tools/render.mjs video v1 3             # full render with 3 workers (about 3.5 minutes)
 python3 tools/mix.py v1                      # → out/01-root-canals-are-painful.mp4
 ```

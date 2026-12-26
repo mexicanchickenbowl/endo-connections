@@ -69,7 +69,7 @@ export default function build(ctx) {
     S.say(S.t('*it can|come back.*', 560, 560, 'note big', { rot: -2 }), 'can come back');
     S.say(S.t('*the source is|still there.*', 76, 1130, 'h sm'), 'the source is still');
     S.draw(S.mini(740, 1090, .3, { pulp: C.pencil }), cue('the source') - .2, .5, { quiet: true });
-    [[826, 1180], [800, 1250], [856, 1250]].forEach(([x, y], i) => S.draw(S.ell(x, y, 16, 16, { c: '#8E1F16', w: 3, fill: C.red, fs: 'solid' }), cue('still there') + i * .08, .15, { quiet: true }));
+    [[826, 1180], [800, 1250], [856, 1250]].forEach(([x, y], i) => S.draw(S.ell(x, y, 16, 16, { c: C.germ, w: 3, fill: C.red, fs: 'solid' }), cue('still there') + i * .08, .15, { quiet: true }));
   }
 
   /* 5 — the guideline, and the real fix */
@@ -82,7 +82,7 @@ export default function build(ctx) {
     S.say(S.t('~the real fix:~', 76, 776, 'note big', { rot: -1.5 }), 'The real fix');
     S.say(S.t('_Treat the tooth itself._', 72, 848, 'h sm'), 'treating the tooth itself', { reach: 4 });
     const A = S.mini(100, 986, .3, { pulp: C.pencil }); S.draw(A, cue('treating the tooth') - .3, .5, { quiet: true });
-    [[186, 1076], [160, 1146], [216, 1146]].forEach(([x, y], i) => S.draw(S.ell(x, y, 16, 16, { c: '#8E1F16', w: 3, fill: C.red, fs: 'solid' }), cue('treating the tooth') - .1 + i * .06, .15, { quiet: true }));
+    [[186, 1076], [160, 1146], [216, 1146]].forEach(([x, y], i) => S.draw(S.ell(x, y, 16, 16, { c: C.germ, w: 3, fill: C.red, fs: 'solid' }), cue('treating the tooth') - .1 + i * .06, .15, { quiet: true }));
     S.draw(S.arrow([[310, 1112], [360, 1106], [416, 1110]], { c: C.blue, w: 7 }), cue('physically') - .4, .3, { quiet: true });
     S.draw(S.mini(450, 986, .3, { pulp: C.blue }), cue('physically') - .2, .6);
     S.say(S.t('_physically|removing|the bacteria._', 668, 1000, 'note big', { rot: -1.5 }), 'physically removing');

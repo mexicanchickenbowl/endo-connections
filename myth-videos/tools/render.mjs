@@ -4,6 +4,7 @@
 //   node tools/render.mjs sheet <vid> <every seconds>    → contact sheets across the whole video
 //   node tools/render.mjs pages <vid> [dir]              → one still per page, taken just before the page turns (everything drawn)
 //   node tools/render.mjs video <vid> [workers]          → build/<vid>.video.mp4 (silent) + build/<vid>.meta.json
+// THEME=plain|dark|dark-grid before any of these renders another look (default: the graph-paper pad)
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 import http from 'node:http';
@@ -32,7 +33,7 @@ async function openPage(browser, port, vid) {
   const page = await ctx.newPage();
   page.on('console', (m) => { if (m.type() === 'error') console.error('  [page]', m.text()); });
   page.on('pageerror', (e) => console.error('  [pageerror]', e.message));
-  await page.goto(`http://127.0.0.1:${port}/src/index.html?v=${vid}`);
+  await page.goto(`http://127.0.0.1:${port}/src/index.html?v=${vid}${process.env.THEME ? `&theme=${process.env.THEME}` : ''}`);
   await page.waitForFunction('window.__ready || window.__error', null, { timeout: 30000 });
   const err = await page.evaluate('window.__error');
   if (err) throw new Error(err);

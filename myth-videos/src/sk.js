@@ -4,8 +4,13 @@ import rough from '/node_modules/roughjs/bundled/rough.esm.js';
 import { $, P } from './lib.js';
 import { OUTER, DEJ, PULP, APEX } from './tooth.js';
 
-export const C = { ink: '#20242E', red: '#DE3A2C', blue: '#2B63C9', pencil: '#8B919B', paper: '#FBF9F2', white: '#FFFFFF' };
-const HL = '#FFDE38';   // highlighter ink, laid down on its own multiply layer so the grid shows through it
+// The palette. `white` is the fill of things that stand off the page (bubbles, teeth, sheets); `hl` is the highlighter ink and `hlA` the opacity of its two passes.
+export const C = { ink: '#20242E', red: '#DE3A2C', blue: '#2B63C9', pencil: '#8B919B', paper: '#FBF9F2', white: '#FFFFFF',
+  bone: '#B8B09C', gum: '#F0A29C', gumLine: '#C9584F', germ: '#8E1F16', dead: '#8B919B', deadLine: '#6C727C', film: '#9AA0AA', xray: '#FFFFFF', lesion: '#20242E', hl: '#FFDE38', hlA: [.6, .55] };
+// chalk on a blackboard: light pens on a near-black page; the highlighter becomes a soft yellow band behind yellow chalk
+export const DARK = { ink: '#F3F0E8', red: '#FF6F61', blue: '#74ACFF', pencil: '#8A919C', paper: '#121317', white: '#272B34',
+  bone: '#4C4A42', gum: '#D98880', gumLine: '#E7958D', germ: '#FFB3AA', dead: '#7C838E', deadLine: '#9AA1AC', film: '#646B78', xray: '#E6E3DA', lesion: '#000000', tooth: '#272B34', hl: '#FFD84A', hlA: [.2, .18] };
+export const setPalette = (p) => Object.assign(C, p);
 const NS = 'http://www.w3.org/2000/svg';
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const GUM = 'M30,404 L30,354 Q30,330 56,330 L108,330 Q134,330 142,310 L458,310 Q466,330 492,330 L544,330 Q570,330 570,354 L570,404 Z';
@@ -126,8 +131,8 @@ export function sketch(ctx, sc) {
   const swipe = (h, t, d = .34) => {
     const el = h.closest('.t'), b = S.box(h), w = h.offsetWidth, hh = h.offsetHeight, th = hh * .5;
     const g = document.createElementNS(NS, 'g'); g.setAttribute('transform', `translate(${b.cx.toFixed(1)},${b.cy.toFixed(1)}) rotate(${(el._rot ?? 0) - .35}) translate(0,${(hh * .1).toFixed(1)}) skewX(-11)`); mark.appendChild(g);
-    [[0, 1, 0, .6], [1, .8, 2, .55]].forEach(([i, k, dy, a]) => {
-      const n = rc.line(-w / 2 + i * 9, dy, w / 2 - i * 12 + 4, dy - 2, { stroke: HL, strokeWidth: th * k, roughness: 1, bowing: .5, seed: ++seed, disableMultiStroke: true });
+    [[0, 1, 0, C.hlA[0]], [1, .8, 2, C.hlA[1]]].forEach(([i, k, dy, a]) => {
+      const n = rc.line(-w / 2 + i * 9, dy, w / 2 - i * 12 + 4, dy - 2, { stroke: C.hl, strokeWidth: th * k, roughness: 1, bowing: .5, seed: ++seed, disableMultiStroke: true });
       g.appendChild(n); prep(n); [...n.children].forEach((p) => { p.style.strokeOpacity = a; stroke(p, t + i * .05, d); });
     });
   };
@@ -249,21 +254,21 @@ export function sketch(ctx, sc) {
     const add = (node) => put(node, { into: g });
     const T = { g, add, x: (v) => x + v * s, y: (v) => y + v * s };
     if (o.jaw !== false) {
-      T.bone = add(rc.rectangle(30, 392, 540, o.deep ? 470 : 408, opts({ c: C.pencil, w: 3, fill: '#B8B09C', gap: 15, fw: 1.6 })));
-      T.gum = add(rc.path(GUM, opts({ c: '#C9584F', w: 3, r: 1, fill: '#F0A29C', fs: 'zigzag', gap: 7, fw: 2.4 })));
+      T.bone = add(rc.rectangle(30, 392, 540, o.deep ? 470 : 408, opts({ c: C.pencil, w: 3, fill: C.bone, gap: 15, fw: 1.6 })));
+      T.gum = add(rc.path(GUM, opts({ c: C.gumLine, w: 3, r: 1, fill: C.gum, fs: 'zigzag', gap: 7, fw: 2.4 })));
     }
     T.lesL = add(rc.ellipse(APEX.l[0], APEX.l[1] + 34, 118, 104, opts({ c: C.red, w: 4, r: 2.4, fill: C.paper, fs: 'solid' })));
     T.lesR = add(rc.ellipse(APEX.r[0], APEX.r[1] + 34, 118, 104, opts({ c: C.red, w: 4, r: 2.4, fill: C.paper, fs: 'solid' })));
-    T.body = add(rc.path(OUTER, opts({ w: 7, r: 1.5, fill: C.paper, fs: 'solid' })));
+    T.body = add(rc.path(OUTER, opts({ w: 7, r: 1.5, fill: C.tooth ?? C.paper, fs: 'solid' })));
     T.dej = add(rc.path(DEJ, opts({ w: 3.5, r: 1 })));
     T.empty = add(rc.path(PULP, opts({ c: C.pencil, w: 4, r: 1, fill: C.white, fs: 'solid' })));
     T.red = add(rc.path(PULP, opts({ c: C.red, w: 5, r: 1, fill: C.red, fs: 'cross-hatch', gap: 9, fw: 2.6 })));
-    T.grey = add(rc.path(PULP, opts({ c: '#6C727C', w: 5, r: 1, fill: '#8B919B', gap: 8, fw: 2.4, ang: 60 })));
+    T.grey = add(rc.path(PULP, opts({ c: C.deadLine, w: 5, r: 1, fill: C.dead, gap: 8, fw: 2.4, ang: 60 })));
     T.fill = add(rc.path(PULP, opts({ c: C.blue, w: 5, r: 1, fill: C.blue, fs: 'zigzag', gap: 6, fw: 2.8 })));
     T.cap = add(rc.path(ACCESS, opts({ c: C.blue, w: 5, r: 1, fill: C.blue, fs: 'cross-hatch', gap: 7, fw: 2.4 })));
     // bacteria: little red bugs inside the canal space
     const spots = [[300, 300], [262, 268], [338, 268], [246, 430], [354, 430], [226, 560], [374, 560], [300, 330], [212, 660], [388, 660]];
-    T.germs = spots.map(([gx, gy], i) => add(rc.circle(gx, gy, 20, opts({ c: '#8E1F16', w: 3, r: 1.4, fill: C.red, fs: 'solid', seed: 50 + i }))));
+    T.germs = spots.map(([gx, gy], i) => add(rc.circle(gx, gy, 20, opts({ c: C.germ, w: 3, r: 1.4, fill: C.red, fs: 'solid', seed: 50 + i }))));
     T.base = [T.bone, T.gum, T.body, T.dej].filter(Boolean);
     return T;
   };

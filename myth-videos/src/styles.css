@@ -52,3 +52,18 @@ svg.art.mark path { stroke-linecap: butt; }
 
 .grain { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: .4; z-index: 900; }
 .vignette { position: absolute; inset: 0; pointer-events: none; z-index: 901; background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(120, 100, 60, .14) 100%); }
+
+/* ───────── other looks (see main.js): no grid, and chalk on a blackboard ───────── */
+#stage.no-grid .scene { background-image: none; }
+#stage.theme-dark { background: #050506; --ink: #F3F0E8; --red: #FF6F61; --blue: #74ACFF; --pencil: #8A919C; --paper: #121317; }
+#stage.theme-dark .scene { box-shadow: 0 0 90px rgba(0, 0, 0, .7);
+  background-image: linear-gradient(rgba(150, 180, 220, .085) 2px, transparent 2px), linear-gradient(90deg, rgba(150, 180, 220, .085) 2px, transparent 2px); }
+#stage.theme-dark.no-grid .scene { background-image: none; }
+#stage.theme-dark svg.art.mark { mix-blend-mode: normal; }
+#stage.theme-dark .hl .w:not(.red):not(.blue):not(.pencil) { color: #FFE27A; }
+#stage.theme-dark .prog { background: rgba(255, 255, 255, .14); }
+#stage.theme-dark .cap { background: #08090B; box-shadow: 6px 7px 0 rgba(255, 255, 255, .10); }
+#stage.theme-dark .cap span { color: #666C77; }
+#stage.theme-dark .cap span.said, #stage.theme-dark .cap span.now { color: var(--ink); }
+#stage.theme-dark .grain { opacity: .25; }
+#stage.theme-dark .vignette { background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0, 0, 0, .35) 100%); }

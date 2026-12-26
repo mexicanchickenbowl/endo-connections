@@ -1,4 +1,5 @@
 import { createContext } from './lib.js';
+import { setPalette, DARK } from './sk.js';
 
 const params = new URLSearchParams(location.search);
 const vid = params.get('v') || 'v1';
@@ -18,6 +19,10 @@ try {
   ]);
   await document.fonts.ready;
 
+  // look: paper (graph pad, the default) · plain (no grid) · dark (blackboard, no grid) · dark-grid
+  const theme = params.get('theme') || content.theme || 'paper';
+  if (theme.startsWith('dark')) { setPalette(DARK); stage.classList.add('theme-dark'); }
+  if (theme === 'plain' || theme === 'dark') stage.classList.add('no-grid');
   const ctx = createContext({ stage, video, timing, series: content.series });
   const mod = await import(`./scenes/${vid}.js`);
   mod.default(ctx);

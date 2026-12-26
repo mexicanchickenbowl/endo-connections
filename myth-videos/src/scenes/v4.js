@@ -97,9 +97,9 @@ export default function build(ctx) {
   /* 6 — the way out: it can be found */
   { const S = sketch(ctx, p6), t0 = p6.t0;
     S.say(S.t('_The good news?_', 72, 262), 'The good news');
-    S.draw(S.path('M270,470 Q250,470 250,490 L250,1010 Q250,1030 270,1030 L810,1030 Q830,1030 830,1010 L830,490 Q830,470 810,470 Z', { w: 8, r: 1.2, fill: '#9AA0AA', gap: 9, fw: 2, layer: 'under' }), t0 + .4, .9);
-    S.draw(S.mini(360, 500, .6, { fill: C.white, w: 6 }), t0 + .9, .8, { quiet: true });
-    S.draw(S.ell(470, 968, 96, 84, { c: C.ink, w: 4, r: 2, fill: C.ink, fs: 'cross-hatch', gap: 6, fw: 2.4 }), cue('A dentist') - .2, .5);
+    S.draw(S.path('M270,470 Q250,470 250,490 L250,1010 Q250,1030 270,1030 L810,1030 Q830,1030 830,1010 L830,490 Q830,470 810,470 Z', { w: 8, r: 1.2, fill: C.film, gap: 9, fw: 2, layer: 'under' }), t0 + .4, .9);
+    S.draw(S.mini(360, 500, .6, { fill: C.xray, w: 6 }), t0 + .9, .8, { quiet: true });
+    S.draw(S.ell(470, 968, 96, 84, { c: C.lesion, w: 4, r: 2, fill: C.lesion, fs: 'cross-hatch', gap: 6, fw: 2.4 }), cue('A dentist') - .2, .5);
     S.show(S.t('~X-ray~', 716, 408, 'note', { rot: -2 }), t0 + 1.3);
     S.draw(S.ell(470, 968, 168, 150, { c: C.blue, w: 7, r: 2.2 }), cue('spot it') - .05, .5);
     S.draw(S.arrow([[720, 1100], [660, 1060], [566, 1010]], { c: C.blue, w: 6 }), cue('spot it') + .3, .3, { quiet: true });

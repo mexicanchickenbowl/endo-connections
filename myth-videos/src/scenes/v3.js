@@ -10,8 +10,8 @@ export default function build(ctx) {
     { ids: 'hook' }, { ids: 'tempting' }, { ids: 'gap' }, { ids: 'replace', in: 'left' }, { ids: 'stat' }, { ids: 'compare' }, { ids: 'truth' }, { ids: 'cta' },
     { at: timing.voEnd + .25 },
   ]);
-  const jaw = (S, x, y, w, h) => [S.rect(x, y, w, h, { c: C.pencil, w: 3, fill: '#B8B09C', gap: 15, fw: 1.6, layer: 'under' }),
-    S.rect(x, y - 24, w, 28, { c: '#C9584F', w: 3, r: 1, fill: '#F0A29C', fs: 'zigzag', gap: 7, fw: 2.4, layer: 'under' })];
+  const jaw = (S, x, y, w, h) => [S.rect(x, y, w, h, { c: C.pencil, w: 3, fill: C.bone, gap: 15, fw: 1.6, layer: 'under' }),
+    S.rect(x, y - 24, w, 28, { c: C.gumLine, w: 3, r: 1, fill: C.gum, fs: 'zigzag', gap: 7, fw: 2.4, layer: 'under' })];
 
   /* 1 — hook: name the real stakes in one line */
   { const S = sketch(ctx, p1);

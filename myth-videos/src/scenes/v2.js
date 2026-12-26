@@ -39,7 +39,7 @@ export default function build(ctx) {
     S.draw(S.person(812, 650, C.ink, false, { k: 2.6, w: 6, arms: [[-37, 106], [37, 106]] }), cue('quietly making') - .5, .7);
     const from = [384, 770], to = [[690, 690], [690, 830], [700, 960]];
     to.forEach((p, i) => S.draw(S.arrow([from, [(from[0] + p[0]) / 2, (from[1] + p[1]) / 2 - 16], p], { c: C.red, w: 4 }), cue('quietly making') + .1 + i * .15, .3, { quiet: i > 0 }));
-    [[812, 650], [786, 790], [842, 822], [806, 890], [781, 996], [904, 876]].forEach(([x, y], i) => S.draw(S.ell(x, y, 26, 26, { c: '#8E1F16', w: 3, r: 1.4, fill: C.red, fs: 'solid' }), cue('rest of you') + i * .09, .16, { quiet: i % 3 > 0 }));
+    [[812, 650], [786, 790], [842, 822], [806, 890], [781, 996], [904, 876]].forEach(([x, y], i) => S.draw(S.ell(x, y, 26, 26, { c: C.germ, w: 3, r: 1.4, fill: C.red, fs: 'solid' }), cue('rest of you') + i * .09, .16, { quiet: i % 3 > 0 }));
   }
 
   /* 3 — where it came from */
