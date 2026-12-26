@@ -1,101 +1,101 @@
 1
-00:00:00,500 --> 00:00:03,890
+00:00:00,500 --> 00:00:04,130
 Antibiotics can’t reach the
 inside of a dead tooth.
 
 2
-00:00:04,120 --> 00:00:04,970
+00:00:04,320 --> 00:00:05,080
 Here’s why.
 
 3
-00:00:05,540 --> 00:00:09,730
+00:00:05,700 --> 00:00:09,950
 The logic seems sound:
 infection, antibiotic, done.
 
 4
-00:00:09,980 --> 00:00:12,110
+00:00:10,200 --> 00:00:12,370
 And for many infections,
 that’s right.
 
 5
-00:00:12,430 --> 00:00:14,970
+00:00:12,940 --> 00:00:15,490
 But antibiotics travel
 through your blood.
 
 6
-00:00:15,160 --> 00:00:19,200
+00:00:15,620 --> 00:00:19,920
 When the nerve inside a tooth dies,
 its blood supply dies with it.
 
 7
-00:00:19,240 --> 00:00:23,550
+00:00:19,960 --> 00:00:24,670
 The bacteria are sealed inside —
 and the medicine has no road in.
 
 8
-00:00:24,270 --> 00:00:26,150
+00:00:25,390 --> 00:00:27,020
 Things may calm down for a while.
 
 9
-00:00:26,190 --> 00:00:29,340
+00:00:27,060 --> 00:00:30,600
 But the source is still
 there, and it can come back.
 
 10
-00:00:29,680 --> 00:00:31,470
+00:00:31,240 --> 00:00:33,140
 That’s why the American
 Dental Association
 
 11
-00:00:31,510 --> 00:00:34,940
+00:00:33,180 --> 00:00:36,790
 recommends against antibiotics
 for most toothaches:
 
 12
-00:00:35,090 --> 00:00:37,280
+00:00:36,840 --> 00:00:39,210
 little benefit, and real risks.
 
 13
-00:00:37,630 --> 00:00:40,180
+00:00:39,780 --> 00:00:42,550
 The real fix is treating
 the tooth itself
 
 14
-00:00:40,450 --> 00:00:42,340
+00:00:42,880 --> 00:00:44,850
 physically removing the bacteria.
 
 15
-00:00:42,850 --> 00:00:45,920
+00:00:45,480 --> 00:00:48,790
 Antibiotics DO matter when
 an infection is spreading
 
 16
-00:00:46,030 --> 00:00:48,100
+00:00:48,880 --> 00:00:51,060
 fever, or swelling in your face.
 
 17
-00:00:48,170 --> 00:00:50,000
+00:00:51,100 --> 00:00:53,070
 That needs care right away.
 
 18
-00:00:50,190 --> 00:00:53,990
+00:00:53,160 --> 00:00:57,210
 Even then, they work alongside
 treatment, not instead of it.
 
 19
-00:00:54,260 --> 00:00:57,370
+00:00:57,700 --> 00:01:00,850
 So antibiotics can’t
 cure an infected tooth.
 
 20
-00:00:57,540 --> 00:00:59,110
+00:01:01,160 --> 00:01:02,610
 Treating the tooth can.
 
 21
-00:00:59,730 --> 00:01:01,660
+00:01:03,230 --> 00:01:05,320
 If a prescription is the whole plan,
 
 22
-00:01:01,750 --> 00:01:04,240
+00:01:05,430 --> 00:01:08,120
 ask one question:
 what about the tooth?

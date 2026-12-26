@@ -28,7 +28,12 @@ thr = 0.06*np.percentile(env, 95)
 for si in range(len(scenes)):
     ws = [w for w in words if w["scene"] == si]; f, l = ws[0], ws[-1]
     i0, i1 = int(max(0, f["s"]-0.05)*SR/hop), int(f["e"]*SR/hop)
-    on = next((i for i in range(i0, i1) if env[i:i+5].min() > thr), None)
+    # if that window opens on the tail of the previous sentence, skip ahead to the first real pause (180 ms or more) before looking for the voice
+    run, skip = 0, i0
+    for k in range(i0, i1):
+        run = run + 1 if env[k] < thr else 0
+        if run >= 18: skip = k; break
+    on = next((i for i in range(skip, i1) if env[i:i+5].min() > thr), None)
     if on is not None and on*hop/SR - f["s"] > 0.06: f["s"] = round(min(on*hop/SR, f["e"]-0.08), 3)
     j0, j1 = int(l["s"]*SR/hop), min(len(env)-1, int((l["e"]+0.05)*SR/hop))
     off = next((i for i in range(j1, j0, -1) if env[i-4:i+1].min() > thr), None)

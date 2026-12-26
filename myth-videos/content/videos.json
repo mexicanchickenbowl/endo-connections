@@ -231,9 +231,5 @@
    ]
   }
  ],
- "narrator": {
-  "voice": "Brian – Conversational Voice Over",
-  "voice_id": "bKrvJaCHEqucAEpSzACi",
-  "model": "eleven_v4"
- }
+ "narrator": {"voice": "Jack – Warm, Grounded Conversational Host", "voice_id": "8AePZ99p9Tvj3x5NxgSg", "model": "eleven_v4"}
 }

@@ -1,104 +1,104 @@
 1
-00:00:00,500 --> 00:00:05,010
+00:00:00,500 --> 00:00:05,350
 If a smoke alarm goes quiet in the
 middle of a fire, the fire isn’t out.
 
 2
-00:00:05,140 --> 00:00:06,710
+00:00:05,500 --> 00:00:07,110
 The alarm is dead.
 
 3
-00:00:07,200 --> 00:00:08,990
+00:00:07,740 --> 00:00:09,610
 A tooth can do the same thing.
 
 4
-00:00:09,180 --> 00:00:11,350
+00:00:09,800 --> 00:00:12,110
 When a bad toothache suddenly stops,
 
 5
-00:00:11,420 --> 00:00:13,790
+00:00:12,220 --> 00:00:14,790
 it’s natural to think
 the tooth healed itself.
 
 6
-00:00:14,160 --> 00:00:16,710
+00:00:15,420 --> 00:00:18,250
 But the nerve inside
 the tooth is the alarm.
 
 7
-00:00:16,940 --> 00:00:20,020
+00:00:18,460 --> 00:00:21,810
 When it’s badly inflamed
 or infected, it can die
 
 8
-00:00:20,060 --> 00:00:22,650
+00:00:21,920 --> 00:00:24,650
 and a dead nerve can’t
 send pain signals.
 
 9
-00:00:22,820 --> 00:00:24,030
+00:00:24,920 --> 00:00:26,050
 The pain fades.
 
 10
-00:00:24,220 --> 00:00:25,650
+00:00:26,420 --> 00:00:27,910
 The bacteria stay.
 
 11
-00:00:26,100 --> 00:00:29,520
+00:00:28,520 --> 00:00:32,050
 From there, infection can
 spread quietly into the bone.
 
 12
-00:00:29,560 --> 00:00:30,660
+00:00:32,340 --> 00:00:33,360
 In one study,
 
 13
-00:00:30,700 --> 00:00:34,790
+00:00:33,400 --> 00:00:37,710
 about 4 in 10 teeth like this had
 never caused a classic toothache.
 
 14
-00:00:35,460 --> 00:00:36,450
+00:00:38,380 --> 00:00:39,360
 And it’s common.
 
 15
-00:00:36,660 --> 00:00:38,030
+00:00:39,610 --> 00:00:41,040
 In studies worldwide,
 
 16
-00:00:38,120 --> 00:00:42,050
+00:00:41,110 --> 00:00:45,360
 about half of adults had at least one
 tooth with inflammation at the root.
 
 17
-00:00:42,320 --> 00:00:43,230
+00:00:45,890 --> 00:00:46,740
 The good news?
 
 18
-00:00:43,300 --> 00:00:45,740
+00:00:46,890 --> 00:00:49,410
 A dentist can usually
 spot it on an X-ray,
 
 19
-00:00:45,780 --> 00:00:48,410
+00:00:49,450 --> 00:00:52,600
 before it flares into
 swelling or an abscess.
 
 20
-00:00:48,680 --> 00:00:51,710
+00:00:53,010 --> 00:00:55,990
 So no pain doesn’t
 always mean no problem.
 
 21
-00:00:51,880 --> 00:00:53,970
+00:00:56,030 --> 00:00:58,780
 Sometimes it just means no alarm.
 
 22
-00:00:54,640 --> 00:00:57,880
+00:00:59,450 --> 00:01:03,340
 If a bad toothache suddenly
 disappears, get it checked anyway.
 
 23
-00:00:57,920 --> 00:01:01,090
+00:01:03,550 --> 00:01:06,230
 And don’t skip check-ups
 just because nothing hurts.

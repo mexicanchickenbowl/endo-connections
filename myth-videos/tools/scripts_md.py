@@ -6,10 +6,10 @@ d = json.load(open(f'{root}/content/videos.json'))
 
 INTRO = """# Root Canal Myths — scripts and the argument behind each
 
-Five stand-alone, patient-facing explainers (vertical 1080×1920, about 62–69 s each). This file holds the narration
+Five stand-alone, patient-facing explainers (vertical 1080×1920, about 64–73 s each). This file holds the narration
 exactly as recorded, what each beat is there to do, and the sources shown on screen.
 
-Narration: ElevenLabs "Brian – Conversational Voice Over" (model `eleven_v4`), played at its natural speed.
+Narration: ElevenLabs "Jack – Warm, Grounded Conversational Host" (model `eleven_v4`), played at its natural speed.
 
 ## The persuasion rules all five follow
 

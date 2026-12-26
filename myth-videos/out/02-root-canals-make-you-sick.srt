@@ -1,83 +1,83 @@
 1
-00:00:00,500 --> 00:00:04,410
+00:00:00,500 --> 00:00:04,810
 The claim that root canals make
 you sick is older than penicillin.
 
 2
-00:00:04,920 --> 00:00:08,850
-And it sounds reasonable: bacteria
-hiding in a treated tooth,
+00:00:05,200 --> 00:00:06,750
+And it sounds reasonable:
 
 3
-00:00:09,040 --> 00:00:11,130
+00:00:07,140 --> 00:00:11,960
+bacteria hiding in a treated tooth,
 quietly making the rest of you sick.
 
 4
-00:00:11,550 --> 00:00:15,770
+00:00:12,380 --> 00:00:16,830
 It traces back to the 1920s, and
 a dentist named Weston Price.
 
 5
-00:00:16,140 --> 00:00:19,980
+00:00:17,240 --> 00:00:21,330
 His idea caught on — and countless
 teeth were pulled because of it.
 
 6
-00:00:20,300 --> 00:00:23,540
+00:00:21,620 --> 00:00:25,060
 But when other researchers repeated
 his work with better methods,
 
 7
-00:00:23,580 --> 00:00:25,190
+00:00:25,100 --> 00:00:26,560
 the results didn’t hold up.
 
 8
-00:00:25,360 --> 00:00:28,770
+00:00:26,600 --> 00:00:30,690
 By the 1950s, the theory
 had been largely abandoned.
 
 9
-00:00:29,190 --> 00:00:30,060
+00:00:31,040 --> 00:00:32,120
 A century later,
 
 10
-00:00:30,100 --> 00:00:33,700
+00:00:32,160 --> 00:00:35,660
 there is still no valid scientific
 evidence that a root canal
 
 11
-00:00:33,740 --> 00:00:37,010
+00:00:35,700 --> 00:00:39,110
 treated tooth causes disease
 anywhere else in the body.
 
 12
-00:00:37,780 --> 00:00:41,870
+00:00:39,880 --> 00:00:44,310
 Here’s what IS true: a tooth
 infection left alone can spread.
 
 13
-00:00:42,000 --> 00:00:43,690
+00:00:44,460 --> 00:00:46,250
 That’s the reason to treat it.
 
 14
-00:00:43,740 --> 00:00:47,390
+00:00:46,320 --> 00:00:50,210
 A root canal removes the infection
 — and you keep your tooth.
 
 15
-00:00:47,660 --> 00:00:49,590
+00:00:50,480 --> 00:00:52,370
 So the treatment isn’t the threat.
 
 16
-00:00:49,660 --> 00:00:51,730
+00:00:52,420 --> 00:00:54,530
 The untreated infection is.
 
 17
-00:00:52,350 --> 00:00:54,900
-Next time someone says
-root canals are toxic,
+00:00:55,150 --> 00:00:59,270
+Next time someone says root canals
+are toxic, ask one question:
 
 18
-00:00:54,970 --> 00:00:58,540
-ask one question: where’s the
-evidence from this century?
+00:00:59,680 --> 00:01:01,650
+where’s the evidence
+from this century?
