@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Lays the eight narration clips on one track at the times in src/timings.json,
+// Lays the narration clips on one track at the times in the timings file (src/timings.json by default),
 // writes captions from the word timestamps, and muxes both onto the silent picture.
 // usage: node build-audio.mjs --video out/silent.mp4 --out out/final.mp4 [--timings src/timings-reel.json] [--name reel] [--burned]
 import fs from 'node:fs';

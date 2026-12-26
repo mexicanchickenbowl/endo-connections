@@ -7,7 +7,9 @@
     "render": "node render.mjs --theme whiteboard --mode full --out out/silent.mp4 --workers 4",
     "mux": "node build-audio.mjs --video out/silent.mp4 --out out/final.mp4",
     "vertical": "node render.mjs --theme whiteboard --mode full --format portrait --out out/vertical-silent.mp4 --workers 4",
-    "reel": "node build-timings.mjs --cut=reel && node render.mjs --theme whiteboard --mode full --format portrait --cut reel --out out/reel-silent.mp4 --workers 4"
+    "reel": "node build-timings.mjs --cut=reel && node render.mjs --theme whiteboard --mode full --format portrait --cut reel --out out/reel-silent.mp4 --workers 4",
+    "reel:jack": "node build-timings.mjs --cut=reel --voice=jack && node render.mjs --theme whiteboard --mode full --format portrait --cut reel --voice jack --out out/reel-jack-silent.mp4 --workers 4",
+    "short:jack": "node build-timings.mjs --cut=reel --voice=jack && node render.mjs --theme whiteboard --mode full --cut reel --voice jack --out out/short-jack-silent.mp4 --workers 4"
   },
   "keywords": [],
   "author": "",

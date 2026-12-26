@@ -19,8 +19,9 @@ const theme = args.theme || 'whiteboard';
 const mode = args.mode || 'full';
 const format = args.format || 'landscape';   // or portrait (1080x1920)
 const cut = args.cut || 'full';               // or reel
+const voice = args.voice || '';               // or jack
 const VIEW = format === 'portrait' ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
-const QS = `theme=${theme}&mode=${mode}&format=${format}&cut=${cut}${args.captions === '0' ? '&captions=0' : ''}`;
+const QS = `theme=${theme}&mode=${mode}&format=${format}&cut=${cut}${voice ? '&voice=' + voice : ''}${args.captions === '0' ? '&captions=0' : ''}`;
 const out = path.resolve(ROOT, args.out || `out/${mode}-${theme}.mp4`);
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg' };
 
@@ -98,7 +99,7 @@ async function main() {
     const a = Math.round((from + i * span) * FPS) / FPS, b = i === n - 1 ? to : Math.round((from + (i + 1) * span) * FPS) / FPS;
     const part = out.replace(/\.mp4$/, `.part${i}.mp4`);
     parts.push(part);
-    const c = spawn(process.execPath, [fileURLToPath(import.meta.url), '--worker', '--theme', theme, '--mode', mode, '--format', format, '--cut', cut, ...(args.captions === '0' ? ['--captions', '0'] : []), '--fps', String(FPS), '--from', String(a), '--to', String(b), '--out', part], { stdio: 'inherit' });
+    const c = spawn(process.execPath, [fileURLToPath(import.meta.url), '--worker', '--theme', theme, '--mode', mode, '--format', format, '--cut', cut, ...(voice ? ['--voice', voice] : []), ...(args.captions === '0' ? ['--captions', '0'] : []), '--fps', String(FPS), '--from', String(a), '--to', String(b), '--out', part], { stdio: 'inherit' });
     c.on('close', (code) => (code === 0 ? res() : rej(new Error('worker ' + i + ' failed'))));
   })));
   parts.sort();

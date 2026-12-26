@@ -1,0 +1,238 @@
+{
+ "scene": "s4",
+ "voice": "Jack - Warm, Grounded Conversational Host",
+ "voice_id": "8AePZ99p9Tvj3x5NxgSg",
+ "model_id": "eleven_v4",
+ "duration_secs": 15.12,
+ "prompt": "And it isn't only the averages. In one study, ten of fifteen patients dropped a full cardiovascular risk category. In the heart disease group, the share of patients in the high-risk band went from twenty-six percent... to zero.",
+ "words": [
+  {
+   "text": "And",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "isn't",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "text": "only",
+   "type": "word",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 1.08,
+   "end": 1.12
+  },
+  {
+   "text": "averages.",
+   "type": "word",
+   "start": 1.28,
+   "end": 2.16
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "study,",
+   "type": "word",
+   "start": 2.92,
+   "end": 3.44
+  },
+  {
+   "text": "ten",
+   "type": "word",
+   "start": 3.6,
+   "end": 3.76
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 3.84,
+   "end": 4.0
+  },
+  {
+   "text": "fifteen",
+   "type": "word",
+   "start": 4.08,
+   "end": 4.56
+  },
+  {
+   "text": "patients",
+   "type": "word",
+   "start": 4.64,
+   "end": 5.12
+  },
+  {
+   "text": "dropped",
+   "type": "word",
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 5.52,
+   "end": 5.68
+  },
+  {
+   "text": "full",
+   "type": "word",
+   "start": 5.76,
+   "end": 6.0
+  },
+  {
+   "text": "cardiovascular",
+   "type": "word",
+   "start": 6.08,
+   "end": 6.96
+  },
+  {
+   "text": "risk",
+   "type": "word",
+   "start": 7.04,
+   "end": 7.28
+  },
+  {
+   "text": "category.",
+   "type": "word",
+   "start": 7.36,
+   "end": 8.4
+  },
+  {
+   "text": "In",
+   "type": "word",
+   "start": 8.48,
+   "end": 8.56
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "text": "heart",
+   "type": "word",
+   "start": 8.76,
+   "end": 8.88
+  },
+  {
+   "text": "disease",
+   "type": "word",
+   "start": 8.92,
+   "end": 9.2
+  },
+  {
+   "text": "group,",
+   "type": "word",
+   "start": 9.28,
+   "end": 9.84
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 9.92,
+   "end": 10.0
+  },
+  {
+   "text": "share",
+   "type": "word",
+   "start": 10.12,
+   "end": 10.24
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 10.32,
+   "end": 10.4
+  },
+  {
+   "text": "patients",
+   "type": "word",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 11.04,
+   "end": 11.12
+  },
+  {
+   "text": "high-risk",
+   "type": "word",
+   "start": 11.24,
+   "end": 11.68
+  },
+  {
+   "text": "band",
+   "type": "word",
+   "start": 11.76,
+   "end": 12.08
+  },
+  {
+   "text": "went",
+   "type": "word",
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 12.52,
+   "end": 12.64
+  },
+  {
+   "text": "twenty-six",
+   "type": "word",
+   "start": 12.84,
+   "end": 13.2
+  },
+  {
+   "text": "percent...",
+   "type": "word",
+   "start": 13.28,
+   "end": 14.16
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 14.24,
+   "end": 14.32
+  },
+  {
+   "text": "zero.",
+   "type": "word",
+   "start": 14.48,
+   "end": 15.2
+  }
+ ]
+}

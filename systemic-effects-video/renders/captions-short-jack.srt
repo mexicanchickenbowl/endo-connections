@@ -1,0 +1,311 @@
+1
+00:00:00,350 --> 00:00:02,650
+Half of all adults have at least one
+
+2
+00:00:02,670 --> 00:00:05,130
+tooth with apical periodontitis:
+
+3
+00:00:05,150 --> 00:00:06,410
+a chronic infection at
+
+4
+00:00:06,430 --> 00:00:07,930
+the tip of the root.
+
+5
+00:00:07,950 --> 00:00:09,940
+Most of them feel nothing.
+
+6
+00:00:09,990 --> 00:00:12,250
+So here's a question worth asking.
+
+7
+00:00:12,270 --> 00:00:14,210
+When we treat that tooth...
+
+8
+00:00:14,230 --> 00:00:15,370
+does anything change in
+
+9
+00:00:15,390 --> 00:00:16,546
+the rest of the body?
+
+10
+00:00:17,796 --> 00:00:19,536
+The lesion isn't sealed off
+
+11
+00:00:19,556 --> 00:00:21,226
+from the rest of the body.
+
+12
+00:00:21,263 --> 00:00:23,216
+Bacterial products and inflammatory
+
+13
+00:00:23,236 --> 00:00:25,456
+signals, like interleukin-one and
+
+14
+00:00:25,476 --> 00:00:27,456
+interleukin-six, can spill
+
+15
+00:00:27,476 --> 00:00:28,936
+into the bloodstream.
+
+16
+00:00:28,956 --> 00:00:30,176
+The liver responds by
+
+17
+00:00:30,196 --> 00:00:31,456
+making C-reactive
+
+18
+00:00:31,476 --> 00:00:33,856
+protein, or CRP:
+
+19
+00:00:33,876 --> 00:00:35,616
+a marker of low-grade,
+
+20
+00:00:35,636 --> 00:00:37,546
+body-wide inflammation...
+
+21
+00:00:37,596 --> 00:00:38,976
+and one that tracks with
+
+22
+00:00:38,996 --> 00:00:40,392
+cardiovascular risk.
+
+23
+00:00:41,442 --> 00:00:43,912
+So what happens after a root canal?
+
+24
+00:00:44,322 --> 00:00:45,822
+In healthy young adults,
+
+25
+00:00:45,842 --> 00:00:49,742
+CRP fell from 2.9 to 1.3 milligrams
+
+26
+00:00:49,762 --> 00:00:51,832
+per liter within six months.
+
+27
+00:00:51,922 --> 00:00:54,222
+In patients with asymptomatic lesions:
+
+28
+00:00:54,242 --> 00:00:57,342
+3.4, down to 1.8.
+
+29
+00:00:57,362 --> 00:00:58,862
+In patients who already had
+
+30
+00:00:58,882 --> 00:01:00,622
+coronary artery disease:
+
+31
+00:01:00,642 --> 00:01:04,422
+1.95, down to 0.55.
+
+32
+00:01:04,442 --> 00:01:06,782
+And a 2025 meta-analysis,
+
+33
+00:01:06,802 --> 00:01:08,382
+pooling the available studies,
+
+34
+00:01:08,402 --> 00:01:10,102
+found the same direction:
+
+35
+00:01:10,122 --> 00:01:13,022
+2.3, down to 1.3.
+
+36
+00:01:13,042 --> 00:01:14,622
+On the standard risk scale,
+
+37
+00:01:14,642 --> 00:01:15,982
+that's a shift away from
+
+38
+00:01:16,002 --> 00:01:17,151
+the high-risk zone.
+
+39
+00:01:18,501 --> 00:01:20,811
+And it isn't only the averages.
+
+40
+00:01:20,901 --> 00:01:23,121
+In one study, ten of fifteen
+
+41
+00:01:23,141 --> 00:01:25,521
+patients dropped a full cardiovascular
+
+42
+00:01:25,541 --> 00:01:26,961
+risk category.
+
+43
+00:01:26,981 --> 00:01:28,401
+In the heart disease group,
+
+44
+00:01:28,421 --> 00:01:30,241
+the share of patients in the high-risk
+
+45
+00:01:30,261 --> 00:01:32,721
+band went from twenty-six percent...
+
+46
+00:01:32,741 --> 00:01:33,652
+to zero.
+
+47
+00:01:35,702 --> 00:01:37,622
+The blood vessels respond too.
+
+48
+00:01:37,942 --> 00:01:39,682
+Markers of early endothelial
+
+49
+00:01:39,702 --> 00:01:42,482
+dysfunction, including endothelin-1,
+
+50
+00:01:42,502 --> 00:01:44,802
+ICAM-1, and E-selectin,
+
+51
+00:01:44,822 --> 00:01:46,402
+fell back to the levels of healthy
+
+52
+00:01:46,422 --> 00:01:48,292
+controls within a year.
+
+53
+00:01:48,422 --> 00:01:50,242
+And in thirty-two young men,
+
+54
+00:01:50,262 --> 00:01:52,042
+flow-mediated dilation,
+
+55
+00:01:52,062 --> 00:01:54,642
+a measure of how well an artery relaxes,
+
+56
+00:01:54,662 --> 00:01:58,162
+improved from 4.8 percent to 7.7
+
+57
+00:01:58,182 --> 00:02:00,544
+percent, twelve months after treatment.
+
+58
+00:02:01,794 --> 00:02:03,784
+Now, the honest part.
+
+59
+00:02:03,954 --> 00:02:05,934
+These are small, before-and-after
+
+60
+00:02:05,954 --> 00:02:08,424
+studies, most without a control group.
+
+61
+00:02:08,754 --> 00:02:10,654
+Not every study agrees:
+
+62
+00:02:10,674 --> 00:02:12,574
+in some, the lesion healed,
+
+63
+00:02:12,594 --> 00:02:14,384
+and CRP didn't move.
+
+64
+00:02:14,434 --> 00:02:16,574
+Inflammatory markers can even rise
+
+65
+00:02:16,594 --> 00:02:18,734
+for a few months after retreatment,
+
+66
+00:02:18,754 --> 00:02:19,864
+before they fall.
+
+67
+00:02:19,954 --> 00:02:22,174
+And no trial has shown that a root canal
+
+68
+00:02:22,194 --> 00:02:24,424
+prevents a heart attack or a stroke.
+
+69
+00:02:24,674 --> 00:02:27,654
+A 2026 meta-analysis rated the certainty
+
+70
+00:02:27,674 --> 00:02:29,823
+of this evidence as very low.
+
+71
+00:02:31,773 --> 00:02:33,683
+So: not proof.
+
+72
+00:02:34,093 --> 00:02:36,083
+But a consistent signal.
+
+73
+00:02:36,493 --> 00:02:38,553
+Treating apical periodontitis may
+
+74
+00:02:38,573 --> 00:02:40,643
+do more than save a tooth.
+
+75
+00:02:40,733 --> 00:02:42,553
+It may remove a hidden source
+
+76
+00:02:42,573 --> 00:02:44,443
+of chronic inflammation.
+
+77
+00:02:44,573 --> 00:02:46,233
+And that is a question worth
+
+78
+00:02:46,253 --> 00:02:47,499
+studying properly.

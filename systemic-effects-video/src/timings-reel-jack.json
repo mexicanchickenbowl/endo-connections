@@ -1,0 +1,2238 @@
+{
+ "cut": "reel",
+ "voice": "jack",
+ "total": 168.899,
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "lead": 0.35,
+   "audio": "audio/jack/s1.mp3",
+   "audioAt": 0.35,
+   "audioDur": 16.195918,
+   "dur": 17.446,
+   "words": [
+    {
+     "text": "Half",
+     "type": "word",
+     "start": 0,
+     "end": 0.32
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 0.44,
+     "end": 0.56
+    },
+    {
+     "text": "all",
+     "type": "word",
+     "start": 0.64,
+     "end": 0.8
+    },
+    {
+     "text": "adults",
+     "type": "word",
+     "start": 1,
+     "end": 1.28
+    },
+    {
+     "text": "have",
+     "type": "word",
+     "start": 1.36,
+     "end": 1.44
+    },
+    {
+     "text": "at",
+     "type": "word",
+     "start": 1.52,
+     "end": 1.6
+    },
+    {
+     "text": "least",
+     "type": "word",
+     "start": 1.76,
+     "end": 1.92
+    },
+    {
+     "text": "one",
+     "type": "word",
+     "start": 2,
+     "end": 2.24
+    },
+    {
+     "text": "tooth",
+     "type": "word",
+     "start": 2.32,
+     "end": 2.56
+    },
+    {
+     "text": "with",
+     "type": "word",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "text": "apical",
+     "type": "word",
+     "start": 2.88,
+     "end": 3.28
+    },
+    {
+     "text": "periodontitis:",
+     "type": "word",
+     "start": 3.48,
+     "end": 4.72
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 4.8,
+     "end": 4.88
+    },
+    {
+     "text": "chronic",
+     "type": "word",
+     "start": 5,
+     "end": 5.2
+    },
+    {
+     "text": "infection",
+     "type": "word",
+     "start": 5.28,
+     "end": 5.84
+    },
+    {
+     "text": "at",
+     "type": "word",
+     "start": 5.92,
+     "end": 6
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 6.08,
+     "end": 6.16
+    },
+    {
+     "text": "tip",
+     "type": "word",
+     "start": 6.24,
+     "end": 6.4
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 6.44,
+     "end": 6.48
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 6.56,
+     "end": 6.64
+    },
+    {
+     "text": "root.",
+     "type": "word",
+     "start": 6.72,
+     "end": 7.52
+    },
+    {
+     "text": "Most",
+     "type": "word",
+     "start": 7.6,
+     "end": 7.76
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 7.84,
+     "end": 7.92
+    },
+    {
+     "text": "them",
+     "type": "word",
+     "start": 8.08,
+     "end": 8.24
+    },
+    {
+     "text": "feel",
+     "type": "word",
+     "start": 8.36,
+     "end": 8.48
+    },
+    {
+     "text": "nothing.",
+     "type": "word",
+     "start": 8.68,
+     "end": 9.44
+    },
+    {
+     "text": "So",
+     "type": "word",
+     "start": 9.64,
+     "end": 9.84
+    },
+    {
+     "text": "here's",
+     "type": "word",
+     "start": 9.92,
+     "end": 10.08
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 10.12,
+     "end": 10.16
+    },
+    {
+     "text": "question",
+     "type": "word",
+     "start": 10.24,
+     "end": 10.56
+    },
+    {
+     "text": "worth",
+     "type": "word",
+     "start": 10.64,
+     "end": 10.8
+    },
+    {
+     "text": "asking.",
+     "type": "word",
+     "start": 10.88,
+     "end": 11.84
+    },
+    {
+     "text": "When",
+     "type": "word",
+     "start": 11.92,
+     "end": 12
+    },
+    {
+     "text": "we",
+     "type": "word",
+     "start": 12.08,
+     "end": 12.16
+    },
+    {
+     "text": "treat",
+     "type": "word",
+     "start": 12.24,
+     "end": 12.56
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 12.68,
+     "end": 12.8
+    },
+    {
+     "text": "tooth...",
+     "type": "word",
+     "start": 12.88,
+     "end": 13.76
+    },
+    {
+     "text": "does",
+     "type": "word",
+     "start": 13.88,
+     "end": 14
+    },
+    {
+     "text": "anything",
+     "type": "word",
+     "start": 14.24,
+     "end": 14.48
+    },
+    {
+     "text": "change",
+     "type": "word",
+     "start": 14.68,
+     "end": 14.88
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 14.92,
+     "end": 14.96
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 15.04,
+     "end": 15.12
+    },
+    {
+     "text": "rest",
+     "type": "word",
+     "start": 15.24,
+     "end": 15.36
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 15.4,
+     "end": 15.44
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 15.48,
+     "end": 15.52
+    },
+    {
+     "text": "body?",
+     "type": "word",
+     "start": 15.6,
+     "end": 16.24
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 17.446,
+   "lead": 0.35,
+   "audio": "audio/jack/s2.mp3",
+   "audioAt": 17.796,
+   "audioDur": 22.595918,
+   "dur": 23.646,
+   "words": [
+    {
+     "text": "The",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "lesion",
+     "type": "word",
+     "start": 0.28,
+     "end": 0.64
+    },
+    {
+     "text": "isn't",
+     "type": "word",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "text": "sealed",
+     "type": "word",
+     "start": 1.12,
+     "end": 1.44
+    },
+    {
+     "text": "off",
+     "type": "word",
+     "start": 1.52,
+     "end": 1.68
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 1.88,
+     "end": 1.92
+    },
+    {
+     "text": "rest",
+     "type": "word",
+     "start": 2,
+     "end": 2.16
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 2.24,
+     "end": 2.32
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 2.36,
+     "end": 2.4
+    },
+    {
+     "text": "body.",
+     "type": "word",
+     "start": 2.48,
+     "end": 3.28
+    },
+    {
+     "text": "Bacterial",
+     "type": "word",
+     "start": 3.467,
+     "end": 3.84
+    },
+    {
+     "text": "products",
+     "type": "word",
+     "start": 3.92,
+     "end": 4.4
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 4.48,
+     "end": 4.56
+    },
+    {
+     "text": "inflammatory",
+     "type": "word",
+     "start": 4.64,
+     "end": 5.36
+    },
+    {
+     "text": "signals,",
+     "type": "word",
+     "start": 5.44,
+     "end": 6
+    },
+    {
+     "text": "like",
+     "type": "word",
+     "start": 6.08,
+     "end": 6.32
+    },
+    {
+     "text": "interleukin-one",
+     "type": "word",
+     "start": 6.4,
+     "end": 7.36
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 7.44,
+     "end": 7.6
+    },
+    {
+     "text": "interleukin-six,",
+     "type": "word",
+     "start": 7.68,
+     "end": 8.88
+    },
+    {
+     "text": "can",
+     "type": "word",
+     "start": 9,
+     "end": 9.12
+    },
+    {
+     "text": "spill",
+     "type": "word",
+     "start": 9.2,
+     "end": 9.6
+    },
+    {
+     "text": "into",
+     "type": "word",
+     "start": 9.68,
+     "end": 9.84
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 9.88,
+     "end": 9.92
+    },
+    {
+     "text": "bloodstream.",
+     "type": "word",
+     "start": 10,
+     "end": 11.12
+    },
+    {
+     "text": "The",
+     "type": "word",
+     "start": 11.16,
+     "end": 11.2
+    },
+    {
+     "text": "liver",
+     "type": "word",
+     "start": 11.28,
+     "end": 11.52
+    },
+    {
+     "text": "responds",
+     "type": "word",
+     "start": 11.6,
+     "end": 12.2
+    },
+    {
+     "text": "by",
+     "type": "word",
+     "start": 12.24,
+     "end": 12.32
+    },
+    {
+     "text": "making",
+     "type": "word",
+     "start": 12.4,
+     "end": 12.72
+    },
+    {
+     "text": "C-reactive",
+     "type": "word",
+     "start": 12.88,
+     "end": 13.52
+    },
+    {
+     "text": "protein,",
+     "type": "word",
+     "start": 13.68,
+     "end": 14.4
+    },
+    {
+     "text": "or",
+     "type": "word",
+     "start": 14.48,
+     "end": 14.56
+    },
+    {
+     "text": "CRP:",
+     "type": "word",
+     "start": 14.88,
+     "end": 16
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 16.08,
+     "end": 16.16
+    },
+    {
+     "text": "marker",
+     "type": "word",
+     "start": 16.24,
+     "end": 16.56
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 16.64,
+     "end": 16.72
+    },
+    {
+     "text": "low-grade,",
+     "type": "word",
+     "start": 16.88,
+     "end": 17.68
+    },
+    {
+     "text": "body-wide",
+     "type": "word",
+     "start": 17.84,
+     "end": 18.32
+    },
+    {
+     "text": "inflammation...",
+     "type": "word",
+     "start": 18.4,
+     "end": 19.6
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 19.8,
+     "end": 20
+    },
+    {
+     "text": "one",
+     "type": "word",
+     "start": 20.24,
+     "end": 20.32
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 20.4,
+     "end": 20.56
+    },
+    {
+     "text": "tracks",
+     "type": "word",
+     "start": 20.76,
+     "end": 20.96
+    },
+    {
+     "text": "with",
+     "type": "word",
+     "start": 21.04,
+     "end": 21.12
+    },
+    {
+     "text": "cardiovascular",
+     "type": "word",
+     "start": 21.2,
+     "end": 22
+    },
+    {
+     "text": "risk.",
+     "type": "word",
+     "start": 22.08,
+     "end": 22.64
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "start": 41.092,
+   "lead": 0.35,
+   "audio": "audio/jack/s3.mp3",
+   "audioAt": 41.442,
+   "audioDur": 35.709388,
+   "dur": 37.059,
+   "words": [
+    {
+     "text": "So",
+     "type": "word",
+     "start": 0,
+     "end": 0.24
+    },
+    {
+     "text": "what",
+     "type": "word",
+     "start": 0.48,
+     "end": 0.64
+    },
+    {
+     "text": "happens",
+     "type": "word",
+     "start": 0.72,
+     "end": 1.12
+    },
+    {
+     "text": "after",
+     "type": "word",
+     "start": 1.2,
+     "end": 1.52
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 1.6,
+     "end": 1.68
+    },
+    {
+     "text": "root",
+     "type": "word",
+     "start": 1.76,
+     "end": 1.84
+    },
+    {
+     "text": "canal?",
+     "type": "word",
+     "start": 1.92,
+     "end": 2.32
+    },
+    {
+     "text": "In",
+     "type": "word",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "text": "healthy",
+     "type": "word",
+     "start": 3.04,
+     "end": 3.36
+    },
+    {
+     "text": "young",
+     "type": "word",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "text": "adults,",
+     "type": "word",
+     "start": 3.6,
+     "end": 4.32
+    },
+    {
+     "text": "CRP",
+     "type": "word",
+     "start": 4.4,
+     "end": 4.88
+    },
+    {
+     "text": "fell",
+     "type": "word",
+     "start": 4.96,
+     "end": 5.2
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 5.28,
+     "end": 5.44
+    },
+    {
+     "text": "2.9",
+     "type": "word",
+     "start": 5.6,
+     "end": 5.68
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 5.84,
+     "end": 6.8
+    },
+    {
+     "text": "1.3",
+     "type": "word",
+     "start": 6.88,
+     "end": 6.96
+    },
+    {
+     "text": "milligrams",
+     "type": "word",
+     "start": 7.12,
+     "end": 8.24
+    },
+    {
+     "text": "per",
+     "type": "word",
+     "start": 8.32,
+     "end": 8.4
+    },
+    {
+     "text": "liter",
+     "type": "word",
+     "start": 8.48,
+     "end": 8.72
+    },
+    {
+     "text": "within",
+     "type": "word",
+     "start": 8.8,
+     "end": 9.12
+    },
+    {
+     "text": "six",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "text": "months.",
+     "type": "word",
+     "start": 9.6,
+     "end": 10.24
+    },
+    {
+     "text": "In",
+     "type": "word",
+     "start": 10.48,
+     "end": 10.56
+    },
+    {
+     "text": "patients",
+     "type": "word",
+     "start": 10.64,
+     "end": 10.96
+    },
+    {
+     "text": "with",
+     "type": "word",
+     "start": 11.08,
+     "end": 11.2
+    },
+    {
+     "text": "asymptomatic",
+     "type": "word",
+     "start": 11.32,
+     "end": 11.92
+    },
+    {
+     "text": "lesions:",
+     "type": "word",
+     "start": 12,
+     "end": 12.72
+    },
+    {
+     "text": "3.4,",
+     "type": "word",
+     "start": 12.8,
+     "end": 14
+    },
+    {
+     "text": "down",
+     "type": "word",
+     "start": 14.08,
+     "end": 14.16
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 14.24,
+     "end": 14.4
+    },
+    {
+     "text": "1.8.",
+     "type": "word",
+     "start": 14.48,
+     "end": 15.84
+    },
+    {
+     "text": "In",
+     "type": "word",
+     "start": 15.92,
+     "end": 16
+    },
+    {
+     "text": "patients",
+     "type": "word",
+     "start": 16.16,
+     "end": 16.32
+    },
+    {
+     "text": "who",
+     "type": "word",
+     "start": 16.44,
+     "end": 16.56
+    },
+    {
+     "text": "already",
+     "type": "word",
+     "start": 16.8,
+     "end": 17.04
+    },
+    {
+     "text": "had",
+     "type": "word",
+     "start": 17.12,
+     "end": 17.36
+    },
+    {
+     "text": "coronary",
+     "type": "word",
+     "start": 17.44,
+     "end": 17.84
+    },
+    {
+     "text": "artery",
+     "type": "word",
+     "start": 17.92,
+     "end": 18.24
+    },
+    {
+     "text": "disease:",
+     "type": "word",
+     "start": 18.28,
+     "end": 19.12
+    },
+    {
+     "text": "1.95,",
+     "type": "word",
+     "start": 19.2,
+     "end": 20.64
+    },
+    {
+     "text": "down",
+     "type": "word",
+     "start": 20.72,
+     "end": 20.8
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 20.88,
+     "end": 21.04
+    },
+    {
+     "text": "0.55.",
+     "type": "word",
+     "start": 21.12,
+     "end": 22.96
+    },
+    {
+     "text": "And",
+     "type": "word",
+     "start": 23,
+     "end": 23.04
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 23.12,
+     "end": 23.2
+    },
+    {
+     "text": "2025",
+     "type": "word",
+     "start": 23.36,
+     "end": 23.52
+    },
+    {
+     "text": "meta-analysis,",
+     "type": "word",
+     "start": 23.6,
+     "end": 25.2
+    },
+    {
+     "text": "pooling",
+     "type": "word",
+     "start": 25.36,
+     "end": 25.6
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 25.68,
+     "end": 25.72
+    },
+    {
+     "text": "available",
+     "type": "word",
+     "start": 25.76,
+     "end": 26.16
+    },
+    {
+     "text": "studies,",
+     "type": "word",
+     "start": 26.24,
+     "end": 26.88
+    },
+    {
+     "text": "found",
+     "type": "word",
+     "start": 26.96,
+     "end": 27.12
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 27.2,
+     "end": 27.36
+    },
+    {
+     "text": "same",
+     "type": "word",
+     "start": 27.48,
+     "end": 27.6
+    },
+    {
+     "text": "direction:",
+     "type": "word",
+     "start": 27.68,
+     "end": 28.64
+    },
+    {
+     "text": "2.3,",
+     "type": "word",
+     "start": 28.68,
+     "end": 29.76
+    },
+    {
+     "text": "down",
+     "type": "word",
+     "start": 29.84,
+     "end": 29.92
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 30,
+     "end": 30.24
+    },
+    {
+     "text": "1.3.",
+     "type": "word",
+     "start": 30.28,
+     "end": 31.52
+    },
+    {
+     "text": "On",
+     "type": "word",
+     "start": 31.6,
+     "end": 31.68
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 31.72,
+     "end": 31.76
+    },
+    {
+     "text": "standard",
+     "type": "word",
+     "start": 31.84,
+     "end": 32.16
+    },
+    {
+     "text": "risk",
+     "type": "word",
+     "start": 32.24,
+     "end": 32.48
+    },
+    {
+     "text": "scale,",
+     "type": "word",
+     "start": 32.56,
+     "end": 33.12
+    },
+    {
+     "text": "that's",
+     "type": "word",
+     "start": 33.2,
+     "end": 33.32
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 33.36,
+     "end": 33.44
+    },
+    {
+     "text": "shift",
+     "type": "word",
+     "start": 33.52,
+     "end": 33.76
+    },
+    {
+     "text": "away",
+     "type": "word",
+     "start": 33.84,
+     "end": 34.32
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 34.4,
+     "end": 34.48
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 34.56,
+     "end": 34.64
+    },
+    {
+     "text": "high-risk",
+     "type": "word",
+     "start": 34.72,
+     "end": 35.12
+    },
+    {
+     "text": "zone.",
+     "type": "word",
+     "start": 35.2,
+     "end": 35.76
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 78.151,
+   "lead": 0.35,
+   "audio": "audio/jack/s4.mp3",
+   "audioAt": 78.501,
+   "audioDur": 15.15102,
+   "dur": 17.201,
+   "words": [
+    {
+     "text": "And",
+     "type": "word",
+     "start": 0,
+     "end": 0.16
+    },
+    {
+     "text": "it",
+     "type": "word",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "text": "isn't",
+     "type": "word",
+     "start": 0.4,
+     "end": 0.72
+    },
+    {
+     "text": "only",
+     "type": "word",
+     "start": 0.8,
+     "end": 1.04
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 1.08,
+     "end": 1.12
+    },
+    {
+     "text": "averages.",
+     "type": "word",
+     "start": 1.28,
+     "end": 2.16
+    },
+    {
+     "text": "In",
+     "type": "word",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "text": "one",
+     "type": "word",
+     "start": 2.56,
+     "end": 2.72
+    },
+    {
+     "text": "study,",
+     "type": "word",
+     "start": 2.92,
+     "end": 3.44
+    },
+    {
+     "text": "ten",
+     "type": "word",
+     "start": 3.6,
+     "end": 3.76
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 3.84,
+     "end": 4
+    },
+    {
+     "text": "fifteen",
+     "type": "word",
+     "start": 4.08,
+     "end": 4.56
+    },
+    {
+     "text": "patients",
+     "type": "word",
+     "start": 4.64,
+     "end": 5.12
+    },
+    {
+     "text": "dropped",
+     "type": "word",
+     "start": 5.2,
+     "end": 5.44
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 5.52,
+     "end": 5.68
+    },
+    {
+     "text": "full",
+     "type": "word",
+     "start": 5.76,
+     "end": 6
+    },
+    {
+     "text": "cardiovascular",
+     "type": "word",
+     "start": 6.08,
+     "end": 6.96
+    },
+    {
+     "text": "risk",
+     "type": "word",
+     "start": 7.04,
+     "end": 7.28
+    },
+    {
+     "text": "category.",
+     "type": "word",
+     "start": 7.36,
+     "end": 8.4
+    },
+    {
+     "text": "In",
+     "type": "word",
+     "start": 8.48,
+     "end": 8.56
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 8.6,
+     "end": 8.64
+    },
+    {
+     "text": "heart",
+     "type": "word",
+     "start": 8.76,
+     "end": 8.88
+    },
+    {
+     "text": "disease",
+     "type": "word",
+     "start": 8.92,
+     "end": 9.2
+    },
+    {
+     "text": "group,",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.84
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 9.92,
+     "end": 10
+    },
+    {
+     "text": "share",
+     "type": "word",
+     "start": 10.12,
+     "end": 10.24
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 10.32,
+     "end": 10.4
+    },
+    {
+     "text": "patients",
+     "type": "word",
+     "start": 10.6,
+     "end": 10.8
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 10.88,
+     "end": 10.96
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 11.04,
+     "end": 11.12
+    },
+    {
+     "text": "high-risk",
+     "type": "word",
+     "start": 11.24,
+     "end": 11.68
+    },
+    {
+     "text": "band",
+     "type": "word",
+     "start": 11.76,
+     "end": 12.08
+    },
+    {
+     "text": "went",
+     "type": "word",
+     "start": 12.16,
+     "end": 12.4
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 12.52,
+     "end": 12.64
+    },
+    {
+     "text": "twenty-six",
+     "type": "word",
+     "start": 12.84,
+     "end": 13.2
+    },
+    {
+     "text": "percent...",
+     "type": "word",
+     "start": 13.28,
+     "end": 14.16
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 14.24,
+     "end": 14.32
+    },
+    {
+     "text": "zero.",
+     "type": "word",
+     "start": 14.48,
+     "end": 15.2
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 95.352,
+   "lead": 0.35,
+   "audio": "audio/jack/s5.mp3",
+   "audioAt": 95.702,
+   "audioDur": 24.842449,
+   "dur": 26.092,
+   "words": [
+    {
+     "text": "The",
+     "type": "word",
+     "start": 0,
+     "end": 0.08
+    },
+    {
+     "text": "blood",
+     "type": "word",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "text": "vessels",
+     "type": "word",
+     "start": 0.48,
+     "end": 0.8
+    },
+    {
+     "text": "respond",
+     "type": "word",
+     "start": 1.08,
+     "end": 1.36
+    },
+    {
+     "text": "too.",
+     "type": "word",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "text": "Markers",
+     "type": "word",
+     "start": 2.24,
+     "end": 2.64
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 2.76,
+     "end": 2.88
+    },
+    {
+     "text": "early",
+     "type": "word",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "text": "endothelial",
+     "type": "word",
+     "start": 3.28,
+     "end": 3.92
+    },
+    {
+     "text": "dysfunction,",
+     "type": "word",
+     "start": 4,
+     "end": 4.88
+    },
+    {
+     "text": "including",
+     "type": "word",
+     "start": 5.12,
+     "end": 5.36
+    },
+    {
+     "text": "endothelin-one,",
+     "type": "word",
+     "start": 5.44,
+     "end": 6.72
+    },
+    {
+     "text": "I-CAM-one,",
+     "type": "word",
+     "start": 6.8,
+     "end": 7.68
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 7.76,
+     "end": 7.84
+    },
+    {
+     "text": "E-selectin,",
+     "type": "word",
+     "start": 7.92,
+     "end": 9.04
+    },
+    {
+     "text": "fell",
+     "type": "word",
+     "start": 9.12,
+     "end": 9.36
+    },
+    {
+     "text": "back",
+     "type": "word",
+     "start": 9.48,
+     "end": 9.6
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 9.64,
+     "end": 9.68
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 9.76,
+     "end": 9.84
+    },
+    {
+     "text": "levels",
+     "type": "word",
+     "start": 10,
+     "end": 10.16
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 10.2,
+     "end": 10.24
+    },
+    {
+     "text": "healthy",
+     "type": "word",
+     "start": 10.32,
+     "end": 10.64
+    },
+    {
+     "text": "controls",
+     "type": "word",
+     "start": 10.72,
+     "end": 11.28
+    },
+    {
+     "text": "within",
+     "type": "word",
+     "start": 11.36,
+     "end": 11.6
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 11.68,
+     "end": 11.76
+    },
+    {
+     "text": "year.",
+     "type": "word",
+     "start": 11.84,
+     "end": 12.44
+    },
+    {
+     "text": "And",
+     "type": "word",
+     "start": 12.72,
+     "end": 12.8
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 12.88,
+     "end": 13.04
+    },
+    {
+     "text": "thirty-two",
+     "type": "word",
+     "start": 13.08,
+     "end": 13.6
+    },
+    {
+     "text": "young",
+     "type": "word",
+     "start": 13.68,
+     "end": 13.84
+    },
+    {
+     "text": "men,",
+     "type": "word",
+     "start": 13.92,
+     "end": 14.48
+    },
+    {
+     "text": "flow-mediated",
+     "type": "word",
+     "start": 14.56,
+     "end": 15.28
+    },
+    {
+     "text": "dilation,",
+     "type": "word",
+     "start": 15.36,
+     "end": 16.32
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 16.36,
+     "end": 16.4
+    },
+    {
+     "text": "measure",
+     "type": "word",
+     "start": 16.56,
+     "end": 16.72
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 16.76,
+     "end": 16.8
+    },
+    {
+     "text": "how",
+     "type": "word",
+     "start": 16.88,
+     "end": 17.12
+    },
+    {
+     "text": "well",
+     "type": "word",
+     "start": 17.2,
+     "end": 17.28
+    },
+    {
+     "text": "an",
+     "type": "word",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "text": "artery",
+     "type": "word",
+     "start": 17.6,
+     "end": 17.84
+    },
+    {
+     "text": "relaxes,",
+     "type": "word",
+     "start": 17.96,
+     "end": 18.88
+    },
+    {
+     "text": "improved",
+     "type": "word",
+     "start": 18.96,
+     "end": 19.52
+    },
+    {
+     "text": "from",
+     "type": "word",
+     "start": 19.64,
+     "end": 19.76
+    },
+    {
+     "text": "4.8",
+     "type": "word",
+     "start": 19.84,
+     "end": 19.92
+    },
+    {
+     "text": "percent",
+     "type": "word",
+     "start": 20.08,
+     "end": 20.96
+    },
+    {
+     "text": "to",
+     "type": "word",
+     "start": 21.2,
+     "end": 21.36
+    },
+    {
+     "text": "7.7",
+     "type": "word",
+     "start": 21.44,
+     "end": 22.32
+    },
+    {
+     "text": "percent,",
+     "type": "word",
+     "start": 22.48,
+     "end": 23.12
+    },
+    {
+     "text": "twelve",
+     "type": "word",
+     "start": 23.2,
+     "end": 23.44
+    },
+    {
+     "text": "months",
+     "type": "word",
+     "start": 23.6,
+     "end": 23.84
+    },
+    {
+     "text": "after",
+     "type": "word",
+     "start": 23.92,
+     "end": 24.16
+    },
+    {
+     "text": "treatment.",
+     "type": "word",
+     "start": 24.2,
+     "end": 24.88
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "start": 121.444,
+   "lead": 0.35,
+   "audio": "audio/jack/s7.mp3",
+   "audioAt": 121.794,
+   "audioDur": 28.029388,
+   "dur": 29.979,
+   "words": [
+    {
+     "text": "Now,",
+     "type": "word",
+     "start": 0,
+     "end": 0.56
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 0.64,
+     "end": 0.72
+    },
+    {
+     "text": "honest",
+     "type": "word",
+     "start": 0.8,
+     "end": 1.12
+    },
+    {
+     "text": "part.",
+     "type": "word",
+     "start": 1.2,
+     "end": 1.84
+    },
+    {
+     "text": "These",
+     "type": "word",
+     "start": 2.16,
+     "end": 2.32
+    },
+    {
+     "text": "are",
+     "type": "word",
+     "start": 2.4,
+     "end": 2.56
+    },
+    {
+     "text": "small,",
+     "type": "word",
+     "start": 2.8,
+     "end": 3.2
+    },
+    {
+     "text": "before-and-after",
+     "type": "word",
+     "start": 3.4,
+     "end": 4.08
+    },
+    {
+     "text": "studies,",
+     "type": "word",
+     "start": 4.16,
+     "end": 4.88
+    },
+    {
+     "text": "most",
+     "type": "word",
+     "start": 4.96,
+     "end": 5.28
+    },
+    {
+     "text": "without",
+     "type": "word",
+     "start": 5.44,
+     "end": 5.6
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 5.627,
+     "end": 5.653
+    },
+    {
+     "text": "control",
+     "type": "word",
+     "start": 5.68,
+     "end": 6.08
+    },
+    {
+     "text": "group.",
+     "type": "word",
+     "start": 6.16,
+     "end": 6.48
+    },
+    {
+     "text": "Not",
+     "type": "word",
+     "start": 6.96,
+     "end": 7.12
+    },
+    {
+     "text": "every",
+     "type": "word",
+     "start": 7.2,
+     "end": 7.44
+    },
+    {
+     "text": "study",
+     "type": "word",
+     "start": 7.52,
+     "end": 7.84
+    },
+    {
+     "text": "agrees:",
+     "type": "word",
+     "start": 7.92,
+     "end": 8.8
+    },
+    {
+     "text": "in",
+     "type": "word",
+     "start": 8.88,
+     "end": 9.04
+    },
+    {
+     "text": "some,",
+     "type": "word",
+     "start": 9.12,
+     "end": 9.6
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 9.64,
+     "end": 9.68
+    },
+    {
+     "text": "lesion",
+     "type": "word",
+     "start": 9.76,
+     "end": 10.08
+    },
+    {
+     "text": "healed,",
+     "type": "word",
+     "start": 10.16,
+     "end": 10.72
+    },
+    {
+     "text": "and",
+     "type": "word",
+     "start": 10.8,
+     "end": 10.88
+    },
+    {
+     "text": "CRP",
+     "type": "word",
+     "start": 10.96,
+     "end": 11.44
+    },
+    {
+     "text": "didn't",
+     "type": "word",
+     "start": 11.6,
+     "end": 11.84
+    },
+    {
+     "text": "move.",
+     "type": "word",
+     "start": 11.92,
+     "end": 12.44
+    },
+    {
+     "text": "Inflammatory",
+     "type": "word",
+     "start": 12.64,
+     "end": 13.28
+    },
+    {
+     "text": "markers",
+     "type": "word",
+     "start": 13.36,
+     "end": 13.76
+    },
+    {
+     "text": "can",
+     "type": "word",
+     "start": 13.84,
+     "end": 13.92
+    },
+    {
+     "text": "even",
+     "type": "word",
+     "start": 14,
+     "end": 14.24
+    },
+    {
+     "text": "rise",
+     "type": "word",
+     "start": 14.32,
+     "end": 14.72
+    },
+    {
+     "text": "for",
+     "type": "word",
+     "start": 14.8,
+     "end": 14.88
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 14.96,
+     "end": 15.04
+    },
+    {
+     "text": "few",
+     "type": "word",
+     "start": 15.12,
+     "end": 15.2
+    },
+    {
+     "text": "months",
+     "type": "word",
+     "start": 15.28,
+     "end": 15.52
+    },
+    {
+     "text": "after",
+     "type": "word",
+     "start": 15.6,
+     "end": 15.92
+    },
+    {
+     "text": "retreatment,",
+     "type": "word",
+     "start": 16,
+     "end": 16.8
+    },
+    {
+     "text": "before",
+     "type": "word",
+     "start": 16.96,
+     "end": 17.12
+    },
+    {
+     "text": "they",
+     "type": "word",
+     "start": 17.2,
+     "end": 17.36
+    },
+    {
+     "text": "fall.",
+     "type": "word",
+     "start": 17.52,
+     "end": 17.92
+    },
+    {
+     "text": "And",
+     "type": "word",
+     "start": 18.16,
+     "end": 18.32
+    },
+    {
+     "text": "no",
+     "type": "word",
+     "start": 18.4,
+     "end": 18.56
+    },
+    {
+     "text": "trial",
+     "type": "word",
+     "start": 18.64,
+     "end": 19.04
+    },
+    {
+     "text": "has",
+     "type": "word",
+     "start": 19.12,
+     "end": 19.2
+    },
+    {
+     "text": "shown",
+     "type": "word",
+     "start": 19.28,
+     "end": 19.52
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 19.56,
+     "end": 19.6
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 19.68,
+     "end": 19.72
+    },
+    {
+     "text": "root",
+     "type": "word",
+     "start": 19.76,
+     "end": 19.92
+    },
+    {
+     "text": "canal",
+     "type": "word",
+     "start": 20,
+     "end": 20.24
+    },
+    {
+     "text": "prevents",
+     "type": "word",
+     "start": 20.4,
+     "end": 20.88
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 20.96,
+     "end": 21
+    },
+    {
+     "text": "heart",
+     "type": "word",
+     "start": 21.04,
+     "end": 21.2
+    },
+    {
+     "text": "attack",
+     "type": "word",
+     "start": 21.28,
+     "end": 21.68
+    },
+    {
+     "text": "or",
+     "type": "word",
+     "start": 21.76,
+     "end": 21.84
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 21.88,
+     "end": 21.92
+    },
+    {
+     "text": "stroke.",
+     "type": "word",
+     "start": 22,
+     "end": 22.48
+    },
+    {
+     "text": "A",
+     "type": "word",
+     "start": 22.88,
+     "end": 22.96
+    },
+    {
+     "text": "2026",
+     "type": "word",
+     "start": 23.04,
+     "end": 23.76
+    },
+    {
+     "text": "meta-analysis",
+     "type": "word",
+     "start": 23.84,
+     "end": 24.72
+    },
+    {
+     "text": "rated",
+     "type": "word",
+     "start": 24.88,
+     "end": 25.12
+    },
+    {
+     "text": "the",
+     "type": "word",
+     "start": 25.2,
+     "end": 25.28
+    },
+    {
+     "text": "certainty",
+     "type": "word",
+     "start": 25.36,
+     "end": 25.84
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 25.88,
+     "end": 25.92
+    },
+    {
+     "text": "this",
+     "type": "word",
+     "start": 26,
+     "end": 26.08
+    },
+    {
+     "text": "evidence",
+     "type": "word",
+     "start": 26.16,
+     "end": 26.64
+    },
+    {
+     "text": "as",
+     "type": "word",
+     "start": 26.72,
+     "end": 26.88
+    },
+    {
+     "text": "very",
+     "type": "word",
+     "start": 27.04,
+     "end": 27.36
+    },
+    {
+     "text": "low.",
+     "type": "word",
+     "start": 27.52,
+     "end": 28.08
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "start": 151.423,
+   "lead": 0.35,
+   "audio": "audio/jack/s8.mp3",
+   "audioAt": 151.773,
+   "audioDur": 15.725714,
+   "dur": 17.476,
+   "words": [
+    {
+     "text": "So:",
+     "type": "word",
+     "start": 0,
+     "end": 0.64
+    },
+    {
+     "text": "not",
+     "type": "word",
+     "start": 0.88,
+     "end": 1.12
+    },
+    {
+     "text": "proof.",
+     "type": "word",
+     "start": 1.28,
+     "end": 1.76
+    },
+    {
+     "text": "But",
+     "type": "word",
+     "start": 2.32,
+     "end": 2.56
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 2.72,
+     "end": 2.8
+    },
+    {
+     "text": "consistent",
+     "type": "word",
+     "start": 2.88,
+     "end": 3.52
+    },
+    {
+     "text": "signal.",
+     "type": "word",
+     "start": 3.68,
+     "end": 4.16
+    },
+    {
+     "text": "Treating",
+     "type": "word",
+     "start": 4.72,
+     "end": 5.04
+    },
+    {
+     "text": "apical",
+     "type": "word",
+     "start": 5.12,
+     "end": 5.44
+    },
+    {
+     "text": "periodontitis",
+     "type": "word",
+     "start": 5.52,
+     "end": 6.48
+    },
+    {
+     "text": "may",
+     "type": "word",
+     "start": 6.56,
+     "end": 6.72
+    },
+    {
+     "text": "do",
+     "type": "word",
+     "start": 6.8,
+     "end": 6.96
+    },
+    {
+     "text": "more",
+     "type": "word",
+     "start": 7.04,
+     "end": 7.28
+    },
+    {
+     "text": "than",
+     "type": "word",
+     "start": 7.36,
+     "end": 7.52
+    },
+    {
+     "text": "save",
+     "type": "word",
+     "start": 7.68,
+     "end": 7.84
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 7.92,
+     "end": 8
+    },
+    {
+     "text": "tooth.",
+     "type": "word",
+     "start": 8.08,
+     "end": 8.72
+    },
+    {
+     "text": "It",
+     "type": "word",
+     "start": 8.96,
+     "end": 9.04
+    },
+    {
+     "text": "may",
+     "type": "word",
+     "start": 9.12,
+     "end": 9.2
+    },
+    {
+     "text": "remove",
+     "type": "word",
+     "start": 9.28,
+     "end": 9.76
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 9.84,
+     "end": 10
+    },
+    {
+     "text": "hidden",
+     "type": "word",
+     "start": 10.16,
+     "end": 10.32
+    },
+    {
+     "text": "source",
+     "type": "word",
+     "start": 10.4,
+     "end": 10.72
+    },
+    {
+     "text": "of",
+     "type": "word",
+     "start": 10.8,
+     "end": 10.88
+    },
+    {
+     "text": "chronic",
+     "type": "word",
+     "start": 10.96,
+     "end": 11.36
+    },
+    {
+     "text": "inflammation.",
+     "type": "word",
+     "start": 11.44,
+     "end": 12.52
+    },
+    {
+     "text": "And",
+     "type": "word",
+     "start": 12.8,
+     "end": 12.96
+    },
+    {
+     "text": "that",
+     "type": "word",
+     "start": 13.04,
+     "end": 13.36
+    },
+    {
+     "text": "is",
+     "type": "word",
+     "start": 13.44,
+     "end": 13.52
+    },
+    {
+     "text": "a",
+     "type": "word",
+     "start": 13.6,
+     "end": 13.68
+    },
+    {
+     "text": "question",
+     "type": "word",
+     "start": 13.88,
+     "end": 14.08
+    },
+    {
+     "text": "worth",
+     "type": "word",
+     "start": 14.16,
+     "end": 14.4
+    },
+    {
+     "text": "studying",
+     "type": "word",
+     "start": 14.48,
+     "end": 14.88
+    },
+    {
+     "text": "properly.",
+     "type": "word",
+     "start": 14.96,
+     "end": 15.76
+    }
+   ]
+  }
+ ]
+}

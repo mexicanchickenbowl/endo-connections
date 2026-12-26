@@ -6,6 +6,7 @@ const theme = q.get('theme') || 'whiteboard';
 const mode = q.get('mode') || 'full';
 const format = q.get('format') || 'landscape';   // landscape 1920x1080 | portrait 1080x1920
 const cut = q.get('cut') || 'full';               // full | reel (under 3 minutes)
+const voice = q.get('voice') || '';               // '' (default narrator) | jack
 
 async function loadFonts() {
   const faces = ['40px "Patrick Hand"', '40px "Caveat Brush"', '700 40px "Caveat"', '40px "Kalam"', '700 40px "Kalam"',
@@ -33,7 +34,7 @@ async function main() {
     }, { last: true });
   } else {
     const { buildFull } = await import(format === 'portrait' ? './full-portrait.js' : './full.js');
-    await buildFull(b, { timings: cut === 'full' ? 'timings.json' : `timings-${cut}.json`, cut, captions: q.get('captions') !== '0' });
+    await buildFull(b, { timings: `timings${cut === 'full' ? '' : '-' + cut}${voice ? '-' + voice : ''}.json`, cut, captions: q.get('captions') !== '0' });
   }
   b.finalize();
   window.board = b;

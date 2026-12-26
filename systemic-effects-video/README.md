@@ -10,6 +10,10 @@ blood markers after endodontic treatment.
   - `renders/endo-systemic-effects-vertical-9x16.mp4`: the full 3 min 46 s.
   - `renders/instagram-caption.txt`: post caption with the references (the Reel cut points to it).
   - `renders/reel-cover.png`: cover frame.
+- Under-3-minute cut with a male narrator ("Jack"), 2 min 49 s, same scenes as the Reel cut:
+  - `renders/endo-systemic-effects-reel-9x16-jack.mp4`: vertical 1080×1920, captions burned in.
+  - `renders/endo-systemic-effects-short-16x9-jack.mp4`: landscape 1920×1080, captions embedded
+    (also `renders/captions-short-jack.srt`).
 - Style comparison (whiteboard / editorial / dark, same chart): `renders/style-comparison.mp4`
 - Literature note on persistent lesions and CRP: `RESEARCH-NOTE-persistent-lesions.md`
 
@@ -31,6 +35,13 @@ node build-audio.mjs --video out/vertical-silent.mp4 --out out/vertical.mp4 --bu
 node build-timings.mjs --cut=reel           # -> src/timings-reel.json
 node render.mjs --theme whiteboard --mode full --format portrait --cut reel --out out/reel-silent.mp4 --workers 4
 node build-audio.mjs --video out/reel-silent.mp4 --out out/reel.mp4 --timings src/timings-reel.json --name reel --burned
+
+# under 3 minutes, second narrator (clips in audio/jack/), vertical then landscape
+node build-timings.mjs --cut=reel --voice=jack   # -> src/timings-reel-jack.json
+node render.mjs --theme whiteboard --mode full --format portrait --cut reel --voice jack --out out/reel-jack-silent.mp4 --workers 4
+node build-audio.mjs --video out/reel-jack-silent.mp4 --out out/reel-jack.mp4 --timings src/timings-reel-jack.json --name reel-jack --burned
+node render.mjs --theme whiteboard --mode full --cut reel --voice jack --out out/short-jack-silent.mp4 --workers 4
+node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack.mp4 --timings src/timings-reel-jack.json --name short-jack
 ```
 
 The vertical layouts are in `src/full-portrait.js`. They keep the top 250 px and the bottom 430 px
@@ -43,6 +54,10 @@ two need a spacing pass before a full render); `--still 12.5,40` writes single f
 Every frame is drawn from code (`src/`): an SVG stage, rough.js strokes, one paused GSAP timeline
 that the renderer seeks frame by frame. Drawings are cued to the narration's word timestamps, so
 re-recording a clip and re-running the three commands re-syncs the picture.
+
+Narrators: `audio/` is "Emily - American Documentary Narrator"; `audio/jack/` is "Jack - Warm,
+Grounded Conversational Host" (short-cut scenes only). Both are ElevenLabs library voices on
+`eleven_v4`, same script. A new voice is a folder of clips plus `--voice=<folder>`.
 
 Each clip's script is in `audio/sN.words.json` (`prompt`). Terms the voice misreads are sent as IPA
 between slashes: endothelin is `/ˌɛndoʊˈθiːlɪn/` (en-doh-THEE-lin). Captions show the written form

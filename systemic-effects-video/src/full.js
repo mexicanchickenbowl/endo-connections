@@ -420,7 +420,7 @@ function s7(b, S) {
 }
 
 // ---------------------------------------------------------------- S8 close
-function s8(b, S) {
+function s8(b, S, opts = {}) {
   const T = b.T, c = cuer(S);
   const a = b.text(760, 300, 'Not proof.', { kind: 'head', size: 112 });
   b.write(a, c('not proof') - 0.1, 0.6);
@@ -442,6 +442,10 @@ function s8(b, S) {
   const fin = b.text(762, 950, 'A question worth studying properly.', { kind: 'head', size: 76 });
   b.write(fin, c('and that') + 0.2, 1.1);
   b.underline(fin, c('and that') + 1.4, { stroke: T.blue, dur: 0.5 });
+  if (opts.cut === 'reel') {
+    // short cut: no sources card, so point to the references once the narration has ended
+    note(b, 762, 1022, 'References in the description  ·  Not medical advice  ·  Narration: synthetic voice', S.lead + S.audioDur + 0.25, { size: 23 });
+  }
 }
 
 // ---------------------------------------------------------------- sources
@@ -479,7 +483,7 @@ export async function buildFull(b, opts = {}) {
   const only = new URLSearchParams(location.search).get('only');
   tm.scenes.forEach((S, i) => {
     if (only && S.id !== only) return;
-    b.scene(S.id, S.start, S.dur, (bb) => fns[S.id](bb, S), { last: i === tm.scenes.length - 1 });
+    b.scene(S.id, S.start, S.dur, (bb) => fns[S.id](bb, S, opts), { last: i === tm.scenes.length - 1 });
   });
   b.duration = tm.total;
   if (window.MISSING.length) console.error('MISSING CUES: ' + window.MISSING.join(' | '));
