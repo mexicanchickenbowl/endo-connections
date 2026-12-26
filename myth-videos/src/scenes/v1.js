@@ -25,11 +25,13 @@ export default function build(ctx) {
     S.draw(S.arrow([[84, y + 4], [540, y - 2], [996, y - 8]], { w: 6 }), .1, .55);
     S.draw(S.burst(318, y - 150, 104), cue('before') - .1, .55);
     S.write(S.t('~before~', 240, y + 22, 'note'), cue('before') + .35, { quiet: true });
-    // dental chair with its lamp
-    const chair = [S.line(548, y - 150, 640, y - 72, { w: 12 }), S.line(640, y - 72, 736, y - 72, { w: 12 }), S.line(736, y - 72, 806, y - 40, { w: 10 }), S.ell(530, y - 166, 52, 32, { w: 6, fill: C.ink, gap: 5 }),
-      S.line(686, y - 66, 686, y - 12, { w: 8 }), S.line(642, y - 8, 730, y - 12, { w: 9 }),
-      S.poly([[852, y - 8], [850, y - 290], [742, y - 306]], { w: 5 }), S.shape([[742, y - 318], [690, y - 300], [702, y - 266], [752, y - 286]], { w: 5, fill: C.ink, gap: 6 })];
-    S.draw(chair, cue('sit in') - .1, .6);
+    // dental chair (headrest, back, seat, leg rest, pedestal) with its lamp
+    const pad = { w: 5, fill: C.ink, gap: 6, fw: 2.2 };
+    const chair = [S.pad(628, y - 98, 562, y - 212, 30, pad), S.pad(552, y - 238, 537, y - 266, 26, pad), S.pad(636, y - 84, 752, y - 80, 30, pad), S.pad(770, y - 76, 846, y - 44, 24, pad),
+      S.line(692, y - 64, 692, y - 22, { w: 11 }), S.pad(642, y - 13, 742, y - 14, 15, { w: 5, fill: C.ink, fs: 'solid' }),
+      S.poly([[906, y - 8], [904, y - 306], [808, y - 340]], { w: 5 }), S.shape([[814, y - 358], [764, y - 334], [778, y - 302], [826, y - 324]], { w: 5, fill: C.ink, gap: 6 }),
+      ...[[750, y - 298, 718, y - 266], [770, y - 288, 750, y - 250], [738, y - 314, 698, y - 294]].map(([a, b, c, d]) => S.line(a, b, c, d, { w: 3.5, r: .7, c: C.pencil }))];
+    S.draw(chair, cue('sit in') - .15, .8);
     S.write(S.t('~the chair~', 600, y + 22, 'note'), cue('chair') - .05, { quiet: true });
   }
 
@@ -69,19 +71,20 @@ export default function build(ctx) {
   { const S = sketch(ctx, p4), t0 = p4.t0, g = 1196, rc = S.rc;
     const h = S.t('Blaming the root canal|for the pain is like|blaming the _firefighter_|for the *fire.*', 72, 262, 'h sm'); S.say(h, 'Blaming it for');
     S.draw(S.line(50, g + 2, 1030, g - 6, { c: C.pencil, w: 4 }), t0 + .2, .4, { quiet: true });
-    S.draw([S.poly([[92, 945], [285, 800], [478, 945]], { w: 7 }), S.rect(122, 942, 326, g - 942, { w: 6 }), S.rect(254, 1056, 84, g - 1056, { w: 5 }), S.rect(152, 986, 72, 66, { w: 5 })], t0 + .3, .9);
-    const flame = (x, y, k) => S.path(`M${x},${y} C${x - 46 * k},${y - 60 * k} ${x + 4 * k},${y - 96 * k} ${x - 6 * k},${y - 164 * k} C${x + 52 * k},${y - 110 * k} ${x + 68 * k},${y - 50 * k} ${x + 36 * k},${y} Z`,
-      { c: C.red, w: 5, r: 1, fill: C.red, gap: 7, fw: 2.2 });
-    S.draw([flame(178, 872, .95), flame(264, 808, 1.08), flame(360, 874, .9), flame(170, 992, .5)], cue('pain is like') - .1, .8);
+    // the house: roof, walls, door, window
+    S.draw([S.poly([[88, 950], [285, 800], [482, 950]], { w: 7 }), S.rect(122, 946, 326, g - 946, { w: 6 }),
+      S.rect(262, 1058, 86, g - 1058, { w: 5 }), S.ell(330, 1132, 11, 11, { w: 4, fill: C.ink, fs: 'solid' }),
+      S.rect(150, 990, 78, 70, { w: 5 }), S.line(189, 992, 189, 1058, { w: 3 }), S.line(152, 1025, 226, 1025, { w: 3 })], t0 + .3, 1.0);
+    S.draw([S.flame(178, 874, .95), S.flame(360, 876, .9), S.flame(264, 810, 1.12), S.flame(172, 1054, .42)], cue('pain is like') - .1, .8);
     S.write(S.t('*the toothache*', 138, g + 14, 'note big', { rot: -1.5 }), cue('pain is like') + .35, { step: .1, quiet: true });
-    // the firefighter (blue: the fix), helmet, hose and water
-    const ff = [S.person(806, 1000, C.blue, false, { k: 1.29 }),
+    // the firefighter (blue: the fix): helmet, both hands on the nozzle, the hose trailing off behind
+    const ff = [S.person(806, 1000, C.blue, false, { k: 1.29, arms: [[-48, 54], [-36, 64]] }),
       S.doodle([rc.path('M766,996 Q770,944 806,942 Q842,944 848,996 Z', S.o({ c: C.blue, w: 5, r: .9, fill: C.blue, gap: 6, fw: 2.2 })), rc.line(752, 998, 862, 994, S.o({ c: C.blue, w: 7, r: .8 }))]),
-      S.line(770, 1068, 704, 1046, { c: C.ink, w: 9 }), S.curve([[842, 1068], [900, 1130], [950, 1184], [1034, 1182]], { w: 6 })];
+      S.line(758, 1074, 696, 1050, { c: C.ink, w: 10 }), S.curve([[760, 1082], [742, 1128], [760, 1176], [840, 1190], [940, 1186], [1034, 1182]], { w: 6 })];
     S.draw(ff, cue('firefighter') - .2, .8);
     S.write(S.t('_the root canal_', 640, g + 14, 'note big', { rot: -1.5 }), cue('firefighter') + .45, { step: .1, quiet: true });
-    S.draw([S.curve([[694, 1040], [600, 912], [448, 872]], { c: C.blue, w: 6, r: 1.4 }), S.curve([[692, 1052], [596, 958], [440, 934]], { c: C.blue, w: 5, r: 1.4 }),
-      S.ell(424, 900, 20, 28, { c: C.blue, w: 4 }), S.ell(404, 960, 16, 24, { c: C.blue, w: 4 }), S.ell(462, 836, 16, 22, { c: C.blue, w: 4 })], cue('the fire') - .15, .7);
+    S.draw([S.curve([[688, 1042], [598, 914], [452, 872]], { c: C.blue, w: 6, r: 1.4 }), S.curve([[686, 1054], [594, 960], [444, 934]], { c: C.blue, w: 5, r: 1.4 }),
+      S.ell(424, 900, 20, 28, { c: C.blue, w: 4 }), S.ell(404, 960, 16, 24, { c: C.blue, w: 4 }), S.ell(466, 836, 16, 22, { c: C.blue, w: 4 }), S.ell(512, 880, 14, 20, { c: C.blue, w: 4 })], cue('the fire') - .15, .7);
   }
 
   /* 5 — the evidence, as people rather than percentages */
@@ -107,18 +110,21 @@ export default function build(ctx) {
     S.draw(T.base, t0 + .4, 1.2, { quiet: true });
     S.draw(T.empty, t0 + .5, .3, { quiet: true });
     // the anesthetic syringe (blue: the fix), needle at the gum beside the tooth
-    const tip = [T.x(520), T.y(400)], u = [.819, -.574], n = [.574, .819];
+    const tip = [T.x(520), T.y(400)], u = [.819, -.574], n = [.574, .819], B = { c: C.blue };
     const at = (a, b = 0) => [tip[0] + a * u[0] + b * n[0], tip[1] + a * u[1] + b * n[1]];
-    const syringe = [S.line(...at(0), ...at(112), { c: C.blue, w: 4 }),
-      S.shape([at(110, 26), at(110, -26), at(330, -26), at(330, 26)], { c: C.blue, w: 5, fill: C.blue, gap: 9, fw: 2 }),
-      S.line(...at(330, 46), ...at(330, -46), { c: C.blue, w: 7 }), S.line(...at(330), ...at(430), { c: C.blue, w: 6 }), S.line(...at(430, 34), ...at(430, -34), { c: C.blue, w: 8 })];
-    S.draw(syringe, cue('numbed') - .25, .7);
+    const syringe = [S.line(...at(0), ...at(106), { ...B, w: 3.5 }), S.shape([at(104, 10), at(104, -10), at(130, -10), at(130, 10)], { ...B, w: 4, fill: C.blue, fs: 'solid' }),   // needle and hub
+      S.shape([at(130, 28), at(130, -28), at(326, -28), at(326, 28)], { ...B, w: 5, fill: C.white, fs: 'solid' }),                                                    // barrel
+      S.shape([at(137, 21), at(137, -21), at(236, -21), at(236, 21)], { ...B, w: 2, r: .6, fill: C.blue, gap: 7, fw: 2 }),                                             // the anesthetic
+      S.line(...at(242, 23), ...at(242, -23), { ...B, w: 8 }), S.line(...at(242), ...at(404), { ...B, w: 6 }),                                                          // stopper and plunger
+      ...[166, 200, 272, 300].map((a) => S.line(...at(a, -28), ...at(a, -13), { ...B, w: 3, r: .5 })),
+      S.line(...at(326, 50), ...at(326, -50), { ...B, w: 7 }), S.line(...at(404, 34), ...at(404, -34), { ...B, w: 8 })];
+    S.draw(syringe, cue('numbed') - .25, .8);
     S.draw(S.ell(T.x(300), T.y(250), 372, 330, { c: C.blue, w: 5, r: 2.2 }), cue('first') - .05, .5);
     S.write(S.t('_numb_', 168, 1000, 'note big', { rot: -2 }), cue('first') + .2, { quiet: true });
     // the patient raises a hand
-    S.draw([S.person(892, 742, C.ink, false, { k: 1.5 }), S.line(934, 820, 968, 742, { w: 6 }), S.ell(972, 728, 22, 26, { w: 5 })], cue('If you feel') - .2, .6);
-    S.draw(S.bubble(744, 596, 268, 84, [884, 692], { w: 5 }), cue('say so') - .25, .4);
-    S.write(S.t('“I feel that.”', 768, 612, 'note sm', { rot: -1 }), cue('say so') - .1, { quiet: true });
+    S.draw([S.person(880, 744, C.ink, false, { k: 1.5, arms: [[-36, 104], [54, -4]] }), S.ell(966, 728, 24, 26, { w: 5 })], cue('If you feel') - .2, .6);
+    S.draw(S.bubble(740, 596, 262, 84, [872, 694], { w: 5 }), cue('say so') - .25, .4);
+    S.write(S.t('“I feel that.”', 762, 612, 'note sm', { rot: -1 }), cue('say so') - .1, { quiet: true });
     S.say(S.t('If you feel anything,|_say so._', 76, 1100, 'h sm'), 'If you feel anything');
     S.draw([S.line(566, 798, 634, 796, { c: C.blue, w: 9 }), S.line(601, 764, 599, 832, { c: C.blue, w: 9 })], cue('add more') - .1, .3);
     S.say(S.t('your dentist can add more.', 76, 1292, 'note big'), 'your dentist can add');
@@ -137,7 +143,7 @@ export default function build(ctx) {
     ['54', '24', '5'].forEach((s, i) => S.show(S.t(`~${s}~`, pts[i][0] + 24, pts[i][1] - 62, 'note sm', { rot: 0 }), cue('Often') + .1 + i * .5));
     S.say(S.t('_usually mild,_', 628, 790, 'note big', { rot: -2 }), 'usually mild');
     S.say(S.t('_usually handled by|over-the-counter|pain relievers._', 628, 884, 'note', { rot: -1.5 }), 'usually handled by');
-    S.draw([S.path('M700,1110 q0,-36 36,-36 h84 q36,0 36,36 q0,36 -36,36 h-84 q-36,0 -36,-36 Z', { c: C.blue, w: 5, r: 1 }), S.line(778, 1076, 778, 1144, { c: C.blue, w: 5 })], cue('pain relievers') - .1, .5);
+    S.draw(S.pill(778, 1112, 1.5, { c: C.blue, rot: -16 }), cue('pain relievers') - .1, .5);
     S.show(S.t('~pain on a 0–100 scale · Pak &amp; White 2011~', 76, 1270, 'note xs', { rot: 0 }), t0 + 1.6);
   }
 

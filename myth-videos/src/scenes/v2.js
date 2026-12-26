@@ -29,24 +29,24 @@ export default function build(ctx) {
   /* 2 — say why it feels true before taking it apart */
   { const S = sketch(ctx, p2), t0 = p2.t0, rc = S.rc;
     const k = S.t('*the claim:*', 76, 262, 'h sm', { rot: -2 }); S.write(k, t0 + .3, { step: .12 }); S.underline(k, t0 + .7, { double: true, quiet: true, k: .95 });
-    S.say(S.t('~(and it sounds reasonable)~', 420, 286, 'note', { rot: -2 }), 'it sounds reasonable');
+    S.say(S.t('~(and it sounds reasonable)~', 452, 288, 'note', { rot: -2 }), 'it sounds reasonable');
     const T = S.tooth(60, 540, .56, { jaw: false });
     S.draw([T.body, T.dej, T.fill, T.cap], t0 + .5, 1.4, { quiet: true });
     T.germs.forEach((g, i) => S.draw(g, cue('bacteria hiding') + i * .07, .16, { quiet: i % 4 > 0 }));
     S.say(S.t('bacteria hiding|in a treated tooth…', 60, 1024, 'note', { rot: -1.5 }), 'bacteria hiding in');
     S.say(S.t('~…quietly making|the rest of you sick.~', 470, 440, 'note', { rot: -1.5 }), 'quietly making');
     // the rest of you: a figure, with the bacteria supposedly travelling to it
-    S.draw(S.person(812, 650, C.ink, false, { k: 2.6 }), cue('quietly making') - .5, .7);
+    S.draw(S.person(812, 650, C.ink, false, { k: 2.6, w: 6, arms: [[-37, 106], [37, 106]] }), cue('quietly making') - .5, .7);
     const from = [384, 770], to = [[690, 690], [690, 830], [700, 960]];
     to.forEach((p, i) => S.draw(S.arrow([from, [(from[0] + p[0]) / 2, (from[1] + p[1]) / 2 - 16], p], { c: C.red, w: 4 }), cue('quietly making') + .1 + i * .15, .3, { quiet: i > 0 }));
-    [[812, 650], [800, 770], [760, 786], [826, 850], [784, 980], [864, 786]].forEach(([x, y], i) => S.draw(S.ell(x, y, 26, 26, { c: '#8E1F16', w: 3, r: 1.4, fill: C.red, fs: 'solid' }), cue('rest of you') + i * .09, .16, { quiet: i % 3 > 0 }));
+    [[812, 650], [786, 790], [842, 822], [806, 890], [781, 996], [904, 876]].forEach(([x, y], i) => S.draw(S.ell(x, y, 26, 26, { c: '#8E1F16', w: 3, r: 1.4, fill: C.red, fs: 'solid' }), cue('rest of you') + i * .09, .16, { quiet: i % 3 > 0 }));
   }
 
   /* 3 — where it came from */
   { const S = sketch(ctx, p3), t0 = p3.t0, rc = S.rc;
     S.say(S.t('It traces back|to the *1920s.*', 72, 262), 'It traces back to');
-    S.draw(S.rect(96, 540, 300, 356, { w: 6 }), cue('a dentist') - .3, .5);
-    S.draw([S.ell(246, 672, 112, 132, { w: 6 }), S.ell(222, 668, 36, 34, { w: 4 }), S.ell(272, 668, 36, 34, { w: 4 }), S.line(240, 666, 254, 666, { w: 4 }), S.curve([[222, 712], [246, 702], [270, 712]], { w: 6 }),
+    S.draw([S.rect(96, 540, 300, 356, { w: 6 }), S.rect(114, 558, 264, 320, { w: 2.5, r: .8, c: C.pencil }), S.poly([[132, 538], [246, 496], [360, 538]], { w: 3, r: .7, c: C.pencil }), S.ell(246, 495, 12, 12, { w: 3, fill: C.ink, fs: 'solid' })], cue('a dentist') - .3, .5);
+    S.draw([S.ell(246, 672, 112, 132, { w: 6 }), S.ell(222, 668, 36, 34, { w: 4 }), S.ell(272, 668, 36, 34, { w: 4 }), S.line(240, 666, 254, 666, { w: 4 }), S.curve([[222, 712], [246, 702], [270, 712]], { w: 6 }), S.path('M190,664 Q188,604 246,600 Q304,604 302,664 Q286,636 246,634 Q206,636 190,664 Z', { w: 4, r: .8, fill: C.ink, gap: 5, fw: 2 }),
       S.path('M132,894 Q146,790 246,780 Q346,790 360,894', { w: 6 }), S.shape([[214, 760], [246, 776], [214, 792]], { w: 4, fill: C.ink, gap: 4 }), S.shape([[278, 760], [246, 776], [278, 792]], { w: 4, fill: C.ink, gap: 4 })], cue('a dentist') - .05, .9);
     S.say(S.t('Weston Price', 100, 906, 'note big', { rot: -1.5 }), 'Weston Price');
     S.show(S.t('~dentist~', 102, 972, 'note sm', { rot: 0 }), cue('Weston Price') + .4);
@@ -55,7 +55,7 @@ export default function build(ctx) {
     const xs = [0, 1, 2, 3, 4, 5].map((i) => 84 + i * 160);
     xs.forEach((x, i) => S.draw(S.mini(x, 1060, .17), cue('Countless teeth') - .15 + i * .1, .25, { quiet: i % 3 > 0 }));
     xs.forEach((x, i) => S.draw(S.cross(x + 51, 1130, 46), cue('pulled') - .05 + i * .08, .16, { quiet: i % 3 > 0 }));
-    S.say(S.t('countless teeth were pulled because of it.', 76, 1296, 'note', { rot: -1 }), 'Countless teeth were');
+    S.say(S.t('countless teeth were pulled because of it.', 76, 1272, 'note', { rot: -1 }), 'Countless teeth were');
   }
 
   /* 4 — it was tested again, and it failed */
@@ -109,7 +109,7 @@ export default function build(ctx) {
     S.say(S.t('ask one question:', 546, 854, 'note big', { rot: -2 }), 'ask one question');
     S.draw(S.arrow([[760, 942], [770, 996], [730, 1040]], { c: C.blue }), cue('question') + .2, .3, { quiet: true });
     const q = S.t('_“Where’s the evidence|from this century?”_', 72, 1066, 'h sm'); S.say(q, 'where’s the evidence');
-    S.underline(S.word(q, 'century'), cueEnd('century', 2) + .1, { c: C.blue, double: true });
+    S.underline(S.word(q, 'century'), cueEnd('century', 2) - .3, { c: C.blue, double: true });
   }
 
   /* 8 — last frame: the fact */

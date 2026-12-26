@@ -130,7 +130,7 @@ export function createContext({ stage, video, timing, series }) {
   }
 
   function header(sc) {
-    sc.el.appendChild($(`<div class="hdr">${series.toLowerCase()} <b>#${video.num}</b></div>`));
+    sc.el.appendChild($(`<div class="hdr"><svg viewBox="0 0 28 33"><path d="${GLYPH}"/></svg>${series.toLowerCase()} <b>#${video.num}</b></div>`));
     sc.el.appendChild($(`<div class="prog"><i></i></div>`));
   }
   function decor() {}

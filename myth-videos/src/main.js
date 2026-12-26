@@ -25,7 +25,7 @@ try {
   ctx.seek(parseFloat(params.get('t') || '0'));
 
   window.__seek = (t) => ctx.seek(t);
-  window.__meta = { id: vid, slug: video.slug, duration: ctx.D, fps: 30, sfx: ctx.sfxCues };
+  window.__meta = { id: vid, slug: video.slug, duration: ctx.D, fps: 30, sfx: ctx.sfxCues, pages: ctx.scenes.map((s) => [+s.t0.toFixed(3), +s.t1.toFixed(3)]) };
   window.__ready = true;
 
   // optional live preview: ?play=1 scales the stage to the window and plays with the mixed audio if present

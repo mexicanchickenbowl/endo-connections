@@ -17,7 +17,9 @@ export default function build(ctx) {
   { const S = sketch(ctx, p1);
     S.say(S.t('Pulling a tooth|is a decision|you ^can’t undo.^', 72, 262, 'h lg'), 'Pulling a tooth');
     S.draw(S.mini(120, 760, .46), .1, .7);
-    S.draw(S.arrow([[900, 1010], [850, 1100], [730, 1120], [640, 1040], [650, 910], [760, 850]], { c: C.pencil, w: 8, head: 44 }), cue('you can’t') - .1, .6);
+    // an "undo" arrow, about to be crossed out
+    const undo = [70, 30, -10, -50, -90, -130, -170, -205].map((a) => [760 + 128 * Math.cos(a * Math.PI / 180), 990 + 128 * Math.sin(a * Math.PI / 180)]);
+    S.draw(S.arrow(undo, { c: C.pencil, w: 9, r: .7, head: 46 }), cue('you can’t') - .1, .6);
     S.draw(S.cross(760, 990, 130, { w: 10 }), cue('undo') + .05, .35);
   }
 
@@ -31,7 +33,7 @@ export default function build(ctx) {
       last = S.t(txt, 176, y, 'h sm'); S.say(last, at);
       S.draw(S.check(94, y + 44, .56, { c: C.ink, w: 8 }), cue(at) + .2, .25);
     });
-    S.underline(S.word(last, 'day'), cueEnd('that day') + .1, { kx: 1 });
+    S.underline(S.word(last, 'day'), cueEnd('that day') - .3);
     const tooth = S.mini(130, 930, .36), ghost = S.mini(130, 930, .36, { c: C.pencil, fill: false, w: 3 });
     S.draw(tooth, t0 + .4, .7, { quiet: true });
     S.hide(tooth, cue('gone') - .05, .45); S.draw(ghost, cue('gone') - .05, .5, { quiet: true });
@@ -131,7 +133,7 @@ export default function build(ctx) {
     S.say(S.t('*“Just pull it.”*', 118, 386), 'just pull it');
     S.say(S.t('ask one question:', 300, 630, 'note big', { rot: -2 }), 'ask one question');
     const q = S.t('_“Can this tooth|be saved?”_', 72, 760, 'h lg'); S.say(q, 'can this tooth be');
-    S.underline(S.word(q, 'saved'), cueEnd('be saved', 2) + .1, { c: C.blue, double: true });
+    S.underline(S.word(q, 'saved'), cueEnd('be saved', 2) - .3, { c: C.blue, double: true });
     S.draw(S.buddy(760, 1050, .36, 'happy'), cue('be saved', 2) - .2, .7);
   }
 

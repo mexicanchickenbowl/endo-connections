@@ -2,6 +2,7 @@
 // and pipes screenshots into ffmpeg.
 //   node tools/render.mjs still <vid> <t1> <t2> ...      → out/stills/<vid>_<t>.png (+ contact sheet)
 //   node tools/render.mjs sheet <vid> <every seconds>    → contact sheets across the whole video
+//   node tools/render.mjs pages <vid> [dir]              → one still per page, taken just before the page turns (everything drawn)
 //   node tools/render.mjs video <vid> [workers]          → build/<vid>.video.mp4 (silent) + build/<vid>.meta.json
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -72,6 +73,18 @@ try {
       }
     }
     console.log('stills', files.length, 'duration', meta.duration);
+  } else if (mode === 'pages') {
+    const page = await openPage(browser, port, vid);
+    const meta = await page.evaluate('window.__meta');
+    const dir = rest[0] ? path.resolve(rest[0]) : path.join(ROOT, 'out/stills'); fs.mkdirSync(dir, { recursive: true });
+    let last = 0;
+    for (const [i, [, t1]] of meta.pages.entries()) {
+      const t = Math.min(t1, meta.duration) - (i === meta.pages.length - 1 ? .2 : .04);
+      for (let w = Math.floor(last * 4) / 4; w < t; w += .25) await page.evaluate((x) => window.__seek(x), w);
+      await page.evaluate((x) => window.__seek(x), t); last = t;
+      await page.screenshot({ path: path.join(dir, `${vid}_p${i + 1}.png`), type: 'png' });
+    }
+    console.log('pages', meta.pages.length, '→', dir);
   } else if (mode === 'video') {
     const workers = Number(rest[0] || 3);
     const probe = await openPage(browser, port, vid);
@@ -111,7 +124,7 @@ try {
     segs.filter(Boolean).forEach((s) => fs.unlinkSync(s)); fs.unlinkSync(list);
     console.log(`rendered ${out}: ${total} frames in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
   } else {
-    console.error('usage: render.mjs still|sheet|video <vid> ...');
+    console.error('usage: render.mjs still|sheet|pages|video <vid> ...');
   }
 } finally {
   await browser.close(); srv.close();

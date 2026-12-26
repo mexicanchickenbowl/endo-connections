@@ -32,7 +32,7 @@ export default function build(ctx) {
   { const S = sketch(ctx, p2), t0 = p2.t0, y0 = 960;
     S.say(S.t('A tooth can do|the same thing.', 72, 262), 'A tooth can do');
     S.draw([S.arrow([[124, y0 + 2], [120, 540]], { c: C.pencil, w: 4 }), S.arrow([[120, y0], [980, y0 - 6]], { c: C.pencil, w: 4 })], t0 + .6, .7, { quiet: true });
-    S.show(S.t('~pain~', 40, 490, 'note sm', { rot: -1 }), t0 + 1.2); S.show(S.t('~time~', 880, y0 + 12, 'note sm', { rot: 0 }), t0 + 1.2);
+    S.show(S.t('~pain~', 84, 476, 'note sm', { rot: -1 }), t0 + 1.2); S.show(S.t('~time~', 880, y0 + 12, 'note sm', { rot: 0 }), t0 + 1.2);
     const zig = []; for (let i = 0; i <= 10; i++) zig.push([170 + i * 40, i % 2 ? 620 : 690]);
     S.draw(S.poly(zig, { c: C.red, w: 7, r: .9 }), cue('a bad toothache') - .2, .9);
     S.say(S.t('*a bad toothache*', 200, 536, 'note big', { rot: -1.5 }), 'a bad toothache');
@@ -85,8 +85,13 @@ export default function build(ctx) {
     S.say(S.t('*about half*', 76, 462, 'h num', { rot: -2 }), 'about half');
     S.say(S.t('of adults', 730, 516, 'note big', { rot: -1.5 }), 'of adults');
     S.people(120, 700, (i) => i < 5 ? [C.red, true] : [C.pencil, false]).forEach((p, i) => S.draw(p, cue('about half') + .1 + i * .075, .3, { quiet: i % 5 > 0 }));
-    S.say(S.t('had at least one tooth with|*inflammation at the root.*', 76, 920, 'h xs', { rot: -1 }), 'had at least one');
-    S.show(S.t('~Tibúrcio-Machado et al., Int Endod J 2021 — systematic review~', 76, 1130, 'note xs', { rot: 0 }), cue('worldwide') + .4);
+    S.say(S.t('had at least one tooth with|*inflammation at the root.*', 76, 912, 'h xs', { rot: -1 }), 'had at least one');
+    // what that looks like: a small tooth with a spot at each root tip
+    const T = S.tooth(742, 1060, .34, { deep: true });
+    S.draw([...T.base, T.grey], cue('had at least') + .1, .9, { quiet: true });
+    S.draw([T.lesL, T.lesR], cue('inflammation') + .1, .5);
+    S.draw(S.arrow([[610, 1076], [640, 1240], [T.x(110), T.y(772)]], { c: C.red }), cue('at the root') + .1, .4, { quiet: true });
+    S.show(S.t('~Tibúrcio-Machado et al., Int Endod J 2021 —|systematic review~', 76, 1300, 'note xs', { rot: 0 }), cue('worldwide') + .4);
   }
 
   /* 6 — the way out: it can be found */
@@ -106,7 +111,7 @@ export default function build(ctx) {
   { const S = sketch(ctx, p7);
     S.say(S.t('No pain doesn’t|always mean|no problem.', 72, 262, 'h sm'), 'So no pain doesn’t');
     S.say(S.t('^Sometimes it just|means no alarm.^', 72, 532), 'Sometimes it just');
-    S.draw([...S.alarm(900, 842, .62), ...S.cross(900, 880, 16, { c: C.ink, w: 5 })], cue('no alarm') - .2, .6);
+    S.draw([S.line(786, 843, 1014, 840, { c: C.pencil, w: 4 }), ...S.alarm(900, 842, .62), ...S.cross(900, 877, 14, { c: C.ink, w: 5 })], cue('no alarm') - .2, .6);
     S.say(S.t('if a bad toothache|suddenly disappears —', 76, 812, 'note big', { rot: -1 }), 'If a bad toothache');
     S.say(S.t('_Get it checked|anyway._', 72, 964, 'h lg'), 'get it checked');
     S.say(S.t('and don’t skip check-ups|just because nothing hurts.', 76, 1246, 'note big', { rot: -1 }), 'And don’t skip');

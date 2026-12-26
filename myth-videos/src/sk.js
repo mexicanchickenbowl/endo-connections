@@ -5,6 +5,7 @@ import { $, P } from './lib.js';
 import { OUTER, DEJ, PULP, APEX } from './tooth.js';
 
 export const C = { ink: '#20242E', red: '#DE3A2C', blue: '#2B63C9', pencil: '#8B919B', paper: '#FBF9F2', white: '#FFFFFF' };
+const HL = '#FFDE38';   // highlighter ink, laid down on its own multiply layer so the grid shows through it
 const NS = 'http://www.w3.org/2000/svg';
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 const GUM = 'M30,404 L30,354 Q30,330 56,330 L108,330 Q134,330 142,310 L458,310 Q466,330 492,330 L544,330 Q570,330 570,354 L570,404 Z';
@@ -23,7 +24,7 @@ export function hand(src, cls = 'h') {
       }
       let endHl = false, endCol = false;
       while ((m = tok[tok.length - 1]) && '^*_~'.includes(m)) { if (m === '^') endHl = true; else endCol = true; tok = tok.slice(0, -1); }
-      out += `${i ? ' ' : ''}<span class="w ${col}">${tok}</span>`;
+      out += `${i ? ' ' : ''}<span class="w ${col}">${tok.replace(/([a-z])\?/g, '$1<i class="q">?</i>')}</span>`;
       if (endHl) { hl = false; out += '</span>'; }
       if (endCol) col = '';
     });
@@ -35,10 +36,10 @@ export function hand(src, cls = 'h') {
 export function sketch(ctx, sc) {
   const { tl } = ctx;
   const layer = (cls) => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', '0 0 1080 1920'); s.setAttribute('class', 'art ' + cls); sc.add(s); return s; };
-  const under = layer('under'), over = layer('over');
+  const under = layer('under'), mark = layer('mark'), over = layer('over');
   const rc = rough.svg(under);
   let seed = 1000 * (ctx.scenes.indexOf(sc) + 1);
-  const S = { under, over, rc, sc };
+  const S = { under, mark, over, rc, sc };
 
   /* ── pens ─────────────────────────────────────────────────────────────── */
   const opts = (o = {}) => {
@@ -65,14 +66,20 @@ export function sketch(ctx, sc) {
       gsap.set(p, { autoAlpha: 0 });
     });
   };
+  // a solid backing (no outline) slipped under a hatched shape, so the shape hides whatever was drawn behind it
+  const backing = (d, fill = C.paper) => rc.path(d, opts({ c: 'none', r: .5, fill, fs: 'solid' })).firstElementChild;
+  const backed = (d, o) => { const g = rc.path(d, opts(o)); if (o && o.back) g.insertBefore(backing(d, o.back === true ? C.paper : o.back), g.firstChild); return g; };
   const put = (node, o = {}) => { (o.into ?? (o.layer === 'under' ? under : over)).appendChild(node); prep(node); return node; };
   S.line = (x1, y1, x2, y2, o) => put(rc.line(x1, y1, x2, y2, opts(o)), o);
   S.rect = (x, y, w, h, o) => put(rc.rectangle(x, y, w, h, opts(o)), o);
   S.ell = (cx, cy, w, h, o) => put(rc.ellipse(cx, cy, w, h, opts(o)), o);
-  S.path = (d, o) => put(rc.path(d, opts(o)), o);
+  S.path = (d, o) => put(backed(d, o), o);
   S.curve = (pts, o) => put(rc.curve(pts, opts(o)), o);
   S.poly = (pts, o) => put(rc.linearPath(pts, opts(o)), o);
   S.shape = (pts, o) => put(rc.polygon(pts, opts(o)), o);
+  /** a cushion / capsule: a stadium of thickness `th` between two points */
+  S.pad = (x1, y1, x2, y2, th, o) => { const L = Math.hypot(x2 - x1, y2 - y1), nx = -(y2 - y1) / L * th / 2, ny = (x2 - x1) / L * th / 2, r = th / 2;
+    return S.path(`M${x1 + nx},${y1 + ny} L${x2 + nx},${y2 + ny} A${r},${r} 0 0 0 ${x2 - nx},${y2 - ny} L${x1 - nx},${y1 - ny} A${r},${r} 0 0 0 ${x1 + nx},${y1 + ny} Z`, o); };
   S.group = (nodes, o = {}) => { const g = document.createElementNS(NS, 'g'); (o.into ?? (o.layer === 'under' ? under : over)).appendChild(g); nodes.forEach((n) => g.appendChild(n)); if (o.tf) g.setAttribute('transform', o.tf); return g; };
   /** arrow through points, head at the last one */
   S.arrow = (pts, o = {}) => {
@@ -91,7 +98,8 @@ export function sketch(ctx, sc) {
   /** draw a shape (or several, one after another) starting at `at`, over `dur` seconds in total */
   // anything scheduled outside its own page's time on screen is almost always a cue that matched the wrong phrase
   const chk = (at, what) => { const t = Array.isArray(at) ? [at[0], at[at.length - 1]] : [at]; t.forEach((x) => { if (x < sc.t0 - .3 || x > sc.t1 + .05) console.error(`[${ctx.video.id}] ${what} at ${x.toFixed(2)}s is outside its page (${sc.t0.toFixed(2)}–${sc.t1.toFixed(2)}s)`); }); };
-  S.draw = (node, at, dur = .6, o = {}) => { chk(at, 'draw');
+  const late = (end, what) => { if (end > sc.t1 + .04 && sc.t1 < ctx.D - .01) console.error(`[${ctx.video.id}] ${what} is still drawing at ${end.toFixed(2)}s, after its page turns (${sc.t1.toFixed(2)}s)`); };
+  S.draw = (node, at, dur = .6, o = {}) => { chk(at, 'draw'); late(at + dur, 'draw');
     const ls = [].concat(node).flatMap(leaves);
     const len = ls.map((g) => Math.max(60, +g.lastElementChild.dataset.len || 100));
     const total = len.reduce((a, b) => a + b, 0); let t = at;
@@ -113,7 +121,16 @@ export function sketch(ctx, sc) {
   S.pop = (node, at, o = {}) => { tl.fromTo(node, { scale: o.from ?? .6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: o.dur ?? .45, ease: 'back.out(2)', transformOrigin: '50% 50%' }, at); };
 
   /* ── handwriting ──────────────────────────────────────────────────────── */
-  S.t = (src, x, y, cls = 'h', o = {}) => { const el = hand(src, cls + (o.w ? ' ctr' : '')); P(el, x, y, `transform:rotate(${o.rot ?? -1}deg);${o.w ? `width:${o.w}px;` : ''}${o.style ?? ''}`); sc.add(el); return el; };
+  S.t = (src, x, y, cls = 'h', o = {}) => { const el = hand(src, cls + (o.w ? ' ctr' : '')); P(el, x, y, `transform:rotate(${o.rot ?? -1}deg);${o.w ? `width:${o.w}px;` : ''}${o.style ?? ''}`); sc.add(el); el._rot = o.rot ?? -1; return el; };
+  /** highlighter: one swipe of the marker behind a .hl span, starting at t (two overlapping passes, slanted chisel-tip ends) */
+  const swipe = (h, t, d = .34) => {
+    const el = h.closest('.t'), b = S.box(h), w = h.offsetWidth, hh = h.offsetHeight, th = hh * .5;
+    const g = document.createElementNS(NS, 'g'); g.setAttribute('transform', `translate(${b.cx.toFixed(1)},${b.cy.toFixed(1)}) rotate(${(el._rot ?? 0) - .35}) translate(0,${(hh * .1).toFixed(1)}) skewX(-11)`); mark.appendChild(g);
+    [[0, 1, 0, .6], [1, .8, 2, .55]].forEach(([i, k, dy, a]) => {
+      const n = rc.line(-w / 2 + i * 9, dy, w / 2 - i * 12 + 4, dy - 2, { stroke: HL, strokeWidth: th * k, roughness: 1, bowing: .5, seed: ++seed, disableMultiStroke: true });
+      g.appendChild(n); prep(n); [...n.children].forEach((p) => { p.style.strokeOpacity = a; stroke(p, t + i * .05, d); });
+    });
+  };
   /** write the words on; `times` is one start time (then `step` s per word) or an array of per-word times (narration cues) */
   S.write = (el, times, o = {}) => { chk(times, `write “${el.textContent.slice(0, 24)}”`);
     const ws = [...el.querySelectorAll('.w')]; const step = o.step ?? .1, lead = o.lead ?? .08, T = [];
@@ -124,10 +141,11 @@ export function sketch(ctx, sc) {
     });
     el.querySelectorAll('.hl').forEach((h) => {
       const hw = [...h.querySelectorAll('.w')]; const t = T[ws.indexOf(hw[hw.length - 1])] + (o.hlDelay ?? .22);
-      tl.fromTo(h, { backgroundSize: '0% 100%' }, { backgroundSize: '100% 100%', duration: .32, ease: 'power2.out' }, t);
+      swipe(h, t);
       ctx.sfx('marker', t, .9);
     });
     if (!o.quiet && ws.length) { for (let t = T[0]; t < T[T.length - 1] + .1; t += 1.7) noise('write', t - lead, o.gain ?? .7); }
+    late(T[T.length - 1] + .1, `write “${el.textContent.slice(0, 24)}”`);
     el._times = T;
     return T[T.length - 1] + .24;
   };
@@ -199,21 +217,28 @@ export function sketch(ctx, sc) {
   S.bug = (cx, cy, r = 40, o = {}) => { const legs = []; for (let i = 0; i < 8; i++) { const a = Math.PI * 2 * i / 8 + .3; legs.push(S.line(cx + r * 1.05 * Math.cos(a), cy + r * .8 * Math.sin(a), cx + r * 1.5 * Math.cos(a), cy + r * 1.2 * Math.sin(a), { c: C.red, w: 4, r: .8 })); }
     return [S.ell(cx, cy, r * 2.1, r * 1.6, { c: C.red, w: 5, r: 1.4, fill: C.red, gap: 7, fw: 2.2 }), ...legs, S.ell(cx - r * .32, cy - r * .1, r * .22, r * .22, { c: C.ink, w: 3, fill: C.ink, fs: 'solid' }), S.ell(cx + r * .32, cy - r * .1, r * .22, r * .22, { c: C.ink, w: 3, fill: C.ink, fs: 'solid' })]; };
   /** flame rising from (x, y) */
-  S.flame = (x, y, k = 1) => S.path(`M${x},${y} C${x - 46 * k},${y - 60 * k} ${x + 4 * k},${y - 96 * k} ${x - 6 * k},${y - 164 * k} C${x + 52 * k},${y - 110 * k} ${x + 68 * k},${y - 50 * k} ${x + 36 * k},${y} Z`, { c: C.red, w: 5, r: 1, fill: C.red, gap: 7, fw: 2.2 });
+  S.flame = (x, y, k = 1) => S.path(`M${x},${y} C${x - 46 * k},${y - 60 * k} ${x + 4 * k},${y - 96 * k} ${x - 6 * k},${y - 164 * k} C${x + 52 * k},${y - 110 * k} ${x + 68 * k},${y - 50 * k} ${x + 36 * k},${y} Z`, { c: C.red, w: 5, r: 1, fill: C.red, gap: 7, fw: 2.2, back: true });
   /** ceiling smoke alarm centred on x, hanging from y */
-  S.alarm = (x, y, k = 1) => [S.path(`M${x - 130 * k},${y} Q${x - 120 * k},${y + 78 * k} ${x},${y + 82 * k} Q${x + 120 * k},${y + 78 * k} ${x + 130 * k},${y} Z`, { w: 6, fill: C.white, fs: 'solid' }),
-    S.curve([[x - 70 * k, y + 28 * k], [x, y + 40 * k], [x + 70 * k, y + 28 * k]], { w: 4, c: C.pencil })];
+  S.alarm = (x, y, k = 1) => [
+    S.path(`M${x - 148 * k},${y} L${x + 148 * k},${y} L${x + 142 * k},${y + 16 * k} L${x - 142 * k},${y + 16 * k} Z`, { w: 5, r: .8, fill: C.white, fs: 'solid' }),           // mounting plate
+    S.path(`M${x - 126 * k},${y + 16 * k} Q${x - 122 * k},${y + 84 * k} ${x},${y + 90 * k} Q${x + 122 * k},${y + 84 * k} ${x + 126 * k},${y + 16 * k} Z`, { w: 6, r: 1, fill: C.white, fs: 'solid' }),   // the dome
+    S.curve([[x - 116 * k, y + 38 * k], [x, y + 30 * k], [x + 116 * k, y + 38 * k]], { w: 3.5, r: .7, c: C.pencil }),
+    ...[-3, -2, 2, 3].map((i) => S.line(x + i * 24 * k, y + (50 - Math.abs(i) * 2) * k, x + i * 23 * k, y + (72 - Math.abs(i) * 5) * k, { w: 3.5, r: .6, c: C.pencil }))];   // sounder slots either side of the light
   /** jagged pain burst */
   S.burst = (cx, cy, r = 90, o = {}) => { const n = o.n ?? 9, pts = []; for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n - 1.2, q = i % 2 ? r * .55 : r * (i % 4 ? 1 : .86); pts.push([cx + q * Math.cos(a), cy + q * Math.sin(a)]); }
     return S.shape(pts, { c: C.red, w: 5, r: 1, fill: C.red, gap: 8, fw: 2.2, ...o }); };
   /** zigzag pain marks: [[x,y], ...] polylines */
   S.zap = (x, y, o = {}) => S.poly([[x, y], [x - 18, y - 40], [x + 16, y - 50], [x, y - 96]], { c: C.red, w: 7, r: .8, ...o });
 
-  /* ── stick people (ten in a row for "x in 10") ───────────────────────── */
+  /* ── people (ten in a row for "x in 10") ─────────────────────────────── */
+  // a pictogram: head, rounded shoulders tapering to the hips, two legs; `arms` = [[dx, dy], [dx, dy]] hand positions (in units of k from the head)
   S.person = (x, y, color, filled, o = {}) => {
-    const k = o.k ?? 1, oo = { c: color, w: 6, r: 1.1, seed: Math.round(x * 7 + y) };
-    const parts = [rc.circle(x, y, 50 * k, opts(filled ? { ...oo, fill: color, gap: 6, fw: 2.4 } : oo)), rc.line(x, y + 26 * k, x, y + 96 * k, opts(oo)), rc.line(x - 28 * k, y + 52 * k, x + 28 * k, y + 52 * k, opts(oo)),
-      rc.line(x, y + 96 * k, x - 24 * k, y + 152 * k, opts(oo)), rc.line(x, y + 96 * k, x + 24 * k, y + 152 * k, opts(oo))];
+    const k = o.k ?? 1, oo = { c: color, w: o.w ?? 5.5, r: o.r ?? .9, b: 1, seed: Math.round(x * 7 + y) };
+    const f = filled ? { fill: color, gap: 6.5, fw: 2.4 } : {};
+    const body = `M${x - 31 * k},${y + 66 * k} Q${x - 31 * k},${y + 37 * k} ${x - 6 * k},${y + 36 * k} L${x + 6 * k},${y + 36 * k} Q${x + 31 * k},${y + 37 * k} ${x + 31 * k},${y + 66 * k} L${x + 20 * k},${y + 106 * k} L${x - 20 * k},${y + 106 * k} Z`;
+    const parts = [rc.circle(x, y, 46 * k, opts({ ...oo, ...f })), rc.path(body, opts({ ...oo, ...f })),
+      rc.line(x - 10 * k, y + 108 * k, x - 12 * k, y + 152 * k, opts(oo)), rc.line(x + 10 * k, y + 108 * k, x + 12 * k, y + 152 * k, opts(oo))];
+    (o.arms ?? []).forEach(([ax, ay], i) => { if (ax != null) parts.push(rc.line(x + (i ? 27 : -27) * k, y + 50 * k, x + ax * k, y + ay * k, opts(oo))); });
     const g = S.group(parts, o); parts.forEach(prep); return g;
   };
   S.people = (x, y, colorOf, o = {}) => Array.from({ length: o.n ?? 10 }, (_, i) => { const [c, f] = colorOf(i); return S.person(x + i * (o.step ?? 93), y, c, f, o); });
@@ -249,9 +274,9 @@ export function sketch(ctx, sc) {
     const k = S.t('_the takeaway:_', 76, 270, 'h sm', { rot: -2 }); S.write(k, t0 + .2, { step: .08 });
     const f = S.t(lines, 72, 388, cls); const end = S.write(f, t0 + .4, { step: .07, hlDelay: .1 });
     const b = S.box(f);
-    const m1 = S.t(`~myth #${v.num} of 5:~`, 76, b.b + 44, 'note', { rot: -1.5 }); S.write(m1, end + .05, { step: .05, quiet: true });
-    const m2 = S.t(`~“${v.myth}”~`, 76, b.b + 100, 'h xs', { rot: -1 }); S.write(m2, end + .15, { step: .05, quiet: true }); S.strike(m2, end + .55);
-    const top = Math.max(b.b + 216, 1130);
+    const m1 = S.t(`~myth #${v.num} of 5:~`, 76, b.b + 40, 'note', { rot: -1.5 }); S.write(m1, end + .05, { step: .05, quiet: true });
+    const m2 = S.t(`~“${v.myth}”~`, 76, b.b + 108, 'h xs', { rot: -1 }); S.write(m2, end + .15, { step: .05, quiet: true }); S.strike(m2, end + .55);
+    const top = Math.max(b.b + 228, 1130);
     const src = S.t(['~sources:~', ...sources.map((x) => `~${x}~`)].join('|'), 76, top, 'note xs', { rot: 0 }); S.show(src, t0 + .7);
     const dis = S.t('~General education, not personal dental advice.|Your dentist or endodontist can assess your tooth.~', 76, top + 44 * (sources.length + 1) + 18, 'note xs', { rot: 0 }); S.show(dis, t0 + .85);
     return { f, end };

@@ -74,11 +74,11 @@ export default function build(ctx) {
 
   /* 5 — the guideline, and the real fix */
   { const S = sketch(ctx, p5), t0 = p5.t0;
-    S.draw([S.path('M90,300 L288,300 L340,352 L340,640 L90,640 Z', { w: 6, fill: C.white, fs: 'solid', layer: 'under' }), S.poly([[288, 300], [288, 352], [340, 352]], { w: 5 }),
-      ...[470, 512, 554, 596].map((y, i) => S.line(122, y, i === 3 ? 240 : 308, y - 2, { c: C.pencil, w: 4 }))], t0 + .3, 1.0);
-    S.write(S.t('ADA', 128, 350, 'h sm', { rot: -2 }), cue('American Dental') + .1, { quiet: true });
+    S.draw([S.path('M90,296 L288,296 L340,348 L340,622 L90,622 Z', { w: 6, fill: C.white, fs: 'solid', layer: 'under' }), S.poly([[288, 296], [288, 348], [340, 348]], { w: 5 }),
+      ...[456, 496, 536, 576].map((y, i) => S.line(122, y, i === 3 ? 240 : 308, y - 2, { c: C.pencil, w: 4 }))], t0 + .3, 1.0);
+    S.write(S.t('ADA', 128, 344, 'h sm', { rot: -2 }), cue('American Dental') + .1, { quiet: true });
     S.say(S.t('The American|Dental Association|recommends _against_|antibiotics for|most toothaches.', 384, 288, 'note big', { rot: -1 }), 'the American Dental Association');
-    S.say(S.t('*little benefit, and real risks.*', 76, 668, 'note big', { rot: -1 }), 'little benefit');
+    S.say(S.t('*little benefit, and real risks.*', 76, 672, 'note big', { rot: -1 }), 'little benefit');
     S.say(S.t('~the real fix:~', 76, 776, 'note big', { rot: -1.5 }), 'The real fix');
     S.say(S.t('_Treat the tooth itself._', 72, 848, 'h sm'), 'treating the tooth itself', { reach: 4 });
     const A = S.mini(100, 986, .3, { pulp: C.pencil }); S.draw(A, cue('treating the tooth') - .3, .5, { quiet: true });
@@ -95,9 +95,13 @@ export default function build(ctx) {
     S.draw([S.path('M170,620 q0,-32 32,-32 q32,0 32,32 v176 a56,56 0 1,1 -64,0 Z', { w: 6, fill: C.white, fs: 'solid' }), S.line(202, 650, 202, 810, { c: C.red, w: 16 }), S.ell(202, 842, 64, 64, { c: C.red, w: 4, fill: C.red, fs: 'solid' }),
       ...[660, 700, 740].map((y) => S.line(246, y, 270, y, { w: 4 }))], cue('fever') - .3, .8);
     S.say(S.t('*fever*', 300, 716, 'h sm', { rot: -2 }), 'fever');
-    S.draw([S.ell(760, 716, 236, 276, { w: 6 }), S.ell(716, 680, 20, 22, { w: 4, fill: C.ink, fs: 'solid' }), S.ell(800, 680, 20, 22, { w: 4, fill: C.ink, fs: 'solid' }), S.curve([[716, 790], [740, 772], [766, 788], [790, 772]], { w: 6 })], cue('swelling in') - .4, .7);
-    S.draw([S.ell(864, 786, 104, 120, { c: C.red, w: 6, r: 1.6, fill: C.red, gap: 8, fw: 2.2 })], cue('swelling in') + .1, .5);
-    S.say(S.t('*swelling in your face*', 560, 880, 'note big', { rot: -1.5 }), 'swelling in your face');
+    // a worried face; then one cheek swells out past its outline
+    S.draw([S.ell(760, 716, 236, 276, { w: 6 }), S.curve([[698, 654], [716, 644], [736, 650]], { w: 5 }), S.curve([[784, 650], [804, 644], [822, 654]], { w: 5 }),
+      S.ell(716, 686, 20, 22, { w: 4, fill: C.ink, fs: 'solid' }), S.ell(800, 686, 20, 22, { w: 4, fill: C.ink, fs: 'solid' }), S.curve([[712, 792], [736, 774], [762, 790], [786, 774]], { w: 6 })], cue('swelling in') - .55, .65);
+    const cheek = 'M874,700 Q952,716 942,792 Q928,858 808,842';
+    S.draw([S.path(cheek + ' Q862,800 874,700 Z', { c: 'none', fill: C.red, gap: 8, fw: 2.2, back: true }), S.path(cheek, { w: 6, r: 1 }),
+      ...[[962, 726, 990, 714], [970, 788, 1000, 792], [952, 848, 978, 864]].map(([a, b, c, d]) => S.line(a, b, c, d, { c: C.red, w: 5 }))], cue('swelling in') + .15, .6);
+    S.say(S.t('*swelling in your face*', 536, 884, 'note big', { rot: -1.5 }), 'swelling in your face');
     S.say(S.t('That needs care *right away.*', 76, 972, 'h xs', { rot: -1 }), 'That needs care');
     S.say(S.t('~even then, they work~', 76, 1072, 'note big', { rot: -1 }), 'Even then they work');
     S.say(S.t('_alongside treatment,_|not *instead* of it.', 72, 1146, 'h sm'), 'alongside treatment not');
