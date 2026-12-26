@@ -44,6 +44,10 @@ node render.mjs --theme whiteboard --mode full --cut reel --voice jack --out out
 node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack.mp4 --timings src/timings-reel-jack.json --name short-jack
 ```
 
+Music bed: add `--music <file>` to any `build-audio.mjs` line. The track is levelled to
+`--music-lufs` (default -27), dips while the narrator speaks so it sits about 17 dB under the voice,
+and fades out with the picture. The styles tried so far and their prompts are in `audio/music/options.json`.
+
 The vertical layouts are in `src/full-portrait.js`. They keep the top 250 px and the bottom 430 px
 clear for the Reels header, caption and buttons; add `--captions 0` to render without burned-in captions.
 

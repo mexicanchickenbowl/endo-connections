@@ -1,0 +1,10 @@
+{
+ "model": "eleven_music_v2_5",
+ "parameters": { "instrumental": true, "lyrics_type": "instrumental" },
+ "note": "Three styles auditioned as 32 s samples under the opening of the Jack reel. The chosen one is generated at full length (about 172 s) from its prompt, with a line added on how the energy moves across the piece.",
+ "options": {
+  "A": { "name": "Warm and curious", "prompt": "Instrumental background underscore for a narrated science explainer. Warm, curious and gently optimistic. Soft felt piano motif, light pizzicato strings, gentle marimba and a subtle shaker, around 96 BPM. Sparse and unobtrusive, with no lead melody that would compete with a voice-over. Steady low energy from the first second, no long intro. Crisp modern production. No vocals, no drum fills." },
+  "B": { "name": "Mellow lo-fi", "prompt": "Instrumental mellow lo-fi study beat as a background bed for a voice-over. Warm Rhodes electric piano chords, soft muted kick and brushed snare, round sub bass, light vinyl texture, around 78 BPM. Laid-back, thoughtful and steady, with minimal melody and no build-ups or drops. Consistent low energy from the first second, no long intro. No vocals." },
+  "C": { "name": "Minimal documentary", "prompt": "Instrumental minimal ambient-electronic underscore in the style of a modern science documentary. Soft pulsing synth arpeggio, warm analog pads, sparse piano notes and a light muted-pluck rhythm, around 104 BPM. Calm, thoughtful and quietly forward-moving, very restrained with wide space for narration. Steady from the first second, no long intro. No vocals, no heavy drums." }
+ }
+}
