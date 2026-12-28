@@ -12,8 +12,8 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
 VO_LUFS = -17.0          # narration level inside the mix
-BED_UNDER_VO = -20.0     # music relative to narration while someone is speaking (dB)
-BED_OPEN = -9.0          # music relative to narration when nobody is speaking (intro / end card)
+BED_UNDER_VO = -16.0     # music relative to narration while someone is speaking (dB)
+BED_OPEN = -7.0          # music relative to narration when nobody is speaking (intro / end card)
 OUT_LUFS = -15.0         # final programme loudness
 MUSIC_END = 69.4         # where the music bed's last note has rung out (s)
 SFX = {                  # take, time of the hit inside the file (s), peak level in the mix (dBFS)
