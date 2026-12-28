@@ -60,9 +60,10 @@ const TEX=(()=>{const n=512,c=createCanvas(n,n),x=c.getContext('2d'),im=x.create
  for(let j=0;j<n;j++)for(let i=0;i<n;i++){const u=i/n,v=j/n,k=(L[0](u,v)-.5)*.26+(L[1](u,v)-.5)*.10+(L[2](u,v)-.5)*.13+(L[3](u,v)-.5)*.42+(r()-.5)*.55,o=(j*n+i)*4,b=k>0?255:0;im.data[o]=im.data[o+1]=im.data[o+2]=b;im.data[o+3]=Math.min(255,Math.abs(k)*150)}
  x.putImageData(im,0,0);x.lineWidth=1;for(let i=0;i<900;i++){const a=r()*6.28,X=r()*n,Y=r()*n,l=6+r()*20;x.strokeStyle=r()>.5?'rgba(255,255,255,.10)':'rgba(0,0,0,.08)';x.beginPath();x.moveTo(X,Y);x.quadraticCurveTo(X+Math.cos(a)*l*.5+r()*6,Y+Math.sin(a)*l*.5+r()*6,X+Math.cos(a)*l,Y+Math.sin(a)*l);x.stroke()}
  return c})();
+let RICH=null; // set at the end of the file: stacked edges and materials, see material.js
 const LV=[5,14,34]; // shadow softness levels in px
 let SEED=1;
-function finish(mask,cw,ch,o,res,texAt=[0,0]){ // mask canvas (white alpha) -> lit paper face + shadow set
+function finish(mask,cw,ch,o,res,texAt=[0,0],shp=null){ // mask canvas (white alpha) -> lit paper face + shadow set
  const face=createCanvas(cw,ch),c=face.getContext('2d'),th=(o.thick??3)*res,col=o.color||'cream';
  const sil=(clr,dx,dy)=>{const t=createCanvas(cw,ch),q=t.getContext('2d');q.drawImage(mask,dx,dy);q.globalCompositeOperation='source-in';q.fillStyle=clr;q.fillRect(0,0,cw,ch);return t};
  if(th>.5){const edge=sil(mix(col,o.edge||'ink',o.edge?.0+1:.34),0,0);for(let i=th;i>0;i-=1)c.drawImage(edge,i*.45,i)}
@@ -71,6 +72,7 @@ function finish(mask,cw,ch,o,res,texAt=[0,0]){ // mask canvas (white alpha) -> l
  else{x.drawImage(mask,0,0);x.globalCompositeOperation='source-in';if(o.to){const g=x.createLinearGradient(0,0,(o.gx??.2)*cw,ch);g.addColorStop(0,PAL[col]||col);g.addColorStop(1,PAL[o.to]||o.to);x.fillStyle=g}else x.fillStyle=PAL[col]||col;x.fillRect(0,0,cw,ch)}
  x.globalCompositeOperation='source-atop';
  if(o.paint){x.save();o.paint(x,res);x.restore();x.globalCompositeOperation='source-atop'}
+ if(shp&&RICH&&o.rich!==false&&(o.rough!==0||o.rich)){x.setTransform(1,0,0,1,0,0);RICH(x,{...shp,res,o:shp.o,cw,ch});x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.globalCompositeOperation='source-atop'}
  const lit=o.lit??1,g=x.createLinearGradient(0,0,cw*.35,ch);g.addColorStop(0,`rgba(255,255,255,${.12*lit})`);g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(1,`rgba(4,10,34,${.17*lit})`);x.fillStyle=g;x.fillRect(0,0,cw,ch);
  {const q=hex(col),lum=(q[0]*.3+q[1]*.59+q[2]*.11)/255;x.globalAlpha=(o.tex??.6)*(lum<.2?.5:lum<.4?.75:lum>.8?.7:.9)}x.fillStyle=x.createPattern(TEX,'repeat');x.save();x.translate(...texAt);x.fillRect(-1024,-1024,cw+2048,ch+2048);x.restore();x.globalAlpha=1;
  const rim=(dx,dy,clr)=>{const t=createCanvas(cw,ch),q=t.getContext('2d');q.drawImage(mask,0,0);q.globalCompositeOperation='destination-out';q.drawImage(mask,dx,dy);q.globalCompositeOperation='source-in';q.fillStyle=clr;q.fillRect(0,0,cw,ch);return t};
@@ -81,7 +83,7 @@ function finish(mask,cw,ch,o,res,texAt=[0,0]){ // mask canvas (white alpha) -> l
 const LO=+(process.env.KIT_LO||1); // previews cut the paper at a lower resolution: a fraction of the memory and time
 function bakeShape(shape,o){const b=G.bbox(shape),res=(o.res||(b.w*b.h>9e5?1:1.2))*LO,pad=10+(o.thick??3),cw=Math.ceil((b.w+pad*2)*res),ch=Math.ceil((b.h+pad*2)*res),s=roughen(shape,o.rough??1.4,o.seed||SEED++),m=createCanvas(cw,ch),c=m.getContext('2d');
  c.scale(res,res);c.translate(pad-b.x,pad-b.y);trace(c,s);c.fillStyle='#fff';c.fill('evenodd');
- const p=o.paint;const r=finish(m,cw,ch,{...o,paint:p&&((x,rs)=>{x.scale(rs,rs);x.translate(pad-b.x,pad-b.y);p(x)})},res,[(-b.x*res)%512,(-b.y*res)%512]);
+ const p=o.paint;const r=finish(m,cw,ch,{...o,paint:p&&((x,rs)=>{x.scale(rs,rs);x.translate(pad-b.x,pad-b.y);p(x,rs)})},res,[(-b.x*res)%512,(-b.y*res)%512],{s,b,pad,o});
  return{...r,x:b.x-pad,y:b.y-pad,w:cw/res,h:ch/res,b}}
 const MEAS=createCanvas(8,8).getContext('2d');
 const font=(sz,w=700)=>`${sz}px Int${w}`;
@@ -189,4 +191,5 @@ function holeOf(m){if(m.w*m.h<4e4)return null;const n=40,c=createCanvas(n*4,n*4)
 function mixShadow(m,q,so){const i=Math.min(1,Math.floor(q)),u=q-i,L=[[m.sh[i],1-u],[m.sh[i+1],u]].filter(e=>e[1]>=.02),P=Math.max(...L.map(e=>e[0].p)),a=L[0][0],r=a.c.width/a.w,w=m.w+2*P,h=m.h+2*P,c=createCanvas(Math.ceil(w*r),Math.ceil(h*r)),x=c.getContext('2d');x.scale(c.width/w,c.height/h);for(const[s,al]of L){x.globalAlpha=al*so;x.drawImage(s.c,P-s.p,P-s.p,s.w,s.h)}return{c,p:P,w,h}}
 function resample(p,n){const L=[0],q=[...p,p[0]];for(let i=1;i<q.length;i++)L.push(L[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]));const T=L[L.length-1],o=[];let j=1;for(let i=0;i<n;i++){const d=T*i/n;while(L[j]<d)j++;const u=(d-L[j-1])/((L[j]-L[j-1])||1);o.push([lerp(q[j-1][0],q[j][0],u),lerp(q[j-1][1],q[j][1],u)])}return o}
 function align(a,b){const n=b.length;let best=0,bd=1e18,rev=false;for(const r of[false,true]){const c=r?[...b].reverse():b;for(let k=0;k<n;k+=3){let d=0;for(let i=0;i<n;i+=6){const q=c[(i+k)%n];d+=(a[i][0]-q[0])**2+(a[i][1]-q[1])**2}if(d<bd){bd=d;best=k;rev=r}}}const c=rev?[...b].reverse():b;return a.map((_,i)=>c[(i+best)%n])}
-module.exports={Scene,Node,G,E,PAL,W,H,mix,rng,noise1,lerp,clamp,measure,wrap,font,createCanvas,hex,rgb};
+module.exports={Scene,Node,G,E,PAL,W,H,mix,rng,noise1,lerp,clamp,measure,wrap,font,createCanvas,hex,rgb,TEX,roughen,trace};
+if(process.env.KIT_RICH!=='0')RICH=require('./material.js').enrich;

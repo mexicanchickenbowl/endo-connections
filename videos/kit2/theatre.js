@@ -1,7 +1,7 @@
 // Stage sets, dental props, captions, headlines and source tabs built on paper.js. See GUIDE.md.
 const P=require('./paper.js'),{Scene,G,E,PAL,mix,lerp,clamp,measure,wrap,font,rng,noise1}=P,W=1080,H=1920;
 // Backdrop: the account's blurred gold to navy gradient. Layers: [top colour, bottom colour] pairs from near and dark to far and light.
-const ART=f=>{const p=require('path').join(__dirname,f);return(process.env.KIT_ART||'').split(',').includes(f)||(require('fs').existsSync(p+'.on'))?require(p):null},BACK=ART('backdrop.js'),ANAT=ART('anatomy.js');
+const ART=f=>{const p=require('path').join(__dirname,f);return(process.env.KIT_ART||'').split(',').includes(f)||(require('fs').existsSync(p+'.on'))?require(p):null},BACK=ART('backdrop.js'),ANAT=ART('anatomy.js'),PROPS=ART('props.js');
 const housePaint=(gx=900,gy=430)=>q=>{let g=q.createLinearGradient(0,-60,160,H+60);for(const[o,c]of[[0,'#8a5820'],[.16,'#a5702f'],[.33,'#7d552c'],[.46,'#41352f'],[.58,'#262b3b'],[.78,'#273a5d'],[1,'#31517f']])g.addColorStop(o,c);q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800);
  g=q.createRadialGradient(gx,gy,0,gx,gy,640);g.addColorStop(0,'rgba(226,168,58,.78)');g.addColorStop(.45,'rgba(214,150,48,.36)');g.addColorStop(1,'rgba(214,150,48,0)');q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800);
  g=q.createRadialGradient(120,1050,0,120,1050,760);g.addColorStop(0,'rgba(20,24,40,.42)');g.addColorStop(1,'rgba(20,24,40,0)');q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800)};
@@ -139,3 +139,4 @@ const K={
 };
 module.exports={...P,D,K,ramp,housePaint};
 if(ANAT)ANAT(module.exports); // richer anatomy replaces or extends D and K
+if(PROPS)PROPS(module.exports); // richer instruments, people and documents
