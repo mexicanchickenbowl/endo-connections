@@ -1,0 +1,18 @@
+{
+  "name": "videos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/archivo-narrow": "^6.0.1",
+    "@fontsource/bricolage-grotesque": "^6.0.2",
+    "@fontsource/newsreader": "^6.0.2"
+  }
+}
