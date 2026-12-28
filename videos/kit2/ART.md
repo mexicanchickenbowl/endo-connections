@@ -47,12 +47,16 @@ S.paper(shape,{color:'bone',x,y,paint:c=>{
   M.foil(c,x,y,w,h,{angle:-30,a:.5});                                           // metal sheen over what is there
 }});
 ```
+Bone: a plain `S.paper(shape,{color:'bone'})` gets a real two-layer trabecular lattice by itself. If the sheet has its own paint, call `M.trabecle(c,shape,{seed,pitch:60,open:.7,keep:p=>true})`
+in it (pitch = cell size; `keep` leaves plates of solid bone, for example near the lamina dura or the crest). Never scatter flat ovals for bone.
 `c` is an ordinary canvas context, so gradients, clips and arcs also work. Things that move on their own must be their own sheets; everything else belongs in a paint callback.
 Speed: at most about 60 sheets on stage at once and about six full-screen layers. Hide what is no longer seen (`.hide(t)` or `.exit(t)`).
 Everything is deterministic: use `rng(seed)`, never Math.random.
 
 ## Kit parts
-At about 20:56 UTC the art department switches on, for every video at once: a rich layered backdrop with header relief, ground under the captions and foreground framing; `K.tooth`,
-`K.jaw`, `K.file`, `K.syringe`, `K.clock`, `K.calendar`, `K.study`, `K.stat` and the other props redrawn in rich layered paper (same names, sizes and landmarks); and new close-ups and
-instruments. Their list will then be here; read this section again if you are still working at that time. So spend your effort on the stage, not on the header or the caption ground,
-and draw the hero of your topic yourself with the tools above.
+The rich layered backdrop is on for every video: gold relief behind the headline, haze and arches behind the art, a cross-section ground under the captions, dark corner shapes in front.
+It picks one of six designs per zone from the video's number. `S.opts.backdrop=[header,middle,ground]` (each 0-5) chooses by hand, `S.opts.glowAt=[x,y]` moves the pool of light behind the subject,
+`S.opts.frame=false` drops the dark edge shapes (do that when your art runs edge to edge). So spend your effort on the stage, not on the header or the caption ground.
+At about 20:56 UTC the art department also switches on richer versions of `K.tooth`, `K.jaw`, `K.file`, `K.syringe`, `K.clock`, `K.calendar`, `K.study`, `K.stat` and the other props (same names,
+sizes and landmarks), and new close-ups and instruments. Their list will then be here; read this section again if you are still working at that time. Draw the hero
+of your topic yourself with the tools above.

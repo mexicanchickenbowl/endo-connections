@@ -1,0 +1,121 @@
+// Richer anatomy: replaces K.tooth and K.jaw, adds the missing dentin and pulp outlines, and adds large close-ups.
+// Everything fine is baked once inside paint callbacks (material.js). Switch on with KIT_ART=anatomy.js
+const M=require('./material.js');
+module.exports=T=>{
+const {G,K,D,PAL,mix,lerp,clamp,rng,noise1,hex}=T,{cut,hole,lines,foil}=M;
+const svg=s=>typeof s==='string'?G.svg(s):s,mem=new Map(),once=(k,f)=>{if(!mem.has(k))mem.set(k,f());return mem.get(k)};
+
+// ---------- missing outlines ----------
+D.upperMolarDentin=D.upperMolarDentin||'M-113 56 C-134 98 -156 132 -154 178 C-152 216 -134 240 -112 242 C-88 244 -72 226 -50 212 C-28 230 -6 240 16 238 C40 236 56 218 76 206 C96 222 114 234 132 228 C152 220 158 194 154 168 C146 128 130 96 115 56 C133 0 161 -80 159 -158 C157 -226 142 -282 124 -308 C116 -318 108 -314 105 -302 C95 -236 81 -158 54 -88 C52 -82 44 -82 42 -90 C38 -148 27 -228 10 -294 C5 -312 -8 -312 -13 -294 C-27 -228 -36 -148 -41 -90 C-43 -82 -52 -82 -55 -90 C-79 -158 -93 -238 -105 -302 C-108 -316 -117 -318 -125 -306 C-145 -274 -159 -224 -159 -158 C-159 -80 -133 0 -113 56Z';
+D.upperMolarPulp=D.upperMolarPulp||'M-84 74 C-90 100 -98 124 -96 156 C-84 140 -74 126 -56 120 C-30 126 30 128 56 122 C74 128 84 140 96 154 C98 124 92 98 86 72 C90 48 104 10 118 -40 C132 -96 136 -160 130 -220 C126 -258 120 -284 115 -302 C114 -270 114 -220 110 -164 C104 -100 88 -40 66 10 C58 28 44 36 34 30 C24 -20 22 -80 12 -160 C8 -220 2 -270 -2 -294 C-6 -270 -12 -220 -16 -160 C-24 -80 -24 -20 -32 30 C-42 36 -56 28 -64 10 C-84 -40 -100 -100 -106 -164 C-110 -220 -112 -270 -114 -302 C-119 -284 -126 -258 -130 -220 C-136 -160 -132 -96 -118 -40 C-104 10 -90 48 -84 74Z';
+D.premolarDentin=D.premolarDentin||'M-68 -56 C-84 -100 -98 -134 -94 -176 C-90 -212 -74 -238 -50 -246 C-28 -248 -14 -226 2 -218 C18 -230 38 -242 58 -238 C82 -230 96 -204 94 -172 C92 -134 82 -98 68 -56 C78 20 78 108 60 194 C48 252 30 306 8 328 C0 334 -8 330 -15 319 C-41 270 -59 206 -69 128 C-77 60 -75 2 -68 -56Z';
+D.premolarPulp=D.premolarPulp||'M-30 -80 C-40 -110 -50 -140 -52 -178 C-42 -158 -28 -144 0 -142 C26 -144 42 -156 54 -174 C50 -138 40 -110 32 -80 C34 0 30 90 20 180 C14 240 8 284 0 314 C-6 284 -14 240 -20 180 C-32 90 -34 0 -30 -80Z';
+
+// ---------- geometry ----------
+const dense=(p,step=5,closed=true)=>{const q=closed?[...p,p[0]]:p,L=[0];for(let i=1;i<q.length;i++)L.push(L[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]));const Z=L[L.length-1],n=Math.max(4,Math.round(Z/step)),o=[];let j=1;for(let i=0;i<(closed?n:n+1);i++){const d=Z*i/n;while(j<L.length-1&&L[j]<d)j++;const u=(d-L[j-1])/((L[j]-L[j-1])||1);o.push([lerp(q[j-1][0],q[j][0],u),lerp(q[j-1][1],q[j][1],u)])}return o};
+const near=(pts,p)=>{let b=0,d=1e18;for(let i=0;i<pts.length;i++){const e=(pts[i][0]-p[0])**2+(pts[i][1]-p[1])**2;if(e<d){d=e;b=i}}return pts[b]};
+const soft=(p,n=2,closed=true)=>{for(let k=0;k<n;k++)p=p.map((v,i)=>{const a=p[(i-1+p.length)%p.length],b=p[(i+1)%p.length];return!closed&&(i===0||i===p.length-1)?v:[(a[0]+2*v[0]+b[0])/4,(a[1]+2*v[1]+b[1])/4]});return p};
+const inside=(s,x,y)=>{let r=false;for(const p of s)for(let i=0,j=p.length-1;i<p.length;j=i++){const[a,b]=p[i],[c,d]=p[j];if((b>y)!==(d>y)&&x<(c-a)*(y-b)/(d-b)+a)r=!r}return r};
+const cross=(s,y)=>{const o=[];for(const p of s)for(let i=0,j=p.length-1;i<p.length;j=i++){const[a,b]=p[i],[c,d]=p[j];if((b>y)!==(d>y))o.push((c-a)*(y-b)/(d-b)+a)}return o.sort((a,b)=>a-b)};
+const nrm=p=>{let A=0;const n=p.length;for(let i=0;i<n;i++){const q=p[(i+1)%n];A+=p[i][0]*q[1]-q[0]*p[i][1]}const g=A>0?1:-1;return p.map((v,i)=>{const a=p[(i-1+n)%n],b=p[(i+1)%n],L=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[g*(b[1]-a[1])/L,-g*(b[0]-a[0])/L]})};
+const between=(P,Q,t,n=3,closed=true)=>soft(P.map((p,i)=>[lerp(p[0],Q[i][0],t),lerp(p[1],Q[i][1],t)]),n,closed);
+const clipHalf=(p,nx,ny,k)=>{const o=[];for(let i=0;i<p.length;i++){const a=p[i],b=p[(i+1)%p.length],u=a[0]*nx+a[1]*ny-k,v=b[0]*nx+b[1]*ny-k;if(u<=0)o.push(a);if(u*v<0){const t=u/(u-v);o.push([lerp(a[0],b[0],t),lerp(a[1],b[1],t)])}}return o};
+const chaikin=(p,n)=>{for(;n-->0;)p=p.flatMap((a,i)=>{const b=p[(i+1)%p.length];return[[a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75]]});return p};
+// a sheet of trabecular bone: rounded cells, size(x,y) = cell diameter there (0 = solid bone)
+const foam=({x0,y0,x1,y1,seed=1,size,strut=7,tries=9000,sq=1})=>{const r=rng(seed),P=[],cell=60,grid=new Map(),key=(x,y)=>Math.floor(x/cell)*4096+Math.floor(y/cell);for(let i=0;i<tries;i++){const x=lerp(x0,x1,r()),y=lerp(y0,y1,r()),q=size(x,y);if(!(q>4))continue;let f=true;const n=Math.ceil(q/cell)+1;for(let a=-n;a<=n&&f;a++)for(let b=-n;b<=n&&f;b++){const L=grid.get((Math.floor(x/cell)+a)*4096+Math.floor(y/cell)+b);if(L)for(const p of L)if((p[0]-x)**2+((p[1]-y)*sq)**2<((p[2]+q)*.5)**2){f=false;break}}if(f){const p=[x,y,q];P.push(p);const k=key(x,y);grid.has(k)?grid.get(k).push(p):grid.set(k,[p])}}
+ const out=[];for(const[x,y,q]of P){const st=typeof strut==='function'?strut(x,y):strut;let poly=[...Array(12)].map((_,i)=>{const a=i/12*6.283+x,R=q*(.66+.22*r());return[x+Math.cos(a)*R,y+Math.sin(a)*R/sq]});for(const[a,b,e]of P){const dx=a-x,dy=b-y;if(Math.abs(dx)>q*3||Math.abs(dy)>q*3)continue;const d=Math.hypot(dx,dy);if(!d||d>q*3)continue;const nx=dx/d,ny=dy/d;poly=clipHalf(poly,nx,ny,x*nx+y*ny+d*q/(q+e)-st/2);if(poly.length<3)break}if(poly.length>2)out.push(chaikin(poly,2))}return out};
+// branching tree kept inside a shape: [points,width] pairs, thin ones first
+const tree=(s,{x,y,a,len,w,depth=4,seed=1,spread=1,curl=.8,m=4,side=.2})=>{const r=rng(seed),out=[],go=(x,y,a,len,w,n)=>{const p=[[x,y]],N=Math.max(3,Math.round(len/7)),bend=(r()-.5)*curl;for(let i=0;i<N;i++){a+=bend/N+(r()-.5)*.14;let k=0,b=a;while(!inside(s,x+Math.cos(b)*(len/N+m),y+Math.sin(b)*(len/N+m))&&k<11){k++;b=a+(k%2?1:-1)*Math.ceil(k/2)*.3}if(k>=11)break;a=b;x+=Math.cos(a)*len/N;y+=Math.sin(a)*len/N;p.push([x,y]);if(n>0&&i>1&&r()<side)go(x,y,a+(r()>.5?1:-1)*(.5+r()*.6)*spread,len*(.35+r()*.3),w*.5,n-1)}if(p.length>1)out.push([p,w]);if(n>0&&w>.6){const q=(.3+r()*.35)*spread;go(x,y,a-q,len*(.55+r()*.25),w*.68,n-1);go(x,y,a+q,len*(.55+r()*.25),w*.64,n-1)}};go(x,y,a,len,w,depth);return out.sort((p,q)=>p[1]-q[1])};
+const veins=(c,list,color,{lift=2,hi='rgba(255,236,214,.6)',a=1,taper=.42,min=.7}={})=>{const k=c.getTransform().a;c.save();c.globalAlpha*=a;c.save();if(lift){c.shadowColor='rgba(24,4,10,.6)';c.shadowBlur=lift*1.5*k;c.shadowOffsetX=lift*.4*k;c.shadowOffsetY=lift*.75*k}for(const[p,w]of list)lines(c,[p],{color,w:Math.max(min,w),taper});c.restore();for(const[p,w]of list)if(w>1.5)lines(c,[p.map(([x,y])=>[x-w*.17,y-w*.21])],{color:hi,w:Math.max(.5,w*.28),taper:.6});c.restore()};
+const isVital=c=>{const[r,g,b]=hex(c);return r>120&&r-g>46&&g-b<48},isDark=c=>{const[r,g,b]=hex(c);return r+g+b<240},isGP=c=>{const[r,g,b]=hex(c);return r>180&&r-g>40&&g-b>=48};
+const smoothLine=p=>G.smooth(p,false)[0];
+
+// ---------- the tooth ----------
+const CEJ={lowerMolar:-56,premolar:-58,incisor:-42,upperMolar:58};
+// centre lines of the canals, tip first: [x, y, half width]
+const canalsOf=(pulp,rd)=>{const n=cross(pulp,rd*200).length/2,o=[],pick=(y,prev,i)=>{const q=cross(pulp,rd*y);let b=null,bd=1e9;for(let j=0;j+1<q.length;j+=2){const m=(q[j]+q[j+1])/2,d=prev===null?(j===2*i?0:1e6):Math.abs(m-prev);if(d<bd){bd=d;b=[m,rd*y,(q[j+1]-q[j])/2]}}return b&&(prev===null||bd<34)?b:null};for(let i=0;i<n;i++){const dn=[],up=[];let p=null;for(let y=200;y<334;y+=5){const b=pick(y,p,i);if(!b)break;p=b[0];dn.push(b)}if(!dn.length)continue;p=dn[0][0];for(let y=195;y>-90;y-=5){const b=pick(y,p,i);if(!b||b[2]>40)break;p=b[0];up.unshift(b)}const l=[...up,...dn].reverse();o.push([l[0],...soft(l,14,false).slice(1)].map((p,k)=>[p[0],l[k][1],l[k][2]]))}return o};
+const geo=kind=>once('geo'+kind,()=>{const rd=kind==='upperMolar'?-1:1,g={rd},out=dense(svg(D[kind])[0],4),cej=CEJ[kind]??-50;g.out=out;g.outShape=svg(D[kind]);
+ const den0=dense(svg(D[kind+'Dentin'])[0],2.6),dn=nrm(den0);let L=0;g.den=den0.map((p,i)=>{L+=2.6;const k=clamp((cej*rd-14-p[1]*rd)/16);return k>0?[p[0]-dn[i][0]*2.6*k*Math.abs(Math.sin(L*Math.PI/12)),p[1]-dn[i][1]*2.6*k*Math.abs(Math.sin(L*Math.PI/12))]:p});
+ const pulp=dense(svg(D[kind+'Pulp'])[0],2.5);g.pulp=pulp;g.pulpShape=[pulp];
+ // enamel: the outline above the cement line, stepped toward the dentin
+ const n=out.length,isE=p=>p[1]*rd<cej*rd;let st=0;for(let i=0;i<n;i++)if(isE(out[i])&&!isE(out[(i-1+n)%n])){st=i;break}const run=[];for(let i=0;i<n&&isE(out[(st+i)%n]);i++)run.push(out[(st+i)%n]);const rq=soft(run.map(p=>near(den0,p)),5,false);g.run=run;g.rq=rq;g.en=t=>between(run,rq,t,3,false);
+ g.rods=run.map((p,i)=>{const q=rq[i],d=Math.hypot(p[0]-q[0],p[1]-q[1])||1,nx=-(p[1]-q[1])/d,ny=(p[0]-q[0])/d;return[0,.2,.4,.6,.8,1].map(u=>[lerp(q[0],p[0],u)+nx*Math.sin(u*6)*1.7,lerp(q[1],p[1],u)+ny*Math.sin(u*6)*1.7])});
+ g.striae=[.14,.26,.38,.5,.62,.74,.86].map((k,j)=>soft(run.map((p,i)=>{const u=Math.abs(i/(run.length-1)-.5)*2,t=clamp(k+(u-.5)*.34);return[lerp(rq[i][0],p[0],t),lerp(rq[i][1],p[1],t)]}),4,false));
+ // dentin: contours and tubules between its outline and the pulp
+ const spread=a=>soft(a.map(p=>near(pulp,p)),70).map(p=>near(pulp,p)),dc=dense(den0,4),dq=soft(spread(dc),3);g.dn=t=>between(dc,dq,t,5);g.near=d=>soft(G.offset([soft(pulp,2)],d)[0],4);
+ const r=rng(5),tb=dense(den0,3.1),tq=spread(tb);g.tub=tb.map((p,k)=>{const q=tq[k],dx=p[0]-q[0],dy=p[1]-q[1],d=Math.hypot(dx,dy);if(d<9)return null;const crown=clamp((40-p[1]*rd)/120),A=d*(.03+.075*crown)*clamp(p[0]/50,-1,1)*rd,j=(r()-.5)*2;return[...Array(9)].map((_,i)=>{const u=.03+i/8*.95,o=Math.sin(u*6.283)*A;return[q[0]+dx*u-dy/d*o+j*u,q[1]+dy*u+dx/d*o]})}).filter(Boolean);
+ g.canals=canalsOf(g.pulpShape,rd);
+ // foramen: a small trumpet from the constriction to the root surface, a little to one side of the tip
+ g.for=g.canals.map((q,i)=>{const[x,y]=q[0],yo=(()=>{const c=cross(svg(D[kind]),0);let Y=y;for(let k=0;k<44&&inside(svg(D[kind]),x+k*.12*(i%2?1:-1),Y);k++)Y+=rd;return Y})(),s=(i%2?1:-1)*(kind==='incisor'||kind==='premolar'?-1:1);return[[[x-2.2,y-rd*8],[x+2.2,y-rd*8],[x+2+s*1.5,y+rd*4],[x+6+s*4,yo+rd*4],[x-6+s*4,yo+rd*4],[x-2+s*1.5,y+rd*4]]]});
+ // vessels: artery and vein up every canal, then a tree in the chamber
+ const top=rd*-1,ch=G.offset([pulp],-3);g.art=[];g.vein=[];g.nerve=[];g.canals.forEach((q,i)=>{const line=(o,f,ph)=>smoothLine(q.filter((_,k)=>k%3===0||k===q.length-1).map(([x,y,w])=>[x+w*(o+.16*Math.sin(y/f+ph)),y]));const A=line(.32,31,i),V=line(-.34,37,i+2),N=line(-.02,46,i+1);g.art.push([A.slice().reverse(),5.4]);g.vein.push([V.slice().reverse(),6]);g.nerve.push([N,4]);
+  const e=q[q.length-1],ca=(p,l,w,sd,sp,k,dp=4)=>tree(ch,{x:p[0],y:p[1],a:top*(Math.PI/2+k),len:l,w,depth:dp,seed:sd,spread:sp,m:3,side:.3}),o=e[0]>8?1:e[0]<-8?-1:0;g.art.push(...ca(A[A.length-1],66,5,21+i*7,1.1,o*.35,5),...ca(A[A.length-1],58,3.6,24+i*7,1.2,-o*.75-.1));g.vein.push(...ca(V[V.length-1],64,5.2,35+i*7,1.2,o*.55,5),...ca(V[V.length-1],60,3.8,38+i*7,1.2,-o*.4+.1));g.nerve.push(...ca(N[N.length-1],72,3,50+i*7,.7,o*.1,3))});
+ for(const k of['art','vein','nerve'])g[k].sort((a,b)=>a[1]-b[1]);
+ const pn=nrm(pulp);g.odo=pulp.filter((_,i)=>i%2===0).map((p,i)=>{const v=pn[i*2];return[[p[0]-v[0]*.6,p[1]-v[1]*.6],[p[0]-v[0]*6.4,p[1]-v[1]*6.4]]}).filter((q,i,a)=>{const p=q[1];return inside(g.pulpShape,p[0],p[1])&&inside(g.pulpShape,p[0]+(q[1][0]-q[0][0])*.9,p[1]+(q[1][1]-q[0][1])*.9)});
+ return g});
+const shareBake=(n,key)=>{const paint=n.o.paint,b0=n.bake;n.bake=()=>{if(n.sp)return n.sp;if(n.o.paint!==paint)return b0();const o=n.o,k=key+[o.color,o.to,o.rough,o.thick,o.rim,o.lit,o.tex,o.res,o.plies,o.mottle].join('|');if(!mem.has(k))mem.set(k,b0());return n.sp=mem.get(k)};return n};
+const paintOuter=(g,f,dentin,pulp)=>c=>{const F=s=>f<0?G.tf(s,{sy:-1}):s,b=G.bbox(g.outShape),rd=g.rd;
+ // cement: warm, darker toward the tip, thickening over the last third, with growth lines
+ const y0=f*rd*-60,y1=f*rd*340,gr=c.createLinearGradient(0,y0,0,y1);gr.addColorStop(0,mix(dentin,'#d8b47c',.5));gr.addColorStop(.6,mix(dentin,'#b98d54',.62));gr.addColorStop(1,'#9c7040');c.fillStyle=gr;c.fillRect(-300,-420,600,860);
+ for(const[d,a]of[[2.6,.34],[4.8,.3],[7.2,.26]])lines(c,F([soft(G.offset(g.outShape,-d)[0],2)]).map(p=>[...p,p[0]]),{color:'#6f4720',w:.9,a});
+ // enamel: four sheets stepping down to the dentin
+ const col=['#fdfbf5','#eee9df','#e0d8c8','#d3c5a8'];cut(c,F([g.run]),{color:col[0],to:mix(col[0],'dentin',.2),lift:3.4,rough:.3,rim:1.1});[.24,.5,.76].forEach((t,i)=>hole(c,F([g.en(t)]),{color:col[i+1],to:mix(col[i+1],'dentin',.24),depth:4.2-i*.5,rough:.35,lip:'rgba(255,255,250,.75)'}));
+ c.save();T_(c,F([g.run]));c.clip();lines(c,F(g.rods),{color:'#a88350',w:.7,a:.2});lines(c,F(g.striae),{color:'#9d7440',w:1,a:.38});lines(c,F(g.striae).map(p=>p.map(([x,y])=>[x+.8,y+1.1])),{color:'#fffdf4',w:.8,a:.5});
+ // gloss on the lit shoulder
+ const gl=g.en(.1),m=gl.length,k0=Math.round(m*(g.rd*f>0?.10:.6)),k1=Math.round(m*(g.rd*f>0?.27:.8));const sh=gl.slice(k0,k1);if(sh.length>4)lines(c,F([sh]),{color:'rgba(255,255,255,.85)',w:4.4,a:.75,taper:.8});c.restore();
+ for(const s of g.for){hole(c,F(s),{color:isDark(pulp)?'#2b140f':mix(pulp,'pdl',.35),depth:3,rough:0})}};
+const T_=(c,s)=>{c.beginPath();for(const p of s){p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath()}};
+const paintDentin=(g,f,dentin,pulp)=>c=>{const F=s=>f<0?G.tf(s,{sy:-1}):s;
+ hole(c,F([g.den]),{color:mix(dentin,'#ffe2a4',.35),to:mix(dentin,'#d9a558',.35),depth:7,rough:0,lip:'rgba(255,248,226,.6)'});
+ hole(c,F([g.dn(.36)]),{color:mix(dentin,'#dcae66',.3),to:mix(dentin,'marrow',.42),depth:5.5,rough:.3,lip:'rgba(255,244,214,.75)'});
+ hole(c,F([g.near(15)]),{color:mix(dentin,'#c08c4a',.55),to:mix(dentin,'#a06a34',.66),depth:5.5,rough:.3,lip:'rgba(255,240,205,.7)'});
+ const A=g.tub.filter((_,i)=>i%2===0),B=g.tub.filter((_,i)=>i%2);lines(c,F(A),{color:'#7c4c1e',w:.95,a:.42});lines(c,F(B),{color:'#fff3d4',w:.9,a:.5});
+ lines(c,F([g.dn(.18),g.dn(.54)]).map(p=>[...p,p[0]]),{color:'#8a5a2a',w:.9,a:.34});
+ cut(c,F([g.near(4.6)]),{color:mix(dentin,'#fff3d8',.7),lift:2.4,rough:.2,rim:.7});
+ for(const s of g.for)hole(c,F(s),{color:isDark(pulp)?'#2b140f':mix(pulp,'pdl',.35),depth:3,rough:0})};
+const paintPulp=(g,f,pulp)=>c=>{const F=s=>f<0?G.tf(s,{sy:-1}):s,FL=l=>l.map(([p,w])=>[F([p])[0],w]),S=F(g.pulpShape),b=G.bbox(S);
+ if(isVital(pulp)){hole(c,S,{color:mix(pulp,'#f0a08c',.24),to:mix(pulp,'pdl',.34),depth:8,rough:0,lip:'rgba(255,214,196,.5)'});
+  hole(c,G.offset(S,-7),{color:mix(pulp,'#7a1f22',.18),to:mix(pulp,'#5c1518',.42),depth:3,rough:0,lip:'rgba(255,200,186,.45)'});
+  lines(c,F(g.odo),{color:mix(pulp,'#ffe4d2',.72),w:1.7,a:.95});lines(c,F(g.odo).map(q=>[q[1],q[1].map((v,i)=>v+.01)]),{color:'#7d2226',w:1.6,a:.8});
+  veins(c,FL(g.vein),'#3f63ad',{lift:2.2,hi:'rgba(196,220,255,.7)'});veins(c,FL(g.art),pulp==='red'?'#ff5a4c':'#e2453c',{lift:2.4,hi:'rgba(255,226,206,.85)'});veins(c,FL(g.nerve),'#f0bf4c',{lift:2,hi:'rgba(255,250,214,.9)',min:.6});
+ }else if(isDark(pulp)){hole(c,S,{color:mix(pulp,'#1c0d0a',.5),to:mix(pulp,'#120706',.6),depth:10,rough:0,lip:'rgba(214,160,108,.45)'});const r=rng(12);for(let i=0;i<150;i++){const x=lerp(b.x,b.x+b.w,r()),y=lerp(b.y,b.y+b.h,r());if(!inside(S,x,y))continue;c.fillStyle=r()>.6?'rgba(168,120,74,.4)':'rgba(96,58,40,.75)';c.beginPath();c.ellipse(x,y,1+r()*2.6,.8+r()*1.6,r()*3,0,7);c.fill()}
+ }else{hole(c,S,{color:mix(pulp,'white',.08),to:mix(pulp,'rust',isGP(pulp)?.28:.08),depth:5,rough:0,lip:'rgba(255,236,206,.7)'});for(const q of g.canals){const L=q.filter((_,i)=>i%3===0);lines(c,F([smoothLine(L.map(([x,y,w])=>[x-w*.34,y]))]),{color:'rgba(255,240,214,.9)',w:3,a:.55,taper:.5});lines(c,F([smoothLine(L.map(([x,y,w])=>[x+w*.42,y]))]),{color:'rgba(120,50,10,.8)',w:2,a:.35,taper:.5})}}};
+K.tooth=(S,{kind='lowerMolar',x=540,y=900,s=1,z=0,pulp='pulp',cut:isCut=true,color='enamel',dentin='dentin',upper=false}={})=>{const g=S.group({x,y,s,z}),p={},U=q=>{const v=svg(q);return upper?G.tf(v,{sy:-1}):v},has=isCut&&D[kind+'Dentin'],q=has||D[kind+'Dentin']?geo(kind):null,f=upper?-1:1,key=['tooth',kind,upper,pulp,dentin,isCut].join();
+ p.outer=S.paper(U(D[kind]),{color,to:mix(color,'dentin',.28),lift:18,thick:5,plies:0,rough:.8,...(q&&color==='enamel'?{paint:has?paintOuter(q,f,dentin,pulp):paintWhole(q,f,dentin),tex:.4}:{})});if(p.outer.o.paint)shareBake(p.outer,key+'o');g.add(p.outer);
+ if(has){p.dentin=shareBake(S.paper(f<0?G.tf([q.den],{sy:-1}):[q.den],{color:dentin,to:mix(dentin,'marrow',.3),lift:0,thick:0,rim:0,plies:0,rough:.25,shadow:0,tex:.45,paint:paintDentin(q,f,dentin,pulp)}),key+'d');p.pulp=shareBake(S.paper(U(D[kind+'Pulp']),{color:pulp,to:mix(pulp,'pdl',.25),lift:0,thick:0,rim:0,plies:0,rough:.2,shadow:0,tex:.35,paint:paintPulp(q,f,pulp)}),key+'p');g.add(p.dentin,p.pulp)}g.parts=p;return g};
+// the uncut outside of the tooth
+const paintWhole=(g,f,dentin)=>c=>{const F=s=>f<0?G.tf(s,{sy:-1}):s,rd=g.rd,y0=f*rd*-60,y1=f*rd*340,gr=c.createLinearGradient(0,y0,0,y1);gr.addColorStop(0,'#ecd6a8');gr.addColorStop(1,'#bd9255');c.fillStyle=gr;c.fillRect(-300,-420,600,860);const R=[];for(let k=1;k<9;k++)R.push(soft(G.offset(g.outShape,-k*7)[0],3));lines(c,F(R).map(p=>[...p,p[0]]),{color:'#8a5f2c',w:1,a:.2});cut(c,F([g.run]),{color:'#fcf8ee',to:'#ead9ba',lift:4,rough:.4});for(const t of[.35,.7])cut(c,F([g.en(t)]),{color:mix('#f6efdf','#fffdf6',t),to:'#efe1c4',lift:3,rough:.6});};
+// ---------- the jaw ----------
+const crestY=(X,gap)=>30-34*Math.pow(Math.abs(((X/gap+.5)%1+1)%1-.5)*2,2.2),gumY=(X,gap)=>-34-150*Math.pow(Math.abs(((X/gap+.5)%1+1)%1-.5)*2,3.2);
+// spongy bone in three depths: a dark marrow floor, a middle sheet and a top sheet, each with real cut-out cells
+const spongy=(c,F,box,{seed=1,size,strut=7,tries=16000,top='bone',to,mid='#b98548',deep='#57301d',lift=7,solid,scale=1})=>{const key='foam'+[seed,box.x,box.y,box.w,box.h,tries,strut,scale].join(),A=once(key+'a'+(solid?solid.key:''),()=>foam({x0:box.x,y0:box.y,x1:box.x+box.w,y1:box.y+box.h,seed,size,strut,tries})),B=once(key+'b'+(solid?solid.key:''),()=>foam({x0:box.x,y0:box.y,x1:box.x+box.w,y1:box.y+box.h,seed:seed+51,size:(x,y)=>size(x,y)*1.12,strut:strut*.8,tries})),R=G.rect(box.x-30,box.y-30,box.w+60,box.h+60);
+ const y0=F(R)[0][0][1],y1=F(R)[0][2][1],g=c.createLinearGradient(0,y0,0,y1);g.addColorStop(0,mix(deep,'#7a3d26',.5));g.addColorStop(1,deep);c.fillStyle=g;c.fillRect(box.x-40,Math.min(y0,y1),box.w+80,Math.abs(y1-y0));
+ const r=rng(seed+9);for(let i=0;i<box.w*box.h/900;i++){const x=lerp(box.x,box.x+box.w,r()),y=lerp(box.y,box.y+box.h,r()),q=(2+r()*5)*scale;c.fillStyle=r()>.55?'rgba(196,120,62,.34)':'rgba(150,40,34,.30)';c.beginPath();c.ellipse(x,F([[[x,y]]])[0][0][1],q,q*.8,0,0,7);c.fill()}
+ cut(c,F([...R,...B]),{color:mid,to:mix(mid,deep,.4),lift:lift,rough:0,rim:.9,sh:.7});cut(c,F([...R,...A]),{color:mix(top,'enamel',.28),to:to||mix(top,'marrow',.55),lift:lift*1.3,rough:0,rim:1.1,sh:.75})};
+const ringLines=(inP,step,fn)=>{const p=dense(inP,step),n=nrm(p);return p.map((v,i)=>fn(v,n[i],i)).filter(Boolean)};
+const jawBone=(f,gap,xs,seed,middle)=>c=>{const ww=1100,F=s=>f<0?G.tf(s,{sy:-1}):s,out=svg(D.lowerMolar)[0],sock=xs.filter(X=>X||middle==='tooth'),dist=(x,y)=>{let d=99;for(const X of sock){const q=near(once('jawOut',()=>dense(out,7)),[x-X,y]);d=Math.min(d,Math.hypot(q[0]+X-x,q[1]-y))}return d};
+ const size=(x,y)=>{const h=y-crestY(x,gap);if(h<26)return 0;let s=clamp(lerp(13,46,Math.pow(clamp((h-26)/420),.75)),0,46);const d=Math.abs(x)<720?dist(x,y):60;if(d<20)return 0;if(d<60)s=Math.min(s,lerp(13,s,(d-20)/40));return s};
+ spongy(c,F,{x:-ww,y:20,w:2*ww,h:600},{seed:seed*3+1,size,strut:6.4,solid:{key:[gap,xs.length,middle].join()}});
+ // cortical crest in three stepped sheets
+ const X=[];for(let x=-ww-20;x<=ww+20;x+=14)X.push(x);const nz=noise1(seed+3);[[44,'#dcb67c','#cda368',5],[31,'#ecd09c','#dfb981',5],[17,'#f7e6c2','#ecd09e',4]].forEach(([h,a,b,l],i)=>cut(c,F([[...X.map(x=>[x,crestY(x,gap)-4]),...X.slice().reverse().map(x=>[x,crestY(x,gap)+h+nz(x/34+i*9)*h*.24])]]),{color:a,to:b,lift:l,rough:.4,rim:1.1}));
+ const CL=[];for(let k=0;k<4;k++)CL.push(X.map(x=>[x,crestY(x,gap)+4+k*8+nz(x/60+k)*2]));lines(c,F(CL),{color:'#8c5f2c',w:1,a:.28});
+ // lamina dura: a dense plate around every socket
+ for(const Q of sock){const mk=d=>[soft(dense(G.offset([out],d)[0].map(([a,b])=>[a+Q,Math.max(b,d>12?crestY(a+Q,gap)+6:24)]),6),2)];cut(c,F(mk(23)),{color:'#e2be86',to:'#c89a5c',lift:6,rough:.5,rim:1.1});cut(c,F(mk(16)),{color:'#fbeccb',to:'#ecd2a2',lift:4,rough:.4,rim:1.2});hole(c,F(mk(9.6)),{color:'#4b2a1f',depth:5,rough:0})}};
+const sockPaint=(f,Q,o)=>c=>{const F=s=>f<0?G.tf(s,{sy:-1}):s,g=c;hole(g,F([o]),{color:'#6a3426',to:'#3d1c15',depth:5,rough:0,lip:'rgba(255,220,170,.35)'});
+ // principal fibres: crestal ones run down to the crest, oblique ones up to the bone, apical ones straight out
+ const out=once('jawOut3',()=>dense(svg(D.lowerMolar)[0],3)),n=once('jawOutN',()=>nrm(out)),r=rng(4),A=[],B=[];out.forEach((p,i)=>{if(p[1]<30)return;const v=n[i],t=p[1]<62?5:p[1]>296?0:-6.5,q=[p[0]+Q+v[0]*9.6,p[1]+v[1]*9.6+t*Math.abs(v[0])];(i%2?A:B).push([[p[0]+Q-v[0],p[1]-v[1]],[(p[0]+Q+q[0])/2+(r()-.5)*1.5,(p[1]+q[1])/2+(r()-.5)*1.5],q])});lines(g,F(A),{color:'#e9a087',w:1.5,a:.95});lines(g,F(B),{color:'#c4634f',w:1.3,a:.9})};
+const gumPaint=(f,gap,seed)=>c=>{const ww=1100,F=s=>f<0?G.tf(s,{sy:-1}):s,X=[];for(let x=-ww-20;x<=ww+20;x+=9)X.push(x);const nz=noise1(seed+11),band=(a,b,w=0)=>[[...X.map(x=>[x,gumY(x,gap)+a]),...X.slice().reverse().map(x=>[x,b(x)+nz(x/26)*w])]],bot=x=>70+10*Math.sin(x/60);
+ // mucosa at the bottom, attached gum above it, free margin on top
+ const gr=c.createLinearGradient(0,f*-180,0,f*80);gr.addColorStop(0,'#e59aa2');gr.addColorStop(1,'#a83f50');c.fillStyle=gr;c.fillRect(-ww-40,-240,2*ww+80,480);
+ const shp=band(-6,bot);for(let i=0;i<30;i++){const x=-ww+(i+.5)*2*ww/30+nz(i)*22;veins(c,tree(shp,{x,y:bot(x)-3,a:-Math.PI/2+nz(i+5)*.6,len:44,w:3.4,depth:4,seed:i+seed*5,spread:1.3,m:3}).map(([p,w])=>[F([p])[0],w]),i%3===2?'#5a6fb4':'#8e2233',{lift:1,a:.75,hi:'rgba(255,200,200,.4)'})}
+ cut(c,F(band(-4,x=>gumY(x,gap)*.25+34,3)),{color:'#e79ca5',to:'#cf7583',lift:5,rough:.5,rim:1.2,paint:q=>{const r=rng(seed+2);for(let i=0;i<5200;i++){const x=lerp(-ww,ww,r()),t=r(),y=lerp(gumY(x,gap)+16,gumY(x,gap)*.25+32,t),k=1.1+r()*1.1;q.fillStyle='rgba(134,38,58,.34)';q.beginPath();q.ellipse(x,f*y,k*1.25,k,0,0,7);q.fill();q.fillStyle='rgba(255,232,230,.5)';q.beginPath();q.ellipse(x+.8,f*y+1.2,k*.9,k*.55,0,0,7);q.fill()}}});
+ cut(c,F(band(-4,x=>gumY(x,gap)+15,1.2)),{color:'#f6bcbf',to:'#e795a0',lift:4,rough:.3,rim:1.3});lines(c,F([X.map(x=>[x,gumY(x,gap)+5.5])]),{color:'rgba(255,244,240,.9)',w:2,a:.6})};
+K.jaw=(S,{x=540,y=960,s=1.12,z=0,pulp='pulp',neighbours=true,upper=false,gap=398,bone=true,seed=4,middle='tooth'}={})=>{const g=S.group({x,y,s,z}),f=upper?-1:1,F=q=>G.tf(svg(q),{sy:f}),p={teeth:[],sockets:[]},xs=neighbours?[-gap,0,gap]:[0],ww=1100,key=['jaw',f,gap,neighbours,seed,middle].join();
+ if(bone){const crest=[];for(let X=-ww;X<=ww;X+=20)crest.push([X,crestY(X,gap)]);
+  p.bone=shareBake(S.paper(F([[...crest,[ww,620],[-ww,620]]]),{color:'bone',to:mix('bone','marrow',.35),lift:16,thick:5,res:1,plies:0,tex:.35,paint:jawBone(f,gap,xs,seed,middle)}),key+'b');g.add(p.bone);
+  for(const X of xs){if(!X&&middle!=='tooth')continue;const o=G.offset(svg(D.lowerMolar),9)[0].map(([a,b])=>[a+X,Math.max(b,26)]);const q=shareBake(S.paper(F([o]),{color:'pdl',lift:0,thick:0,rim:0,rough:.3,shadow:0,plies:0,tex:.3,paint:sockPaint(f,X,o)}),key+'s'+X);p.sockets.push(q);g.add(q)}}
+ const gp=[];for(let X=-ww;X<=ww;X+=12)gp.push([X,gumY(X,gap)]);for(let X=ww;X>=-ww;X-=12){const u=Math.abs(((X/gap+.5)%1+1)%1-.5)*2;gp.push([X,64+10*Math.sin(X/60)-14*u])}
+ p.gum=shareBake(S.paper(F([gp]),{color:'gum',to:mix('gum','pulp',.22),lift:12,thick:5,res:1,plies:0,tex:.35,paint:gumPaint(f,gap,seed)}),key+'g');g.add(p.gum);
+ xs.forEach((X,i)=>{if(!X&&middle!=='tooth'){if(middle==='implant'){p.implant=K.implant(S,{x:0,y:172,s:.94,neck:110,cs:.76});g.add(p.implant)}return}const t=K.tooth(S,{x:X,y:0,s:1,pulp:(!neighbours||i===1)?pulp:'pulp',upper});p.teeth.push(t);g.add(t)});p.tooth=middle==='tooth'?p.teeth[neighbours?1:0]:null;g.parts=p;return g};
+//@@CLOSEUPS
+};
