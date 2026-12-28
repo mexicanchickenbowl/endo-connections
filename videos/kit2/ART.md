@@ -3,6 +3,13 @@
 Museum-quality layered paper relief, moving. Many stacked sheets with visible cut edges and real shadow between them, light raking in from the upper left,
 colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, anatomy an endodontist would admire. Rich, yet one subject reads at a glance on a phone.
 
+## The owner's own notes (these win over everything else here)
+- About the wisdom tooth video, 21:22 UTC: "the tooth looks like it has hair." So: **no hair, fur, bristles, eyelashes or stubble on any tooth, root, tissue or cell, at any size.**
+  A tooth out of the mouth has a white crown and a smooth cream root; its ligament is only a thin rose or gold band at the root's edge.
+  A ligament close up is a row of short, even, parallel bundles tied at BOTH ends (root edge to bone edge). Nothing hangs loose or ends in mid-air. No flesh-colored roots.
+- Look at every frame once the way a stranger would: does anything read as something silly it is not meant to be (hair, legs, fingers, food, a face)? If so, redraw it.
+- "It's a bit too basic. I want you to make the images really good, and I want multiple iterations." "Really high quality, likely to get a lot of views, very useful."
+
 ## What was wrong with the drafts
 - The art filled only the middle of the screen: a small object floating on an empty gradient.
 - Flat shapes with no inner detail; plain dark cards; one stock tooth in the same place again and again.
