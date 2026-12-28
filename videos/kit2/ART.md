@@ -10,6 +10,21 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
 - Look at every frame once the way a stranger would: does anything read as something silly it is not meant to be (hair, legs, fingers, food, a face)? If so, redraw it.
 - "It's a bit too basic. I want you to make the images really good, and I want multiple iterations." "Really high quality, likely to get a lot of views, very useful."
 
+## The producer's notes on single videos (from looking at every one as a stranger would)
+
+- **01, 10.8 s:** the ligament around the root tip: wide, even, parallel bundles that visibly run into bone. No spray of thin straws.
+- **06, 55.6 s:** check that no frame is an empty blue panel.
+- **08, 27 to 36 s:** "Cusp stiffness" sits on the citation. Move it up.
+- **09, 53 to 61 s:** the sinus tract must read as a sinus tract: a small uneven red opening with an orange gutta-percha point tracing it. Never a round pink bump with rings.
+- **17:** roots and the empty socket have a smooth edge now. Keep them so.
+- **19:** frost is chunky ice crystals. Never thin white spikes.
+- **22, 13.9, 16.5 and 27.7 s:** text cut or covered at the plate edge. **56 s:** the dial's 20 and 30 run into "limit" and "avoid". Keep the numbers clear of the words.
+- **24, 22.4 s:** words cut at the frame edge.
+- **28:** the bacterium has a smooth edge. Keep it so.
+- **32, 6.6 s:** a metal file rising out of brown ground with tall pink stalks looks like a hair growing out of skin. Show enough of the root tip that it reads as a tooth, and draw the ligament as short, even bundles.
+- **36, 22.6 and 36 s:** the "Closed apex" plate sits under the citation.
+- **41 version B, opening and cover:** concentric rings around a shiny blue pool look like an eye being poked. Make it a canal at first glance: an oval or ribbon-shaped canal, the cut crown around it, water lying lower and darker, no round highlight. Or open with version A's side view of the paper point dipping into the wet canal.
+
 ## What was wrong with the drafts
 - The art filled only the middle of the screen: a small object floating on an empty gradient.
 - Flat shapes with no inner detail; plain dark cards; one stock tooth in the same place again and again.

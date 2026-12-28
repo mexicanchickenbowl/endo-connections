@@ -94,7 +94,7 @@ S.opts.backdrop=[2,0,1];S.opts.glowAt=[846,640];S.world('house');
 const HX=866,row1=()=>[{k:'premolar',x:28,edge:1378,s:.88},{k:'premolar',x:238,edge:1380,s:.9},{k:'canine',x:446,edge:1396,s:.93},{k:'incisor',x:646,edge:1370,s:.87},{k:'incisor',x:HX,edge:1388,s:1.03,p:'red',les:136},{k:'incisor',x:1092,edge:1388,s:1.03}];
 const s1=set(12),mouth=S.paper(FULL(),{color:'#1c1330',to:'#120d24',lift:0,thick:0,rim:0,rough:0,shadow:0,grainy:false}),J1=upperJaw(row1()),h1=J1.t[4],hero1=J1.parts.teeth[4];
 s1.add(mouth,J1);
-const V1=veil({x:HX-6,y:690,r:1180,ry:1,color:'#343b78',warm:'#fff0d2',ember:'#9c94bc',in:.17,mid:.46,a:1}),P1=pool({x:HX,y:690,r:560,a:.5,seed:1}),R1=pool({x:h1.tip[0],y:h1.tip[1]-10,r:250,a:.5,color:'#ff3b2c',seed:4});
+const V1=veil({x:HX-6,y:690,r:1180,ry:1,color:'#4a5292',warm:'#fff1d6',ember:'#a8a0c8',in:.17,mid:.46,a:1}),P1=pool({x:HX,y:690,r:560,a:.5,seed:1}),R1=pool({x:h1.tip[0],y:h1.tip[1]-10,r:250,a:.5,color:'#ff3b2c',seed:4});
 s1.add(V1,P1,R1);
 const F1=flame({x:h1.tip[0],y:h1.tip[1]+16,h:440,w:250,seed:1,order:195,z:0}),HL=pool({x:HX+4,y:470,r:430,a:.34,seed:1,order:194,fl:.6});
 // embers rise when the flame surges
@@ -102,7 +102,7 @@ const F1=flame({x:h1.tip[0],y:h1.tip[1]+16,h:440,w:250,seed:1,order:195,z:0}),HL
  const u=at('b1','already')-.05,v=at('b1','hurts')-.05;jolt(hero1,u,1.5,7,.07);R1.to(u,{g:1,},.22,'out').to(u+.3,{g:.6},.3,'sine').to(v,{g:1.15},.2,'out').to(v+.3,{g:.75},.4,'sine');F1.to(v,{h:548,w:266},.26,'out').to(v+.26,{h:484,w:254},.7,'spring');S.sfx(v,'thud',.6);
  S.cam.to(at('b1','More'),{s:1.05,x:22,y:-20},2.4,'sine')}
 S.headline('b1',{sub:'What raises the risk, and what helps'});
-S.coverAt=B.b1.t1-.35;S.coverCam={s:1,x:0,y:60};
+S.coverAt=B.b1.t1-.35;S.coverCam={s:1,x:40,y:60};
 
 // ================= b2: a votive stand of one hundred teeth, three of them alight =================
 const T2=B.b2.t0,tBack=at('b2','patients')-.12;
@@ -442,7 +442,7 @@ const lf=S.tag('flare-up',{x:566,y:684,size:46,color:'red',r:14}),ln=S.tag('not 
 {const t=T9,i=at('b9','infection')-.1,c=at('b9','canal')-.1,u=at('b9','cause')-.1,b=at('b9','both')-.12;
  S.cam.to(t-.32,{s:3.4,x:146-540,y:1240-960},.34,'in');s8b.hide(t+.05);s9.show(t+.02);S.cam.to(t+.02,{s:1.5,x:pathAt(.55)[0]-540,y:pathAt(.55)[1]-960},.01,'lin').to(t+.04,{s:1.16,x:28,y:46},1.3,'out').to(i,{s:1.04,x:0,y:6},2.4,'sine');S.sfx(t-.26,'whoosh',.7);
  MB.forEach((m,k)=>{const w=i+k*.032;m.from(w,{s:.1,a:0},.34,'back');m.sway({rot:7+k%4,period:1.9+k%5*.3,phase:k*.13})});G9.to(i,{g:.62},.6,'sine').to(c,{g:1},.25,'out').to(c+.3,{g:.6},.6,'sine');S.sfx(i,'pop',.5);
- TA.to(u,{g:1},.42,'soft');TB.to(u+.12,{g:1},.42,'soft');S.sfx(u,'draw',.5);
+ TA.to(u,{g:1},.42,'soft');TB.to(u+.12,{g:1},.42,'soft');S.sfx(u,'slide',.5);
  F9.to(u+.36,{h:205},.26,'out').to(u+.62,{h:165},.6,'spring');P9.to(u+.36,{g:.95},.2,'out').to(u+.62,{g:.6},.6,'sine');les9.to(b,{s:1.12/Z9},.2,'out').to(b+.2,{s:1/Z9},.5,'spring');lf.from(u+.42,{s:.5,a:0},.36,'back');ln.from(b+.02,{s:.5,a:0},.36,'back');S.sfx(b,'thud',.5)}
 
 // ================= b10: the decision. Whom to warn, and when to open the jar =================
@@ -477,6 +477,6 @@ const r1=S.tag('painful',{x:a10.x,y:1200,size:46,color:'red',r:14}),r2=S.tag('no
  jolt(J10.parts.teeth[1],p,2,7,.07);R10.to(p,{g:1.15},.2,'out').to(p+.3,{g:.7},.5,'sine');F10.to(p,{h:206},.24,'out').to(p+.24,{h:158},.7,'spring');P10.to(p,{g:.95},.2,'out').to(p+.3,{g:.6},.6,'sine');r1.from(p+.02,{y:'+=70',a:0,rot:-6},.42,'back');S.sfx(p,'thud',.5);
  jolt(J10.parts.teeth[2],n,1.4,5,.07);r2.from(n+.02,{y:'+=70',a:0,rot:6},.42,'back');S.sfx(n,'tap',.6);[r1,r2].forEach((k,i)=>k.to(s-.02+i*.05,{y:1420},.32,'in').to(q+.74+i*.1,{y:1200},.44,'back'));
  jar.from(a-.05,{y:'-=460'},.42,'bounce');S.sfx(a+.2,'thud',.6);P10b.to(a,{g:.5},.4);
- por.mer.to(f,{h:104},.5,'out');por.hot.to(f,{a:1},.45,'sine');por.th.to(f,{rot:-112},.12,'out').to(f+.12,{rot:-118},.5,'spring');S.sfx(f,'draw',.4);por.spr.to(q,{a:1},.4,'sine');r3.from(q+.9,{y:'+=60',a:0},.42,'back');S.sfx(q+.95,'tap',.5);
+ por.mer.to(f,{h:104},.5,'out');por.hot.to(f,{a:1},.45,'sine');por.th.to(f,{rot:-112},.12,'out').to(f+.12,{rot:-118},.5,'spring');S.sfx(f,'flip',.45);por.spr.to(q,{a:1},.4,'sine');r3.from(q+.9,{y:'+=60',a:0},.42,'back');S.sfx(q+.95,'tap',.5);
  jar.to(q-.02,{y:'-=70',rot:6},.24,'out').to(q+.22,{x:'+=98',y:1170,rot:13},.42,'bounce');P10b.to(q+.1,{g:1},.4,'out');cap10.to(q+.16,{x:'-=74',y:'-=34',rot:-10},.22,'out').to(q+.38,{y:'+=34',rot:0},.3,'bounce');S.sfx(q+.2,'pop',.5)}
 };
