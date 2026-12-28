@@ -1,7 +1,7 @@
 """Free local narration (Chatterbox Turbo, open source). No paid service.
 /opt/tts/cb/bin/python kit2/voice.py <dir> [<dir> ...] [--force]
 Reads script.json (tts per beat), records every beat, checks each take against the script with speech recognition,
-retakes bad ones, then writes narration.flac and timing.json (start and end of every word) into the video folder."""
+retakes bad ones (VSTRICT=1 also retakes lines that are unclear to a listener without the script), then writes narration.flac and timing.json (start and end of every word) into the video folder."""
 import sys,json,os,re,time,copy,hashlib,difflib,warnings,logging
 warnings.filterwarnings('ignore');logging.disable(logging.WARNING)
 import numpy as np,soundfile as sf,torch
@@ -92,6 +92,7 @@ def decode(m,tk):
     tk=torch.cat([tk[tk<6561],torch.tensor([S3GEN_SIL]*3)]).long()
     with torch.inference_mode():w,_=m.s3gen.inference(speech_tokens=tk,ref_dict=m.conds.gen,n_cfm_timesteps=2)
     return m.watermarker.apply_watermark(w.squeeze(0).detach().cpu().numpy(),sample_rate=m.sr).squeeze().astype(np.float32)
+STRICT=os.environ.get('VSTRICT')=='1'
 def main():
     dirs=[a for a in sys.argv[1:] if not a.startswith('--')];force='--force' in sys.argv
     from chatterbox.tts_turbo import ChatterboxTurboTTS
@@ -136,24 +137,28 @@ def main():
         def hear(b,a,want):
             r,_=wm.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),language='en',word_timestamps=True,beam_size=3,initial_prompt='Endodontics. '+b['say'],condition_on_previous_text=False);w=[x for s in r for x in (s.words or [])]
             g=norm(' '.join(x.word for x in w));sm=difflib.SequenceMatcher(None,want,g,autojunk=False).ratio();return w,1-sm
+        def blind(a,want): # VSTRICT=1: is it clear to a listener who has not read the script?
+            if not STRICT:return 0.
+            r,_=wm.transcribe(librosa.resample(a,orig_sr=SR,target_sr=16000),language='en',beam_size=5,condition_on_previous_text=False);g=norm(' '.join(s.text for s in r))
+            return 0. if ''.join(g)==''.join(want) else 1-difflib.SequenceMatcher(None,want,g,autojunk=False).ratio()
         Q=[]
         for b in sc['beats']:
-            txt=(b.get('tts') or b['say']).strip();f=f"{cache}/{hashlib.md5(txt.encode()).hexdigest()[:10]}.wav";q={'b':b,'txt':txt,'f':f,'want':norm(txt),'best':None};Q.append(q)
-            if not force and os.path.exists(f):a,_=sf.read(f,dtype='float32');q['best']=(0,a,*hear(b,a,q['want']))
+            txt=(b.get('tts') or b['say']).strip();f=f"{cache}/{hashlib.md5(txt.encode()).hexdigest()[:10]}.wav";q={'b':b,'txt':txt,'f':f,'want':norm(txt),'best':None,'bl':0.};Q.append(q)
+            if not force and os.path.exists(f):a,_=sf.read(f,dtype='float32');q['bl']=blind(a,q['want']);q['best']=(.6*q['bl'],a,*hear(b,a,q['want']))
         for k in range(5):  # all missing lines together; then only the ones that were not read cleanly
-            todo=[q for q in Q if q['best'] is None or q['best'][0]>.05]
+            todo=[q for q in Q if q['best'] is None or (k<4 if STRICT else True) and q['best'][0]>(.012 if STRICT and k<3 else .05)]
             if not todo:break
             VB=int(os.environ.get('VBATCH','5'))
-            for q,tk in ((q,t) for z in range(0,len(todo),VB) for q,t in zip(todo[z:z+VB],sample(m,[q['txt'] for q in todo[z:z+VB]],[.7 if k<3 else .6]*len(todo[z:z+VB]),100+k*17+len(todo)+z))):
+            for q,tk in ((q,t) for z in range(0,len(todo),VB) for q,t in zip(todo[z:z+VB],sample(m,[q['txt'] for q in todo[z:z+VB]],[.7 if k<3 else .6]*len(todo[z:z+VB]),(700 if STRICT else 100)+k*17+len(todo)+z))):
                 if len(tk)<8:continue
-                a=trim(decode(m,tk));w,er=hear(q['b'],a,q['want']);wps=len(q['want'])/(len(a)/SR);score=er+(.15 if wps>3.9 or wps<1.7 else 0)
-                if q['best'] is None or score<q['best'][0]:q['best']=(score,a,w,er)
+                a=trim(decode(m,tk));w,er=hear(q['b'],a,q['want']);wps=len(q['want'])/(len(a)/SR);bl=blind(a,q['want']);score=er+.6*bl+(.15 if wps>3.9 or wps<1.7 else 0)
+                if q['best'] is None or score<q['best'][0]:q['best']=(score,a,w,er);q['new']=True;q['bl']=bl
                 if score<=.05:sf.write(q['f'],a,SR)
         for q in Q:
             b=q['b'];say=b['say'].split()
             if q['best'] is None:raise SystemExit('no usable take for '+d+' '+b['id'])
             _,a,w,er=q['best']
-            if not os.path.exists(q['f']) or force:sf.write(q['f'],a,SR)
+            if not os.path.exists(q['f']) or force or q.get('new'):sf.write(q['f'],a,SR)
             if er>.08:bad.append({'beat':b['id'],'mismatch':round(er,2),'heard':' '.join(x.word.strip() for x in w)})
             rms=np.sqrt(np.mean(a[np.abs(a)>.01]**2));a=a*(.085/max(rms,1e-4));dur=len(a)/SR
             fd=int(.012*SR);a[:fd]*=np.linspace(0,1,fd);a[-fd:]*=np.linspace(1,0,fd)
@@ -161,5 +166,5 @@ def main():
             g=GAP+(b.get('pause') or 0);out+=[a,np.zeros(int(g*SR),np.float32)];pos+=len(a)/SR+int(g*SR)/SR
         out.append(np.zeros(int((TAIL-GAP)*SR),np.float32));full=np.concatenate(out);sf.write(d+'/narration.flac',full,SR)
         json.dump({'duration':round(len(full)/SR,3),'voice':'Chatterbox Turbo, local, open source','beats':beats},open(d+'/timing.json','w'),indent=1)
-        print(json.dumps({'video':os.path.basename(d),'seconds':round(len(full)/SR,1),'took':round(time.time()-t0),'check':bad}),flush=True)
+        print(json.dumps({'video':os.path.basename(d),'seconds':round(len(full)/SR,1),'took':round(time.time()-t0),'check':bad,**({'unclear':[q['b']['id'] for q in Q if q['bl']>.02]} if STRICT else {})}),flush=True)
 main()

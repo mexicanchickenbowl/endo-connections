@@ -257,8 +257,9 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,noise1,font})=>{
  T.set(-1,{rot:0}).to(e2+.02,{rot:2.6},.2,'sine').to(e2+.22,{rot:-2.8},.24,'sine').to(e2+.46,{rot:2},.22,'sine').to(s2+.5,{rot:-2.2},.24,'sine').to(x2+.3,{rot:1.6},.24,'sine').to(o2,{rot:-1.4},.4,'sine').to(v2,{rot:.6},.5,'sine');
  // periodontal ligament fibres stretch and snap
  const out=svg(D.lowerMolar)[0],fib=[],r=rng(17);{let d=0;for(let i=1;i<out.length;i++){const[a,b]=[out[i-1],out[i]];d+=Math.hypot(b[0]-a[0],b[1]-a[1]);if(d<7.5||b[1]<34)continue;d=0;const e=out[(i+2)%out.length],l=Math.hypot(e[0]-a[0],e[1]-a[1])||1;let nx=(e[1]-a[1])/l,ny=-(e[0]-a[0])/l;if(nx*0+ny*0,(b[1]>315?ny<0:Math.abs(b[0])>60&&b[0]*nx<0&&Math.abs(b[0])>108))[nx,ny]=[-nx,-ny];fib.push({p:b,w:[b[0]+nx*10,b[1]+ny*10-5],L:16+r()*96,c:r(),k:r()*2-1})}}
- const fd=S.dyn((c,t)=>{const L=lift(t);c.lineCap='round';for(const f of fib){const x=f.p[0],y=f.p[1]-L,[X,Y]=f.w,col=f.c>.5?'#f3b79c':'#d9765c';if(L<f.L){const s=clamp(1-L/140,.35,1);c.strokeStyle='rgba(40,8,10,.45)';c.lineWidth=3.6*s;c.beginPath();c.moveTo(X+1.5,Y+2);c.quadraticCurveTo((X+x)/2+f.k*5,(Y+y)/2+2,x+1.5,y+2);c.stroke();c.strokeStyle=col;c.lineWidth=2.8*s;c.beginPath();c.moveTo(X,Y);c.quadraticCurveTo((X+x)/2+f.k*5,(Y+y)/2,x,y);c.stroke()}
-   else{const q=clamp((L-f.L)/26),l=lerp(f.L*.45,11,E.out(q));c.strokeStyle=col;c.lineWidth=2.6;c.beginPath();c.moveTo(X,Y);c.quadraticCurveTo(X+f.k*7,Y-l*.6,X+f.k*(6+8*q),Y-l);c.stroke();c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+f.k*6,y+l*.6,x+f.k*(5+9*q),y+l*.9);c.stroke()}}},{});
+ // OWNER'S NOTE: nothing on a root may look like hair, so no threads: a smooth band stays on the root, another on the socket wall
+ const fd=S.dyn((c,t)=>{const L=lift(t);c.lineCap=c.lineJoin='round';for(const[key,dy]of[['w',0],['p',-L]]){const run=[];let q=null,pv=null;for(const f of fib){const v=f[key];if(!pv||Math.hypot(v[0]-pv[0],v[1]-pv[1])>60){q=[];run.push(q)}q.push(v);pv=v}
+   c.save();c.translate(0,dy);for(const[col,w]of[['rgba(52,8,12,.5)',10],['#c4564a',7],['rgba(255,208,190,.65)',1.8]]){c.strokeStyle=col;c.lineWidth=w;c.beginPath();for(const r of run)r.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke()}c.restore()}},{});
  j.add(fd);j.kids.splice(j.kids.indexOf(j.parts.sockets[0])+1,0,j.kids.pop());
  const fc=forceps({x:0,y:26,sx:-1.02,sy:1.02,low:true});T.add(fc);fc.a.set(-1,{rot:4});fc.b.set(-1,{rot:-3});fc.squeeze(e2-.1,1,.16,'in');
  // its neighbour kept the tooth: filled canals, sealed access
@@ -276,7 +277,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,noise1,font})=>{
  // slider: the number rides level with the neck of the tooth
  const sl=S.group({x:0,y:0,z:18}),sg=sl.get.bind(sl);sl.get=(p,t)=>p==='y'?LY(v.get('m',t)):sg(p,t);
  sl.add(free([610,-20,940,20],c=>{M.cut(c,svg('M622 0 L650 -8 L892 -8 L928 0 L892 8 L650 8Z'),{color:'#ffe9b0',to:'#c98f2e',lift:0,rough:.2,rim:1.3});M.cut(c,G.rrect(866,-16,20,32,4),{color:'#ffe9b0',to:'#b67a22',lift:4,rough:.2})},{lift:12}));
- const num=S.counter({x:744,y:-78,size:158,dp:1,from:1,color:'#fff6dc',weight:800,lift:12,thick:4}),ng=num.get.bind(num);num.get=(p,t)=>p==='v'?Math.round(Math.min(v.get('m',t),OR+.04)*10-.001)/10:ng(p,t);
+ const num=S.counter({x:744,y:-78,size:158,dp:1,from:1,color:'#fff6dc',weight:800,lift:12,thick:4}),ng=num.get.bind(num);num.get=(p,t)=>p==='v'?Math.min(2.1,Math.round(v.get('m',t)*10)/10):ng(p,t);
  sl.add(num,S.text('odds ratio',{x:746,y:38,size:40,color:'#ffdf9e',lift:5}));sl.show(o2-.12).from(o2-.12,{a:0},.2,'out');S.sfx(o2+.05,'whoosh',.6);S.sfx(v2+.1,'tear',.5);
  const pS=plate('Simple extraction',{x:X0+20,y:1284,size:36,metal:'steel',z:16}).from(s2-.1,{y:'+=140'},.45,'back');S.sfx(s2,'tap',.5);
  // the reference: level 1 runs from the treated tooth to the rule
