@@ -345,7 +345,7 @@ B2.add(bare,...W.map(w=>w.g),seal);P2.add(chest2,B2,sac);
  P1.hide(t+.62);const R=q=>{const e=clamp((q-t)/.62),s=lerp(1,9.5,e*e*e);return clamp((q-t+.12)/.3)*62*HS*s};
  const at=q=>{const e=clamp((q-t)/.62),k=e*e*e;return[lerp(vx,540,k),lerp(vy,960,k)]};
  clipGate(13.9,14.9,q=>{const[x,y]=at(q),r=q>=t+.6?2400:R(q);return G.ellipse(x,y,r,r,90)},t-.1,t+.64);
- S.dyn((c,q)=>{const[x,y]=at(q),r=R(q);c.save();c.strokeStyle='rgba(10,2,10,.55)';for(const[w0,a]of[[60,.18],[34,.26],[16,.4]]){c.globalAlpha=a*clamp((t+.6-q)/.2);c.lineWidth=w0;c.beginPath();c.arc(x,y,r-w0*.4,0,7);c.stroke()}c.restore()},{order:14.95,hud:true}).show(t-.1).hide(t+.62);
+ S.dyn((c,q)=>{const[x,y]=at(q),r=R(q);c.save();c.strokeStyle='rgba(10,2,10,.55)';for(const[w0,a]of[[60,.18],[34,.26],[16,.4]]){c.globalAlpha=a*clamp((t+.6-q)/.2);c.lineWidth=w0;c.beginPath();c.arc(x,y,Math.max(0,r-w0*.4),0,7);c.stroke()}c.restore()},{order:14.95,hud:true}).show(t-.1).hide(t+.62);
  P2.show(t-.1);P2.set(-1e8,{s:1.05,x:-.05*540,y:-.05*960}).to(t+.05,{s:.8,x:.2*540,y:.2*960},.85,'out').to(li+.1,{s:1,x:0,y:0},f-li+.25,'io');
  // gold rims close round the four doors on "limits"
  W.forEach((q,i)=>{q.rim.set(-1e8,{s:1.35,a:0}).to(li+i*.07,{a:1},.12).to(li+i*.07,{s:1},.34,'soft');S.sfx(li+i*.07,'tick',.45)});

@@ -38,12 +38,12 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Ready to post.
 31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
 32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
-33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Being finished: do not post an older copy.
-34. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle. Being finished: do not post an older copy.
+33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Ready to post.
+34. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle. Ready to post.
 35. Cyst or granuloma? (`29-cyst-or-granuloma`): cyst or granuloma. Not ready: pictures still need fixes.
 36. Yellow. Closed. Probably alive. (`31-yellow-tooth-closed-canal`): calcified yellow tooth. Not ready: pictures still need fixes.
 37. Can a crown save it? (`25-good-crown-or-good-root-canal`): crown against root filling. Not ready: pictures still need fixes.
-38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Being finished: do not post an older copy.
+38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Ready to post.
 39. Villain or bystander? (`28-faecalis-villain-or-bystander`): E. faecalis. Not ready: pictures still need fixes.
 40. Filled lateral canal? Look inside. (`30-do-lateral-canals-matter`): lateral canals. Not ready: pictures still need fixes.
 41. Can lesions hurt the heart? (`15-apical-lesion-and-the-heart`): apical lesions and the heart. Not ready: pictures still need fixes.
@@ -111,7 +111,7 @@ Refs: ElAyouti, J Endod 2001. Williams, J Endod 2006. Chang, Restor Dent Endod 2
 
 ## 02-pulpotomy-or-root-canal: Pulpotomy or root canal?
 
-**Being finished: do not post an older copy.** Caption 1810 of 2,200 characters.
+**Being finished: do not post an older copy.** 53 seconds. Caption 1810 of 2,200 characters.
 
 ### Caption
 
@@ -492,7 +492,7 @@ Tsai and Kim, J Endod 2026
 
 ## 08-do-root-canals-make-teeth-brittle: Brittle after a root canal?
 
-**Being finished: do not post an older copy.** 62 seconds. Caption 1669 of 2,200 characters.
+**Ready to post.** 62 seconds. Caption 1669 of 2,200 characters.
 
 ### Caption
 
@@ -548,7 +548,7 @@ Abu-Awwad et al. J Dent 2025
 
 ## 09-cold-or-ept: Cold or EPT?
 
-**Being finished: do not post an older copy.** Caption 1712 of 2,200 characters.
+**Being finished: do not post an older copy.** 59 seconds. Caption 1712 of 2,200 characters.
 
 ### Caption
 
@@ -1194,7 +1194,7 @@ Refs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence
 
 ## 19-ice-cold-saline: Ice-cold rinse, less pain?
 
-**Being finished: do not post an older copy.** 55 seconds. Caption 1641 of 2,200 characters.
+**Ready to post.** 55 seconds. Caption 1641 of 2,200 characters.
 
 ### Caption
 
@@ -2191,7 +2191,7 @@ Ko et al., Restor Dent Endod 2025
 
 ## 34-does-calcium-hydroxide-weaken-roots: Does calcium hydroxide weaken roots?
 
-**Being finished: do not post an older copy.** 56 seconds. Caption 1635 of 2,200 characters.
+**Ready to post.** 56 seconds. Caption 1635 of 2,200 characters.
 
 ### Caption
 
@@ -2254,7 +2254,7 @@ Duggal et al. Eur Arch Paediatr Dent 2017
 
 ## 35-how-big-should-the-apex-be: Bigger apex, better healing?
 
-**Being finished: do not post an older copy.** Caption 1744 of 2,200 characters.
+**Being finished: do not post an older copy.** 61 seconds. Caption 1744 of 2,200 characters.
 
 ### Caption
 

@@ -87,7 +87,8 @@ const tag=(t,sub,o={})=>free(S,[-14,-60,250,74],c=>{cut(c,'M40 -52 L228 -52 Q240
 const outD=dense(BODY,6),boneSize=(x,y)=>{if(inside([BODY],x,y))return 0;const q=near(outD,[x,y]),d=Math.hypot(q[0]-x,q[1]-y);if(d<30)return 0;return lerp(15,58,clamp((d-30)/120))};
 const boneArt=c=>{spongy(c,[-400,-640,440,150],{seed:12,size:boneSize,strut:7,tries:9000,k:.62});
   mc(c,[off(BODY,25)],{color:'#dcb679',to:'#b98748',lift:7,rough:.5,rim:1.2});mc(c,[off(BODY,17.5)],{color:'#f3dcb0',to:'#dab67c',lift:5,rough:.4,rim:1.2});mc(c,[off(BODY,11.5)],{color:'#fff3d8',to:'#ecd3a4',lift:4,rough:.3,rim:1.3});mh(c,[off(BODY,8)],{color:'#6e3527',to:'#33150f',depth:7,rough:.2});
-  const o=dense(BODY,2.7),n=nrm(o),r=rng(3),A=[],Z=[];o.forEach((v,i)=>{if(v[1]>-20)return;const t=v[1]<-360?0:8*Math.abs(n[i][0]),e=[v[0]+n[i][0]*9,v[1]+n[i][1]*9+t];(i%3?A:Z).push([[v[0]-n[i][0],v[1]-n[i][1]],[(v[0]+e[0])/2+(r()-.5)*2,(v[1]+e[1])/2+(r()-.5)*2],e])});ml(c,A,{color:'#e8987f',w:1.25,a:.95});ml(c,Z,{color:'#ffd0b4',w:.9,a:.9})};
+  // the ligament: one smooth band, faint even bundles tied at both ends (loose strokes read as hair)
+  mc(c,[off(BODY,6.9)],{color:'#e8a48d',to:'#c47361',lift:1.4,rough:.1,rim:.8});const o=dense(BODY,3),n=nrm(o);ml(c,o.map((v,i)=>v[1]>-20||i%3?null:[[v[0]+n[i][0]*.6,v[1]+n[i][1]*.6],[v[0]+n[i][0]*6.2,v[1]+n[i][1]*6.2]]).filter(Boolean),{color:'#fff0e2',w:1.1,a:.22})};
 // the tooth itself: facial and palatal canals filled, the second facial canal dark
 const orange=c=>{for(const q of[MB1,PAL_])gutta(c,rod(q.pts,q.w.map(v=>v*.93),.045),q.pts,q.w,.62)},toothArt=(c,cs=[MB1,MB2,PAL_],fill=orange)=>{mc(c,[BODY],{color:'#c79a5c',lift:0,rough:.3,rim:1});c.save();path(c,[BODY]);c.clip();rootFace(c,BODY,cs,{k:.6,yb:-40});fill(c);c.restore();
   mc(c,ENAMEL,{color:'#fdfbf5',to:'#dccfb2',lift:4,rough:.4});mc(c,CORE,{color:'#dfe6ec',to:'#a9b8c8',lift:3,rough:.4})},caseTooth=(o={})=>free(S,[-216,-404,232,222],c=>toothArt(c),{res:2.05,lift:13,tex:.4,...o});
@@ -262,7 +263,7 @@ const xray=(c,{treated=true,mb2=null,lesion=0,bone='#77797f',dim=1}={})=>{const 
  c.save();c.filter='blur(1.2px)';for(const q of bonePat()){path(c,[q]);c.fillStyle='rgba(18,19,26,.42)';c.fill();c.strokeStyle='rgba(226,228,236,.34)';c.lineWidth=1.6;c.stroke()}c.restore();
  const o=[BODY],soft_=(s,col,px)=>{c.save();c.filter=`blur(${px}px)`;path(c,s);c.fillStyle=col;c.fill('evenodd');c.restore()};
  path(c,G.offset(o,13));c.strokeStyle='rgba(250,250,255,.8)';c.lineWidth=4.5;c.save();c.filter='blur(1px)';c.stroke();c.restore();
- if(lesion)soft_(G.blob(LES[0],LES[1],LES[2],LES[2]*.96,{seed:5,amp:.06}),`rgba(8,8,14,${.92*lesion})`,9);
+ if(lesion){const B_=k=>G.blob(LES[0],LES[1],LES[2]*k,LES[2]*.96*k,{seed:5,amp:.025});soft_(B_(1.2),`rgba(96,98,106,${lesion})`,5);soft_(B_(1.035),`rgba(196,198,206,${.5*lesion})`,2);soft_(B_(1),`rgba(8,8,14,${.95*lesion})`,1.6)}
  soft_(G.offset(o,7),'rgba(10,10,16,.9)',1.6);
  const d=c.createLinearGradient(0,-390,0,200);d.addColorStop(0,'#9a9ca4');d.addColorStop(.6,'#c3c5cc');d.addColorStop(1,'#d2d4da');path(c,o);c.fillStyle=d;c.fill();
  c.save();path(c,o);c.clip();for(const k of[4,10,18,28])lines_(c,[[...off(BODY,-k,3),off(BODY,-k,3)[0]]],'rgba(60,62,72,.24)',2);
