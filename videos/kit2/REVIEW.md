@@ -2,6 +2,8 @@
 
 Nine reviewers looked at the newest stills of each redrawn video as a stranger and as an endodontist would. "Drawn" is the time (UTC) of the still they saw: a later version may already have fixed it, so look first. **Must** = fix before the video goes out. **Should** = visible weakness.
 
+**Status, 22:45 UTC:** every must in 02, 08, 09, 10, 11, 19, 20, 22, 23, 24, 34, 35, 36, 37, 38 is fixed (marked **Done**). The kit's ligament (`K.jaw`, `K.apex`) is now one smooth band, so no scene should draw its own loose fibres. The musts still open are in the other videos below.
+
 ## 01: 7 of 10, small fixes
 
 - **Must**, 6.3 s (drawn 21:33): A huge gold '0%' sits on top of the caption 'films missed this in half the premolar canals', so the key sentence cannot be read and the number contradicts it. This is mid-motion (it is a correct 51% by 7.9 s), but it lands on the word that matters. *Fix:* Bring the number in above the caption area, over the lower rows of the grid, and keep it hidden until the count is close to 51%.
@@ -13,7 +15,7 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 02: 6.5 of 10, small fixes
 
-- **Must**, 51.6 s (drawn 21:44): The three canal openings are glossy red balls with a black centre, a white glint and a tapering red tail. They read as red eyeballs or tadpoles, not bleeding canal orifices. *Fix:* Draw each orifice as a small dark hole flush with the chamber floor with a thin irregular smear of blood, with no white glint and no tail.
+- **Done**, 51.6 s (drawn 21:44): The three canal openings are glossy red balls with a black centre, a white glint and a tapering red tail. They read as red eyeballs or tadpoles, not bleeding canal orifices. *Fix:* Draw each orifice as a small dark hole flush with the chamber floor with a thin irregular smear of blood, with no white glint and no tail.
 - **Should**, 0 s (drawn 21:44): The cover picture is hard to decode: two ornate gold and navy doors flank a jagged red ramp inside the tooth. It reads as a red carpet or a volcano between temple doors, not as pulp under a protective layer (same at 13.6 s). *Fix:* Make the red a low rounded pulp swell on the chamber floor and use plainer, thinner leaves so the tooth, chamber and file are recognised first.
 - **Should**, 15.9 s (drawn 21:12): On the word 'stop' in 'The bleeding had to stop', the red is at its highest and widest, so the picture says the opposite. The next still (16.8 s) is already a closed door, so the stop itself may be too quick to see. *Fix:* Have the red sink below the floor and both leaves close on the word 'stop', then hold the closed hatch for about half a second.
 - **Should**, 21.9 s (drawn 21:18): The 25 bleeding teeth are cream blocks with a grained red slab on top and a small gold tag, so they look like tuna sushi or steaks. The count is right (25 of 86). The handle and citation also run across the front row of teeth. *Fix:* Show the same molar top with its cusps visible and a small red dome only in the central opening, and stop the grid above the citation line.
@@ -65,14 +67,14 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 08: 7 of 10, small fixes
 
-- **Must**, 6.2 s (drawn 21:46): The palate is drawn as nested pink and red folds around a tall dark opening, with a small almond-shaped bead at the top. A stranger can easily see a private body part, and a real palate has no dark hole in the middle. *Fix:* Remove the bead and the dark centre, make the palate one even pink surface with 3 or 4 pairs of short sideways ridges behind the front teeth and a thin midline.
+- **Done**, 6.2 s (drawn 21:46): The palate is drawn as nested pink and red folds around a tall dark opening, with a small almond-shaped bead at the top. A stranger can easily see a private body part, and a real palate has no dark hole in the middle. *Fix:* Remove the bead and the dark centre, make the palate one even pink surface with 3 or 4 pairs of short sideways ridges behind the front teeth and a thin midline.
 - **Should**, 36 s (drawn 21:45): The last letter of 'Cusp stiffness' runs into the blurred gold wheel, and the label is squeezed right above the citation (same at 29.7). *Fix:* Move the blurred wheel out of the lower right corner, or shift the label about 40 px left and 15 px up.
 - **Should**, 54.8 s (drawn 21:47): Both pans hold 30 teeth, yet the balance tips to 'Crown', which tells the viewer crowns won. The project's own evidence file says crown and composite did not differ significantly in this trial. *Fix:* Let the beam rock a little to both sides and end level, so the picture says 'small and undecided'.
 - **Should**, 61.5 s (drawn 21:47): In the closing picture the gold cover has dark gaps under both of its arms, so it looks like a crown that is not seated, with open margins. *Fix:* Lower the cover or raise the cut cusps until gold and tooth touch along the whole underside, with no dark gap left.
 
 ## 09: 7 of 10, small fixes
 
-- **Must**, 57.2 s (drawn 21:43): The gum boil under the magnifier is a round pink mound with a pale nub and a white drip in the centre, and it reads as a nipple with a drop of milk. It stays on screen to the end (60.6). *Fix:* Replace the mound with a small flat opening in the gum with an orange gutta-percha point going into it (tracing the sinus tract), with no round bump and no drip.
+- **Done**, 57.2 s (drawn 21:43): The gum boil under the magnifier is a round pink mound with a pale nub and a white drip in the centre, and it reads as a nipple with a drop of milk. It stays on screen to the end (60.6). *Fix:* Replace the mound with a small flat opening in the gum with an orange gutta-percha point going into it (tracing the sinus tract), with no round bump and no drip.
 - **Should**, 25.1 s (drawn 21:16): The signposts half cover the big 87% and 72%, so both numbers are left broken behind the signs while the voice has moved on to vital pulps. *Fix:* Fade out the nets, both percentages and the 'missed' tags completely before the first sign swings in.
 - **Should**, 36.9 s (drawn 21:25): The upper lip in section is a large unlabelled flesh-coloured shape with red chunks, yellow blobs and a red rounded tip. It reads as salami or a drooping body part and pulls the eye away from the tooth. *Fix:* Crop or dim the lip to one flat dark-pink shape at the left edge, without the red chunks, the yellow blobs and the red tip.
 - **Should**, 42.9 s (drawn 21:29): The 'Higher risk' tag sits below the neighbouring lateral incisor, not at the silent front tooth it describes, so it points to the wrong tooth (it may still be sliding in). *Fix:* Centre the tag on the silent central incisor, directly above its bell.
@@ -80,12 +82,12 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 10: 8 of 10, small fixes
 
-- **Must**, 40.8 s (drawn 21:31): The root tip is covered in pale, wavy hairs on both sides (the ligament fibres), so it looks like a furry carrot. This is exactly what the owner complained about, and it fills the screen. *Fix:* Delete the fibre strokes and leave a smooth, plain dark ligament gap between the root surface and the red lesion.
+- **Done**, 40.8 s (drawn 21:31): The root tip is covered in pale, wavy hairs on both sides (the ligament fibres), so it looks like a furry carrot. This is exactly what the owner complained about, and it fills the screen. *Fix:* Delete the fibre strokes and leave a smooth, plain dark ligament gap between the root surface and the red lesion.
 - **Should**, 19.2 s (drawn 21:31): Both pans hold a white tablet that is never named, and the tags say only 'ibuprofen' and 'hydrocodone'. With the sound off, it looks like ibuprofen alone matched the opioid, but the trial gave acetaminophen in both arms. *Fix:* Add a second line, '+ acetaminophen', to both pan tags.
 
 ## 11: 7 of 10, small fixes
 
-- **Must**, 43.9 s (drawn 21:34): The tooth on the scale is not recognisable: the roots are smeared, striped gold ribbons like rabbit ears, on a flat white blob for a crown. It stays like this at 45.4 s. 'Retreat?' below it is dark brown on dark gold and nearly spills off the pan. *Fix:* Swap in the clean upper molar drawing used in the 26 s films, and print 'Retreat?' in cream on a small plate that fits inside the pan.
+- **Done**, 43.9 s (drawn 21:34): The tooth on the scale is not recognisable: the roots are smeared, striped gold ribbons like rabbit ears, on a flat white blob for a crown. It stays like this at 45.4 s. 'Retreat?' below it is dark brown on dark gold and nearly spills off the pan. *Fix:* Swap in the clean upper molar drawing used in the 26 s films, and print 'Retreat?' in cream on a small plate that fits inside the pan.
 - **Should**, 8.2 s (drawn 21:40): The stretched 'Missed canal' root looks like a striped rocket or surfboard, and the short one beside it looks like a loaf of bread. A stranger would not see teeth in this line-up. *Fix:* Keep one normal tooth shape for every suspect, and show the height with a pointer or a stack of blocks under it instead of stretching the root.
 - **Should**, 14 s (drawn 21:31): The lesions in the crowd are round red slices with white specks and a dark rind, so they look like salami or pomegranate slices on striped stumps. The count is right (56 of 100). *Fix:* Remove the specks and rind, and use a plain, soft red glow around each root tip.
 - **Should**, 18.1 s (drawn 21:40): '15,981 teeth' on the folder is tiny and unreadable on a phone, yet it is the proof for the headline 'Bigger study'. *Fix:* Make '15,981 teeth' at least as large as the tray labels and remove the decorative stamps around it.
@@ -154,14 +156,14 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 19: 8 of 10, small fixes
 
-- **Must**, 0 s (drawn 21:50): Rows of white spikes still line the inside of the ice right beside both roots (same at 3.95 s and in patches at 35.6 s). On the first frame they read as bristles or a hairy fringe around the tooth. *Fix:* Replace the remaining spikes with the flat, faceted paper ice already used at 10.9, 17.3 and 53.8 s.
-- **Must**, 10.9 s (drawn 21:51): The ligament around both roots is drawn as loose red strands with blue and red beads, which looks like red hair growing on the root (same drawing at 45.3 s). *Fix:* Draw the ligament as a thin, even band of short parallel paper strips with no loose ends or beads, as in the opening of video 21.
+- **Done**, 0 s (drawn 21:50): Rows of white spikes still line the inside of the ice right beside both roots (same at 3.95 s and in patches at 35.6 s). On the first frame they read as bristles or a hairy fringe around the tooth. *Fix:* Replace the remaining spikes with the flat, faceted paper ice already used at 10.9, 17.3 and 53.8 s.
+- **Done**, 10.9 s (drawn 21:51): The ligament around both roots is drawn as loose red strands with blue and red beads, which looks like red hair growing on the root (same drawing at 45.3 s). *Fix:* Draw the ligament as a thin, even band of short parallel paper strips with no loose ends or beads, as in the opening of video 21.
 - **Should**, 30.7 s (drawn 21:50): The ruler does not say what it measures, and the 302-molar icicle stops at about 2 although the same trial showed a gap of almost 3 (3.3 vs 0.5) at 17 s. The 24-hour note sits only under '1 point', so the two pictures seem to contradict each other. *Fix:* Label the ruler 'points less pain at 24 h' at the top so the time and direction apply to all three hanging shapes.
 - **Should**, 53.8 s (drawn 21:51): The groove on the left of the chewing surface is an oval pit with one long, curved brown tail. It reads as a tadpole, a stray hair or a crack, not as normal tooth anatomy. *Fix:* Replace it with a short, branched groove cut in the same cream paper, with no ringed oval and no dark tail.
 
 ## 20: 8 of 10, small fixes
 
-- **Must**, 54.2 s (drawn 21:33): The ligament around the root tip is a shaggy fringe of loose red strands with beads, and the germs are balls covered in bristles. This is the hair-on-a-root look the owner complained about, and the bristly balls read as viruses, not bacteria. *Fix:* Turn the ligament into a smooth, thin layered band and redraw the germs as plain rods and spheres without bristles.
+- **Done**, 54.2 s (drawn 21:33): The ligament around the root tip is a shaggy fringe of loose red strands with beads, and the germs are balls covered in bristles. This is the hair-on-a-root look the owner complained about, and the bristly balls read as viruses, not bacteria. *Fix:* Turn the ligament into a smooth, thin layered band and redraw the germs as plain rods and spheres without bristles.
 - **Should**, 1.1 s (drawn 21:45): The line under the title promises 'what helps', but the video shows nothing that lowers the risk: the penicillin benefit is not confirmed. The line is also not the one in the script. *Fix:* Use the script's own line: 'More often, the tooth that already hurts'.
 - **Should**, 13.6 s (drawn 21:49): The arches have a comb of short red bristles along their inner edge (also at 17.3, 19.9 and 21.5 s), so the niches look lined with a brush. *Fix:* Remove the comb and leave only the plain stepped paper edge of the arch.
 - **Should**, 15.4 s (drawn 21:49): The 'RR 5.8' sign and the '3 studies' plate hang over the ruler and hide most marks from 2 to 6, so nobody can see that the flame reaches 5.8. *Fix:* Move the sign and plate clear of the ruler, or put the ruler directly beside the flame, so the marks stay readable.
@@ -178,15 +180,15 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 22: 8 of 10, small fixes
 
-- **Must**, 1.9 s (drawn 21:52): The tag reads 'After / birth' and hangs on a red cord right beside the womb. Many viewers, clinicians above all, will read it as 'afterbirth' (the placenta). *Fix:* Change the tag to 'Wait?' or 'After delivery?'.
-- **Must**, 6.3 s (drawn 21:46): A small dark nub sticks out under the unborn baby's bare bottom, behind the heel (also at 1.9, 6.9 and 56.4 s). It is probably the far foot, but it can be mistaken for genitals. The very pale, round back also looks like a separate egg or a second bald head. *Fix:* Delete the nub or draw a clear second foot with toes, and give the back the same skin tone as the arms and legs.
+- **Done**, 1.9 s (drawn 21:52): The tag reads 'After / birth' and hangs on a red cord right beside the womb. Many viewers, clinicians above all, will read it as 'afterbirth' (the placenta). *Fix:* Change the tag to 'Wait?' or 'After delivery?'.
+- **Done**, 6.3 s (drawn 21:46): A small dark nub sticks out under the unborn baby's bare bottom, behind the heel (also at 1.9, 6.9 and 56.4 s). It is probably the far foot, but it can be mistaken for genitals. The very pale, round back also looks like a separate egg or a second bald head. *Fix:* Delete the nub or draw a clear second foot with toes, and give the back the same skin tone as the arms and legs.
 - **Should**, 14.95 s (drawn 21:44): On the smaller card, 'odds ratio, term' does not say what is meant, and the last line '95% CI 1.0 to 3.4' sits on the bottom rim of the card. *Fix:* Write 'odds ratio, full-term babies' and make the card slightly taller so the last line has a margin.
 - **Should**, 27.7 s (drawn 21:44): The two rows of women are the whole comparison (had dental treatment vs needed none), but nothing on screen says which row is which. The small blue bibs are too subtle on a phone, also at 32.6 s. *Fix:* Add a short label to each row: 'dental treatment' above and 'needed none' below.
 - **Should**, 56.4 s (drawn 21:43): The red 'avoid' wedge covers the '4' of '40' on the dial, leaving a stray '0' below it, and the wedge runs into the right edge of the frame. *Fix:* Hide the '40' while the wedge is up and shift the dial left so the whole red wedge has a margin.
 
 ## 23: 7 of 10, small fixes
 
-- **Must**, 48.6 s (drawn 21:43): The fan of flasks looks like a row of beers: amber fizzy liquid with a white foam-like head (still so at 50.75 s, drawn 21:50). The prize ribbon also hangs on the strong end while the voice says no single strength is favoured; the ribbon may be mid-motion. *Fix:* Redraw them as slim, capped irrigation syringes without bubbles or white tops, and drop the ribbon from the middle of the fan or leave it out.
+- **Done**, 48.6 s (drawn 21:43): The fan of flasks looks like a row of beers: amber fizzy liquid with a white foam-like head (still so at 50.75 s, drawn 21:50). The prize ribbon also hangs on the strong end while the voice says no single strength is favoured; the ribbon may be mid-motion. *Fix:* Redraw them as slim, capped irrigation syringes without bubbles or white tops, and drop the ribbon from the middle of the fan or leave it out.
 - **Should**, 6.8 s (drawn 21:38): While the voice says stronger solutions dissolve more, the 1% and 5% bottle labels are hidden behind the title, so the two halves of the dish have no labels until the view pulls back at about 9 s. *Fix:* Put small '1%' and '5%' tags on the rim of the dish from the start of this beat.
 - **Should**, 20.2 s (drawn 21:40): During the camera push the '7' of 72% and the '%' of 81% are cut by the frame edges, and the 1% and 5% tags slide under the handle and the citation. It is mid-motion (fine at 18.9 s), but it happens on the key sentence. *Fix:* Stop the push before the number plates reach the edges, and fade out the 1% and 5% tags before it starts.
 - **Should**, 26 s (drawn 21:13): The Swedish flag and the Dahlstrand Rudin citation are on screen while the two tags still say 1% and 5%. That trial compared 0.5% and 3%; the tags only change later, so a viewer who pauses here sees wrong numbers. *Fix:* Show 0.5% and 3% from the moment the flag and citation appear.
@@ -195,7 +197,7 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 24: 8 of 10, small fixes
 
-- **Must**, 36.9 s (drawn 21:31): The pocket close-up (about 34 to 37 s) is full-frame pink flesh with a deep slit, dark red inner lips and a rod going in. The crown is cropped away, so nothing says tooth, and a stranger can read it as a private body part. *Fix:* Hold the wider framing already used at 39.3 s for the whole beat, with both crowns in view, and never push in closer than that.
+- **Done**, 36.9 s (drawn 21:31): The pocket close-up (about 34 to 37 s) is full-frame pink flesh with a deep slit, dark red inner lips and a rod going in. The crown is cropped away, so nothing says tooth, and a stranger can read it as a private body part. *Fix:* Hold the wider framing already used at 39.3 s for the whole beat, with both crowns in view, and never push in closer than that.
 - **Should**, 48.7 s (drawn 21:33): A shrunken copy of the previous picture ('70 of 112', far too small to read) stays in the centre cell of the shelf at both 46.9 and 48.7 s, among ordinary teeth. *Fix:* Once the pull-back ends, close that cell with a drawer front and then show a plain tooth in it like the others.
 - **Should**, 54.6 s (drawn 21:36): The cabinet door handles between the three windows are almond shapes with a dark vertical slit, so they look like eyes or something ruder. *Fix:* Replace them with plain round brass knobs.
 - **Should**, 63 s (drawn 21:38): The unlabelled blue card under the three signs shows a dark squiggle on a pale oval lying sideways. On the last frame it reads as a moustache or a mouth, not as the false scan line from the opening. *Fix:* Turn the card upright so the root is recognisable and label it 'Scan line', or remove it.
@@ -286,7 +288,7 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 35: 7.5 of 10, small fixes
 
-- **Must**, 40.8 s (drawn 21:26): The bottom middle root slice, a tilted oval with a long gold-lipped slit filled in orange, looks like female genitals. It stands out even at phone size. *Fix:* Replace that slice with a different canal shape, such as two separate round canals or a short kidney-shaped canal.
+- **Done**, 40.8 s (drawn 21:26): The bottom middle root slice, a tilted oval with a long gold-lipped slit filled in orange, looks like female genitals. It stands out even at phone size. *Fix:* Replace that slice with a different canal shape, such as two separate round canals or a short kidney-shaped canal.
 - **Should**, 1.9 s (drawn 21:45): Blurred dark blue shapes in both lower corners of the opening scene look like smudges, and the left one covers the first gold step's window. *Fix:* Remove the two out-of-focus file handles from the corners.
 - **Should**, 26.95 s (drawn 21:26): The files on the cards +2 to +6 all have the same green handle, and so do 'first to bind' and '+3' at 61.2 s. Green is the ISO colour for size 35, so an endodontist will see one size repeated in a video about size steps. *Fix:* Colour the handles in ISO order, for example first to bind white (15), +2 red (25), +3 blue (30), +4 green (35), +5 black (40), +6 white (45).
 - **Should**, 61.2 s (drawn 21:38): The three small icons on the 'Reason?' tag are cryptic at phone size: the canal slice looks like a doughnut or an eye, and the gutta-percha cone looks like a carrot. This is the take-home picture. *Fix:* Replace the icons with the three words from the script: canal, irrigation, obturation.
@@ -301,7 +303,7 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 37: 7.5 of 10, small fixes
 
-- **Must**, 10.4 s (drawn 21:42): Red torn-ligament threads stick out from the sides of the lifted roots and from the empty socket walls; they read as hair or bristles on a tooth, which is the owner's exact complaint. *Fix:* Remove the loose threads and show the torn ligament as a smooth, thin red paper band on the root and socket wall.
+- **Done**, 10.4 s (drawn 21:42): Red torn-ligament threads stick out from the sides of the lifted roots and from the empty socket walls; they read as hair or bristles on a tooth, which is the owner's exact complaint. *Fix:* Remove the loose threads and show the torn ligament as a smooth, thin red paper band on the root and socket wall.
 - **Should**, 16.3 s (drawn 21:47): The '1 point' block lifts the root canal stack level with extraction, so 1.7 stands as high as 2.7; the picture also never says this is average pain out of 10. *Fix:* Keep the 1.7 at its own height with the '1 point' block as a bracket above it, and add 'average pain, 0 to 10'.
 - **Should**, 16.3 s (drawn 21:47): A brown stitched sack is half cut off at the left edge; it is unexplained and could be misread as a body part. *Fix:* Remove the sack, or show a complete sandbag on its rope.
 - **Should**, 31.2 s (drawn 21:35): The 100 sockets look like a tray of cherries or apples, and the large blue tooth hides about a fifth of them, so 1 to 5 in 100 cannot be counted. *Fix:* Make each clot a flat dark red two-root socket shape and move the blue tooth off the grid.
@@ -309,7 +311,7 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 
 ## 38: 8 of 10, small fixes
 
-- **Must**, 11 s (drawn 21:05): The repaired valve in the top left window is a pink flap inside a lip-like ring; it reads as a mouth with its tongue out, or a private body part. *Fix:* Replace it with a clearly man-made repair, such as a white stitched ring or a cloth patch with blue sutures.
+- **Done**, 11 s (drawn 21:05): The repaired valve in the top left window is a pink flap inside a lip-like ring; it reads as a mouth with its tongue out, or a private body part. *Fix:* Replace it with a clearly man-made repair, such as a white stitched ring or a cloth patch with blue sutures.
 - **Should**, 5.5 s (drawn 21:05): Dark blue grass-like blades grow along the base of the background teeth and can read as hair on the gum. *Fix:* Remove the blades and end the teeth in a smooth gum edge.
 - **Should**, 18 s (drawn 21:49): The large pink disc with a dark open slit and folded edges could be misread as a wound or private body part (judged from the small sheet only). *Fix:* Draw three clear cream leaflets with a central gap and attach the disc to the heart with a pointer line so it reads as a valve.
 - **Should**, 33 s (drawn 21:45): The plate reads '1.04, odds ratio, 95% CI', as if 1.04 were the interval; the 0.73 and 1.49 sit apart on the bar. *Fix:* Change the plate to '1.04 odds ratio' with '95% CI 0.73 to 1.49' on the line below.
