@@ -298,3 +298,33 @@ Nine reviewers looked at the newest stills of each redrawn video as a stranger a
 - **Should**, 33.3 s (drawn 21:42): Under the headline 'Closed apex' the root tip looks sliced flat, with the canal running out at nearly full width. The vessels curl away from what looks like an open door, so the picture works against the point. *Fix:* Round off the root tip and taper the canal to a pinhole just before the end, so the vessels visibly find no way in.
 - **Should**, 33.3 s (drawn 21:42): The thick, evenly spaced gold fibres all around the root look like the bristles of a brush or comb, close to the owner's complaint about bristles on roots. *Fix:* Draw the ligament here as a thin smooth band with a few slanted fibres that clearly reach the bone, as in the close-up at 37.5 s.
 - **Should**, 41.9 s (drawn 21:47): The board says '128 of 259 losses, any donor tooth', but nothing on it says the red tiles mean root resorption. Read without the voice, the number has no meaning. *Fix:* Add a small red tag 'root resorption' beside the red rows.
+
+## 37: 7.5 of 10, small fixes
+
+- **Must**, 10.4 s (drawn 21:42): Red torn-ligament threads stick out from the sides of the lifted roots and from the empty socket walls; they read as hair or bristles on a tooth, which is the owner's exact complaint. *Fix:* Remove the loose threads and show the torn ligament as a smooth, thin red paper band on the root and socket wall.
+- **Should**, 16.3 s (drawn 21:47): The '1 point' block lifts the root canal stack level with extraction, so 1.7 stands as high as 2.7; the picture also never says this is average pain out of 10. *Fix:* Keep the 1.7 at its own height with the '1 point' block as a bracket above it, and add 'average pain, 0 to 10'.
+- **Should**, 16.3 s (drawn 21:47): A brown stitched sack is half cut off at the left edge; it is unexplained and could be misread as a body part. *Fix:* Remove the sack, or show a complete sandbag on its rope.
+- **Should**, 31.2 s (drawn 21:35): The 100 sockets look like a tray of cherries or apples, and the large blue tooth hides about a fifth of them, so 1 to 5 in 100 cannot be counted. *Fix:* Make each clot a flat dark red two-root socket shape and move the blue tooth off the grid.
+- **Should**, 42.8 s (drawn 21:18): The decay on the 'Pulled' tooth is a brown oval with a red centre and crumbs, so it looks like an open mouth or a biscuit stuck on a flat cut section. *Fix:* Draw the decay as a jagged brown notch eaten into the cut crown down to the pulp, without the oval rim and crumbs.
+
+## 38: 8 of 10, small fixes
+
+- **Must**, 11 s (drawn 21:05): The repaired valve in the top left window is a pink flap inside a lip-like ring; it reads as a mouth with its tongue out, or a private body part. *Fix:* Replace it with a clearly man-made repair, such as a white stitched ring or a cloth patch with blue sutures.
+- **Should**, 5.5 s (drawn 21:05): Dark blue grass-like blades grow along the base of the background teeth and can read as hair on the gum. *Fix:* Remove the blades and end the teeth in a smooth gum edge.
+- **Should**, 18 s (drawn 21:49): The large pink disc with a dark open slit and folded edges could be misread as a wound or private body part (judged from the small sheet only). *Fix:* Draw three clear cream leaflets with a central gap and attach the disc to the heart with a pointer line so it reads as a valve.
+- **Should**, 33 s (drawn 21:45): The plate reads '1.04, odds ratio, 95% CI', as if 1.04 were the interval; the 0.73 and 1.49 sit apart on the bar. *Fix:* Change the plate to '1.04 odds ratio' with '95% CI 0.73 to 1.49' on the line below.
+- **Should**, 45.3 s (drawn 21:26): The citation runs over the pale hip stem and bone, so 'AHA 2021' is hard to read on a phone. *Fix:* Darken the strip behind the citation or end the implant above it.
+
+## 39: 8 of 10, small fixes
+
+- **Should**, 0.9 s (drawn 21:43): The two red pulp areas, the round bur between them and the red mound below can read as a face with eyes, nose and mouth in the opening picture (judged from the small sheet only). *Fix:* Join the red into one continuous pulp chamber behind the bur so there are no two separate 'eyes'.
+- **Should**, 33.2 s (drawn 21:46): The pocket picture is weak: the probe is a short white stub still up at the enamel and nothing names the pocket (the probe may be mid-motion). *Fix:* Show a full banded probe reaching the bottom of the pocket and add the label 'gum pocket'.
+- **Should**, 46.7 s (drawn 21:38): The white second lines on the guide board, above all 'Delayed repair' on tan, are small and low in contrast on a phone. *Fix:* Set the second lines in the same dark ink as the first and enlarge them by about a quarter.
+- **Should**, 46.7 s (drawn 21:38): The missing human is a black figure in a dashed outline with raised arms, which looks like a crime scene outline, and the citation runs across its feet. *Fix:* Make it a pale empty paper cut-out labelled 'human trials: none' and end it above the citation line.
+
+## 40: 8 of 10, small fixes
+
+- **Should**, 7.3 s (drawn 21:35): The film citation is the smallest text in the video and runs over the seats, so it is barely readable on a phone. *Fix:* Shorten it to 'Root Cause (film), quoted by AAE 2019' at the normal citation size on a dark strip.
+- **Should**, 31.4 s (drawn 21:46): '0.30 to 1.01' is gold on tan wood, so the key number is faint, and this still does not say that it is a 95% CI. *Fix:* Set the number in cream or dark navy and show '95% CI' beside it from the start.
+- **Should**, 45.2 s (drawn 21:21): As the sheet tears, each small tooth icon doubles into two overlapping teeth, and '3051' reads as '30)51' (the still is mid-tear). *Fix:* Clip each half of the sheet at the tear line so each icon and the 0 appear only once.
+- **Should**, 45.2 s (drawn 21:21): '3051' and 'one code' mean nothing to a US resident, and tearing the sheet in two suggests that the records can be separated. *Fix:* Label it 'Swedish code 3051: root canal or pulled' and keep the sheet whole while both strings pull on it.
