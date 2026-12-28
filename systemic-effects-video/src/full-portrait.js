@@ -245,7 +245,7 @@ function s4(b, S) {
   b.write(v2, t0, 0.3);
   const ring = b.ellipse(X + 70, 1249, 80, 42, { stroke: T.blue, strokeWidth: T.stroke + 1, roughness: 1.2 });
   b.draw(ring, t0 + 0.38, 0.4);
-  note(b, L + 2, 1326, 'Bhardwaj 2025, Cureus · n = 35', t26 + 0.8);
+  note(b, L + 2, 1326, 'Bhardwaj 2025, Cureus · 9 of 35 before, 0 of 28 after', t26 + 0.8);
 }
 
 // ---------------------------------------------------------------- S5 vessels
@@ -420,7 +420,7 @@ function s7(b, S) {
   const c1b = b.text(L + 2, 1012, 'lesion healed, CRP unchanged', { size: 38, fill: T.ink2 });
   b.say(c1b, c('the lesion healed') - 0.1, { cps: 28 });
   note(b, L + 2, 1046, 'González-Quintanilla 2026, Clin Oral Investig', c('crp') + 0.6, { size: 21 });
-  note(b, L + 2, 1074, 'Garrido 2024: fell only when raised at baseline', c('crp') + 0.9, { size: 21 });
+  note(b, L + 2, 1074, 'Garrido 2024: clear fall only from 1 mg/L up', c('crp') + 0.9, { size: 21 });
   // mini schematic: rise then fall
   const tR = c('inflammatory markers');
   const mx = 548, my = 1006;

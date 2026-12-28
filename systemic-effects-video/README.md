@@ -105,22 +105,30 @@ between slashes: endothelin is `/ˌɛndoʊˈθiːlɪn/` (en-doh-THEE-lin). Capti
 
 ## Sources
 
-Based on articles retrieved from PubMed. Figures are from the published abstracts.
+Based on articles retrieved from PubMed. Figures are from the published abstracts; the follow-up
+sample sizes for 4 and 5 and the cohort link between 9, 10 and 11 are from the full texts.
 
 1. Tibúrcio-Machado CS et al. Int Endod J 2021;54:712–735. Prevalence 52% (95% CI 42–56%), 114 studies. https://doi.org/10.1111/iej.13467
 2. Georgiou AC et al. J Endod 2019;45:1279–1295. CRP, IL-6 and ADMA higher with apical periodontitis. https://doi.org/10.1016/j.joen.2019.07.017
 3. Poornima L et al. Int Endod J 2021;54:501–508. hs-CRP 2.88 to 1.34 mg/L at 6 months; 10 of 15 dropped a risk category. https://doi.org/10.1111/iej.13444
-4. Kumar G et al. J Endod 2022;48:1020–1028. Asymptomatic lesions: 3.37 to 1.79 mg/L at 6 months. https://doi.org/10.1016/j.joen.2022.05.003
-5. Bhardwaj S et al. Cureus 2025;17:e87723. Coronary artery disease: median 1.95 to 0.55 mg/L at 12 months; high-risk band 26% to 0%. https://doi.org/10.7759/cureus.87723
+4. Kumar G et al. J Endod 2022;48:1020–1028. Asymptomatic lesions: 3.37 to 1.79 mg/L at 6 months (22 of 25 followed). https://doi.org/10.1016/j.joen.2022.05.003
+5. Bhardwaj S et al. Cureus 2025;17:e87723. Coronary artery disease: median 1.95 to 0.55 mg/L at 12 months; high-risk band 26% (9 of 35 at baseline) to 0% (0 of the 28 followed). https://doi.org/10.7759/cureus.87723
 6. Jakovljevic A et al. Int Endod J 2025;58:171–192. Pooled hs-CRP 2.26 to 1.28 mg/L at 6 months. https://doi.org/10.1111/iej.14164
 7. Bergandi L et al. J Endod 2019;45:500–506. IL-1, sCD14, ET-1, ICAM-1 and E-selectin fell to control levels. https://doi.org/10.1016/j.joen.2019.01.018
 8. Chauhan N et al. Clin Oral Investig 2023;27:5617–5625. Flow-mediated dilation 4.84% to 7.68%; c-IMT 0.62 to 0.59 mm. https://doi.org/10.1007/s00784-023-05183-z
-9. Zhang Y et al. J Transl Med 2025;23:1195. 24 of 44 serum metabolites changed over 2 years. https://doi.org/10.1186/s12967-025-07110-0
-10. Al-Abdulla N et al. Int Endod J 2023;56:1499–1516. Two-year recall: hs-CRP, HbA1c, LDL (and HDL) lower. https://doi.org/10.1111/iej.13979
+9. Zhang Y et al. J Transl Med 2025;23:1195. 24 of 44 serum metabolites changed over 2 years. Same 65-patient cohort as 10 and 11 (retreatment or apical surgery). https://doi.org/10.1186/s12967-025-07110-0
+10. Al-Abdulla N et al. Int Endod J 2023;56:1499–1516. Two-year recall (37 of the 65): hs-CRP, HbA1c, LDL (and HDL) lower. https://doi.org/10.1111/iej.13979
 11. Bakhsh A et al. Int Endod J 2022;55:923–937. Transient rise at 3 months after retreatment or surgery. https://doi.org/10.1111/iej.13786
-12. Garrido M et al. Int Endod J 2024;57:406–415. hs-CRP fell only when raised at baseline. https://doi.org/10.1111/iej.14029
+12. Garrido M et al. Int Endod J 2024;57:406–415. Clear fall in hs-CRP only in patients starting at 1 mg/L or higher. https://doi.org/10.1111/iej.14029
 13. González-Quintanilla D et al. Clin Oral Investig 2026. Lesions healed, hs-CRP unchanged. https://doi.org/10.1007/s00784-026-07322-8
 14. Silva Araújo R et al. Clin Oral Investig 2026. Meta-analysis; certainty of evidence very low. https://doi.org/10.1007/s00784-026-06857-0
 
 Risk bands are the AHA/CDC hs-CRP categories (below 1, 1 to 3, above 3 mg/L). One retracted paper
 (Wang 2023, *Heliyon*) was found in the search and left out.
+
+Fact check, December 2026: every figure was re-read against PubMed and, where open access, the full
+text. On-screen sample sizes for 4 and 5 and the label for 12 were corrected. Known and not yet
+fixed: scene 6 (full-length cuts only) says "a related cohort" and "followed sixty-five patients for
+two years"; 9 and 10 are the same cohort, and 37 of the 65 were seen at two years. A second 2026
+meta-analysis (Lyra CVV et al. *ScientificWorldJournal* 2026, https://doi.org/10.1155/tswj/5896031)
+also found lower hs-CRP at 6 months, no change in IL-6, TNF-α or IL-1β, and rated certainty low.

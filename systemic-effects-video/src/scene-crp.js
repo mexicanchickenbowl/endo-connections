@@ -3,8 +3,8 @@
 
 export const CRP_ROWS = [
   { label: 'Healthy young adults', note: 'Poornima 2021 · n = 15 · 6 months', before: 2.88, after: 1.34 },
-  { label: 'Asymptomatic lesions', note: 'Kumar 2022 · n = 22 · 6 months', before: 3.37, after: 1.79 },
-  { label: 'Coronary artery disease', note: 'Bhardwaj 2025 · n = 35 · 12 months (median)', before: 1.95, after: 0.55 },
+  { label: 'Asymptomatic lesions', note: 'Kumar 2022 · 22 of 25 followed · 6 months', before: 3.37, after: 1.79 },
+  { label: 'Coronary artery disease', note: 'Bhardwaj 2025 · 28 of 35 followed · 12 months', before: 1.95, after: 0.55 },
 ];
 export const CRP_POOLED = { label: 'Pooled meta-analysis', note: 'Jakovljevic 2025 · 6 months', before: 2.26, after: 1.28 };
 

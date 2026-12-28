@@ -201,7 +201,7 @@ function s4(b, S) {
   b.write(v2, t0, 0.3);
   const ring = b.ellipse(X + 68, 688, 76, 40, { stroke: T.blue, strokeWidth: T.stroke + 1, roughness: 1.2 });
   b.draw(ring, t0 + 0.38, 0.4);
-  note(b, 1092, 770, 'Bhardwaj et al. 2025, Cureus · n = 35', t26 + 0.8);
+  note(b, 1092, 770, 'Bhardwaj et al. 2025, Cureus · 9 of 35 before, 0 of 28 after', t26 + 0.8);
 }
 
 // ---------------------------------------------------------------- S5 vessels
@@ -382,7 +382,7 @@ function s7(b, S) {
   const c1b = b.text(1212, 344, 'lesion healed, CRP unchanged', { size: 42, fill: T.ink2 });
   b.say(c1b, c('the lesion healed') - 0.1, { cps: 28 });
   note(b, 1214, 380, 'González-Quintanilla et al. 2026, Clin Oral Investig', c('crp') + 0.6);
-  note(b, 1214, 410, 'Garrido et al. 2024: fell only when raised at baseline', c('crp') + 0.9);
+  note(b, 1214, 410, 'Garrido et al. 2024: clear fall only from 1 mg/L or higher', c('crp') + 0.9);
   // mini schematic: rise then fall
   const tR = c('inflammatory markers');
   const mx = 1216, my = 572;
@@ -465,7 +465,7 @@ function sources(b) {
     'Zhang Y et al. J Transl Med 2025;23:1195. Longitudinal serum metabolomics.',
     'Al-Abdulla N et al. Int Endod J 2023;56:1499–1516. Two-year biomarkers, HbA1c and lipids.',
     'Bakhsh A et al. Int Endod J 2022;55:923–937. Biomarkers after retreatment and surgery.',
-    'Garrido M et al. Int Endod J 2024;57:406–415. CRP falls only when raised at baseline.',
+    'Garrido M et al. Int Endod J 2024;57:406–415. CRP: clear fall only from 1 mg/L or higher.',
     'González-Quintanilla D et al. Clin Oral Investig 2026;31(1). Lesions healed, hs-CRP unchanged.',
     'Silva Araújo R et al. Clin Oral Investig 2026;30(5). Meta-analysis; certainty very low.',
   ];
