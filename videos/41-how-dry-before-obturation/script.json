@@ -21,10 +21,10 @@
   },
   {
    "id": "b2",
-   "say": "One 2012 lab study favored slightly moist, and every sealer bonded worst in a flooded canal.",
-   "tts": "One twenty twelve lab study favored slightly moist, and every sealer bonded worst in a flooded canal.",
+   "say": "One 2012 lab study favored slightly moist, and its sealers bonded worst in flooded canals.",
+   "tts": "One twenty twelve lab study favored slightly moist, and its sealers bonded worst in flooded canals.",
    "headline": "Flooded bonds worst",
-   "visual": "A paper laboratory. Four thick dentin rings, each with a plug of a different sealer, sit on a steel push-out rig. On 'slightly moist' the plunger presses and all four plugs hold. On 'flooded' blue water floods the bench from the left and all four plugs slip out and drop. Small tag: Lab.",
+   "visual": "A paper laboratory. Four thick dentin rings, each with a plug of a different sealer, sit on a steel push-out rig. On 'slightly moist' the plunger presses and all four plugs hold. Then a second set: blue water fills the four rings first, sealer goes in on top of it, and on 'flooded' all four plugs slip out and drop (in the study the canals were flooded before filling). Small tag: Lab.",
    "number": null,
    "number_label": null,
    "source": "Nagas 2012, J Endod (lab)",
@@ -47,8 +47,8 @@
   },
   {
    "id": "b4",
-   "say": "So a 2024 randomized trial compared damp and dry canals in living teeth due for extraction.",
-   "tts": "So a twenty twenty-four randomized trial compared damp and dry canals in living teeth due for extraction.",
+   "say": "So a 2024 randomized trial compared damp and dry canals in patients' teeth due for extraction.",
+   "tts": "So a twenty twenty-four randomized trial compared damp and dry canals in patients' teeth due for extraction.",
    "headline": "Damp or dry?",
    "visual": "A wide view of a living upper jaw: two upper premolars side by side in pink gum and spongy bone, roots up, cut open. The left canal gets one quick paper point and stays damp blue, the right one is dried until pale. Both are filled. A calendar page turns to 1 month, then both teeth lift down out of the jaw together.",
    "number": null,
@@ -61,12 +61,12 @@
   },
   {
    "id": "b5",
-   "say": "After one paper point, about 13% of the canal stayed empty. Dried until a point came out dry, about 2%.",
-   "tts": "After one paper point, about thirteen percent of the canal stayed empty. Dried until a point came out dry, about two percent.",
+   "say": "After one paper point, about 13% of the canal stayed unfilled. Dried until a point came out dry, about 2%.",
+   "tts": "After one paper point, about thirteen percent of the canal stayed unfilled. Dried until a point came out dry, about two percent.",
    "headline": "Damp left more voids",
    "visual": "The payoff picture. Two huge filled canals side by side, cut lengthwise, each built from exactly 100 paper tiles of cream sealer and orange cone. On '13%' exactly 13 tiles on the left punch out one after another and leave dark holes with real depth. On '2%' exactly 2 punch out on the right. The numbers are carved large above each canal. Labels: One point, Until dry.",
    "number": "13% vs 2%",
-   "number_label": "of the canal empty",
+   "number_label": "of the canal unfilled",
    "source": "Nawar 2024, Clin Oral Investig",
    "claims": [
     "c4"
@@ -74,13 +74,13 @@
   },
   {
    "id": "b6",
-   "say": "And the sealer still reacted. Dentin already holds the water it needs.",
-   "tts": "And the sealer still reacted. Dentin already holds the water it needs.",
-   "headline": "Dentin holds the water",
+   "say": "The sealer still reacted. Its instructions say dentin supplies the water.",
+   "tts": "The sealer still reacted. Its instructions say dentin supplies the water.",
+   "headline": "It still reacted",
    "visual": "Extreme close-up of the wall where sealer meets dentin. Rows of open tubules, each with a thread of blue water. On 'reacted' pale crystals bloom along the seam where water meets cream sealer, growing inward from every tubule mouth. The hanging drop from b3 is gone.",
    "number": null,
    "number_label": null,
-   "source": "Nawar 2024, Clin Oral Investig",
+   "source": "Nawar 2024; EndoSequence BC instructions",
    "claims": [
     "c6",
     "c2"
@@ -93,7 +93,7 @@
    "headline": "Until one comes out dry",
    "visual": "The chairside picture. One canal in cross-section with a gold line at working length. Three points go down to the same line and come up in turn and stay hanging side by side: the first soaked more than half way, the second with a damp tip, the third clean. On 'dry' warm gold light falls on the third. Small numerals 1, 2, 3 above the points.",
    "number": "3rd",
-   "number_label": "point was the last",
+   "number_label": "point was the last, in that trial",
    "source": "Nawar 2024, Clin Oral Investig",
    "claims": [
     "c5"
@@ -101,10 +101,10 @@
   },
   {
    "id": "b8",
-   "say": "Then stop. In the lab, extra drying with alcohol helped one sealer and weakened another.",
-   "tts": "Then stop. In the lab, extra drying with alcohol helped one sealer and weakened another.",
+   "say": "Then stop. In one lab study, an alcohol rinse helped one sealer and weakened another.",
+   "tts": "Then stop. In one lab study, an alcohol rinse helped one sealer and weakened another.",
    "headline": "Then stop",
-   "visual": "A blue glass bottle labeled Alcohol tips over two dentin blocks. A dial or lever on the first block swings up, on the second it swings down, equally clearly. Tags: Epoxy resin, Bioceramic. Small tag: Lab. No numbers.",
+   "visual": "A blue glass bottle labeled Alcohol tips over two dentin blocks. A dial or lever on the first block swings up, on the second it swings down, equally clearly. Tags: One epoxy resin, One bioceramic. Small tag: Lab. No numbers.",
    "number": null,
    "number_label": null,
    "source": "Sarrafan 2023, Clin Exp Dent Res (lab)",
@@ -114,15 +114,16 @@
   },
   {
    "id": "b9",
-   "say": "Whether dryness changes healing hasn't been tested.",
-   "tts": "Whether dryness changes healing hasn't been tested.",
-   "headline": "Healing: not tested",
+   "say": "No trial has tested whether dryness changes healing.",
+   "tts": "No trial has tested whether dryness changes healing.",
+   "headline": "Healing: no trial yet",
    "visual": "A follow-up radiograph in a film mount: the filled root is there, but the place where the bone around the tip would show healing is an empty cut-out window with a dashed gold outline. Nothing fills it.",
    "number": null,
    "number_label": null,
    "source": null,
    "claims": [
-    "c4"
+    "c12",
+    "c13"
    ]
   },
   {
@@ -130,7 +131,7 @@
    "say": "And if the points keep coming out wet, don't fill yet. Find out why.",
    "tts": "And if the points keep coming out wet, don't fill yet. Find out why.",
    "headline": "Still wet? Wait.",
-   "visual": "Point after point rises from the canal, each one wet, and they pile up on the left. The orange cone that waited in b1 comes down toward the canal, stops above it and draws back on 'don't'. FINAL PICTURE, held at least 1.5 s, to use at the chair: two paths side by side. Left, a dry point in gold light above an orange cone going in, label 'Dry: fill'. Right, a blue wet point above an open canal with a deep shadow at its root tip, label 'Wet: wait'.",
+   "visual": "Point after point rises from the canal, each one wet, and they pile up on the left. The orange cone that waited in b1 comes down toward the canal, stops above it and draws back on 'don't'. FINAL PICTURE, held at least 1.5 s, to use at the chair: two paths side by side. Left, a dry point in gold light above an orange cone going in, label 'Dry: ready to fill'. Right, a blue wet point above an open canal with a deep shadow at its root tip, label 'Wet: wait'.",
    "number": null,
    "number_label": null,
    "source": "AAE 2020, Treatment Standards",
@@ -140,12 +141,16 @@
    ]
   }
  ],
- "ig_caption": "How dry should a canal be before you fill it? Dry enough that a paper point comes out dry from working length. Then stop.\n\nBioceramic sealers set with water, and a 2012 lab study found the strongest bond in slightly moist canals and the weakest in flooded ones. So should you leave a canal damp on purpose?\n\nA 2024 randomized trial tested that in upper premolars that were going to be extracted for orthodontics. With a bioceramic sealer and a single cone, canals dried with one paper point for 5 seconds had 13.1% voids a month later. Canals dried until a point came out dry had 2.3%, and the third point was always the last. The sealer reacted either way. One maker's instructions say the water it needs arrives through the dentinal tubules, so none has to be added.\n\nDrying harder isn't clearly better. In one lab study, ethanol gave an epoxy resin sealer a stronger bond than paper points did, and gave a bioceramic sealer a weaker one.\n\nIf points keep coming out wet, wait. AAE treatment standards say canals should generally be filled only when they can be dried, and two published cases of persistently wet canals had infection inside and outside the root tip.\n\nLimits: 6 teeth per group in the void comparison, straight canals, one month. Voids aren't healing, and no trial was found that ties canal dryness to healing. Other lab studies favored a slightly moist canal for some bioceramic sealers, so check the instructions for yours.\n\nRefs\nNagas et al., J Endod 2012\nRicucci et al., J Endod 2016\nAAE Treatment Standards, 2020\nPelozo et al., J Endod 2023\nSarrafan et al., Clin Exp Dent Res 2023\nNawar et al., Clin Oral Investig 2024\n\n#endodontics #endoresident #rootcanal #obturation #dentalresident",
+ "ig_caption": "How dry should a canal be before you fill it? Dry enough that a paper point comes out dry from working length. Then stop.\n\nBioceramic sealers set with water, and a 2012 lab study found the strongest bond in slightly moist canals and the weakest in flooded ones. So should you leave a canal damp on purpose?\n\nA 2024 randomized trial tested that in upper premolars that were going to be extracted for orthodontics. With a bioceramic sealer and a single cone, canals dried with one paper point for 5 seconds had 13.1% voids a month later. Canals dried until a point came out dry had 2.3%, and the third point was always the last. The sealer reacted either way. Its instructions say the water it needs arrives through the dentinal tubules, so none has to be added.\n\nDrying harder isn't clearly better. In one lab study, ethanol gave an epoxy resin sealer a stronger bond than paper points did, and gave a bioceramic sealer a weaker one. Two other sealers showed no difference.\n\nIf points keep coming out wet, wait. AAE treatment standards say canals should generally be filled only when they can be dried, and two published cases of persistently wet canals had infection inside and outside the root tip.\n\nLimits: 6 teeth per group in the void comparison, curves up to 20°, one month. A 2025 lab study found a much smaller difference. Voids aren't healing, and no trial was found that tests whether dryness changes healing. Other lab studies favored a slightly moist canal for some bioceramic sealers, so check the instructions for yours.\n\nRefs\nNagas et al., J Endod 2012\nRicucci et al., J Endod 2016\nAAE Treatment Standards, 2020\nPelozo et al., J Endod 2023\nSarrafan et al., Clin Exp Dent Res 2023\nEndoSequence BC Sealer instructions, Brasseler USA 2023\nNawar et al., Clin Oral Investig 2024\nYang et al., Front Dent Med 2025\n\n#endodontics #endoresident #rootcanal #obturation #dentalresident",
  "check_before_posting": [
-  "b5 rests on 6 teeth per group (Nawar 2024): EndoSequence BC, single cone, straight upper premolar canals, one month in the mouth. 13.14% and 2.26% are shares of the canal volume.",
+  "b5 rests on 6 teeth per group (Nawar 2024): EndoSequence BC, single cone, upper premolar canals with curvature of 20 degrees or less, one month in the mouth. 13.14% and 2.26% are shares of the canal volume.",
   "b7: 'the third' describes that trial only. Don't turn it into 'three points are enough'.",
   "b2: the 2012 lab study recommends leaving canals slightly moist, which is the opposite of the trial's advice. The video says so. Read as an abstract.",
   "b9: no trial linking dryness to healing was found in PubMed or ClinicalTrials.gov on 28 Dec 2026. That is a search result, not proof that none exists.",
-  "Some makers warn against over-drying (BioRoot: 'dry without totally dehydrating the root canal'; Bio-C: 'without over-drying'). Check the instructions for the sealer you use."
+  "Some makers warn against over-drying (BioRoot: 'dry without totally dehydrating the root canal'; Bio-C: 'without over-drying'). Check the instructions for the sealer you use.",
+  "Nawar 2024 was registered in March 2023, after the study ended in December 2022 (NCT05808062), and its one operator wasn't blinded. The registry gives 3 seconds for the damp protocol; the paper gives 5.",
+  "Expect two objections in the comments. A 2014 lab study found that iRoot SP, the same sealer as EndoSequence BC, bonded better after one paper point than after three to five (Taşdemir). A 1990 lab study advised two to three more points and alcohol after the canal seems dry (Petschelt). Neither measured filling quality or healing.",
+  "A 2025 lab micro-CT study found a much smaller gap: 7.3% voids dry, 8.6% after two points, 10.1% flooded (Yang). Don't say that damp canals fail: a 2025 single-arm study left canals slightly moist and reported 97% clinical success at 12 months, without a comparison group (Zhekov).",
+  "Read as abstracts only: Nagas 2012, Ricucci 2016, Pelozo 2023, Petschelt 1990. The AAE link refused an automated check: open it once by hand."
  ]
 }
