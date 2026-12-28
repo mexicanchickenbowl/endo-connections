@@ -67,3 +67,6 @@ svg.art.mark path { stroke-linecap: butt; }
 #stage.theme-dark .cap span.said, #stage.theme-dark .cap span.now { color: var(--ink); }
 #stage.theme-dark .grain { opacity: .25; }
 #stage.theme-dark .vignette { background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0, 0, 0, .35) 100%); }
+
+/* cover images (cover.js): no running header, progress rule or captions */
+#stage.cover .hdr, #stage.cover .prog, #stage.cover #caps { display: none; }

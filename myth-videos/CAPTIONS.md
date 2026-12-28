@@ -1,7 +1,10 @@
 # Root Canal Myths — post captions
 
-One caption per video, ready to paste. The first line is the part shown before "more", so it carries the fact, not the
-myth. Titles are for platforms that ask for one (YouTube Shorts, TikTok) and are under 100 characters.
+One caption per video, written for Instagram and ready to paste. The first line is the part shown before "more", so it
+carries the fact, not the myth; each ends with a prompt to share or save and five hashtags. Titles are for platforms
+that ask for one (YouTube Shorts, TikTok) and are under 100 characters.
+
+Cover images are in `out/covers/` (1080 × 1920; the text sits inside the middle 3:4 that a profile grid shows).
 
 Subtitle files for platforms that accept an upload are in `out/*.srt` (rebuild with `python3 tools/srt.py`). The videos
 already have captions on screen, so use one or the other, not both.
@@ -19,11 +22,13 @@ Across 72 studies, about 8 in 10 patients were in pain before treatment. One wee
 
 If a tooth is keeping you up at night, don't wait it out. See your dentist, or an endodontist (a root canal specialist).
 
-Root Canal Myths, 1 of 5
+Send this to someone who's been putting off a root canal.
+
+Root canal myths, 1 of 5. Follow for the rest.
 Source: Pak & White, J Endod 2011
 General education, not personal dental advice.
 
-#rootcanal #toothache #dentalmyths #endodontics #endodontist #dentalanxiety #oralhealth
+#rootcanal #toothache #endodontist #dentalanxiety #dentalmyths
 ```
 
 ## 2 · Root canals make you sick
@@ -39,11 +44,13 @@ Here's what is true: a tooth infection left alone can spread. That's the reason 
 
 Next time someone says root canals are toxic, ask one question: where's the evidence from this century?
 
-Root Canal Myths, 2 of 5
+Save this for the next time it comes up.
+
+Root canal myths, 2 of 5. Follow for the rest.
 Source: American Association of Endodontists, Root Canal Safety fact sheet
 General education, not personal dental advice.
 
-#rootcanal #dentalmyths #endodontics #endodontist #mythbusting #oralhealth #savethetooth
+#rootcanal #dentalmyths #endodontist #mythbusting #oralhealth
 ```
 
 ## 3 · Just pull the tooth instead
@@ -59,11 +66,13 @@ Saving the tooth works. In a study of more than 1.4 million root canal treated t
 
 Before you say "just pull it," ask one question: can this tooth be saved?
 
-Root Canal Myths, 3 of 5
+Share this with someone deciding between pulling a tooth and saving it.
+
+Root canal myths, 3 of 5. Follow for the rest.
 Source: Salehrabi & Rotstein, J Endod 2004
 General education, not personal dental advice.
 
-#rootcanal #toothextraction #savethetooth #dentalimplants #endodontics #dentalmyths #oralhealth
+#rootcanal #toothextraction #savethetooth #dentalimplants #endodontist
 ```
 
 ## 4 · No pain means no problem
@@ -79,11 +88,13 @@ It's common, too. In studies worldwide, about half of adults had at least one to
 
 If a bad toothache suddenly disappears, get it checked anyway. And don't skip check-ups just because nothing hurts.
 
-Root Canal Myths, 4 of 5
+Save this as a reminder to book the check-up.
+
+Root canal myths, 4 of 5. Follow for the rest.
 Source: Tibúrcio-Machado et al., Int Endod J 2021
 General education, not personal dental advice.
 
-#toothache #rootcanal #dentalmyths #endodontics #endodontist #dentalxray #oralhealth
+#toothache #rootcanal #dentalcheckup #endodontist #oralhealth
 ```
 
 ## 5 · Antibiotics will fix it
@@ -99,9 +110,11 @@ That's why the American Dental Association recommends against antibiotics for mo
 
 If a prescription is the whole plan, ask one question: what about the tooth?
 
-Root Canal Myths, 5 of 5
+Share this with someone who's waiting on antibiotics to fix a toothache.
+
+Root canal myths, 5 of 5.
 Source: Lockhart et al., J Am Dent Assoc 2019 (ADA guideline)
 General education, not personal dental advice.
 
-#antibiotics #toothache #rootcanal #dentalmyths #endodontics #dentalinfection #oralhealth
+#antibiotics #toothache #rootcanal #dentalinfection #endodontist
 ```

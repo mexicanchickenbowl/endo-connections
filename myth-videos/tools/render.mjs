@@ -4,6 +4,7 @@
 //   node tools/render.mjs sheet <vid> <every seconds>    → contact sheets across the whole video
 //   node tools/render.mjs pages <vid> [dir]              → one still per page, taken just before the page turns (everything drawn)
 //   node tools/render.mjs video <vid> [workers]          → build/<vid>.video.mp4 (silent) + build/<vid>.meta.json
+//   node tools/render.mjs cover <vid> [dir]              → out/covers/<nn>-<slug>.jpg, the cover image (src/cover.js)
 // THEME=paper|plain|dark|dark-grid before any of these renders another look (default: "theme" in content/videos.json)
 import { createRequire } from 'node:module';
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -28,12 +29,12 @@ function serve() {
   });
 }
 
-async function openPage(browser, port, vid) {
+async function openPage(browser, port, vid, query = '') {
   const ctx = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   page.on('console', (m) => { if (m.type() === 'error') console.error('  [page]', m.text()); });
   page.on('pageerror', (e) => console.error('  [pageerror]', e.message));
-  await page.goto(`http://127.0.0.1:${port}/src/index.html?v=${vid}${process.env.THEME ? `&theme=${process.env.THEME}` : ''}`);
+  await page.goto(`http://127.0.0.1:${port}/src/index.html?v=${vid}${process.env.THEME ? `&theme=${process.env.THEME}` : ''}${query}`);
   await page.waitForFunction('window.__ready || window.__error', null, { timeout: 30000 });
   const err = await page.evaluate('window.__error');
   if (err) throw new Error(err);
@@ -86,6 +87,16 @@ try {
       await page.screenshot({ path: path.join(dir, `${vid}_p${i + 1}.png`), type: 'png' });
     }
     console.log('pages', meta.pages.length, '→', dir);
+  } else if (mode === 'cover') {
+    const page = await openPage(browser, port, vid, '&cover=1');
+    const meta = await page.evaluate('window.__meta');
+    await page.evaluate((x) => window.__seek(x), meta.duration);
+    const dir = rest[0] ? path.resolve(rest[0]) : path.join(ROOT, 'out/covers'); fs.mkdirSync(dir, { recursive: true });
+    const png = path.join(ROOT, 'build', `${vid}.cover.png`), out = path.join(dir, `${String(meta.num).padStart(2, '0')}-${meta.slug}.jpg`);
+    await page.screenshot({ path: png, type: 'png' });
+    // full-colour JPEG (no chroma subsampling), so thin red and blue pen lines stay crisp
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', png, '-vf', 'format=yuvj444p', '-q:v', '2', out], { stdio: 'inherit' });
+    console.log('cover', out);
   } else if (mode === 'video') {
     const workers = Number(rest[0] || 3);
     const probe = await openPage(browser, port, vid);
@@ -125,7 +136,7 @@ try {
     segs.filter(Boolean).forEach((s) => fs.unlinkSync(s)); fs.unlinkSync(list);
     console.log(`rendered ${out}: ${total} frames in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
   } else {
-    console.error('usage: render.mjs still|sheet|pages|video <vid> ...');
+    console.error('usage: render.mjs still|sheet|pages|cover|video <vid> ...');
   }
 } finally {
   await browser.close(); srv.close();
