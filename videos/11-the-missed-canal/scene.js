@@ -352,7 +352,7 @@ const city=set(W0-.02,CUT,{order:2});
  city.add(S.glow({x:540,y:1130,r:640,color:'#ffb84a',a:.3}));
  // roof signs: number over a word
  const sign=(x,a,b,sub,fs=56)=>{const g=S.group({x,y:0});g.add(num(a,150,{y:704,res:1.5}),words(b,{size:fs,weight:700,y:sub?791:806,color:'#ffe2a0'}));if(sub)g.add(words(sub,{size:35,y:846,color:'enamel'}));city.add(g);return g};
- const s1=sign(188,'0.0','years','average follow-up'),s2=sign(884,'406','roots','');
+ const s1=sign(198,'0.0','years','average follow-up'),s2=sign(884,'406','roots','');
  // years run up on the sign with the moon
  {const old=s1.kids[0],cn=S.counter({from:0,dp:1,size:150,weight:800,ls:-.035,color:'gold',lift:14,thick:4,tex:.3,lit:.2,y:704,paint:old.o.paint});s1.kids[0]=cn;S.nodes=S.nodes.filter(n=>n!==cn);cn.parent=s1;cn.to(u0,{v:7.5},u1-u0,'sine');for(let i=1;i<=7;i++)S.sfx(u0+(u1-u0)*Math.acos(1-2*i/7.5)/Math.PI,'tick',.5);S.sfx(u1,'thud',.6)}
  s2.from(T('b7','them')-.05,{s:1.3,a:0},.32,'back').sfx(T('b7','them')+.1,'tap',.6);
@@ -363,13 +363,16 @@ const city=set(W0-.02,CUT,{order:2});
  city.set(W0-.03,look(0,0,1.08)).to(W0,look(0,0,1),1.3,'sine');
  // night: darker edges
  wash(W0-.02,CUT,x=>{x.fillStyle='#fff';x.fillRect(0,0,1080,1920);const g=x.createRadialGradient(540,1010,330,540,960,960);g.addColorStop(0,'rgba(10,14,46,0)');g.addColorStop(1,'rgba(8,12,42,.84)');x.fillStyle=g;x.fillRect(0,0,1080,1920)});
+ // he waits with them, close to the lens; the zoom to the tower leaves him behind
+ const he=blur(gumshoe({x:846,y:1236,s:1,z:0,order:43}),1.6);he.t0=W0;he.t1=z0+.5;he.set(W0-.02,{x:846,y:1236}).sway({x:5,y:3,rot:.6,period:5}).to(z0-.02,{x:1420,y:1720,s:2.1},.46,'in');
  // in on the ten windows of the tower, through one of them, back out, then the whole block again
  city.to(z0+.04,look(0,-122,2.52),.62,'io').to(tHa-.3,look(TW[2][0]-540,TW[2][1]-960,27),.42,'in').to(tA-.42,look(0,-122,2.58),.46,'out').to(tA+.06,look(0,-122,2.52),1.1,'sine').to(tFew-.46,look(0,0,1),.72,'io');
  mark=S.dyn((c,t,n)=>{mkS=n._scr.slice()},{x:TW[2][0],y:TW[2][1]});city.add(mark);
 }
 // ---------- first the binoculars: three lit windows, a healthy tooth in each, bone tight round every root ----------
 {const tY=T('b7','2026'),tC=T('b7','cohort'),tSt=T('b7','started'),tH=T('b7','healthy'),tAn=T('b7','and'),P=446,R=402,CX=[298,782],CY=984;
- const uni=(()=>{const h=Math.sqrt(R*R-242*242),a=Math.atan2(h,242),o=[];for(let i=0;i<=60;i++){const t=a+i/60*(TAU-2*a);o.push([CX[0]+Math.cos(t)*R,CY+Math.sin(t)*R])}for(let i=0;i<=60;i++){const t=Math.PI+a+i/60*(TAU-2*a);o.push([CX[1]+Math.cos(t)*R,CY+Math.sin(t)*R])}return o})();
+ // the outline of two joined lenses of radius R
+ const uniR=R=>{const h=Math.sqrt(R*R-242*242),a=Math.atan2(h,242),o=[];for(let i=0;i<=60;i++){const t=a+i/60*(TAU-2*a);o.push([CX[0]+Math.cos(t)*R,CY+Math.sin(t)*R])}for(let i=0;i<=60;i++){const t=Math.PI+a+i/60*(TAU-2*a);o.push([CX[1]+Math.cos(t)*R,CY+Math.sin(t)*R])}return o},uni=uniR(R);
  const card=S.group({order:44.55});card.t0=B0;card.t1=W0+.6;
  const view=clipG([uni]);card.add(view);
  const pan=S.group({x:250,y:0});view.put(pan);
@@ -381,7 +384,9 @@ const city=set(W0-.02,CUT,{order:2});
   for(const x of X3){const o=win(x),s=soft(G.offset([o],16)[0],1);cut(c,[s,o],{color:'gold',lift:9,rough:.1,th:4});cut(c,[soft(G.offset([o],5)[0],1),o],{color:'#fff0bc',to:'#d79a34',lift:3,rough:0});cut(c,'M'+(x-34)+' 640 L'+x+' 592 L'+(x+34)+' 640 L'+(x+20)+' 662 L'+(x-20)+' 662Z',{color:'gold',lift:6,rough:.1,th:3})}},{res:1,lift:26}));
  pan.to(B0+.1,{x:70},tC-B0,'io').to(tC+.1,{x:-250},tH-tC+.25,'io');
  // housing, glass and range marks
- card.add(free(S,[-140,440,1220,1520],c=>{c.save();path(c,[G.rect(-140,440,1360,1080)[0],uni]);c.fillStyle='#070b1c';c.fill('evenodd');c.restore();for(const[d,a,b]of[[30,'#1d274c','#0a1026'],[17,'#33406e','#141b38'],[6,'#8794bd','#3a466e']])cut(c,[soft(G.offset([uni],d)[0],1),uni],{color:a,to:b,lift:5,rough:0,th:2})},{res:.9,shadow:0,lift:0}));
+ card.add(free(S,[-250,440,1330,1530],c=>{const O=uniR(R+124);
+  cut(c,[O,uni],{color:'#18213f',to:'#070b1c',lift:0,rough:.3,th:4,rim:2.4,paint:q=>{for(const x of CX){for(const[d,w,col]of[[106,3,'rgba(150,170,226,.5)'],[96,2,'rgba(0,0,0,.6)'],[66,8,'rgba(4,7,20,.8)'],[60,1.6,'rgba(150,170,226,.35)']]){q.lineWidth=w;q.strokeStyle=col;q.beginPath();q.arc(x,CY,R+d,0,TAU);q.stroke()}q.lineWidth=2.4;q.strokeStyle='rgba(140,160,214,.28)';q.beginPath();for(let i=0;i<150;i++){const a=i/150*TAU;q.moveTo(x+Math.cos(a)*(R+72),CY+Math.sin(a)*(R+72));q.lineTo(x+Math.cos(a)*(R+92),CY+Math.sin(a)*(R+92))}q.stroke()}}});
+  for(const[d,a,b]of[[30,'#1d274c','#0a1026'],[17,'#33406e','#141b38'],[6,'#8794bd','#3a466e']])cut(c,[soft(G.offset([uni],d)[0],1),uni],{color:a,to:b,lift:5,rough:0,th:2})},{res:.9,shadow:0,lift:0}));
  card.add(S.dyn(c=>{c.lineCap='round';for(const x of CX){for(const[r,a0,a1,w,al]of[[R-26,-2.5,-1.86,15,.17],[R-54,-2.42,-2.12,7,.13]]){c.strokeStyle=`rgba(214,230,255,${al})`;c.lineWidth=w;c.beginPath();c.arc(x,CY,r,a0,a1);c.stroke()}}path(c,[uni]);c.clip();for(const x of CX){const g=c.createRadialGradient(x,CY,R*.62,x,CY,R);g.addColorStop(0,'rgba(4,8,30,0)');g.addColorStop(1,'rgba(4,8,30,.62)');c.fillStyle=g;x<540?c.fillRect(-140,440,680,1100):c.fillRect(540,440,680,1100)}},{}));
  card.from(B0,{y:960},.44,'out').sfx(B0,'whoosh',.8).sway({x:5,y:4,rot:.25,period:3.6});
  card.to(W0,{y:1040,rot:-6},.5,'in').sfx(W0,'whoosh',.7);
