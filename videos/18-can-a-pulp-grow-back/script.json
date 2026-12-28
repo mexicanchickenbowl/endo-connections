@@ -1,0 +1,153 @@
+{
+ "slug": "18-can-a-pulp-grow-back",
+ "title": "Can a dead pulp grow back?",
+ "cover_headline": "Can a pulp grow back?",
+ "cover_visual": "Large immature premolar cut open on navy, wide canal flaring at the blunt root end. The canal is packed with torn cream, tan and pale blue paper with one gold thread running up it. A clean red pulp-shaped sheet hangs just to the right, exactly the same outline as the canal, so the mismatch reads at thumbnail size.",
+ "hero": "A mended pulp. One immature lower premolar loses its red pulp, and the canal-shaped hole gets filled with a patchwork of torn paper: pale blue strips for fibrous tissue, tan with specks for bone-like, cream for cementum-like, and one gold thread for the nerve fibers. The patchwork is hidden behind the closed front of the tooth, revealed, rewound to a red blood sheet, lifted out as a strip beside a true pulp shape, raced against apexification, and finally left in place with bone closed around it. The original red pulp returns at the end and no longer fits. Build, in tooth coordinates (drawn and checked). Outer: 'M-74 -60 C-100 -110 -126 -160 -120 -216 C-114 -266 -88 -300 -50 -306 C-26 -308 -14 -286 2 -276 C20 -290 40 -302 62 -296 C100 -284 122 -250 120 -206 C118 -150 92 -108 74 -60 C82 0 84 90 78 188 Q76 202 62 200 L50 196 L-50 196 L-62 200 Q-76 202 -78 188 C-84 90 -82 0 -74 -60Z'. Canal and pulp: 'M-30 -110 C-46 -140 -46 -176 -36 -196 C-24 -184 -12 -178 0 -178 C12 -178 24 -184 36 -196 C46 -176 46 -140 30 -110 C31 -20 38 90 50 202 L-50 202 C-38 90 -31 -20 -30 -110Z'. Place at (540, 960), scale 1.1: crown top near y 623, root end near y 1180, leaving room for the lesion. Clip the patchwork to the canal path. Any new root tip is cream, never dentin color.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "The pulp died. Then the tooth passed a pulp test.",
+   "tts": "The pulp died. Then the tooth passed a pulp test.",
+   "headline": "Can a pulp grow back?",
+   "visual": "Open on the immature premolar already on stage, front cut away: a red pulp fills a wide canal that flares open at the root end. On 'died' the red turns near-black from the crown down, crumples and drops out through the open apex, leaving a canal-shaped hole. On 'Then' the front sheet swings shut on its left edge like a door, so only a whole tooth shows. On 'passed' a slim, generic paper test probe slides in from upper right and touches the crown, and a gold glow runs around the crown outline.",
+   "number": null,
+   "number_label": null,
+   "source": "Lei 2015, J Endod",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In that 2015 case, the canal held nerve fibers, but mostly fibrous, bone-like and cementum-like tissue.",
+   "tts": "In that twenty fifteen case, the canal held nerve fibers, but mostly fibrous, bone-like, and cementum-like tissue.",
+   "headline": "What filled the canal",
+   "visual": "The door swings open and the camera pushes in on the canal. On 'nerve' a thin gold thread draws itself up the empty canal. Then torn scraps crowd in around it, one kind per word: pale blue wavy strips down the middle on 'fibrous', two tan speckled islands on 'bone-like', a cream band lining both walls and closing over the root end on 'cementum-like'. By the last word they fill the exact shape the red pulp left, visibly patched, with the gold thread still showing.",
+   "number": null,
+   "number_label": "one tooth",
+   "source": "Lei 2015, J Endod",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Regenerative endodontics draws blood into an immature root so tissue can grow in.",
+   "tts": "Regenerative endodontics draws blood into an immature root so tissue can grow in.",
+   "headline": "It starts with blood",
+   "visual": "Rewind on the same tooth: scraps slide out, the cream end lifts off, the canal is clean and empty and the camera eases back. A paper file comes down the canal until its tip sits just past the open apex, then withdraws. On 'blood' a deep red sheet rises from the bone through the open end and fills the canal to just below the crown, and a pale cap seals it from above. On 'grow' the first small cream and tan scraps climb in from the root end over the red.",
+   "number": null,
+   "number_label": null,
+   "source": "Wikström 2022, Int Endod J",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "The name promises pulp. The few human histology studies show repair, sometimes mixed with regeneration.",
+   "tts": "The name promises pulp. The few human histology studies show repair, sometimes mixed with regeneration.",
+   "headline": "Repair, or a mix",
+   "visual": "The canal filling lifts out of the tooth as one tall patchwork strip and stands front left, the tooth sliding back. On 'pulp' a clean red pulp-shaped sheet swings in beside it at the same height, so the two can be compared. On 'histology' 12 identical cream glass-slide cards flip down behind them in two rows of six. On 'repair' the patchwork strip steps forward and the red sheet dims. On 'mixed' a second patchwork strip slides out from behind the first with one small red scrap among the cream and tan. Leave the 12 cards blank: the abstract gives no split.",
+   "number": "12",
+   "number_label": "human histology studies",
+   "source": "Digka 2020, Aust Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Most roots lengthen, but in a 2020 meta-analysis only about 16% gained a fifth or more.",
+   "tts": "Most roots lengthen, but in a twenty twenty meta-analysis, only about sixteen percent gained a fifth or more.",
+   "headline": "Longer, but not by much",
+   "visual": "The patchwork strip drops back into its tooth, which shrinks to become the first icon in a ten by ten grid of 100 small steel root shapes. On 'lengthen' 77 of them slide out a short cream tip. On '16%' exactly 16 of those 77 turn gold and their tips run one fifth of the root length; the other 84 dim. These are pooled rates, so the grid stands for a share and is not a count of real teeth.",
+   "number": "16%",
+   "number_label": "of roots gained a fifth or more",
+   "source": "Ong 2020, J Endod",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "In a 2017 randomized trial against apexification, every tooth followed for a year survived. Regeneration added more root.",
+   "tts": "In a twenty seventeen randomized trial against apexification, every tooth followed for a year survived. Regeneration added more root.",
+   "headline": "Same survival, more root",
+   "visual": "Two gold roots leave the grid and grow into two matching cutaway premolars standing on one level line. Left, apexification: open end closed by a flat cream cap, canal filled orange. Right, regeneration: patchwork canal. On 'survived' both stand firm and one shared 100% sits between them. On 'Regeneration' both roots slide out new cream tips drawn to scale at 60 px per mm, 36 px on the left and 98 px on the right, with a thin gold level line showing the gap. Do not print the millimeters.",
+   "number": "100%",
+   "number_label": "both groups, 12 months",
+   "source": "Lin 2017, J Endod",
+   "claims": [
+    "c5",
+    "c16"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "But in injured incisors, a longer 2023 cohort linked apexification to fewer lost teeth. It wasn't randomized.",
+   "tts": "But in injured incisors, a longer twenty twenty-three cohort linked apexification to fewer lost teeth. It wasn't randomized.",
+   "headline": "Longer follow-up disagrees",
+   "visual": "On 'incisors' both premolars flip like cards and land as two upper incisors, roots up in bone, same cream cap and same patchwork. On 'longer' the ground line unrolls to the right as a paper tape with seven year marks, ending just past the seventh, camera gliding along it. On 'fewer' the regeneration incisor loosens, tilts about 12 degrees and slips a little from its socket while the apexification incisor only sways. On 'randomized' the backing sheet tears softly between them and the halves drift apart. No bars and no counts of lost teeth.",
+   "number": "7.3 years",
+   "number_label": "median follow-up",
+   "source": "Van Gorp 2023, J Endod",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "And a 2026 Cochrane review couldn't name a best treatment.",
+   "tts": "And a twenty twenty-six Cochrane review couldn't name a best treatment.",
+   "headline": "No best treatment yet",
+   "visual": "The torn halves slide back together and both teeth settle level. On 'Cochrane' 30 small trial cards fan out in an arc behind them. On 'best' a gold paper rosette drops from above, swings left, swings right, stops between the teeth, then folds shut and lifts away unawarded as the cards close into one stack.",
+   "number": "30",
+   "number_label": "randomized trials",
+   "source": "Khanna 2026, Cochrane",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "The AAE puts healing first: no symptoms, and bone coming back. The pulp test comes third.",
+   "tts": "The A A E puts healing first: no symptoms, and bone coming back. The pulp test comes third.",
+   "headline": "Healing comes first",
+   "visual": "The hero premolar returns full size, cut open, patchwork in the canal, a dark red lesion around the root end. Three blank paper tabs stand in a column at the right like rungs. On 'healing' the top tab turns gold. On 'symptoms' the red glow around the root fades to calm blue. On 'bone' torn tan and cream bone scraps slide in ring by ring until the dark area has closed. On 'test' the probe from the opening returns, taps the crown for a faint gold flicker, and drops to rest on the lowest tab.",
+   "number": null,
+   "number_label": "AAE goals, in order",
+   "source": "AAE 2021, Clinical Considerations",
+   "claims": [
+    "c11"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Aim for healing, hope for more root, and don't promise a new pulp.",
+   "tts": "Aim for healing, hope for more root, and don't promise a new pulp.",
+   "headline": "Don't promise new pulp",
+   "visual": "The tabs and probe slide off and the camera eases back on the same tooth. On 'healing' the closed bone settles with a small bounce. On 'root' a short cream tip slides out from the root end. On 'pulp' the clean red pulp from the opening drifts in beside the canal, finds the space already filled, folds in half and slips away behind the tooth. Final hold: healed bone, slightly longer root, patched canal, gold thread still glowing.",
+   "number": null,
+   "number_label": null,
+   "source": "Wikström 2026, Dent Traumatol",
+   "claims": [
+    "c15",
+    "c11"
+   ]
+  }
+ ],
+ "ig_caption": "Can a dead pulp grow back? Predictable regrowth of a true pulp hasn't been shown.\n\nIn a 2015 case report, an immature premolar regained pulp sensibility after regenerative treatment. Its canal held nerve fibers, but the new tissue was mostly fibrous, bone-like and cementum-like. A positive test points to nerve supply. It doesn't prove a rebuilt pulp.\n\nA 2020 systematic review found only 12 human histology studies, showing repair or repair mixed with regeneration. Some specimens did contain pulp-like or dentin-like tissue, so \"never\" is too strong.\n\nAbout 77% of roots lengthened in a 2020 meta-analysis, but only about 16% by 20% or more.\n\nVersus apexification: in a 118-patient randomized trial, all 103 teeth followed to 12 months survived, with more root after regeneration. Later reviews mostly list the comparison as calcium hydroxide, so it says little about an MTA plug. In a cohort of 183 injured incisors (median 7.3 years), odds of tooth loss were lower with apexification than regeneration (OR 0.30, 95% CI 0.11 to 0.79), without randomization. A 211-tooth cohort found similar survival, 96% and 97%. A 2026 Cochrane review of 30 trials couldn't say any one treatment is better.\n\nThe AAE's goals, in order: no symptoms and bony healing, then a thicker or longer root (desirable, perhaps not essential), then a response to vitality testing.\n\nRefs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence 2026. Ong, J Endod 2020. Lin, J Endod 2017. Stefanidou, Cureus 2024. Van Gorp, J Endod 2023. Casey, J Endod 2022. Khanna, Cochrane 2026. Wikström, Int Endod J 2022 and Dent Traumatol 2026. AAE Clinical Considerations 2021.\n\n#endodontics #regenerativeendodontics #endoresident #dentaltrauma #evidencebaseddentistry",
+ "check_before_posting": [
+  "The hook and beat 2 rest on one tooth (Lei 2015, abstract only): a lower second premolar extracted for orthodontic reasons after a 10-month recall. The abstract says 'apical periodontitis' and 'regained pulp sensibility'. It does not use the word necrosis or name the test, so 'the pulp died' is an inference and the probe must stay generic. 'Mostly' follows the abstract's 'primarily fibrous connective tissue, cementumlike tissue, and bonelike tissue'.",
+  "Beat 4 is Digka 2020, abstract only, low-level evidence: 'repair or a combination of repair and regeneration'. No percentage of teeth exists. Counter-evidence is real: Kwon 2023 described dentinal tubules in a regenerated root end.",
+  "77% and 16% are pooled single-arm rates (Ong 2020, abstract only, no confidence intervals seen). The 20% mark is a chosen radiographic cutoff with no proven link to fracture protection. Thickening was more common: 90.6% any, 39.8% at 20%.",
+  "Lin 2017 is abstract only: 118 randomized, 103 followed to 12 months. The abstract does not name the apexification material; two later reviews say calcium hydroxide, one says MTA. The ESE guideline rated the trial highly biased. Beat 6 root tips are drawn from 0.60 mm and 1.64 mm as tabulated in Stefanidou 2024, not from the original paper, and individual teeth varied widely.",
+  "The topic asks about an MTA plug. Direct evidence against a plug is thin (the ESE guideline had one retrospective study of 43 teeth), so the narration says 'apexification' and the caption explains the difference.",
+  "Van Gorp 2023 is abstract only and observational: 24 of 183 teeth lost across three treatments including pulpotomy, so the estimate is imprecise. Casey 2022 found 96% vs 97% survival, and a 2026 matched cohort favored revascularization at 12 months. Casey is in the caption; the 2026 cohort is not.",
+  "Cochrane 2026 was read as abstract and plain language summary only. It did not grade regeneration against apexification; its main comparison was scaffold additions versus a plain blood clot. 'Couldn't name a best treatment' means unable to conclude, not proven equal.",
+  "The AAE goals come from the 5/18/2021 revision. A November 2022 file exists but could not be opened. The AAE Winter 2026 newsletter prints the same three goals. The second goal, a thicker or longer root, is skipped in the narration and given in the caption.",
+  "'Don't promise a new pulp' refers to the blood-clot procedure. One small 2018 trial with transplanted baby-tooth stem cells reported pulp regeneration (Xuan 2018, abstract only). That is experimental and left out of the narration."
+ ]
+}

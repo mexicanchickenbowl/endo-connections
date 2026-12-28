@@ -1,0 +1,159 @@
+{
+ "slug": "11-the-missed-canal",
+ "title": "How much does a missed canal matter?",
+ "cover_headline": "Missed canal. Guilty?",
+ "cover_visual": "One big upper first molar, roots pointing up, cut open and seen from the mesial so both canals of the broad mesiofacial root show side by side. The canal on the facial side and the palatal canal are filled orange. The canal between them, MB2, is dark and empty, ringed in gold under a hard lamp beam, with a red lesion at the root tip above it. Faint horizontal height-chart lines, as on a police lineup wall, run across the navy paper behind the tooth. No labels.",
+ "hero": "A police lineup for a canal. The hero is one paper strip: a slim dentin slice of the mesiofacial root of an upper first molar, 150 px wide, flat at the bottom (orifice end), rounded at the top (root tip), with a dark empty canal down its middle. It slides out of the tooth and stands against a navy height chart whose lines are odds ratios, so the suspect's height IS the data. Chart geometry: floor at y 1290 is 0, one unit is 88 px, lines at 1 to 7, and the line at 1 (y 1202) is dashed because 1 means no difference. The strip is pleated like an accordion so it can change height. It stands 7.17 tall (631 px), folds down to 2.91 (256 px), gets a neighbour of nearly the same height, is caught in a snapshot, gets named as MB2, and in the last shot goes back into a new tooth and fills with orange like the other canals. Colour code throughout: orange canal = filled, dark canal = missed, red = lesion.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "The scan shows a missed canal. Is it to blame?",
+   "tts": "The scan shows a missed canal. Is it to blame?",
+   "headline": "Missed canal. Guilty?",
+   "visual": "At t=0 the big upper molar already fills the stage and sways: crown down (y about 1290), roots up (tips near y 700), cut open and seen from the mesial. Broad mesiofacial root on the left with two canals, palatal root on the right with one. Two canals are orange, the inner canal of the broad root is dark and empty, and a red lesion sits over that root tip. On 'missed' a lamp beam swings in and a gold ring closes around the dark canal. On 'blame' the slice holding that canal slides free of the root toward the viewer, and the height-chart lines behind it brighten.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c2",
+    "c13"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2025 meta-analysis makes it look guilty: about seven times the odds of a lesion.",
+   "tts": "A twenty twenty-five meta analysis makes it look guilty: about seven times the odds of a lesion.",
+   "headline": "The case against it",
+   "visual": "The tooth sinks away and the strip steps onto the floor line of the lineup wall at x 330. On 'guilty' the lamp snaps onto it. On 'seven' its pleats spring open and it shoots up past line after line, one tick per line, and stops just above the line marked 7 (top at y 659). The number lands to its right. The dashed line at 1 stays visible near its foot as the no-difference mark.",
+   "number": "7.2x",
+   "number_label": "the odds, crude",
+   "source": "León-López 2025, J Clin Med",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "That's a raw comparison. In those studies, most teeth without one had lesions too.",
+   "tts": "That's a raw comparison. In those studies, most teeth without one had lesions too.",
+   "headline": "No missed canal, still lesions",
+   "visual": "The tall strip slides to the left edge and dims, still 7.17 high. A 10 by 10 field of small upper molars deals in on the right, every canal in every tooth filled orange. On 'most' a red spot blooms at the root tips of exactly 56 of the 100, in a quick sweep. The other 44 stay clean. The number sits above the field.",
+   "number": "56%",
+   "number_label": "no missed canal, lesion anyway",
+   "source": "León-López 2025, J Clin Med",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A larger 2026 study weighed several factors together and put the figure closer to three.",
+   "tts": "A larger twenty twenty-six study weighed several factors together and put the figure closer to three.",
+   "headline": "The bigger 2026 study",
+   "visual": "The field folds away and the strip returns to x 330 at full height. It leaves a thin cream outline of itself standing at 7.17, so the viewer sees two separate estimates and not one number being corrected. On 'several factors' three translucent blue paper sheets slide in from the right, one after another, and settle on top of the strip. On 'three' the strip pleats down under them and stops just below the line marked 3 (top at y 1034). The tall outline stays behind it, empty.",
+   "number": "2.9x",
+   "number_label": "the odds, 54 countries",
+   "source": "Martins 2026, J Endod",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "A short root filling carried similar odds, so this suspect has company.",
+   "tts": "A short root filling carried similar odds, so this suspect has company.",
+   "headline": "Not the only suspect",
+   "visual": "The tall outline drops flat. On 'short' a second strip walks in from the right and stands at x 620: same dentin slice, but its canal holds an orange filling that rises from the floor and stops well short of the root tip. It is 2.83 high (249 px), 7 px lower than the first. On 'similar' a gold level line drops across both tops and barely tilts. On 'company' the lamp widens from one strip to both.",
+   "number": "2.8x",
+   "number_label": "short filling",
+   "source": "Martins 2026, J Endod",
+   "claims": [
+    "c13",
+    "c3"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Both rely on snapshots, so neither can tell if the lesion came before treatment.",
+   "tts": "Both rely on snapshots, so neither can tell if the lesion came before treatment.",
+   "headline": "Which came first?",
+   "visual": "On 'snapshots' a camera flash whites the wall and it shrinks into a navy film card at the right of the stage, showing the b1 tooth: dark canal, lesion above it. To its left a blank cream card of the same size slides in: the scan nobody has. On 'before' the red lesion peels off the film as a loose paper cutout, drifts across to the blank card and hovers there as a dashed outline, swaying between the two cards without settling.",
+   "number": null,
+   "number_label": "before treatment",
+   "source": "León-López 2025; Martins 2026",
+   "claims": [
+    "c2",
+    "c13",
+    "c3"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "One small cohort started with healthy teeth. All ten roots with a canal that couldn't be negotiated developed lesions.",
+   "tts": "One small cohort started with healthy teeth. All ten roots with a canal that couldn't be negotiated developed lesions.",
+   "headline": "Starting from healthy",
+   "visual": "On 'healthy' the blank card flips over and is full of clean root tips with no red anywhere. It opens out to fill the stage: ten large root slices in one front row, each with a dark canal, and behind them a quiet steel field of exactly 396 small dots (36 by 11). A small file tries the first canal and stops partway on 'negotiated'. On 'developed' a red lesion blooms over all ten front roots, one after another, while exactly 30 of the 396 dots turn red. The number stands between the rows.",
+   "number": "10 of 10",
+   "number_label": "vs 30 of 396 without one",
+   "source": "Fernández-Grisales 2026, Eur Endod J",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Most often, the missed canal is MB2 in an upper first molar.",
+   "tts": "Most often, the missed canal is M B two in an upper first molar.",
+   "headline": "The usual suspect",
+   "visual": "The row of roots bends into a horseshoe: an upper arch seen from below, paper teeth in cream. On 'MB2' the camera pushes toward one first molar as it lifts and turns gold, its twin across the arch lifting with it. Its crown opens like a lid to show the chamber floor: with facial at the top and mesial at the left, orange orifices at upper left (MB1), upper right (distofacial) and bottom centre (palatal), and a dentin shelf just palatal to MB1. A gold ring lands on that shelf, where nothing is visible yet.",
+   "number": "65.7%",
+   "number_label": "upper first molars with a missed canal",
+   "source": "Hao 2023, Med Sci Monit",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Many roots with a missed MB2 look healthy, so let symptoms, healing and restorability decide on retreatment.",
+   "tts": "Many roots with a missed M B two look healthy, so let symptoms, healing and restorability decide on retreatment.",
+   "headline": "A suspect, not a verdict",
+   "visual": "Back to the b1 view, large at the left: broad mesiofacial root, one orange canal, one dark canal. This time the bone above the root tip is whole from the first frame, with no lesion fading out, so it can't be read as healing. On 'healthy' a pale ring traces the intact bone and the number lands beside it. Then a file drops toward the tooth and stops in mid-air. Three round paper tokens flip over in a column on the right, one per word: a bolt for symptoms, a red spot shrinking inside a pale ring for healing, a crown outline with both walls standing for restorability. The file waits above them and does not enter.",
+   "number": "37%",
+   "number_label": "unfilled MB2, healthy on CBCT",
+   "source": "Carrion 2022, Restor Dent Endod",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Better to find it the first time, under magnification, before you obturate.",
+   "tts": "Better to find it the first time, under magnification, before you obturate.",
+   "headline": "Find it the first time",
+   "visual": "A new tooth, no lesion and no fillings: the chamber floor seen from below with three open orifices. On 'magnification' a large gold loupe ring slides over the floor and the view inside it doubles in size. The dentin shelf folds back like a flap and the fourth orifice is there, dark, just palatal to MB1. The tooth then rolls up into the b1 cut view and the hero strip slides back into its root. On 'obturate' orange rises in every canal at once, MB2 included, up to the root tips. Hold still: the opening picture again, with no dark canal left.",
+   "number": null,
+   "number_label": null,
+   "source": "Buhrley 2002, J Endod",
+   "claims": [
+    "c10",
+    "c6",
+    "c7"
+   ]
+  }
+ ],
+ "ig_caption": "A scan shows a missed canal. Is it to blame for the lesion?\n\nA 2025 meta-analysis of 8 CBCT studies (9,983 root-filled teeth) found about seven times the odds of a periapical lesion with a missed canal. That figure is crude, and lesions were common either way: 85.1% with a missed canal, 56.3% without.\n\nA larger 2026 study (15,981 treated teeth, 54 countries) used a multivariable model: odds ratio 2.91, with short fillings close behind at 2.83. A 2024 study found no significant link in its model (OR 2.02, 95% CI 0.88 to 4.65).\n\nThese are one-time scans, so they show association. A 2026 cohort began with healthy pulps and periapical tissue: all 10 roots with a canal that couldn't be negotiated developed a CBCT lesion, versus 30 of 396 without one. Ten roots is few, and the lesion threshold was very sensitive.\n\nWhere to look: in a 2023 study, 65.7% of root-filled upper first molars had a missed canal, usually MB2.\n\nAt the chair: look for MB2 under magnification before obturating. In a 2002 comparison, it was located in 71.1% of upper first molars with a microscope, 62.5% with loupes, 17.2% with neither. A 2022 study found a much smaller gain. If a scan shows one later, weigh symptoms, healing and restorability. In a 2022 study, 37% of roots with an unfilled MB2 looked healthy.\n\nLimits: no trial was found testing whether treating a missed canal improves healing.\n\nRefs: León-López, J Clin Med 2025. Martins, J Endod 2026. Fadhil, Eur Endod J 2024. Fernández-Grisales, Eur Endod J 2026. Hao, Med Sci Monit 2023. Buhrley, J Endod 2002. Camacho-Aparicio, J Clin Exp Dent 2022. Carrion, Restor Dent Endod 2022.\n\n#endodontics #rootcanal #MB2 #dentalresident #dentistry",
+ "check_before_posting": [
+  "Martins 2026 (OR 2.91 and 2.83) is the figure the whole argument turns on, and it was read as an abstract only, online ahead of print. 'Weighed several factors together' means a multivariable model; the abstract does not list every variable, so read the full paper before posting.",
+  "Every ratio here is an ODDS ratio. '7.2x' and '2.9x' must keep the words 'the odds' beside them and must never become 'times more likely' or 'times the risk'. In the pooled data the prevalence gap is 85.1% versus 56.3%.",
+  "The 7.17 pooled figure is crude, has high heterogeneity (I2 86%), low certainty and one extreme outlier study. The 7.17 and 2.91 figures come from different studies, so the picture must not suggest that one dataset was corrected into the other.",
+  "'Most teeth without one had lesions too' is 56.3% in the eight pooled studies only. In the 54-country study 43.7% of all treated teeth had a radiolucency, so 56% is not a general rate.",
+  "'All ten roots' is a very small group. 'Missed' in that cohort meant visible on CBCT but not negotiable, which is different from overlooked. The lesion threshold was very sensitive (CBCT-PAI 1 or higher), recall was 70%, and the authors claim association only. The paper's hazard ratios and periapical-film counts have internal problems and are deliberately not used.",
+  "65.7% is one Chinese study of 172 root-filled upper first molars. Other studies range from about 41% to 60%, and one found upper second molars missed more often.",
+  "37% is one study of upper molar mesiofacial roots (166 of 449 with an unfilled MB2), a snapshot. A healthy scan today does not predict the future.",
+  "'Let symptoms, healing and restorability decide on retreatment' is standard clinical reasoning. None of the cited studies tested it, and the source line on that beat (Carrion 2022) supports only the 37%.",
+  "The magnification advice rests on Buhrley 2002 (abstract only, not randomized). A 2022 in vivo study found a much smaller gain (79% to 86% sensitivity). Finding a canal more often has not been shown to improve healing.",
+  "Not spoken but in the caption: a 2024 study found no significant link in its model, though its crude comparison was significant and its confidence interval is wide.",
+  "Art check: the opening tooth is a view from the mesial, where MB1 and MB2 sit side by side in the broad mesiofacial root and the distofacial root is hidden. From the facial the two canals would overlap."
+ ]
+}

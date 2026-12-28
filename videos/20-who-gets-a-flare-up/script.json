@@ -1,0 +1,157 @@
+{
+ "slug": "20-who-gets-a-flare-up",
+ "title": "Who gets a flare-up?",
+ "cover_headline": "Who gets a flare-up?",
+ "cover_visual": "Three upper incisors hanging from a cutaway band of bone, crowns down, roots pointing up like three candles. The middle root tip has a red ring and a tall layered paper flame in red, orange and gold. The neighbors on both sides are unlit. No numbers.",
+ "hero": "An upper incisor as a candle. Upper teeth hang crown-down, so the root points up and the root tip is the wick: when a tooth flares up, a layered paper flame springs from its apex. The candle carries the whole argument. One lights in a row of three, then three in a field of a hundred. Flame height becomes relative risk while the stack of paper under the tooth becomes the amount of evidence. One of eight flagged candles lights when the prediction misses. Half a penicillin capsule becomes the snuffer that works in 1985 and isn't confirmed later. At the end every flame is out, the two riskier teeth carry gold flags and the capsule is closed and back on its shelf. Build: the kit incisor with upper:true, a flame from three nested D.flame shapes with the base pinned on the root tip and a small constant sway, a capsule from two rounded halves, and flat rounded sheets about 12 px thick for the evidence stacks.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Who gets a flare-up? More often, the tooth that already hurts.",
+   "tts": "Who gets a flare-up? More often, the tooth that already hurts.",
+   "headline": "Who gets a flare-up?",
+   "visual": "At t=0 three upper incisors already hang from a cutaway band of bone, crowns down, so their roots point straight up like three candles. Each root tip sits in a small dark hollow in the bone. Teeth about 410 px tall, crown edges near y 1300, root tips near y 890. The middle tooth has a pulsing red ring around its root tip (it already hurts). On 'flare-up' that root tip catches: a three-layer paper flame (red, orange, gold, about 230 px tall) springs up, overshoots and settles into a flicker. On 'already hurts' the red ring swells once and the hollow glows. The two neighbors stay unlit. Cover frame.",
+   "number": null,
+   "number_label": null,
+   "source": "Ohshima 2026, Int Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "About three in a hundred root canals bring patients back unplanned, with pain or swelling.",
+   "tts": "About three in a hundred root canals bring patients back unplanned, with pain or swelling.",
+   "headline": "Back, unplanned",
+   "visual": "Just before 'three' the camera pulls back and the burning tooth shrinks into its place in a 10 by 10 field of identical small roots-up teeth that fans in around it. On 'three' exactly 3 of the 100 carry a flame: the hero tooth, then two more, one after the other. On 'hundred' the 97 unlit teeth settle into calm blue. On 'unplanned' a cream appointment card flips in over the lower right corner of the field, slightly crooked, with a red bolt cut out of it and no words.",
+   "number": "3 in 100",
+   "number_label": "root canals",
+   "source": "Ohshima 2026, Int Endod J",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "In a 2026 meta-analysis, pain beforehand had the strongest link, but on thin evidence.",
+   "tts": "In a twenty twenty-six meta-analysis, pain beforehand had the strongest link, but on thin evidence.",
+   "headline": "Strongest link: pain",
+   "visual": "The field folds away and the red-ringed tooth grows again on the left of the stage, now standing free on its crown like a candle in a holder. On 'strongest' its flame rises to 5.83 units (55 px per unit, about 320 px), measured against a faint dashed line at 1 unit that means no added risk. On 'thin' the holder under it is revealed as a stack of only 3 paper sheets, one per pooled study, and the whole candle sways on it.",
+   "number": "RR 5.8",
+   "number_label": "3 studies, very low certainty",
+   "source": "Ohshima 2026, Int Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Non-vital teeth had about twice the risk, on firmer evidence.",
+   "tts": "Non-vital teeth had about twice the risk, on firmer evidence.",
+   "headline": "Non-vital: twice the risk",
+   "visual": "A second tooth with a dark, empty canal and no red ring slides in on the right. On 'twice' its flame rises to 2.18 units on the same 55 px scale, about 120 px, clearly shorter than the first flame. On 'firmer' sheets of paper drop under it with soft ticks until there are 11, one per pooled study. The candle rides up on a solid block and lands with a small thud, and it does not sway. The 3-sheet stack beside it still wobbles.",
+   "number": "RR 2.2",
+   "number_label": "vs vital teeth: 11 studies, moderate certainty",
+   "source": "Ohshima 2026, Int Endod J",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Picking the patient is harder. A 2023 model was right about only one in eight retreatments it flagged.",
+   "tts": "Picking the patient is harder. A twenty twenty-three model was right about only one in eight retreatments it flagged.",
+   "headline": "Hard to predict",
+   "visual": "Both flames shrink to nothing and the stacks slide out. Eight identical unlit candle-teeth line up across the stage about 125 px apart, each with a thin orange root filling because these are retreatments. On 'model' a gold paper frame travels along the row and clips a small gold flag onto every one of the eight. A held beat. On 'one in eight' only the fifth tooth lights. On 'flagged' the other seven flags droop.",
+   "number": "1 in 8",
+   "number_label": "flagged patients had a flare-up",
+   "source": "Nosrat 2023, J Endod",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Penicillin, just in case? In a 1985 trial of painless, non-vital teeth, it beat placebo.",
+   "tts": "Penicillin, just in case? In a nineteen eighty-five trial of painless, non-vital teeth, it beat placebo.",
+   "headline": "Penicillin, just in case?",
+   "visual": "Two dark-canal teeth with equal flames come forward, left and right. On 'Penicillin' a big paper capsule drifts down, tilts upright and comes apart, and its gold half becomes a candle snuffer: rounded end up, open end down. On 'painless' it is plain that neither tooth has a red ring. On 'beat' the gold half lowers over the left flame and presses it down to a low ember with a curl of paper smoke. On 'placebo' a plain cream half lowers over the right flame, which keeps burning around it. Symbolic only: the split between groups is not known, so no counts, bars or percentages.",
+   "number": null,
+   "number_label": null,
+   "source": "Mata 1985, Oral Surg Oral Med Oral Pathol",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Later trials didn't confirm it, and neither did a 2022 meta-analysis. All were small.",
+   "tts": "Later trials didn't confirm it, and neither did a twenty twenty-two meta-analysis. All were small.",
+   "headline": "Not confirmed since",
+   "visual": "Both caps lift off. On 'confirm' the left flame climbs back up beside the right one. On 'meta-analysis' a gold straightedge slides across and comes to rest on the two flame tips. On 'small' the paper stacks return under the teeth with only 2 thin sheets each, and the straightedge rocks a few degrees to one side and then the other without settling, so the picture reads as undecided and never as proven equal.",
+   "number": null,
+   "number_label": null,
+   "source": "Walton 1993, Pickenpaugh 2001, Milani 2022",
+   "claims": [
+    "c14",
+    "c7",
+    "c6"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Will it still heal? Usually. In a London cohort, healing was somewhat less common after pain between visits.",
+   "tts": "Will it still heal? Usually. In a London cohort, healing was somewhat less common after pain between visits.",
+   "headline": "Will it still heal?",
+   "visual": "The flames go out with a curl of smoke. The two teeth shrink and slide down to become markers under two empty column outlines on one shared baseline (100 percent = 480 px). The right marker has a singed red-brown root tip, for pain between visits. On 'Usually' bone-colored paper sheets stack up fast in both columns, well past halfway. On 'less common' the left column settles at 84 (403 px) and the right one stops at 75 (360 px).",
+   "number": "75% vs 84%",
+   "number_label": "roots healed, pain vs no pain (first treatments)",
+   "source": "Ng 2011, Int Endod J",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "The authors suggest infection left in the canal could cause both.",
+   "tts": "The authors suggest infection left in the canal could cause both.",
+   "headline": "One possible cause",
+   "visual": "The right column stays on the right with its 9-point shortfall outlined in red. Its singed tooth grows back to about 450 px tall on the left, front cut away to show the canal. On 'infection' a small cluster of dark red paper microbes appears near the root end of the canal. On 'both' two dashed gold threads run out from the cluster: one up to the root tip, where a small flame relights, and one across to the red shortfall. Dashed because this is a suggestion.",
+   "number": null,
+   "number_label": null,
+   "source": "Ng 2011, Int Endod J",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "So warn patients with painful or non-vital teeth, and save antibiotics for fever or spreading infection.",
+   "tts": "So warn patients with painful or non-vital teeth, and save antibiotics for fever or spreading infection.",
+   "headline": "Warn higher-risk patients",
+   "visual": "Back to the opening row of three upper incisors hanging from bone, all unlit. The middle one has its red ring, the right one a dark canal, the left one is healthy pink inside. On 'warn' two gold flags swing up on the middle and right teeth only. On 'antibiotics' the two capsule halves click back together and the closed capsule comes to rest on a small cream shelf at the lower left. On 'fever' a paper thermometer slides up beside it and its red column rises. Hold this picture still to the end.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE 2017 guidance",
+   "claims": [
+    "c2",
+    "c3",
+    "c16"
+   ]
+  }
+ ],
+ "ig_caption": "Who gets a flare-up? More often, the tooth that already hurts. Picking the patient is harder.\n\nHow common: in a 2026 review of 15 studies (24,320 cases), 2.8% had pain or swelling needing an unscheduled visit and more treatment.\n\nWho is at risk: spontaneous pain beforehand had the strongest link (RR 5.8, 3 studies, very low certainty). Non-vital pulps had about twice the risk of vital ones (RR 2.2, 11 studies, moderate certainty). Both are unadjusted associations. In 3,666 retreatment patients, about 1 in 8 of those a prediction model flagged had a flare-up (precision 0.13).\n\nAntibiotics just in case: a 1985 placebo-controlled trial favored penicillin in symptom-free necrotic teeth. Trials in 1993 and 2001 found no benefit, and a 2022 meta-analysis found no significant reduction (RR 0.58, 95% CI 0.22 to 1.54). All were small, so a modest benefit isn't ruled out. In painful teeth, a 2024 Cochrane review found one trial of a pre-treatment dose, with no difference in pain or swelling. AAE guidance keeps antibiotics for systemic involvement (fever, malaise, cellulitis, swollen nodes) alongside local treatment, and considers medically compromised patients separately.\n\nHealing: in a London cohort, pain or swelling between visits went with lower odds of complete healing at 2 to 4 years (OR 0.53). In first treatments, 75% of roots with between-visit pain healed, against 84% without. The authors suggest leftover infection could cause both, and call that speculative.\n\nRefs\nOhshima J et al. Int Endod J 2026\nNosrat A et al. J Endod 2023\nMata E et al. Oral Surg Oral Med Oral Pathol 1985\nWalton RE, Chiappinelli J. J Endod 1993\nPickenpaugh L et al. J Endod 2001\nMilani AS et al. Evid Based Dent 2022\nCope AL et al. Cochrane Database Syst Rev 2024\nNg YL et al. Int Endod J 2011\nAAE antibiotic guidance 2017\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #flareup",
+ "check_before_posting": [
+  "Abstract-only sources behind the narration: Nosrat 2023 (b5), Mata 1985 (b6), Walton 1993, Pickenpaugh 2001 and Milani 2022 (b7). Cope 2024 (caption only) was also read as an abstract. Ohshima 2026, Ng 2011 and the AAE document were read in full.",
+  "b1 and b3: the pain link is an unadjusted association from 3 studies with very low certainty (RR 5.83, 95% CI 2.33 to 14.59). Not every study agrees: Iqbal 2009 (6,580 patients, 26 flare-ups) found no significant link with previous pain in its regression model. Keep the certainty label on screen whenever RR 5.8 is shown.",
+  "b2: 2.83% is a crude total (688 of 24,320), and single studies ranged from 0.39% to 9.40%. The full definition also requires additional treatment at the unscheduled visit.",
+  "b3 and b4: the flames share one scale, but each RR has its own comparison group (with vs without spontaneous pain, non-vital vs vital). The b4 comparator is on the label, not in the narration.",
+  "b5: retreatments only, one model in one data set. 'One in eight' is the abstract's precision of 0.13, the share of flagged patients who actually flared up. That is still above the 3.95% base rate, so the model carried some signal; the authors' wording is that it could not predict flare-ups 'with sufficient confidence'.",
+  "b6: Mata 1985 assigned alternate patients, so it is called a trial and never a randomized trial. Its 15 flare-ups are the total for both groups, so no per-group figure may be drawn.",
+  "b6 and b7 cover symptom-free non-vital teeth only. In painful teeth, a 2024 Cochrane review found a single trial (72 adults) of a preoperative antibiotic, with no difference in pain or swelling and low certainty.",
+  "b7: 1985 used a multi-day penicillin course, 2001 a single dose of amoxicillin, and the 2022 meta-analysis pools antibiotics given before treatment. 'Didn't confirm' is the ceiling; the pooled interval still allows a real benefit. Only two trials gave antibiotics before treatment, and they may include the 2001 trial, so the three sources are not fully independent.",
+  "b8: the London cohort counted any pain or swelling between visits (18% of cases), a much looser definition than in b2. 75% vs 84% is the raw figure for first treatments with and without between-visit pain (75.4% vs 83.7% of roots, 138 roots with pain). With swelling it was 61.8% (34 roots). In retreatments the raw gap was smaller and not significant (77.7% vs 80.7%). The adjusted OR 0.53 is an odds ratio and must not be read as half as likely to heal. The same paper cites three smaller studies that found no influence on outcome.",
+  "b9: from the Ng 2011 discussion (p.604), which calls its explanations speculative: symptoms 'may be a result of incomplete chemo-mechanical debridement at the first appointment', leading to 'postpreparation pain and treatment failure'. The paper's other hypothesis is extrusion of contaminated material. This passage was read in the full text by the editor but is not a separate claim in evidence.json.",
+  "b10: warning higher-risk patients is a clinical reading of the evidence. The antibiotic half follows the AAE document, which also requires local treatment first and considers medically compromised patients separately."
+ ]
+}

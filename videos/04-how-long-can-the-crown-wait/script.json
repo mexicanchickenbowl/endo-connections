@@ -2,30 +2,31 @@
  "slug": "04-how-long-can-the-crown-wait",
  "title": "How long can the crown wait after a root canal?",
  "cover_headline": "Can the crown wait?",
- "cover_visual": "A root-filled lower molar sits in gum and bone at the bottom of the stage. Four thick calendar pads, numbered 1 to 4 on their edges, are stacked on its cusps, and a gold paper crown balances on top of the pile, tilted about 6 degrees, clearly unable to reach the tooth. The gap between crown and tooth is the whole picture and reads at thumbnail size.",
- "hero": "A stack of calendar pads wedged between a molar and its crown. One pad is one month, so the height of the stack is the length of the wait. The crown rides on top and can only reach the tooth when the pads are gone. Build: molar in jaw at about (540, 1215), scale 0.85, orange gutta-percha in the canal openings and a cream temporary in the access. Each pad is a cream top face (about 300 x 28, skewed) over a pale front edge (300 x 34) with a navy month number, so four pads lift the crown about 185 px. Across the video the stack shoots up to four months, drops to two, is swapped for a plain filling, becomes the road that teeth fall off, goes pale when cost and a doubtful tooth turn out to be holding the crown up, and finally slides away until one page is left and the crown seats on the tooth.",
+ "cover_visual": "A root-filled lower molar sits in gum and bone at the bottom of the stage. Four calendar pads, numbered 1 to 4 on their front edges, are stacked on its cusps, and a gold paper crown balances on the pile, tilted about 6 degrees, clearly unable to reach the tooth. The gap between crown and tooth is the whole picture and reads at thumbnail size.",
+ "hero": "A stack of calendar pads wedged between a molar and its crown. One pad is one month, so the height of the stack is the length of the wait, and the crown can only reach the tooth when the pads are gone. Build: molar in the jaw at (540, 1270), scale 0.85, roots running down behind the ground, orange gutta-percha at the canal openings in an open access. The gold crown is K.crown at the same scale, so it is fully seated when its y equals the tooth's y (1270) and rests on the bare cusps at y 1048. Each pad is a paper block 330 x 44 with a navy month number on its front edge; only the top pad shows a cream top face. Four pads put the crown at y 872, with its cusps near y 610. Across the video the stack shoots up to four months, drops to two, becomes a road that teeth fall off, turns out to be held up by cost and a cracked cusp, loses its numbers, and is finally pulled away until the crown seats on the tooth.",
  "beats": [
   {
    "id": "b1",
-   "say": "Does a late crown triple the extraction rate?",
-   "tts": "Does a late crown triple the extraction rate?",
+   "say": "How long can the crown wait after a root canal?",
+   "tts": "How long can the crown wait after a root canal?",
    "headline": "Can the crown wait?",
-   "visual": "Frame 1: the molar is on stage with the gold crown hovering just above its cusps, already sinking to seat. On 'late' the first calendar pad slaps in from the left between crown and tooth and bumps the crown upward. Three more pads slam in from alternating sides, the last on 'triple', and the crown ends up wobbling on top of a leaning four-pad stack. On 'extraction' the molar itself rocks once in its socket. Subline: After a root canal.",
+   "visual": "Frame 1: the molar is on stage and the gold crown is already sinking toward it, about 20 px above the cusps. On 'crown' the first calendar pad slaps in from the left between crown and tooth and bumps the crown upward. On 'wait' two more slam in from alternating sides, and on 'root canal' the fourth lands, leaving the crown wobbling on a leaning four-pad stack. Subline: The studies don't agree.",
    "number": null,
    "number_label": null,
    "source": null,
    "claims": [
-    "c1"
+    "c1",
+    "c2"
    ]
   },
   {
    "id": "b2",
-   "say": "That figure comes from one graduate clinic, where late meant more than four months after the root canal.",
-   "tts": "That figure comes from one graduate clinic, where late meant more than four months after the root canal.",
+   "say": "At one graduate clinic, posterior teeth crowned after four months were extracted at about three times the rate.",
+   "tts": "At one graduate clinic, posterior teeth crowned after four months were extracted at about three times the rate.",
    "headline": "Past four months",
-   "visual": "The whole tooth-and-stack column glides left to about x 300. On 'one graduate clinic' a dark navy card unfolds on the right (x 560 to 1020) with two blocks on one baseline: a steel block 110 px tall for crowns within 4 months and a yellow block 372 px tall for crowns after 4 months, exactly 1 to 3.38. On 'four months' the pad edges light up gold one after another, 1, 2, 3, 4, and the yellow block finishes growing. The number lands on top of it.",
+   "visual": "The whole tooth-and-stack column glides left to about x 270. On 'one graduate clinic' a dark navy card unfolds on the right (x 550 to 1030) holding two blocks on one baseline at y 1270: steel for crowned within 4 months, yellow for after. On 'four months' the pad edges light gold one after another, 1, 2, 3, 4. On 'extracted' the yellow block starts to climb past the steel one, and on 'three times' it stops at full height and the number lands on top. Steel 150 px, yellow 507 px, exactly 1 to 3.38. The two blocks carry only the words 'within' and 'after'.",
    "number": "3.38x",
-   "number_label": "extraction rate, posterior teeth",
+   "number_label": "extraction rate vs crowned within 4 months",
    "source": "Pratt 2016, J Endod",
    "claims": [
     "c1"
@@ -33,12 +34,12 @@
   },
   {
    "id": "b3",
-   "say": "A far larger 2018 insurance study used a shorter cutoff and found a failure rate only about 14 percent higher.",
-   "tts": "A far larger twenty eighteen insurance study used a shorter cutoff and found a failure rate only about fourteen percent higher.",
+   "say": "A far larger 2018 insurance study drew the line earlier. Past it, the failure rate was only about 14 percent higher.",
+   "tts": "A far larger twenty eighteen insurance study drew the line earlier. Past it, the failure rate was only about fourteen percent higher.",
    "headline": "Past sixty days",
-   "visual": "The card flips over like a page to a fresh card with its own baseline, because this study counted a different outcome. On 'shorter cutoff' the top two pads are whisked out to the left and the crown drops a step with a thud onto the two that remain, while a cream core block shows under the pads to mark where this clock starts. On '14 percent' two blocks rise on the new card: steel 300 px, yellow 342 px, exactly 1 to 1.14. The yellow one barely clears its neighbor.",
+   "visual": "On 'insurance study' the card flips over like a page to a fresh card with its own baseline, because this study counted a different outcome. On 'earlier' the top two pads are whisked out to the left and the crown drops two steps with a thud, while a cream core shows in the access to mark where this clock starts. On '14 percent' two blocks rise on the new card: steel 150 px again as the reference, yellow 171 px, exactly 1 to 1.14. The yellow one barely clears its neighbor, where the last one towered.",
    "number": "1.14x",
-   "number_label": "any failure, 60+ days after core",
+   "number_label": "any failure, crown 60+ days after core",
    "source": "Yee 2018, J Endod",
    "claims": [
     "c2"
@@ -46,53 +47,51 @@
   },
   {
    "id": "b4",
-   "say": "And a 2025 Swedish register study found no more extractions when molars waited weeks for a filling.",
-   "tts": "And a twenty twenty-five Swedish register study found no more extractions when molars waited weeks for a filling.",
-   "headline": "Weeks, for a filling",
-   "visual": "The gold crown slides off to the right edge and dims, so it is plain that this beat has no crowns in it. The view widens to two matching molars side by side at about x 300 and x 780, each with an open access. The left one has a single calendar page over it, the right one a page with three week rows shaded. On 'waited weeks' the shaded rows peel away. On 'filling' the same pale-blue filling plug drops into both. Below them two blocks rise on one baseline to 10.1 and 9.5 percent (30 px per percent, 303 and 285 px), nearly level.",
-   "number": "10.1% vs 9.5%",
-   "number_label": "extracted in 5 years: same day vs 21+ days",
-   "source": "Olsson 2025, Acta Odontol Scand",
-   "claims": [
-    "c3"
-   ]
-  },
-  {
-   "id": "b5",
-   "say": "But both big studies share a blind spot. Any tooth lost during the wait was never counted.",
-   "tts": "But both big studies share a blind spot. Any tooth lost during the wait was never counted.",
+   "say": "But that study never counted teeth lost during the wait, so the real gap could be bigger.",
+   "tts": "But that study never counted teeth lost during the wait, so the real gap could be bigger.",
    "headline": "The missing teeth",
-   "visual": "New view. The calendar pages lie end to end as a paper road running left to right at about y 1010, with small gaps between them, toward a gold paper gate at x 900. A line of small cream paper teeth shuffles along it. On 'blind spot' a navy sheet slides up and hides the dark space below the road. On 'lost during the wait' several teeth tip through the gaps before they reach the gate, and the sheet drops to show them lying in the shadow. On 'never counted' only the teeth past the gate light up gold. Schematic: no tally and no percentages here.",
-   "number": null,
-   "number_label": "not counted",
-   "source": "Yee 2018; Olsson 2025",
-   "claims": [
-    "c2",
-    "c3"
-   ]
-  },
-  {
-   "id": "b6",
-   "say": "No trial has tested this. Cost or a doubtful tooth can make a crown late, and either could explain the losses.",
-   "tts": "No trial has tested this. Cost or a doubtful tooth can make a crown late, and either could explain the losses.",
-   "headline": "Late for a reason",
-   "visual": "Back to the hero, with the crown up on its four pads. On 'Cost' a gold coin disc swings in on a paper ribbon at upper left, hooks the crown and takes its weight. On 'doubtful tooth' a dark crack opens down one cusp of the molar and a second ribbon runs from the crack up to the crown. On 'late' both ribbons pull tight and the crown lifts clear of the pile, so the pads are no longer what holds it up. On 'either could explain' the coin and the crack brighten and the pads fade to pale blue.",
+   "visual": "New view. The calendar pages lie end to end as a paper road running left to right at about y 1010, with gaps between them, toward a gold arch cut in the outline of the crown at x 800. Small cream paper teeth shuffle along it. On 'never counted' a navy sheet below the road hides the dark space under it. On 'lost during the wait' several teeth tip through the gaps before they reach the arch, and the sheet drops to show them lying in the shadow; only teeth past the arch light gold. On 'bigger' the short yellow block from the last card, parked at x 960, gets a blank paper arrow pointing up from its top edge. Schematic: no tally, no new number, no new height.",
    "number": null,
    "number_label": null,
-   "source": "All cohorts, no randomized trial",
+   "source": "Yee 2018, J Endod",
    "claims": [
-    "c1",
     "c2"
    ]
   },
   {
-   "id": "b7",
-   "say": "One delay is optional: waiting to see if the root canal worked. AAE guidance advises against it.",
-   "tts": "One delay is optional: waiting to see if the root canal worked. A A E guidance advises against it.",
-   "headline": "Don't wait and see",
-   "visual": "The coin, crack and ribbons fold away and the crown settles back on the pads. On 'waiting to see' a dark paper radiograph slides in between the crown and the pads like a tray, showing a small molar with a faint shadow at one root tip and a magnifier drifting over it. On 'advises against' the film flips over and is pulled out to the right with two of the pads, and the crown drops a step closer to the tooth.",
+   "id": "b5",
+   "say": "The clinic's gap could be smaller. Cost or a doubtful tooth can delay a crown, then end in extraction anyway.",
+   "tts": "The clinic's gap could be smaller. Cost or a doubtful tooth can delay a crown, then end in extraction anyway.",
+   "headline": "Late for a reason",
+   "visual": "Back to the molar at x 330 with its crown up on four pads, and the tall yellow block from the clinic card at x 880. On 'smaller' a blank paper arrow pointing down settles on top of that block, the mirror of the last beat. On 'Cost' a gold coin swings in on a paper ribbon at upper left, hooks the crown and takes its weight. On 'doubtful tooth' a dark crack opens down one cusp and a second ribbon runs from the crack up to the crown. On 'delay' both ribbons pull tight and lift the crown clear of the pile, so the pads are no longer what holds it up. On 'extraction' the cracked molar lifts about 30 px out of its socket and drops back.",
    "number": null,
-   "number_label": "expert guidance, 2004",
+   "number_label": null,
+   "source": "Pratt 2016: retrospective, one clinic",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "No trial has shown how long is safe.",
+   "tts": "No trial has shown how long is safe.",
+   "headline": "No proven deadline",
+   "visual": "Coin, crack, ribbons and block fold away and the molar returns to center, crown back on its four pads. On 'how long' the month numbers 1, 2, 3 and 4 peel off the pad edges and flutter down out of sight, one after another. On 'safe' four blank pads are left, with the crown swaying on top. Let it breathe for a moment.",
+   "number": null,
+   "number_label": null,
+   "source": "Patel 2025, Br Dent J",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "So don't hold off just to see if the root canal worked. AAE guidance advises against it.",
+   "tts": "So don't hold off just to see if the root canal worked. A A E guidance advises against it.",
+   "headline": "Don't wait and see",
+   "visual": "On 'hold off' a dark paper radiograph slides in like a tray between the crown and the pads, showing a small molar with a faint shadow at one root tip. On 'see' a magnifier drifts over the shadow. On 'advises against' the film flips over and is yanked out to the right, taking the top three pads with it, and the crown drops onto the one page that is left.",
+   "number": null,
+   "number_label": null,
    "source": "AAE 2004, Colleagues for Excellence",
    "claims": [
     "c11"
@@ -100,35 +99,47 @@
   },
   {
    "id": "b8",
-   "say": "A sensible plan: build up the tooth at the same visit if possible, and place any crown it needs within weeks.",
-   "tts": "A sensible plan: build up the tooth at the same visit if possible, and place any crown it needs within weeks.",
-   "headline": "Core now, crown in weeks",
-   "visual": "On 'build up' a cream core block drops into the access and locks with a tap, sealing off the orange gutta-percha. On 'same visit' a single page is left on the tooth, with four week rows on it. On 'place any crown' small paper snips fall from the cusps and the molar's outline morphs to a tapered prep. On 'within weeks' the last page whips out from under the crown, which drops, seats with a thud and settles with its margin just above the gum. The gap from the first frame is gone. Hold on the seated gold crown with slow light across it.",
+   "say": "Build up the tooth at the same visit, if possible.",
+   "tts": "Build up the tooth at the same visit, if possible.",
+   "headline": "Build it up now",
+   "visual": "Slow camera push toward the access. The crown and the last page rise together about 120 px to clear the view. On 'Build up' a cream core block drops into the open access and locks with a tap, sealing off the orange gutta-percha. On 'same visit' its top edge catches the light.",
    "number": null,
    "number_label": null,
-   "source": "AAE 2020; timing is a reading of cohorts",
+   "source": "AAE 2020, Treatment Standards",
    "claims": [
-    "c12",
+    "c12"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "And if it needs a crown, aim to seat it within weeks, before the wait becomes months.",
+   "tts": "And if it needs a crown, aim to seat it within weeks, before the wait becomes months.",
+   "headline": "Crown within weeks",
+   "visual": "Camera eases back to full view. On 'needs a crown' paper snips fall from the cusps and the molar's outline morphs to a tapered prep around the core. On 'seat' the last page, now showing four week rows, whips out from under the crown. On 'weeks' the crown drops, lands with a thud at y 1270 and settles with its margin just above the gum. On 'months' the three discarded pads slide off the right edge in shadow. The gap from the first frame is gone. Hold on the seated gold crown with slow light across it.",
+   "number": null,
+   "number_label": null,
+   "source": "Timing is judgment from cohort data",
+   "claims": [
     "c1",
     "c2",
-    "c4"
+    "c4",
+    "c12"
    ]
   }
  ],
- "ig_caption": "How long can the crown wait after a root canal? No trial has tested it, and the cohorts disagree on how much delay matters.\n\nThe familiar figure is a tripled extraction rate. It comes from posterior teeth in one graduate clinic, crowned after 4 months versus within 4 months (HR 3.38, 95% CI 1.56 to 6.33).\n\nIn US insurance claims for 160,040 teeth, a crown placed more than 60 days after the core went with a failure rate about 14% higher (adjusted HR 1.14). Failure there meant retreatment, apical surgery or extraction.\n\nIn 50,314 Swedish first molars restored with fillings, 5-year extraction was 10.1% when filled the same day and 9.5% after more than 21 days, with no significant difference. Those were fillings, so they don't show that a crown can wait.\n\nIn a 2026 German cohort of 607 posterior teeth with cuspal coverage, a wait of more than a year went with about twice the failure hazard (HR 2.03, 95% CI 1.05 to 3.92).\n\nLimits: all of this is observational. Late crowns may reflect cost, missed visits or doubts about the tooth. The insurance and Swedish studies also leave out teeth lost before they were restored, which can hide harm from waiting.\n\nA sensible reading: seal and build up the tooth at the same visit when possible, then cover the cusps of a posterior tooth that needs it within weeks rather than many months. That window is judgment. No guideline with a fixed deadline was found. AAE guidance advises against delaying the restoration just to see whether the root canal worked.\n\nRefs\nPratt et al., J Endod 2016\nYee et al., J Endod 2018\nOlsson et al., Acta Odontol Scand 2025\nHaupt et al., J Endod 2026\nAAE, Colleagues for Excellence 2004\nAAE White Paper, Treatment Standards 2020\n\n#endodontics #rootcanal #dentalcrown #restorativedentistry #dentalresident",
+ "ig_caption": "How long can the crown wait after a root canal? No trial has shown a safe limit, and the cohorts disagree on how much delay matters.\n\nIn one graduate clinic, posterior teeth crowned after 4 months were extracted at about three times the rate of teeth crowned sooner (HR 3.38, 95% CI printed as 1.56 to 6.33).\n\nIn US insurance claims for 160,040 teeth, a crown placed more than 60 days after the core went with a failure rate about 14% higher (adjusted HR 1.14). Failure meant retreatment, apical surgery or extraction.\n\nNeither settles it. The claims study left out teeth lost before they were crowned, which can hide harm from waiting. And in any of these cohorts a late crown may reflect cost or doubts about the tooth, which can exaggerate it.\n\nTwo newer studies add context. In 607 German posterior teeth with cuspal coverage, waiting over a year went with about twice the failure hazard (HR 2.03, 95% CI 1.05 to 3.92). In 50,314 Swedish first molars restored with fillings, 5-year extraction was 10.1% when filled the same day and 9.5% after more than 21 days, no significant difference. Those were fillings, so they don't show that a crown can wait.\n\nA sensible reading: build up the tooth at the same visit when possible, then cover the cusps of a posterior tooth that needs it within weeks. That window is judgment. AAE guidance advises against delaying the restoration to see whether the root canal worked.\n\nRefs\nPratt et al., J Endod 2016\nYee et al., J Endod 2018\nHaupt et al., J Endod 2026\nOlsson et al., Acta Odontol Scand 2025\nPatel et al., Br Dent J 2025\nAAE, Colleagues for Excellence 2004\nAAE White Paper, Treatment Standards 2020\n\n#endodontics #rootcanal #dentalcrown #restorativedentistry #dentalresident",
  "check_before_posting": [
-  "Read as abstracts only: Pratt 2016 (3.38x) and Yee 2018 (1.14x). Olsson 2025 and both AAE documents were read in full.",
-  "Pratt 2016: the abstract says 'almost 3 times' beside an HR of 3.38, so 'triple' is a rounding. The printed upper limit of 6.33 looks inconsistent with the lower limit and P value and may be a misprint. It is quoted as printed in the caption and kept off screen.",
-  "The two headline ratios measure different things. Pratt is extraction, on a clock that starts at the root canal. Yee is retreatment, apical surgery or extraction, on a clock that starts at the core. They must stay on separate cards with separate baselines.",
-  "'Shorter cutoff' means 60 days against 4 months. The 60 days is on screen and in the caption and is not spoken, to keep the narration to three numbers. Yee's 'more than 60 days' has no upper limit, so it also contains much longer waits.",
-  "'Far larger' compares 160,040 teeth with a single clinic. The Pratt abstract does not state its number of teeth, so check the full text if that wording matters.",
-  "Yee also reports an adjusted HR of 1.08 for a core placed more than 60 days after the root canal. It is not used. Neither ratio has a confidence interval in the abstract.",
-  "Olsson 2025 covers fillings only, is unadjusted, and its longest group is 'more than 21 days'. The slightly lower extraction figure after 21 days must not be read as a benefit of waiting.",
-  "The blind spot applies to Yee and Olsson as stated. Whether it applies to Pratt cannot be told from the abstract, so the narration says 'both big studies'.",
-  "Cost and a doubtful tooth are plausible confounders, not findings. The abstracts do not report why crowns were late.",
-  "'No trial has tested this' means none was found in the evidence search (bottom line and limits section).",
+  "Read as abstracts only: Pratt 2016 (3.38x) and Yee 2018 (1.14x), the two studies the narration rests on, and Haupt 2026 (caption). Olsson 2025, Patel 2025 (Br Dent J) and both AAE documents were read in full.",
+  "Pratt 2016: the abstract says 'almost 3 times' beside an HR of 3.38, so the narration says 'about three times the rate'. The printed upper limit of 6.33 looks inconsistent with the lower limit and P value and may be a misprint. The caption says 'printed as' and it is kept off screen.",
+  "The two ratios measure different things. Pratt is extraction, on a clock that starts at the root canal. Yee is retreatment, apical surgery or extraction, on a clock that starts at the core. Keep them on separate cards with the outcome labels on screen. The steel block is the same height on both only because it is the reference (1.0) each time.",
+  "'Drew the line earlier' means 60 days after the core against 4 months after the root canal. The 60 days is on screen and in the caption and is not spoken, to keep the narration to three numbers (four months, three times, 14 percent). Yee's 'more than 60 days' has no upper limit, so it also contains much longer waits.",
+  "'The real gap could be bigger' and 'the clinic's gap could be smaller' are the likely directions of bias, not findings. Yee included only teeth that got both a core and a crown before any failure. The Pratt abstract does not say why crowns were late, and cost or a doubtful tooth could affect Yee as well. Whether Pratt also missed teeth lost before crowning cannot be told from the abstract.",
+  "'Far larger' compares 160,040 teeth with a single clinic. The Pratt abstract does not state its number of teeth.",
+  "Yee's 1.14 has no confidence interval in the abstract. The adjusted HR of 1.08 for a core placed more than 60 days after the root canal is not used.",
+  "'No trial has shown how long is safe' means no randomized trial of crown timing was found in the evidence search. Patel 2025 (Br Dent J), cited on screen, says there is 'limited evidence as to the ideal timing of placing a definitive restoration'.",
   "The AAE line is expert guidance from 2004 with no trial behind it. The year is on screen and in the caption, not spoken. Same-visit core placement is from the 2020 AAE white paper, 'when possible'.",
   "'Within weeks' is a reading of the cohorts and not a guideline deadline. The full text of the 2021 European Society of Endodontology statement on restoring root filled teeth was not available, so check its wording on timing.",
-  "Two 2026 cohorts are not narrated, for length. Haupt (HR 2.03 past a year, any failure) is in the caption only. Patel (24% lower odds of success per 90 days, a treatment-success outcome) is left out entirely. Both were read as abstracts only and point the same way as the closing line."
+  "Olsson 2025 (Swedish register, no difference in extraction) is in the caption and not narrated, because it covers fillings only and cannot answer a question about crowns. The slightly lower extraction figure after 21 days must not be read as a benefit of waiting.",
+  "Haupt 2026 (HR 2.03 past a year, any failure) is in the caption only, to stay within three spoken numbers. Patel 2026, J Dent (24% lower odds of treatment success per 90 days) is left out. Both point the same way as the closing line."
  ]
 }

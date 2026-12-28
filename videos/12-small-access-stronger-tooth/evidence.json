@@ -1,33 +1,46 @@
 {
  "question": "In a tooth that needs root canal treatment, does a contracted or ultraconservative (ninja) access cavity make the tooth stronger or last longer than a traditional access, and what does it cost in canal detection, disinfection and time?",
- "bottom_line": "In the lab, smaller access cavities often make an otherwise intact molar harder to break, but pooled data show no clear advantage once one or two marginal ridges are gone, and no clinical study located here shows fewer fractures or longer tooth survival. Keep the access as small as you can while still finding, cleaning and filling every canal, and use a microscope and ultrasonics if you go small.",
- "tension": "Lab meta-analyses that pool everything say the small access wins (c2), but a matched head-to-head test of ninja against traditional access in restored molars found no significant difference (c3). A 2021 meta-analysis offers the explanation: the benefit appears only when every marginal ridge is intact (c1), although a late 2026 lab study disputes that (c4). Viewers care because many teeth that need root canal treatment have already lost a ridge, while the costs of a tiny opening are concrete: about 20 more minutes (c7) and, in extracted teeth, far fewer second mesiofacial canals found (c8). The only healing data located shows no significant difference (c5).",
+ "bottom_line": "Lab tests of smaller access cavities conflict, with many showing a molar that is harder to break and others showing no significant difference, and no clinical study located here shows fewer fractures or longer tooth survival. Keep the access as small as you can while still finding, cleaning and filling every canal, and use magnification and ultrasonics if you go small.",
+ "tension": "Most pooled lab data favor the small access, including a 2025 review of ninja access alone (c14). Yet when ninja and traditional access were compared in 60 closely matched, restored molars, the load to fracture was not significantly different (c3), and that review left the study out. Reviews also disagree on the teeth we treat most, those that have already lost a marginal ridge: one meta-analysis found no benefit there (c1), another found a benefit for truss access (c13). The costs are easier to see: about 20 more minutes in one trial (c7) and, in extracted teeth, far fewer second mesiofacial canals found through a ninja access (c8). The only healing data by access size located shows no significant difference (c5), and nobody has shown that patients keep their teeth longer (c12).",
  "claims": [
   {
    "id": "c1",
-   "text": "In a 2021 systematic review and meta-analysis, a smaller access made teeth harder to break only when every marginal ridge was intact. Once one or two marginal ridges were gone, access design made no significant difference.",
-   "number": "1 or 2 ridges lost: no difference",
+   "text": "In a 2021 systematic review and meta-analysis, a smaller access made extracted teeth harder to break when every marginal ridge was intact. Once one or two marginal ridges were gone, access design made no significant difference.",
+   "number": null,
    "quote": "(i) there is a significant higher fracture resistance of teeth with ConsAC, TrussAC, or ConsAC/TrussAC when all marginal ridges are preserved (P < 0.05), (ii) there is no significant effect of the type of AC on the fracture resistance of teeth when one or two marginal ridges are lost (P > 0.05)",
    "where": "Abstract, Results",
    "source": "s1",
    "population": "33 included articles; fracture outcomes come from laboratory testing of extracted teeth",
-   "caveat": "Abstract only (paywalled): pooled effect sizes and confidence intervals not seen. Authors rate the level of evidence as low and the risk of bias as moderate. The pooled benefit named here is for conservative and truss designs, not ninja access. Consistent single study: Corsentino 2018 (PMID 30049468, doi 10.1016/j.joen.2018.05.012, 100 extracted mandibular molars, abstract) found no difference between three access designs but lower strength as walls were lost. A 2026 lab study disagrees (c4).",
+   "caveat": "Abstract only (paywalled): pooled effect sizes and confidence intervals not seen. Authors rate the level of evidence as low and the risk of bias as moderate. The pooled benefit named here is for conservative and truss designs, not ninja access. NOT settled: a later meta-analysis reports a benefit even with mesio-occluso-distal cavities (c13), and a December 2026 lab study of 60 mandibular molars (Singla 2026, PMID 43143572, doi 10.4103/aam.aam_1090_26, abstract) found conservative access stronger irrespective of ridge involvement. In support: Corsentino 2018 (PMID 30049468, doi 10.1016/j.joen.2018.05.012, 100 extracted mandibular molars, abstract) found no difference between three access designs and lower strength as walls were lost. If used, say it in the same breath as the disagreement.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened on PubMed; quote, 33 articles, moderate bias and low evidence level all match. Removed the text from the number field because the abstract gives no figure, and dropped 'only' from the wording. The claim is accurate for this paper but is contradicted by c13, so it cannot be presented as a rule."
   },
   {
-   "id": "c2",
-   "text": "Pooled lab tests favor the smaller opening: a 2024 meta-analysis of extracted molars found conservative access teeth took more load to break than conventional access teeth, but the studies varied widely.",
-   "number": "SMD 2.61 (95% CI 1.47 to 3.74)",
-   "quote": "The analysis found that when the fracture resistance was examined for conventional and conservative endodontic access cavities, the forest plot displayed statistically significant results with SMD 2.61 (95% 1.47 to 3.74); p<0.001) favoring conservative endodontic access cavities (Figure 2).",
-   "where": "Results, Outcome of Meta-analysis; also Abstract",
-   "source": "s2",
-   "population": "Extracted human molars, 12 laboratory studies in the conservative versus conventional comparison (14 in the review)",
-   "caveat": "Lab data. Heterogeneity is very high (I2 92% in the abstract and results, 95% in the discussion). In the tooth-type subgroup only mandibular molars were significant. Three of the 12 studies are tabulated as finding no difference. The review does not separate teeth by marginal ridge loss and does not pool ninja access. Sign convention is inconsistent (truss result is printed as SMD -1.26, also favoring truss) and the abstract has a typo in that interval. Do not translate the SMD into a percentage.",
+   "id": "c13",
+   "text": "A 2023 meta-analysis of 25 lab studies disagrees with the marginal ridge rule: truss access made mandibular molars with mesio-occluso-distal cavities stronger than traditional access did, although the estimate runs almost to zero.",
+   "number": "25 lab studies",
+   "quote": "25 ex vivo studies in which the effects of different access cavities on load capacity of permanent teeth had been investigated were included. [...] Conservative access cavities significantly improved the load capacity of maxillary premolars (p < 0.01 [-1.32, -0.028]) and molars (p < 0.05 [-0.89, -0.02]) compared to traditional access cavities. Additionally, truss access cavities significantly improved the load capacity of mandibular molars with (p < 0.05, [-1.18, -0.02]) mesio-occluso-distal cavity preparations.",
+   "where": "Abstract (two passages, joined at the bracket)",
+   "source": "s10",
+   "population": "Extracted permanent teeth, 25 laboratory studies found by December 2021",
+   "caveat": "Lab data, abstract only (paywalled). Do not speak the intervals: the abstract does not name the effect measure, the sign is negative although it favors the small access, and every upper limit is close to zero, so the gain could be trivial. The abstract reports no significant result for ninja access. Same direction in another pooled review read in full (Mrinalini 2024, Cureus, PMID 39371789, doi 10.7759/cureus.68796: 12 studies, SMD 2.61, 95% CI 1.47 to 3.74), but its heterogeneity is 92% and it omits studies that found no difference, so it is not used as a claim.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Abstract opened on PubMed and quoted verbatim. It contradicts c1 and is the reason the bottom line and tension were rewritten."
+  },
+  {
+   "id": "c14",
+   "text": "A 2025 review that pooled only ninja against traditional access found ninja teeth took more load to break, but it rests on five small lab studies and the authors warn of possible publication bias.",
+   "number": "5 lab studies, 96 ninja teeth",
+   "quote": "However, these results should be treated with caution because the dataset is limited: only five in vitro studies with modest sample sizes (total n = 352; NAC n = 96).",
+   "where": "Discussion. Pooled result in the Fig. 5 legend: \"SMD = 1.18 (95% CI 0.51–1.84), I² = 76%, τ² = 0.85; Z = 3.47, p < 0.001\"",
+   "source": "s11",
+   "population": "Extracted molars and premolars, five laboratory studies, ninja (called NAC in the paper) against traditional access",
+   "caveat": "Lab data. Small-study effects were detected (Egger p = 0.002), which can mean publication bias. It does not include the two micro-CT matched molar studies that found no difference (s3 and Lima 2021). The paper is inconsistent: the abstract gives the fixed-effect value (0.97) next to the words random-effects, the number of ninja teeth is given as 96 and as 106, and a premolar interval of 0.05 to 1.11 is described as not significant. Do not turn the SMD into a percentage. The authors state the results cannot be directly translated to patient outcomes.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Added by the verifier. Full text read from the University of Bari repository copy; the publisher page could not be opened. It pools ninja access directly and favors it, so leaving it out would have made the answer one-sided."
   },
   {
    "id": "c3",
@@ -37,49 +50,36 @@
    "where": "Abstract, Results",
    "source": "s3",
    "population": "60 extracted intact mandibular first molars, micro-CT matched, 30 per group, root filled and restored before loading",
-   "caveat": "Lab data, abstract only. Single load to failure in a machine, not years of chewing. Wide standard deviations, so a modest difference could be missed. Ninja access did remove significantly less tooth. Contradicting lab study: Plotino 2017 (PMID 28416305, doi 10.1016/j.joen.2017.01.022, 160 extracted teeth, 10 per group per tooth type, restored) found traditional access weaker than both conservative and ninja access, with no gain from ninja over conservative.",
+   "caveat": "Lab data, abstract only. Single load to failure in a machine, not years of chewing. Wide standard deviations, so a modest difference could be missed. Ninja access did remove significantly less tooth. Same result after thermomechanical cycling: Lima 2021 (PMID 33811762, doi 10.1111/iej.13525, 40 mandibular molars matched on micro-CT, abstract) found no difference in load capacity between ninja and traditional access, with more unprepared canal wall in the ninja groups. Contradicting: Plotino 2017 (PMID 28416305, doi 10.1016/j.joen.2017.01.022, 160 extracted teeth, 10 per group per tooth type, restored) found traditional access weaker than both conservative and ninja access, with no gain from ninja over conservative; the pooled ninja data in c14 also favor ninja.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c4",
-   "text": "A December 2026 lab study disagrees with the marginal ridge rule: conservative access stayed stronger than traditional access even when marginal ridges were lost.",
-   "number": null,
-   "quote": "Specimens restored following conservative access cavity preparation demonstrated significantly greater fracture resistance than those with traditional access cavities, irrespective of the extent of marginal ridge involvement (P < 0.05).",
-   "where": "Abstract, Results",
-   "source": "s4",
-   "population": "60 extracted human mandibular molars, traditional or conservative access, subdivided by mesial or mesio-occluso-distal involvement, root filled and restored",
-   "caveat": "Lab data, abstract only, one small study published ahead of issue. No load values or confidence intervals in the abstract. Use it to say the ridge question is still contested, not to overturn the pooled result in c1.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; 902.9 vs 948.7 N, standard deviations, P = 0.975 and 60 matched teeth confirmed. Added Lima 2021, which answers the single-load objection, and the pooled result that points the other way."
   },
   {
    "id": "c5",
-   "text": "The only clinical healing data located comes from a 2025 retrospective cohort: at up to 2 years, 53 of 54 teeth with minimally invasive access were healed or healing, against 221 of 235 with traditional access, not a significant difference.",
+   "text": "The only healing data by access size located comes from a 2025 retrospective cohort: at up to 2 years, 53 of 54 teeth with a smaller, non-traditional access were healed or healing, against 221 of 235 with traditional access, not a significant difference.",
    "number": "98% vs 94%, p = 0.6",
    "quote": "The subgroup of teeth with non-traditional access design exhibited healing (98.1%) statistically comparable to those accessed conventionally.",
    "where": "Discussion; counts and p value in Table 3 (Traditional n=235: healed 176, healing 45, failure 14; Non-traditional n=54: healed 42, healing 11, failure 1; p 0.6)",
    "source": "s5",
    "population": "Necrotic teeth with apical radiolucency, primary root canal treatment by one specialist under a microscope in a UK practice, 279 patients, 289 teeth",
-   "caveat": "The 94% is calculated from Table 3 (221/235); the paper prints only the 98.1%. The study was designed to compare canal tapers, not access designs, and access was a covariate. Not randomized, only 54 minimally invasive teeth and 15 failures overall, so it cannot show equivalence. Loose criteria (healed plus healing). None of the access types was ninja: they were conservative (21), truss (7) and restorative-driven (26). Selection bias: the paper says \"a non-traditional access could not be attempted in most teeth because they were heavily restored\", so the small-access teeth had more structure to begin with. It measures healing, not fracture or survival.",
+   "caveat": "The 94% is calculated from Table 3 (221/235); the paper prints only the 98.1%. The study was designed to compare canal tapers, not access designs, and access was a covariate. Not randomized, only 54 minimally invasive teeth and 15 failures overall, so it cannot show equivalence. Loose criteria (healed plus healing). None of the access types was ninja: they were conservative (21), truss (7) and restorative-driven (26). Selection bias: the paper says \"a non-traditional access could not be attempted in most teeth because they were heavily restored\", so the small-access teeth had more structure to begin with. It measures healing, not fracture or survival. In addition, 43 of the 54 small-access teeth were also in the narrow 0.04 taper group, so access and taper are tangled together. Teeth already healed at 1 year were not followed further. Two fractured teeth were excluded from the cohort, so it says nothing about fracture.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC12686870). Quote and every Table 3 count confirmed: 176+45=221 of 235 (94.0%), 42+11=53 of 54 (98.1%), p 0.6. Access types 21, 7 and 26 confirmed, none ninja. Wording narrowed to 'by access size' because a 2026 trial of guided access reports healing but does not compare access sizes. Three confounders added."
   },
   {
    "id": "c6",
-   "text": "In a 2026 pilot randomized trial of 120 molars, ninja access cost far less dentin around the neck of the tooth than traditional access: about 10% of its thickness against about 28%.",
+   "text": "In a 2026 pilot randomized trial of 120 molars, teeth with ninja access had lost about 10% of the dentin thickness at the neck of the tooth after access and canal preparation, against about 28% with traditional access.",
    "number": "10% vs 28%",
    "quote": "The TradAC group exhibited the greatest dentin loss (3.08 ± 0.92 mm; 27.7%), followed by ConsAC (1.86 ± 0.51 mm; 16.7%). TrussAC (1.23 ± 0.35 mm; 11.6%) and UltraConsAC (1.04 ± 0.25 mm; 10.3%) preserved significantly more dentin.",
    "where": "Abstract, Results",
    "source": "s6",
    "population": "120 permanent molars in patients aged 18 to 45, 30 per group, measured on CBCT after access and instrumentation",
-   "caveat": "Surrogate outcome: thickness on CBCT, not strength, fracture or survival. Use the percentages only: the millimeter values appear to be summed over several surfaces and are not the loss at one wall. Single operator, not blinded; the CBCT reader was blinded.",
+   "caveat": "Surrogate outcome: thickness on CBCT, not strength, fracture or survival. The loss was measured after access AND canal shaping, so do not say the access alone removed it. Use the percentages only: the millimeter values appear to be summed over several surfaces and are not the loss at one wall. Single operator, not blinded; the CBCT reader was blinded. Contradicting lab data: Cruz 2026 (PMID 41347371, doi 10.1111/aej.70045, 32 mandibular molars, micro-CT, abstract) found no difference in root dentin thickness between ninja and traditional access.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC13703931). 27.7% and 10.3% confirmed in the abstract and Table 1. Reworded: the original said ninja access 'cost' this dentin, but the measurement was taken after instrumentation. Added a contradicting micro-CT study."
   },
   {
    "id": "c7",
@@ -89,10 +89,10 @@
    "where": "Results, Procedural time, and Table 2 (95% CI 61.12-64.22 vs 41.11-43.23)",
    "source": "s6",
    "population": "120 permanent molars in patients aged 18 to 45, 30 per group, one experienced endodontist using 2.5x loupes",
-   "caveat": "Time runs from the start of access to the end of canal preparation, so it is not the whole appointment. One operator. Same direction in the lab: Marchesan 2018 (PMID 30154004, doi 10.1016/j.joen.2018.07.008, 24 mandibular molars) 83.17 vs 33.18 min for contracted vs traditional access.",
+   "caveat": "Time runs from the start of access to the end of canal preparation, so it is not the whole appointment. One experienced operator, trained on extracted teeth for four months first, so a less practiced clinician may need longer. Same direction in the lab: Marchesan 2018 (PMID 30154004, doi 10.1016/j.joen.2018.07.008, 24 mandibular molars) 83.17 vs 33.18 min for contracted vs traditional access.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. Means, standard deviations and the 95% intervals in Table 2 match (62.67 vs 42.17 min, difference 20.5 min). Marchesan figures confirmed in its abstract."
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Abstract, Results (percent signs printed before the numbers in the original)",
    "source": "s9",
    "population": "60 extracted, non-carious maxillary first molars, microscope used throughout, ultrasonic troughing when the canal could not be found",
-   "caveat": "Lab data. The same teeth were opened in sequence from smallest to largest, and canals already found were carried forward, so later and larger openings could only do better. Conservative and traditional access did not differ (53.3% vs 60%, p > 0.05). CBCT showed the canal in 73.3%. Lab studies in other teeth found no effect of design on detection (Mendes 2020, PMID 32602578; Gonçalves 2026, PMID 41826650). The source calls the canal MB2.",
+   "caveat": "Lab data. The same teeth were opened in sequence from smallest to largest, and canals already found were carried forward, so later and larger openings could only do better. Conservative and traditional access did not differ (53.3% vs 60%, p > 0.05), so the problem is the point access, not every small access. CBCT showed the canal in 73.3%. Lab studies in other teeth found no effect of design on detection (Mendes 2020, PMID 32602578; Gonçalves 2026, PMID 41826650; a 2026 study of 67 mandibular premolars with microscope and ultrasonics, PMID 42064822, doi 10.1155/ijod/5575879). The source calls the canal MB2.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC6035469). 31.6%, 53.3%, 60%, p values, 60 teeth and the carry-forward design confirmed. Added one more lab study with no design effect."
   },
   {
    "id": "c9",
@@ -115,36 +115,36 @@
    "where": "Abstract, Results",
    "source": "s1",
    "population": "Laboratory studies pooled in a 2021 systematic review of 33 articles",
-   "caveat": "Abstract only, so the size of the risk was not seen. Supporting lab study: Rover 2017 (PMID 28739013, doi 10.1016/j.joen.2017.05.006, 30 maxillary molars) found the gap with no magnification and with a microscope alone, and no difference once ultrasonic troughing was added.",
+   "caveat": "Abstract only, so the size of the risk was not seen. Supporting lab study: Rover 2017 (PMID 28739013, doi 10.1016/j.joen.2017.05.006, 30 maxillary molars) found the gap with no magnification and with a microscope alone, and no difference once ultrasonic troughing was added. In two clinical trials where the operator wore loupes, no missed canals were reported with any design (s6, s8), but neither trial was designed to test that.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; quote verbatim. Rover 2017 staging confirmed. Added what the two clinical trials report about missed canals, seen in their full texts."
   },
   {
    "id": "c10",
    "text": "One randomized trial found slightly less bacterial reduction through a truss access than through a traditional access.",
-   "number": "92% vs 96%",
+   "number": null,
    "quote": "The TEC group achieved a 96% reduction in bacterial counts, whereas the TREC group exhibited a 92% reduction, with this difference being statistically significant.",
    "where": "Abstract",
    "source": "s7",
    "population": "100 randomized patients; the published commentary describes necrotic mandibular molars with asymptomatic apical periodontitis, 96 completed",
    "caveat": "Abstract only. Bacterial count is a surrogate, not healing. Reporting problem: an Evidence-Based Dentistry commentary (Rae 2026, PMID 41803443, doi 10.1038/s41432-026-01212-4, full text read) prints p > 0.05 beside the claimed significant difference, and the mean loads it quotes work out to about 92.5% and 92.2%, not 96% and 92%. Check the full paper before putting this number on screen. Pain did not differ between groups.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": false,
+   "verifier_note": "DO NOT USE. The quote is verbatim in the abstract, but the number cannot be trusted. An Evidence-Based Dentistry commentary read in full (Rae 2026) quotes the mean loads as 6.4 x 10^5 to 4.8 x 10^4 (a 92.5% fall, printed as 96.32%) and 6.7 x 10^5 to 5.2 x 10^4 (a 92.2% fall, printed as 92.32%), and prints p > 0.05 beside 'statistically significant'. The full paper is paywalled and was not seen. Number removed. Use c11 for disinfection."
   },
   {
    "id": "c11",
    "text": "Another randomized trial of 89 patients found no significant difference between conservative and traditional access in bacterial reduction or in pain up to 21 days.",
    "number": null,
    "quote": "There were no statistically significant differences in the CFU reduction between the TEC and CEC groups (p > 0.05). Additionally, there were no statistically significant differences found in postoperative pain levels between the TEC and CEC at 1, 7, and 21 days (p > 0.05).",
-   "where": "Abstract; Results",
+   "where": "Abstract (quote); Results and Tables 2 and 3 agree",
    "source": "s8",
    "population": "89 adults, molars and premolars with irreversible pulpitis or necrotic pulp, single visit, one operator with 5x loupes, preoperative CBCT, 5.25% sodium hypochlorite with ultrasonic activation",
-   "caveat": "Surrogate outcomes only. Culture of a file sample misses bacteria in dentin and biofilm. No significant difference is not proof of equivalence. Conservative access, not ninja. One-year outcomes were registered (NCT06027931) but no published result was located.",
+   "caveat": "Surrogate outcomes only. Culture of a file sample misses bacteria in dentin and biofilm. No significant difference is not proof of equivalence. Conservative access, not ninja. One operator with loupes, CBCT and activated 5.25% sodium hypochlorite, which may not match everyday conditions. Small counting inconsistencies in the paper's patient tables. One-year outcomes were registered (NCT06027931, status unknown, no posted results) and no published result was located. A second trial reports the opposite for truss access but its figures do not add up (c10).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC11049031). Quote is from the abstract, location corrected. CFU difference p 0.362 and pain p 0.859, 0.535 and 1.000 confirmed. Registry record re-opened: 12-month success is its registered primary outcome and crown fracture is listed as secondary, unknown status, no results."
   },
   {
    "id": "c12",
@@ -154,10 +154,23 @@
    "where": "Discussion, Future directions",
    "source": "s6",
    "population": "Authors' statement in a 2026 pilot randomized trial",
-   "caveat": "Absence of evidence, not evidence of no benefit. PubMed and ClinicalTrials.gov searches for this review located no trial or cohort reporting tooth survival or fracture by access design. Two registered trials with 12-month outcomes (NCT05402098, NCT06027931) show unknown status and no posted results.",
+   "caveat": "Absence of evidence, not evidence of no benefit. PubMed, web and ClinicalTrials.gov searches located no trial or cohort reporting tooth survival or fracture by access size. Two registered trials with 12-month outcomes (NCT05402098, NCT06027931) show unknown status and no posted results; a third (NCT07762248, minimally invasive treatment of necrotic mandibular molars, 60 teeth) was listed as not yet recruiting. A leading 2022 narrative review (Silva 2022, PMID 35100441, doi 10.1111/iej.13696, abstract) reaches the same view, calling the evidence 'weak and incomplete to guide decision making'. Context: in a survey of 378 Brazilian endodontists, 49.5% agreed that small access increases fracture resistance (Moraes 2026, PMID 42659410, doi 10.1590/0103-644020266955); that is about half, in one country, from a self-selected web sample.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read; quote confirmed in the Discussion. Independent searches through December 2026 found nothing that overturns it. Both cited registry records re-opened and confirmed."
+  },
+  {
+   "id": "c15",
+   "text": "The American Association of Endodontists asks for both things at once: remove as little tooth as possible, and shape the opening so that it reveals every canal orifice and allows every canal to be instrumented.",
+   "number": null,
+   "quote": "When accessing a pulp chamber, minimize excessive removal of tooth structure, and iatrogenic damage to the tooth. [...] Preoperative evaluation of anatomy and morphology to determine the appropriate outline form to predictably reveal all canal orifices and allow instrumentation of all canals.",
+   "where": "Page 1, Standards in Access Cavity Preparation (Intent, item 2; competence skills, item 1; joined at the bracket)",
+   "source": "s12",
+   "population": "Professional standards document for dentists performing nonsurgical root canal treatment in the United States",
+   "caveat": "Expert standards, not outcome data, dated 2019. It does not mention ninja, truss or conservative designs, so it neither endorses nor forbids them. The same page recommends the microscope for complex anatomy, calcifications or other complications.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. The AAE PDF was opened and the text extracted. Replaces the original line saying no AAE position on access could be located."
   }
  ],
  "sources": [
@@ -173,17 +186,6 @@
    "url": "https://doi.org/10.1007/s00784-021-04080-7"
   },
   {
-   "id": "s2",
-   "short": "Mrinalini 2024, Cureus",
-   "full": "Mrinalini M, Gupta A, Soi S, Abraham D, Bukhari SH. Endodontic Access Cavity Design and Fracture Resistance: A Systematic Review and Meta-Analysis of Conventional vs. Newer Access Cavity. Cureus 2024;16(9):e68796",
-   "design": "Systematic review with meta-analysis of laboratory studies",
-   "n": "14 studies (12 conservative vs conventional, 9 truss vs conventional)",
-   "followup": "None (laboratory outcomes)",
-   "pmid": "39371789",
-   "doi": "10.7759/cureus.68796",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11456307/"
-  },
-  {
    "id": "s3",
    "short": "Silva 2021, Int Endod J",
    "full": "Silva EJNL, Lima CO, Barbosa AFA, Augusto CM, Souza EM, Lopes RT, De-Deus G, Versiani MA. Preserving dentine in minimally invasive access cavities does not strength fracture resistance of restored mandibular molars. Int Endod J 2021;54(6):966-974",
@@ -193,17 +195,6 @@
    "pmid": "33527413",
    "doi": "10.1111/iej.13487",
    "url": "https://doi.org/10.1111/iej.13487"
-  },
-  {
-   "id": "s4",
-   "short": "Singla 2026, Ann Afr Med",
-   "full": "Singla S, Singla M, Kaur H, Arora R, Mahajan V, Gupta M. Comparative Evaluation of Fracture Resistance of Different Designs of Access Cavity Preparation: An In Vitro Study. Ann Afr Med 2026 Dec 1 (online ahead of issue; volume and pages not assigned in PubMed)",
-   "design": "Laboratory study, extracted teeth, random allocation",
-   "n": "60 teeth",
-   "followup": "None (single load to fracture)",
-   "pmid": "43143572",
-   "doi": "10.4103/aam.aam_1090_26",
-   "url": "https://doi.org/10.4103/aam.aam_1090_26"
   },
   {
    "id": "s5",
@@ -259,28 +250,67 @@
    "pmid": "29980211",
    "doi": "10.1186/s12903-018-0570-y",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6035469/"
+  },
+  {
+   "id": "s10",
+   "short": "Rahbani Nobar 2023, Aust Endod J",
+   "full": "Rahbani Nobar B, Dianat O, Rahbani Nobar B, Kazem M, Hicks ML. Influence of minimally invasive access cavities on load capacity of root-canal-treated teeth: A systematic review and meta-analysis. Aust Endod J 2023;49(1):213-236",
+   "design": "Systematic review with meta-analysis of laboratory studies (PROSPERO CRD42020147333)",
+   "n": "25 studies",
+   "followup": "None (laboratory outcomes)",
+   "pmid": "35665985",
+   "doi": "10.1111/aej.12640",
+   "url": "https://doi.org/10.1111/aej.12640"
+  },
+  {
+   "id": "s11",
+   "short": "Dioguardi 2025, Curr Oral Health Rep",
+   "full": "Dioguardi M, Esperouz F, Bizzoca ME, Illuzzi G, Sanesi L, Sovereto D, Crincoli V, Alovisi M, Aiuto R, Caloro GA, Martella A, Lo Muzio L, Ballini A. Analysis of the Impact of the Minimally Invasive Access Preparation on the Fracture Resistance in Endodontics, Systematic Review of Vitro Study. Curr Oral Health Rep 2025;12:29",
+   "design": "Systematic review with meta-analysis of laboratory studies, ninja vs traditional access",
+   "n": "5 studies, 352 teeth (96 with ninja access)",
+   "followup": "None (laboratory outcomes)",
+   "pmid": "",
+   "doi": "10.1007/s40496-025-00418-2",
+   "url": "https://doi.org/10.1007/s40496-025-00418-2"
+  },
+  {
+   "id": "s12",
+   "short": "AAE Treatment Standards 2019",
+   "full": "American Association of Endodontists. Treatment Standards, Executive Summary. AAE 2019",
+   "design": "Professional standards document (expert consensus)",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2019/11/TreatmentStandards_ExecutiveSummary_v1.pdf"
   }
  ],
  "limits": [
-  "No trial or cohort was located that reports tooth survival or root fracture by access design. Whether a small access saves teeth is unknown, not disproved.",
+  "No trial or cohort was located that reports tooth survival or root fracture by access size. Whether a small access saves teeth is unknown, not disproved.",
   "All fracture data come from extracted teeth, usually loaded once until they break. Results differ with tooth type, restoration, ridge loss and the control used, and heterogeneity is very high.",
-  "The only healing data (c5) is a subgroup of 54 teeth in a retrospective cohort built to compare canal tapers, and small access was used in teeth with more remaining structure. It included no ninja access.",
+  "The pooled reviews do not agree with each other about teeth that have lost a marginal ridge (c1 against c13), and lab studies from 2024 to 2026 remain split. Neither side should be presented as settled.",
+  "The only healing data by access size (c5) is a subgroup of 54 teeth in a retrospective cohort built to compare canal tapers, and small access was used in teeth with more remaining structure. It included no ninja access.",
   "Clinical trials so far report surrogates: dentin thickness, bacterial counts and short-term pain. Trials used a single operator where this was stated, so skill and magnification limit how far they apply.",
-  "Disinfection evidence is split. In the lab, Vieira 2020 (PMID 32201072) found more bacteria-positive samples with contracted access (86% vs 50%), and Barbosa 2020 (PMID 32762041) found no significant difference in microbial reduction.",
-  "Five sources were read in full (s2, s5, s6, s8, s9). Four were available only as abstracts (s1, s3, s4, s7), including the key meta-analysis, so its effect sizes are not reported here.",
+  "Disinfection evidence is split. In the lab, Vieira 2020 (PMID 32201072, mandibular incisors) found more bacteria-positive samples with contracted access (86% vs 50%), and Barbosa 2020 (PMID 32762041) found no significant difference in microbial reduction.",
+  "Read in full by the verifier: s5, s6, s8, s9, s11, s12. Abstract only: s1, s3, s7, s10. Both meta-analyses on marginal ridges are abstract only, so their full effect sizes, study lists and quality ratings were not checked.",
   "Access names are not standardized. Contracted, conservative, truss, point, ninja and ultraconservative openings differ between studies.",
-  "A PubMed search for retractions, errata and expressions of concern on the nine sources returned none. Publisher pages were not checked."
+  "PubMed records of the journal articles were re-opened in December 2026 and showed no retraction or correction notice. s11 is not indexed in PubMed and its publisher page could not be opened, so notices were not checked for it."
  ],
  "do_not_say": [
   "A ninja access prevents fractures, saves the tooth or makes teeth last longer.",
   "A small access has been proven useless. The honest wording is that no patient benefit has been shown.",
+  "Small access never makes a tooth stronger in the lab. Pooled lab data lean toward the small access; two micro-CT matched ninja tests found no difference (c3).",
+  "Once a marginal ridge is gone, a small access gives no benefit. One meta-analysis says so (c1) and another disagrees (c13).",
   "Clinical trials show a small access makes teeth stronger. The randomized trials measured dentin thickness, bacteria and pain, not strength.",
   "Small access heals better (98% vs 94%). The difference was not significant and the groups were not comparable.",
-  "Small access lowers root canal success, citing Kwon 2025 (PMID 40603366). That trial tested minimal canal shaping; both groups had the same access preparation.",
+  "Small access lowers root canal success, citing Kwon 2025 (PMID 40603366). That trial tested a minimal canal shaping protocol; its methods state that access cavity preparation was the same in both groups.",
+  "Small access improves tooth survival, citing a 2026 trial of 3D-printed guides (Raut 2026, doi 10.6026/973206300227108, 96% vs 84% at 12 months). It compared guided with freehand access in calcified canals, not access size, and the survival difference was not significant (p = 0.091).",
+  "Drilling through a crown shows that access size matters for survival, citing PMID 40995716. That study compared crowns with and without a repaired access, not large and small openings.",
+  "Truss access leaves more bacteria (92% vs 96%). The trial's figures do not add up (c10).",
   "Small access always misses canals or always cleans worse. With a microscope and ultrasonic troughing the detection gap closed in one lab study, and the disinfection results conflict.",
   "Ninja access misses 68% of second mesiofacial canals in patients. That figure is from extracted teeth, and only 73% of them had the canal on CBCT.",
-  "A traditional access removes 3 mm of dentin from the wall. Use the percentages from that trial only.",
-  "Marginal ridges settle the question for certain. The 2021 pooled result is low-level evidence and a 2026 lab study disagrees.",
-  "The AAE or ESE recommends or forbids ninja access. No position statement on access design was located in the AAE search."
+  "A traditional access removes 28% of the dentin, or 3 mm from the wall. The loss was measured after canal shaping too, and only the percentages are usable.",
+  "Most endodontists believe small access strengthens teeth. In the one survey found it was about half (49.5%), in Brazil.",
+  "The AAE or ESE recommends or forbids ninja access. The AAE standards ask for limited removal of tooth and full canal access without naming a design (c15), and a text search of the 2023 ESE clinical practice guideline found no recommendation on access design."
  ]
 }

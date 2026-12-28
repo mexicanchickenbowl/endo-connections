@@ -1,0 +1,158 @@
+{
+ "slug": "23-one-percent-or-five",
+ "title": "Sodium hypochlorite: 1 percent or 5 percent?",
+ "cover_headline": "1% or 5%?",
+ "cover_visual": "Two round paper dishes side by side, seen slightly from above. The left one holds pale straw fluid and is tagged 1%, the right one deep gold and tagged 5%. The same red patch lies in each, and a dropper with a falling drop hangs over each one.",
+ "hero": "Two round paper dishes with one red patch in each. Left is always the weaker solution (pale straw), right is always the stronger one (deep gold): centers (290, 960) and (790, 960), radius 215, a 30 px navy rim, a blob-shaped red patch about 190 px wide. The circles never leave and the red patch keeps changing meaning. It is a slice of beef in the lab dish. The dishes flip like coins and it becomes the lesion at a molar's root tip. The rims become gauges for healing at one year (81.4 and 72.1 percent of the circle), then grow six year rings, then become windows onto bacteria being rinsed away. At the end both rims uncurl into one gold band from 1% to 5.25%, and that band pours into a single molar. Two rivals become one flowing range.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Full-strength hypochlorite hasn't been shown to heal more teeth.",
+   "tts": "Full-strength hypochlorite hasn't been shown to heal more teeth.",
+   "headline": "1% or 5%?",
+   "visual": "At t=0 both dishes are already on stage and settling, tilted slightly toward the viewer, each holding an identical red patch. A dropper hangs over each one, pale fluid on the left, deep gold on the right. A drop falls from each and lands on the patches on 'hypochlorite'. Tags 1% and 5% sit on the lower rims. On 'heal' the two patches pulse once together. This is the cover frame.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c1",
+    "c2",
+    "c8"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a lab dish, strength wins: stronger solutions dissolve more beef muscle.",
+   "tts": "In a lab dish, strength wins: stronger solutions dissolve more beef muscle.",
+   "headline": "Strength wins in a dish",
+   "visual": "The red patches gain two or three pale marbling stripes, so they read as slices of beef. Fluid floods both dishes (S.dyn liquid, pale left, gold right). On 'strength' the right slice starts to go: scalloped bites eat in from the edge until only a sliver is left by 'muscle', while small red scraps float off. The left slice loses only a few nibbles. A small tag LAB sits between the dishes. The amounts are schematic, so no percentages here.",
+   "number": null,
+   "number_label": null,
+   "source": "Stojicic 2010, J Endod (lab)",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "So you'd expect 5% to heal more than 1%.",
+   "tts": "So you'd expect five percent to heal more than one percent.",
+   "headline": "Same result in patients?",
+   "visual": "Both dishes flip over like coins (flip 0 to 180, right one first). On the back of each is a round window onto the root tips of a lower molar in bone, with a red lesion the same size and shape as the patch was in beat 1. On '5%' the right window rises 70 px and brightens as the favorite. On '1%' the left one dips 40 px and dims.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A 2019 trial randomized infected molars. A year later, 81% had healed with the stronger, 72% with the weaker.",
+   "tts": "A twenty nineteen trial randomized infected molars. A year later, eighty-one percent had healed with the stronger, seventy-two percent with the weaker.",
+   "headline": "One year later",
+   "visual": "The windows come back level on 'randomized'. The rim of each window is now an empty navy ring that works as a gauge, starting at 12 o'clock and running clockwise. On '81%' gold paper runs around the right ring and stops at 81.4 percent of the circle (293 degrees). On '72%' pale paper runs around the left ring and stops at 72.1 percent (260 degrees). The figures 81% and 72% land in large type under their own windows.",
+   "number": "81% vs 72%",
+   "number_label": "healed at 1 year, 5% vs 1%",
+   "source": "Verma 2019, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "That gap wasn't statistically significant, but a small trial can't rule out a real benefit.",
+   "tts": "That gap wasn't statistically significant, but a small trial can't rule out a real benefit.",
+   "headline": "Not a significant gap",
+   "visual": "On 'gap' the last slice of the gold ring, from 72.1 to 81.4 percent (about 34 degrees), lifts off and drifts into the space between the windows. On 'significant' it loses its shine and hangs there, swaying. On 'small' the tag 86 molars drops in below it. On 'real' the slice glows again and swings halfway back toward the right ring without attaching. It stays loose, because the question is still open.",
+   "number": "86",
+   "number_label": "molars followed for 1 year",
+   "source": "Verma 2019, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "A Swedish trial assigned patients by date to milder strengths. Six years on, results were similar.",
+   "tts": "A Swedish trial assigned patients by date to milder strengths. Six years on, results were similar.",
+   "headline": "Similar at six years",
+   "visual": "The loose slice falls away and the gauges close up. On 'milder' the rim tags flip like cards, 1% to 0.5% and 5% to 3%, and the fluid color on both rims lightens one step. The windows shrink to radius 125. On 'Six years' six thin paper rings step outward around each window, one per year, like growth rings in a tree, left and right in step. On 'similar' the lesions in both windows have shrunk by the same amount. No percentages on stage.",
+   "number": "0.5% vs 3%",
+   "number_label": "about 6 years",
+   "source": "Dahlstrand Rudin 2024, Int Endod J",
+   "claims": [
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Pain trials disagree. The weaker solution hurt less with nonvital pulps, but more with irreversible pulpitis.",
+   "tts": "Pain trials disagree. The weaker solution hurt less with nonvital pulps, but more with irreversible pulpitis.",
+   "headline": "Pain trials disagree",
+   "visual": "The year rings fold flat and the two circles slide out to x 185 and x 895, retagged WEAKER and STRONGER because these trials used different strengths. One paper molar rises between them at x 540. On 'nonvital' its pulp is dark and a red paper pain bolt lands on the STRONGER circle, which shudders. On 'irreversible' the pulp turns bright red and the same bolt leaps in an arc over the crown and lands on the WEAKER circle.",
+   "number": null,
+   "number_label": null,
+   "source": "Mostafa 2020; Farzaneh 2018, Int Endod J",
+   "claims": [
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "In one lab study, weak and strong cut bacteria similarly. The authors credit generous, repeated rinsing.",
+   "tts": "In one lab study, weak and strong cut bacteria similarly. The authors credit generous, repeated rinsing.",
+   "headline": "Volume may help",
+   "visual": "The molar sinks and the circles slide back to x 290 and x 790 at full size, tag LAB between them. Each window now looks into a canal holding eight purple paper microbes. On 'similarly' the same number drops out of both. On 'generous' and again on 'repeated' a broad curved sheet of fresh blue paper water sweeps through both windows from left to right and carries microbes off, the same count each side. One microbe stays behind in each. Counts are schematic.",
+   "number": null,
+   "number_label": null,
+   "source": "Siqueira 2000, J Endod (lab)",
+   "claims": [
+    "c11"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "The 2023 European guideline accepts 1% to about 5%, and suggests against adding activation routinely.",
+   "tts": "The twenty twenty-three European guideline accepts one percent to about five percent, and suggests against adding activation routinely.",
+   "headline": "Whole range accepted",
+   "visual": "Both rims uncurl and join into one straight paper band across the stage, x 110 to 970 at y 960, 90 px tall, pale at the left end and deep gold at the right. The two circles shrink to beads at its ends. On '1%' the band lights from the left and by '5%' the whole length is lit, end tags 1% and 5.25%. On 'activation' a slim paper sonic tip comes in from the upper right, buzzing. On 'routinely' it goes still and folds down beside the band, set aside but not crossed out.",
+   "number": "1% to 5.25%",
+   "number_label": "accepted range",
+   "source": "Duncan 2023, ESE guideline, Int Endod J",
+   "claims": [
+    "c8",
+    "c17"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Any strength in that range is defensible. Use plenty, and keep the solution fresh.",
+   "tts": "Any strength in that range is defensible. Use plenty, and keep the solution fresh.",
+   "headline": "Plenty, and fresh",
+   "visual": "The lit band tips at its left end and pours like a ribbon into the open crown of one large cutaway molar (x 540, s about 1.25). On 'plenty' the gold runs down both canals and stops inside the root tips, never past them. On 'fresh' new lighter layers keep sliding down behind the first while spent layers lift back out through the crown. One dish ring settles around the root tip from beat 1 with a small red patch still inside it. Hold with the ribbon still moving gently.",
+   "number": null,
+   "number_label": null,
+   "source": "Duncan 2023; Siqueira 2000 (lab)",
+   "claims": [
+    "c8",
+    "c11"
+   ]
+  }
+ ],
+ "ig_caption": "Full-strength hypochlorite hasn't been shown to heal more teeth than dilute.\n\nIn a dish, strength matters. Dissolution of beef muscle rose almost linearly from 1% to 5.8%.\n\nPatients are harder to read. A 2019 randomized trial compared 1% with 5% in mandibular molars with necrotic pulps and apical periodontitis. At one year, 72% healed with 1% and 81% with 5%. The gap wasn't significant, but only 86 molars were followed, so a real benefit hasn't been ruled out.\n\nA Swedish trial compared 0.5% with 3%, assigning patients by date. At about six years, radiographic results and tooth survival were similar.\n\nPain trials conflict: 1.3% hurt less than 5.25% with nonvital pulps, and 5.25% hurt less than 2.5% with irreversible pulpitis.\n\nVolume: in infected canals in the lab, 1%, 2.5% and 5.25% cut bacteria similarly. The authors suggest large volumes and regular exchange make up for strength. No clinical trial was found testing that for healing.\n\nActivation: agitation sped up dissolution in a dish. In a 2024 trial, sonic activation didn't significantly raise one-year success.\n\nThe 2023 ESE guideline accepts 1% to 5.25%, followed by EDTA, on very low certainty evidence, and suggests against routine activation.\n\nRefs\nSiqueira et al., J Endod 2000\nStojicic et al., J Endod 2010\nFarzaneh et al., Int Endod J 2018\nVerma et al., J Endod 2019\nMostafa et al., Int Endod J 2020\nDuncan et al., Int Endod J 2023\nArikan et al., Clin Oral Investig 2024\nDahlstrand Rudin et al., Int Endod J 2024\n\n#endodontics #rootcanal #dentalresident #endodontist #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Verma 2019, Dahlstrand Rudin 2024, Mostafa 2020, Farzaneh 2018, Stojicic 2010, Siqueira 2000, Arikan 2024. The number of patients examined at six years is not in the abstract.",
+  "Beat 4: 'infected molars' is short for mandibular molars with necrotic pulps and chronic apical periodontitis. Healing is radiographic at 12 months. The result leans toward 5%, and beat 5 says a real benefit is not ruled out. Do not let the edit suggest the two are equal.",
+  "Beat 6: 'milder strengths' are 0.5% and 3%, not 1% and 5%, and the trial is quasi-randomized (even or odd date). The tags must change on screen. The weaker group was numerically better (74.0% vs 64.1%, p = .20), left off screen so it does not read as 'weaker is better'.",
+  "Beat 7: the two trials compared different strengths (1.3% vs 5.25%, and 2.5% vs 5.25%). Both were rated at high risk of bias by a 2026 review. The two pain meta-analyses (2024 and 2026) also disagree, and a 2026 trial found no overall effect of strength.",
+  "Beat 8: crediting volume and exchange is the authors' interpretation. The study did not test volume, and used one species (E. faecalis) in the lab. Another lab study (Berber 2006) found 5.25% more effective inside dentinal tubules.",
+  "Beat 9: 'about 5%' rounds 5.25%, shown exactly on screen. The guideline section covers apical periodontitis, the evidence was very low certainty, and the advice on activation is a weak recommendation.",
+  "Activation and healing is contested. A 2026 meta-analysis reported better healing with activation, but its pooled figure failed verification (c12) and is not used.",
+  "Beat 10: 'use plenty and keep it fresh' rests on lab work. No clinical trial was found that tested volume or refreshing for healing. Exposure time is not covered in the narration, because the only data in the file are from the lab.",
+  "Lab dissolution in beat 2 is beef muscle over 5 minutes, not pulp in a canal. The amounts eaten away on screen are schematic, as are the lesion sizes in beat 6 and the microbe counts in beat 8.",
+  "Spoken numbers: the two results (81% and 72%) plus the two strengths being compared (1% and 5%), which are treated as names. If the limit of three is applied to those too, say 'full strength' and 'dilute' in beat 3 and keep 1% and 5% on the dish tags."
+ ]
+}

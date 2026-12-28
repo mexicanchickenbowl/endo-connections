@@ -1,6 +1,6 @@
 {
  "question": "Can you have a root canal while pregnant, and are the anesthetic, the x-rays and the pain medicine safe for the baby?",
- "bottom_line": "Yes: ACOG and the ADA both support a needed root canal at any stage of pregnancy, and the observational human data available, strongest at 13 to 21 weeks and thin in the first trimester, show no significant increase in harm with dental treatment or dental local anesthetic. The x-ray dose estimated to reach the fetus is a small fraction of the yearly public limit, waiting carries its own risk if infection spreads, and the main change to the usual plan is the painkiller, with NSAIDs limited from 20 weeks and avoided from 30.",
+ "bottom_line": "Yes: ACOG and the ADA both support a needed root canal at any stage of pregnancy, and the observational human data available, strongest at 13 to 21 weeks and thin in the first trimester, show no significant increase in harm with dental treatment or dental local anesthetic. The x-ray dose estimated to reach the fetus is a small fraction of the yearly public limit, waiting carries its own risk if infection spreads, and the main change to the usual plan is the painkiller, with NSAIDs limited from about 20 weeks and avoided from 30 weeks.",
  "tension": "Many pregnant patients think a root canal has to wait: in a 2026 survey of 130 pregnant women, 36% said it is not safe at any stage and only 20% said it is safe throughout. The worry is not baseless, because a 2004 JAMA case-control study linked dental x-rays in pregnancy to low birth weight, and a 2007 British cohort saw a weaker version of the same signal. Against that stand phantom doses to the fetus under 1% of the yearly public limit, a 2024 systematic review that found the JAMA study at high risk of bias, a safety analysis inside a US trial, an anesthetic cohort in which root canals were the most common treatment, and two professional bodies that say treatment can go ahead at any time. Even the guidance disagrees on one visible detail, the lead apron.",
  "claims": [
   {
@@ -14,7 +14,7 @@
    "caveat": "Expert committee opinion, not trial data. It covers treatment that is needed now, not elective work. Published 2013; the ACOG page lists it as reaffirmed 2025, but the wording quoted here was read in a PDF of the 2017 reaffirmation.",
    "level": "fulltext",
    "verified": true,
-   "verifier_note": "Re-opened: exact wording confirmed on p.3 of the ACOG PDF (2017 reaffirmation) and repeated in its recommendations on p.4. The ACOG site lists number 569 as 'REAFFIRMED 2025'. No replacement document found in a December 2026 search."
+   "verifier_note": "Re-opened: exact wording confirmed on p.3 of the ACOG PDF (2017 reaffirmation) and repeated in its recommendations on p.4. The ACOG site lists number 569 as 'REAFFIRMED 2025'. No replacement document found in a December 2026 search. Copy read: https://www.pdshealth.com/content/dam/sg/mbc/womens-health/Oral_Health_Care_During_Pregnancy_and_Through_the_Lifespan.pdf"
   },
   {
    "id": "c2",
@@ -40,7 +40,7 @@
    "caveat": "The trial randomized women to periodontal treatment, NOT to essential dental treatment, so this is an adjusted observational comparison inside a trial. The adjusted OR compares any essential treatment, partial or complete, with none needed.",
    "level": "fulltext",
    "verified": true,
-   "verifier_note": "Table 2 re-read in the full PDF: 43 of 336 versus 43 of 345. Unadjusted OR for completed versus not needed 0.97 (0.62 - 1.53). Quote extended to show the denominators."
+   "verifier_note": "Table 2 re-read in the full PDF: 43 of 336 versus 43 of 345. Unadjusted OR for completed versus not needed 0.97 (0.62 - 1.53). Quote extended to show the denominators. Copy read: https://provost.columbia.edu/sites/provost.columbia.edu/files/content/Faculty%20Advancement/DM%20Publications/2008%20-%20Examining%20the%20Safety%20of%20Dental%20Treatment%20in%20Pregnant%20Women.pdf"
   },
   {
    "id": "c4",
@@ -179,7 +179,7 @@
    "quote": "Two days later, the median VNRS dropped to 0.5 in the transitional group, and the median VNRS dropped to 3.0 in the nontreatment group. [...] there was no difference between the two groups in terms of delivery gestational age, neonatal birth weight, body length or head circumference.",
    "where": "Results, Pain Perception (Table 2) and Safety Outcomes (Table 4)",
    "source": "s11",
-   "population": "62 pregnant women with symptomatic irreversible pulpitis or symptomatic apical periodontitis in posterior teeth, one maternity hospital, Shenzhen; 21% under 13 weeks",
+   "population": "62 pregnant women with symptomatic irreversible pulpitis or symptomatic apical periodontitis in posterior teeth, one maternity hospital, Shenzhen; about 1 in 5 under 13 weeks",
    "caveat": "Not randomized: women chose their group, and more of the untreated group had apical periodontitis (12 of 28 versus 7 of 34). 62 women is far too few to detect rare harm. Women without birth-outcome data were excluded, which could hide losses. The treatment was a first-stage procedure with a calcium hydroxide dressing, not a completed root canal. All patients or families refused x-rays.",
    "level": "fulltext",
    "verified": true,
@@ -220,10 +220,9 @@
    "design": "Professional society committee opinion",
    "n": "",
    "followup": "",
-   "pmid": "",
+   "pmid": "23969828",
    "doi": "",
-   "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan",
-   "url2": "https://www.pdshealth.com/content/dam/sg/mbc/womens-health/Oral_Health_Care_During_Pregnancy_and_Through_the_Lifespan.pdf"
+   "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan"
   },
   {
    "id": "s2",
@@ -245,8 +244,7 @@
    "followup": "From 13 to 21 weeks through pregnancy outcome",
    "pmid": "18519992",
    "doi": "10.14219/jada.archive.2008.0250",
-   "url": "https://doi.org/10.14219/jada.archive.2008.0250",
-   "url2": "https://provost.columbia.edu/sites/provost.columbia.edu/files/content/Faculty%20Advancement/DM%20Publications/2008%20-%20Examining%20the%20Safety%20of%20Dental%20Treatment%20in%20Pregnant%20Women.pdf"
+   "url": "https://doi.org/10.14219/jada.archive.2008.0250"
   },
   {
    "id": "s4",
@@ -365,7 +363,7 @@
   "Rare outcomes such as miscarriage, stillbirth and birth defects are underpowered in every study here. The OPT data start at 13 weeks, so first-trimester evidence rests mostly on one cohort of 112 first-trimester exposures.",
   "The x-ray and birth weight studies used older film-era exposures and could not separate radiation from the reason the x-ray was taken. The low fetal dose comes from phantoms and simulation, not from patients, and phantom studies differ in the exact figure.",
   "Published severe-infection cases cannot tell us how often an untreated tooth becomes dangerous in pregnancy.",
-  "None of this shows that treating a tooth improves birth outcomes. Apical periodontitis has been associated with adverse pregnancy outcomes in a 2021 systematic review (doi 10.1111/iej.13538, abstract only), but it had only 3 small observational studies, and a later case-control study of 200 women found no association (doi 10.47391/jpma.0921, abstract only).",
+  "None of this shows that treating a tooth improves birth outcomes. Apical periodontitis has been associated with adverse pregnancy outcomes in a 2021 systematic review (doi 10.1111/iej.13538, abstract only), but it had only 3 observational studies of fair to good quality, and a later case-control study of 200 women found no association (doi 10.47391/jpma.0921, abstract only).",
   "The acetaminophen question is still moving. ACOG's advice is in c16, but the FDA's final label wording could not be confirmed, so recheck it on the day of posting."
  ],
  "do_not_say": [

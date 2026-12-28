@@ -1,0 +1,148 @@
+{
+ "slug": "02-pulpotomy-or-root-canal",
+ "title": "Irreversible pulpitis: pulpotomy or root canal?",
+ "cover_headline": "Pulpotomy or root canal?",
+ "cover_visual": "Close-up of one paper molar with its access open. Two gold leaves are shut across the floor of the dark chamber, red pulp glows in the roots below them, and a steel file hovers just above the gold, stopped.",
+ "hero": "A gold two-leaf hatch in the floor of the pulp chamber, hinged at the chamber walls like cellar doors. Shut means pulpotomy: the roots keep their pulp. Open means root canal: the file goes down. What moves it is a red paper swell from below, the bleeding. The hatch slams on a file in the first beat, stretches into a level gold beam under two teeth when the trials look alike, is propped open by the swell, bursts open in the teeth that keep bleeding, snaps off its hinges when the guideline rules pulpotomy out, and ends shut on one tooth and open on its twin.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Irreversible pulpitis doesn't automatically mean a root canal.",
+   "tts": "Irreversible pulpitis doesn't automatically mean a root canal.",
+   "headline": "Pulpotomy or root canal?",
+   "visual": "Close-up already moving at frame 1. One molar in its jaw, scale 1.7, origin (540, 1135), so the crown fills the stage and the roots run down behind the ground. The access is open, the chamber is dark and empty, and red pulp shows only in the roots. Two gold paper leaves stand open like cellar doors against the chamber walls, hinged at (390, 1060) and (690, 1060), each 150 long. A steel file is sliding down toward the left canal at x 394. On 'doesn't' the file jerks back up, the leaves fall shut across the chamber floor at y 1060, and the file tip taps the gold and bounces off on 'root canal'.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE 2021 position statement",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2026 review pooled five randomized trials. At 12 to 18 months, full pulpotomy did about as well.",
+   "tts": "A twenty twenty-six review pooled five randomized trials. At twelve to eighteen months, full pulpotomy did about as well.",
+   "headline": "Similar at 12–18 months",
+   "visual": "Pull back to twin molars, scale 0.95, at x 290 and x 790, origin y 930. Left: hatch shut, red pulp still in the roots, crown sealed in cream. Right: hatch open, canals filled orange. On 'five' five small cream cards drop one by one into a stack in the gap at x 540, y 700 to 1000. On '18 months' a long gold beam, cut like the hatch leaves laid end to end, slides under both root tips at y 1285, x 120 to 960. It rocks a few degrees and settles level on 'as well'.",
+   "number": "5 trials",
+   "number_label": "659 mature molars",
+   "source": "Novozhilova 2026, Dent J",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "That's still too few teeth to prove they're equal.",
+   "tts": "That's still too few teeth to prove they're equal.",
+   "headline": "Similar isn't proven equal",
+   "visual": "Both molars shrink into the first two places of a field of 134 mini teeth on a dark panel, 17 to a row, y 680 to 1240, one icon for every 10 teeth. On 'too few' 66 icons light yellow row by row, then the light stops just short of halfway. The other 68 stay as empty navy cut-outs. Small key: 1 icon = 10 teeth.",
+   "number": "659",
+   "number_label": "teeth; at least 1,340 needed",
+   "source": "Novozhilova 2026, Dent J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In the 2026 PROVE trials, about one in twenty pulpotomies needed more treatment within four weeks. Almost no root canals did.",
+   "tts": "In the twenty twenty-six Prove trials, about one in twenty pulpotomies needed more treatment within four weeks. Almost no root canals did.",
+   "headline": "More early failures",
+   "visual": "The field splits into two dark panels, each about 450 wide, with 36 px icon spacing. Left: exactly 192 steel mini teeth under a small gold hatch. Right: exactly 193 under a small orange cone. On 'one in twenty' ten teeth on the left pop up and turn red one after another, scattered through the block. On 'almost no root canals' a single tooth on the right turns red, alone, and the rest hold still.",
+   "number": "10 of 192",
+   "number_label": "vs 1 of 193 root canals",
+   "source": "El Karim 2026, PROVE",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "The long-term comparison rests mostly on one 2015 trial. At five years, success was similar, with a third of patients missing.",
+   "tts": "The long-term comparison rests mostly on one twenty fifteen trial. At five years, success was similar, with a third of patients missing.",
+   "headline": "Five years, thin evidence",
+   "visual": "The twin molars come back smaller, scale 0.7, on the same gold beam at y 1080. On 'one 2015 trial' four of the five cream cards blow away and one stays propped between them. On 'five years' that card flips through 1, 2, 3, 4, 5 and the beam rocks once and stays level on 'similar'. Below it stand 30 steel paper people in two rows, y 1130 to 1310. On 'a third' exactly 10 of them fold flat and slide off, leaving gaps.",
+   "number": "33%",
+   "number_label": "lost to follow-up",
+   "source": "Asgary 2015, Clin Oral Investig",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Most of those pulpotomies had passed a test first: the bleeding stopped.",
+   "tts": "Most of those pulpotomies had passed a test first: the bleeding stopped.",
+   "headline": "One test first",
+   "visual": "Push back into the close-up from the first beat. This time a red paper swell, a dome about 220 wide, rises between the two gold leaves and holds them propped open. On 'a test' the leaves press down on it and it pulses twice. On 'stopped' the dome sinks below the chamber floor, the leaves drop flat one after the other and click shut.",
+   "number": null,
+   "number_label": null,
+   "source": "Novozhilova 2026, Dent J",
+   "claims": [
+    "c1",
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "In one 2025 UK trial, more than a quarter of planned pulpotomies kept bleeding and became root canals.",
+   "tts": "In one twenty twenty-five U K trial, more than a quarter of planned pulpotomies kept bleeding and became root canals.",
+   "headline": "When it won't stop",
+   "visual": "The shut hatch jolts and the red swell bursts it open again. Fast pull back: that molar is one of exactly 86 mini teeth, 15 to a row. On 'more than a quarter' 25 of them turn red in a wave from the left. On 'became root canals' those same 25 turn orange and drop half a step out of line, while the other 61 stay cream with a gold band. The number label carries the PROVE contrast, so no extra tag is needed.",
+   "number": "25 of 86",
+   "number_label": "vs 8 of 208 in PROVE",
+   "source": "Patel 2025, Int Endod J",
+   "claims": [
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "A 2025 US guideline rules out pulpotomy if bleeding can't be controlled. How long to wait is debated.",
+   "tts": "A twenty twenty-five U S guideline rules out pulpotomy if bleeding can't be controlled. How long to wait is debated.",
+   "headline": "No control, no pulpotomy",
+   "visual": "Close-up again with the red swell filling the chamber. On 'rules out' both gold leaves snap off their hinges, tumble down and out of frame, and the empty hinge pins stay on the walls. On 'how long' the molar eases back to scale 1.1 and slides to x 320, and a cream paper timer dial, radius about 200, rises beside it at (770, 930). The dial runs from 0 to 10 minutes, so it can't read as six o'clock. Its gold hand sweeps to 6, hesitates, slides on to 10, then rocks between the two and never settles.",
+   "number": "6 min",
+   "number_label": "one cutoff, still disputed",
+   "source": "Coll 2025, AAPD guideline",
+   "claims": [
+    "c14",
+    "c13",
+    "c8"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "If bleeding stops and you can restore right away, consider pulpotomy. If it won't stop, do the root canal.",
+   "tts": "If bleeding stops and you can restore right away, consider pulpotomy. If it won't stop, do the root canal.",
+   "headline": "Decide with the pulp open",
+   "visual": "The clock drops away and the twin molars return at x 290 and x 790, both chambers open, both with a red swell. On 'stops' the left swell sinks and its gold leaves fall shut. On 'restore' a cream cement layer and an enamel-colored filling drop in and close the crown. On 'won't stop' the right swell keeps pushing, its leaves swing wide, and a steel file goes down the canal. On 'root canal' orange fills both canals from the tips up. Hold: one hatch shut, one open, both teeth finished.",
+   "number": null,
+   "number_label": null,
+   "source": "Coll 2025, AAPD; AAE 2021",
+   "claims": [
+    "c14",
+    "c12",
+    "c6"
+   ]
+  }
+ ],
+ "ig_caption": "Irreversible pulpitis doesn't automatically mean a root canal.\n\nA 2026 meta-analysis pooled five randomized trials in mature molars (659 teeth). Success at 12 to 18 months was 90.5% after full pulpotomy and 85.2% after root canal treatment (RR 1.03, 95% CI 0.94 to 1.13, low certainty). That's no clear difference. It isn't proof they're equal.\n\nThe newer PROVE trials saw more early trouble. Within 4 weeks, 10 of 192 pulpotomies needed another intervention, against 1 of 193 root canals. Pain results clash: pulpotomy hurt less on day 1 in earlier trials, slightly more on days 3 and 7 in PROVE.\n\nAt 5 years, one trial found 78% success after pulpotomy and 75% after root canal treatment, with a third of patients lost to follow-up. The 2023 European guideline suggests either treatment, a weak recommendation on low-certainty evidence.\n\nMost of those pulpotomies were in teeth whose bleeding stopped. In a UK trial, 25 of 86 planned pulpotomies were converted because it didn't. In PROVE it was 8 of 208.\n\nHow long to wait is debated. The 2025 pediatric dentistry (AAPD) guideline for permanent teeth favors 6 minutes or less. Several studies found no link between bleeding time and outcome.\n\nAt the chair: if bleeding is controlled and the tooth can be restored right away, pulpotomy is an option, and the patient should hear about early failures. Bleeding that won't stop, or a pulp that doesn't bleed at all, points to root canal treatment.\n\nThis doesn't cover necrotic, nonrestorable or immature teeth.\n\nRefs\nAsgary et al., Clin Oral Investig 2015\nAAE Position Statement, J Endod 2021\nDuncan et al. (ESE), Int Endod J 2023\nPatel et al., Int Endod J 2025\nColl et al. (AAPD), Pediatr Dent 2025\nNovozhilova et al., Dent J 2026\nAlhajeri et al., Cureus 2026\nEl Karim et al. (PROVE), Int Endod J 2026\n\n#endodontics #pulpotomy #vitalpulptherapy #dentalresident #dentistry",
+ "check_before_posting": [
+  "Search again for PROVE's 12-month result and the UK trial's 12 and 24-month results. Neither was in print on December 28, 2026, and either could change the answer.",
+  "'Did about as well' is 90.5% vs 85.2% (RR 1.03, 0.94 to 1.13), low certainty and not significant. These are unweighted totals and half the teeth come from one trial with hand files and saline only. Never present it as a pulpotomy win.",
+  "Beat 3: 1,340 teeth is the review's target for detecting a 5-point increase in success. A 5-point decrease needs about 1,790. Neither is an equivalence sample size. The review separately says the evidence is insufficient to establish equivalence.",
+  "'About one in twenty' is 10 of 192 (5.2%) against 1 of 193 (0.5%). It is a secondary, per-protocol, unblinded 4-week result. Nine of the ten were persistent pain and one was a fracture that needed extraction. The 8 teeth that never stopped bleeding are not among the ten.",
+  "The 2015 five-year trial was read as an abstract only. Its 78.1% and 75.3% (caption only) come from the ESE guideline and are success among patients who returned, not tooth survival. 'Rests mostly on one trial' reflects this search. It used hand files, one research group and one country.",
+  "An earlier report of the 2015 trial's cohort (J Dent Res 2010, PMID 20562409) is marked retracted in PubMed. It is not cited here. The one, two and five-year reports carry no flag.",
+  "'Most of those pulpotomies had passed a test' is simplified: teeth that bled past the limit were usually converted or left out of the analysis.",
+  "'More than a quarter' is 25 of 86 (29%) in one UK trial that also enrolled teeth with periapical lesions. The paper prints 14.6% because it divides by all participants. PROVE had 8 of 208, so keep that label on screen and don't make 29% a general rule.",
+  "The '2025 US guideline' is the American Academy of Pediatric Dentistry guideline for permanent teeth: strong recommendation, moderate certainty. It also rules out pulpotomy with periapical involvement due to infection. That half is contested and left out.",
+  "The six-minute figure is conditional and low certainty. The studies that found no link between bleeding time and outcome were read as abstracts.",
+  "The last beat combines guideline statements and trial protocols. No trial has randomized a bleeding rule. The immediate restoration comes from the AAE's 2021 expert statement, and the advice on a pulp that doesn't bleed (caption) comes from Novozhilova 2026.",
+  "Trials restored the teeth directly. The gold leaves stand for the sealing material and are not a real device."
+ ]
+}

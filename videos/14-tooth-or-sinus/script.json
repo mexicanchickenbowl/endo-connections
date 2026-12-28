@@ -1,0 +1,162 @@
+{
+ "slug": "14-tooth-or-sinus",
+ "title": "Is it the sinus, or is it the tooth?",
+ "cover_headline": "Sinus or tooth?",
+ "cover_visual": "A cut-paper face seen front-on like a coronal CT, with two large sinus windows either side of the nose. The left window is an open, deep navy hole. The right one is packed to the roof with torn cream and gold sheets. Under the packed window an upper molar stands roots up, crown clean and calm, with one small red lesion at a root tip breaking through the sinus floor. No numbers.",
+ "hero": "Two paper windows in a face, one open and one packed. They are the maxillary sinuses in a coronal view: rounded, roughly triangular cutouts about 360 wide and 330 tall, centered near (270, 860) and (810, 860), with the nasal cavity between them at x 540 and an upper molar, roots up, under each (crowns end by y 1310). Open means a deep navy hole, matching air on CT. The sick window is filled from the floor up by five stacked torn sheets (cream, pale, gold2, gold, cream). One continuous transformation: the fill rises out of a root tip, becomes a to-scale chart of causes, hides behind a report, is lit by an endoscope, loses its floor to show the lesion, drains in 74 of 96 small windows, and empties at the end. The strip of bone that was the sinus floor becomes the plank that swings between the two studies.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "A painless tooth can infect the sinus above it.",
+   "tts": "A painless tooth can infect the sinus above it.",
+   "headline": "Sinus or tooth?",
+   "visual": "At t=0 the face is already on stage, both windows open and navy, and the red lesion at the right molar's root tip is already pulsing. On 'infect' it breaks through the thin bone strip above it and the first torn gold sheet pushes up into the right window. On 'sinus' the other four sheets rise behind it, each a little higher, until the window is packed. The left window stays open as the healthy comparison. The crown never reacts: no bolt, no red.",
+   "number": null,
+   "number_label": null,
+   "source": "Longhini 2011, Int Forum Allergy Rhinol",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a 2019 ENT series, when one maxillary sinus was completely opaque, 45% of cases were dental. Some were tumors.",
+   "tts": "In a twenty nineteen E N T series, when one maxillary sinus was completely opaque, forty-five percent of cases were dental. Some were tumors.",
+   "headline": "One sinus, fully opaque",
+   "visual": "The packed window slides to center and its outline morphs into a tall rounded column, base at y 1310, 640 px for 100%, so the filling becomes a to-scale stack. On '45%' the bottom 288 px turns gold and a small paper molar plugs in beside it. The next 230 px (36%, other inflammation) settles in steel blue with no label. On 'tumors' the top 122 px (19%) turns purple and lifts forward with a ragged edge. 45% is the only figure shown.",
+   "number": "45%",
+   "number_label": "dental cause",
+   "source": "Turfe 2019, Int Forum Allergy Rhinol",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Dental cases get missed. In a 2025 study, radiologists flagged only about one in four confirmed cases.",
+   "tts": "Dental cases get missed. In a twenty twenty-five study, radiologists flagged only about one in four confirmed cases.",
+   "headline": "The report can miss it",
+   "visual": "The gold layer pops out of the column and becomes the sinus window again, small, at the top of the stage. On 'missed' four cream report sheets with ruled gray lines, each about 215 wide, deal out in a row below it, face down. On 'one' a single sheet flips and carries a gold molar stamp. On 'four' the other three flip together and show a faint dashed molar outline where the tooth should have been named.",
+   "number": "23.8%",
+   "number_label": "of confirmed cases flagged",
+   "source": "Schneider 2025, Laryngoscope",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Most patients have no toothache. A foul smell, or pus on nasal endoscopy, points toward a tooth.",
+   "tts": "Most patients have no toothache. A foul smell, or pus on nasal endoscopy, points toward a tooth.",
+   "headline": "No toothache, foul smell",
+   "visual": "The sheets drop away and the face returns, camera pushed in on the nasal cavity and the packed window. On 'toothache' a pain bolt lands on the molar's crown, turns gray and falls off. On 'smell' two wavy olive-gold ribbons curl out of the nasal cavity. On 'endoscopy' a slim navy scope slides up the nasal cavity and its cone of light lands on a gold bead of pus on the side wall at the middle meatus, beside the packed window. On 'tooth' a gold thread runs from the bead through the packed window to the root tip.",
+   "number": null,
+   "number_label": null,
+   "source": "Longhini 2011; Goyal 2021",
+   "claims": [
+    "c7",
+    "c6"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Cold test the upper posterior teeth and get a CBCT. Periapical films miss many lesions there.",
+   "tts": "Cold test the upper posterior teeth and get a C B C T. Periapical films miss many lesions there.",
+   "headline": "Cold test, then CBCT",
+   "visual": "The camera drops to a side view of the upper jaw: a premolar and two molars, roots up, with the packed sinus as a low ceiling. On 'Cold' a frosted blue pellet taps each crown in turn. The first two answer with a gold ring; the third stays dark. On 'CBCT' the strip of sinus floor lifts away like a lid and shows a red lesion on the dark tooth's root tip, open to the sinus. On 'films' a gray periapical film slides over that root and shows only a plain root outline, then slides off so the lesion is back in view.",
+   "number": "~40%",
+   "number_label": "of CBCT lesions seen on film",
+   "source": "Craig 2021; Shahbazian 2015",
+   "claims": [
+    "c16",
+    "c5"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "In a 2020 prospective study, symptoms fully resolved in 77% after extraction.",
+   "tts": "In a twenty twenty prospective study, symptoms fully resolved in seventy-seven percent after extraction.",
+   "headline": "Does the sinus clear?",
+   "visual": "The camera pulls back and that sinus becomes one of 96 small paper windows in a 12 by 8 grid, all packed with gold. On '77%' exactly 74 of them drain in a quick wave and turn to open navy. The other 22 stay packed and lift forward slightly, so the group left behind is easy to see. On 'extraction' the dark tooth drops down out of its socket at the front edge of the stage, which pins the result to pulling the tooth.",
+   "number": "77%",
+   "number_label": "full relief, extraction",
+   "source": "Simuntis 2020, Am J Rhinol Allergy",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "The AAE says treat the tooth first, saving sinus surgery for cases that persist.",
+   "tts": "The A A E says treat the tooth first, saving sinus surgery for cases that persist.",
+   "headline": "AAE: tooth first",
+   "visual": "One of the windows that stayed packed grows back to full size with a molar, roots up, still in place underneath. On 'tooth' a file runs up the canal and leaves, then orange gutta-percha fills the canal from the root tip down toward the crown. On 'surgery' the navy scope slides in from the right edge, stops short of the window and rests there, waiting. The fill in the window has not moved, so the answer is still open.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE Position Statement 2018",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Two later studies split: one favored dental treatment, the other sinus surgery.",
+   "tts": "Two later studies split: one favored dental treatment, the other sinus surgery.",
+   "headline": "Two studies split",
+   "visual": "The strip of sinus floor slides out between tooth and window, grows to about 820 wide and lands on a navy wedge as a seesaw: the paper molar on the left end, a small sinus window with the scope through it on the right. On 'dental' the left end swings up and turns gold, the right end goes steel, and a card reading 2021 stands up behind the molar. On 'surgery' the plank swings the other way, gold and steel trade ends, and a card reading 2024 stands up behind the window. Both tilts are the same angle, so the picture shows direction only.",
+   "number": null,
+   "number_label": null,
+   "source": "Gâta 2021; Kwon 2024",
+   "claims": [
+    "c14",
+    "c11"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Neither was randomized, and both lumped root canal treatment in with extraction.",
+   "tts": "Neither was randomized, and both lumped root canal treatment in with extraction.",
+   "headline": "The order isn't settled",
+   "visual": "The plank rocks and settles level, and both ends fade to steel. On 'randomized' a coin-shaped hole opens in each study card where a coin toss would be, and navy shows through. On 'lumped' the molar on the left end peels into two paper pieces, a root-filled tooth with an orange canal and an empty socket. On 'extraction' a strip of cream tape slaps across both and binds them into one token.",
+   "number": null,
+   "number_label": null,
+   "source": "Gâta 2021; Kwon 2024",
+   "claims": [
+    "c14",
+    "c11"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "With one cloudy sinus, test the teeth, bring in ENT, and confirm it clears.",
+   "tts": "With one cloudy sinus, test the teeth, bring in E N T, and confirm it clears.",
+   "headline": "Teeth, ENT, recheck",
+   "visual": "The seesaw folds down and the opening face returns: left window open, right window packed. On 'teeth' the frosted pellet taps the right molar and the red lesion at its root tip lights up. On 'ENT' the scope slides up the nasal cavity from below. On 'confirm' a paper magnifier passes over the window and the fill drops by half behind it. On 'clears' the last sheets slip out, the red lesion fades, and both windows are open, deep navy. Hold that matched pair.",
+   "number": null,
+   "number_label": null,
+   "source": "Craig 2020, 2021; AAE 2018",
+   "claims": [
+    "c16",
+    "c9",
+    "c8",
+    "c10",
+    "c1"
+   ]
+  }
+ ],
+ "ig_caption": "A painless tooth can infect the sinus above it, and the scan report may not mention it.\n\nHow common: in 134 ENT patients with one completely opaque maxillary sinus, 45% had a dental cause. 17% had inverted papilloma and 2% had cancer, so ENT belongs in the workup.\n\nHow it's missed: radiologists flagged the dental source in 23.8% of 105 confirmed cases. Periapical films showed about 40% of the upper posterior lesions seen on CBCT.\n\nFinding the tooth: foul smell and middle meatal pus point toward a dental source, but no smell doesn't clear the teeth. Cold test and image with CBCT. Cold can't judge a root-filled tooth.\n\nDoes the sinus clear? Symptoms fully resolved in 77% of 96 patients after extraction, with no control group. Root canal data conflict. CBCT signs healed in 76% of 114 teeth in one study. In another, 13% of 68 symptomatic patients improved with conservative care, but most never completed root canal treatment. The first scored scans; the second needed symptoms, endoscopy and imaging all to improve.\n\nWhich comes first: the AAE says the tooth. In 2021, dental treatment failed in 1 of 25 and sinus surgery alone in 8 of 20. In 2024, chronic cases cleared in 13 of 23 with dental therapy and 25 of 31 with surgery. Neither study was randomized, and an ENT and dental consensus says to weigh both options with the patient.\n\nRefs\nLonghini, Int Forum Allergy Rhinol 2011\nShahbazian, Odontology 2015\nAAE Position Statement 2018\nTurfe, Int Forum Allergy Rhinol 2019\nCraig, Int Forum Allergy Rhinol 2020\nSimuntis, Am J Rhinol Allergy 2020\nCraig, Am J Otolaryngol 2021\nGâta, J Clin Med 2021\nGoyal, Am J Rhinol Allergy 2021\nKwiatkowska, J Clin Med 2023\nKwon, Acta Otorhinolaryngol Ital 2024\nSchneider, Laryngoscope 2025\nSzczurowski, J Clin Med 2025\n\n#endodontics #rootcanal #sinusitis #dentalresident #CBCT",
+ "check_before_posting": [
+  "Read as abstracts only: Turfe 2019 (45%), Schneider 2025 (23.8%), Longhini 2011, Goyal 2021, Craig 2021, Shahbazian 2015, Simuntis 2020 (77%) and the Craig 2020 consensus. All three spoken numbers rest on abstracts. The editor re-read these abstracts, plus Kwon 2024 and Gâta 2021, and the figures match.",
+  "b2: 45% applies to an ENT referral series with one-sided disease and complete opacification on CT. Published figures run from 7.8% in mostly symptom-free implant candidates to 72.6% in another one-sided series. The 19% tumor layer in the visual is 17% inverted papilloma plus 2% malignancy.",
+  "b3: 'about one in four' is 23.8% of 105. 'Confirmed' means expert agreement that the CT showed a dental source, and 22.9% had sinus augmentation complications, so not every case was an infected tooth. Miss rates vary: 32% in Elwany 2021, about two thirds in Turfe 2019 and Longhini 2011.",
+  "b4: 'most patients' means patients with sinusitis from a tooth (tooth pain in 29% in Longhini, 31% in Elwany). Smell and pus are associations from one ENT cohort with wide confidence intervals (odds ratios 6.1 and 17.7). No smell does not clear the tooth.",
+  "b5: 'miss many' and the on-screen ~40% use CBCT as the reference, which can overcall lesions. Cold testing cannot judge a tooth that already has a root canal filling; that is in the caption, not the narration.",
+  "b6: this is extraction, symptom-based, with no control group. A published letter criticizes the study and could not be read. Never relabel the 77% as a root canal result.",
+  "b7: expert position from 2018, not a graded guideline. The AAE allows tooth and sinus treatment together in severe acute cases needing immediate drainage; the narration leaves that out.",
+  "b8: small retrospective studies, years on the cards only. In Gâta 2021 (periapical cases) 1 of 25 failed after dental treatment and 8 of 20 after sinus surgery alone. In Kwon 2024 surgery led in both acute (28 of 29 vs 19 of 29) and chronic cases (25 of 31 vs 13 of 23), and in chronic cases combined treatment did best. The chronic gap is statistically fragile, so the script never says 'significantly'.",
+  "b9: dental therapy in Kwon was 87% extraction and 12% root canal treatment, and many of its cases came from implants. Gâta mixed root canal treatment, periradicular surgery and extraction without exact counts.",
+  "The sharper root canal conflict (76% CBCT healing in Szczurowski 2025 against 13% improvement in Kwiatkowska 2023) is in the caption only, because neither number is fair without its definition: the first scored a CBCT finding, the second scored symptomatic sinusitis. Expect comments on it.",
+  "'The order isn't settled' reflects the evidence search: no published randomized comparison was found. One small registered trial (NCT06130176) had no results.",
+  "b10: 'confirm it clears' is a clinical reading of the AAE reassessment step and of the 23% whose symptoms persisted after extraction. The final picture shows a cleared sinus as the goal, which is not guaranteed."
+ ]
+}

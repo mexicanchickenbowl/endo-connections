@@ -1,0 +1,163 @@
+{
+ "slug": "05-retreat-or-implant",
+ "title": "Failed root canal: retreat, surgery or implant?",
+ "cover_headline": "Retreat or implant?",
+ "cover_visual": "Two upright cutaway slices of jaw, each a torn bone block with a gum strip on top. The left slice holds a root-filled premolar with a red lesion at the root tip and stands stuck beneath a high gold bar. The right slice holds an implant with bone missing around its neck and hangs easily above a low gold bar. The two bar heights show the unfair match with no labels.",
+ "hero": "One gold paper yardstick, about 900 px long and 34 px thick, with plain tick marks and no printed numbers. It keeps measuring, and what it measures changes the answer. It starts snapped in two as high-jump bars at unequal heights, high for the tooth and low for the implant. It lies flat as the shared zero line for the survival blocks, goes back to being unequal bars, then rests across the tops of the two success blocks so its slope is the real difference. It becomes the shelf under ten lost teeth, wraps a broken-down premolar as a band, and finally unrolls to stand upright beside what is left of that tooth. The contestants are two paper jaw slices (about 250 x 300 px, bone block, gum strip): root-filled premolar always on the left, implant always on the right. One rule throughout: higher means better.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "This root canal failed. Would an implant last longer?",
+   "tts": "This root canal failed. Would an implant last longer?",
+   "headline": "Retreat or implant?",
+   "visual": "Frame 1 is already moving. Ground line y 1310. The left slice (premolar, orange gutta-percha, red lesion at the root tip) stands at x 300 under a gold bar held overhead at y 940 on two cream posts. The right slice (implant) stands at x 780 behind a gold bar at ankle height, y 1240. On 'failed' the left slice jumps, bumps the high bar and drops back, and the lesion pulses. On 'implant' the right slice hops up and hangs clear of its low bar.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "Probably. In a 2025 cohort, 98% of implants lasted eight years, against 85% of retreated premolars.",
+   "tts": "Probably. In a twenty twenty-five cohort, ninety-eight percent of implants lasted eight years, against eighty-five percent of retreated premolars.",
+   "headline": "Implants lead on survival",
+   "visual": "The posts fold away and the two gold bars drop and click into one yardstick lying flat at y 1310, the shared zero line. On '98%' a block grows from it under the implant slice and lifts it. On '85%' a second block grows under the tooth slice and stops lower. Same scale for both, 100% = 330 px (324 px and 281 px). Slices ride on top at 0.9 size, numbers printed large on the blocks.",
+   "number": "85% vs 98%",
+   "number_label": "8-year survival",
+   "source": "Zamparini 2025, Clin Oral Investig",
+   "claims": [
+    "c13",
+    "c1",
+    "c2",
+    "c17"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But lasting is a low bar. An implant can lose bone and still count as surviving.",
+   "tts": "But lasting is a low bar. An implant can lose bone and still count as surviving.",
+   "headline": "Survival is a low bar",
+   "visual": "The blocks sink away and the yardstick lifts to ankle height, y 1240, on its posts. The camera pushes in on the implant slice. On 'lose bone' two scoops tear out of the bone on either side of the implant neck, the scraps fall, three or four threads show and the gum edge turns red. On 'still count' the damaged slice hops over the low bar anyway and lands upright.",
+   "number": null,
+   "number_label": null,
+   "source": "Setzer 2014, J Dent Res",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Teeth are often judged on success, a higher bar: no symptoms and a healed lesion.",
+   "tts": "Teeth are often judged on success, a higher bar: no symptoms and a healed lesion.",
+   "headline": "Teeth get a higher bar",
+   "visual": "The camera slides left to the tooth slice. On 'higher' the yardstick snaps at the middle and its left half ratchets up the posts from y 1240 to y 940 while the right half stays low. A red paper bolt sits by the crown and the red lesion at the root tip. On 'no symptoms' the bolt folds flat and drops off. On 'healed lesion' the lesion shrinks away and bone paper fills the gap. Only then does the slice rise over the high bar.",
+   "number": null,
+   "number_label": null,
+   "source": "Setzer 2014, J Dent Res",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Judge both on success, and a 2025 meta-analysis puts microsurgery and implants almost level.",
+   "tts": "Judge both on success, and a twenty twenty-five meta-analysis puts microsurgery and implants almost level.",
+   "headline": "Both judged on success",
+   "visual": "The camera pulls back to flat for data. The success blocks grow from one zero line at y 1310, same scale as before (80% = 264 px, 78% = 257 px), tooth left, implant right, 480 px apart. On 'microsurgery' the premolar's root tip is snipped off and a small cream cap seals it. On 'almost level' the rejoined yardstick comes down across both block tops and settles nearly flat, its right end about 7 px lower. The slope is the real gap.",
+   "number": "80% vs 78%",
+   "number_label": "success at 5+ years",
+   "source": "Ko 2025, Restor Dent Endod",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "That's indirect, though. In the premolar cohort, implants still led, just short of significance.",
+   "tts": "That's indirect, though. In the premolar cohort, implants still led, just short of significance.",
+   "headline": "The studies disagree",
+   "visual": "On 'indirect' the yardstick parts at the middle and the ground splits under it, leaving each block on its own island with a clear gap between. On 'premolar cohort' the ground and the yardstick close up again and the tooth's root tip is whole, because this study was retreatment. On 'still led' the implant block grows to 93.9% (310 px) beside the tooth's 80.5% (266 px), lifting the right end of the yardstick 44 px. On 'short' the 'not significant' tag drops onto the slope.",
+   "number": "80.5% vs 93.9%",
+   "number_label": "8-year success, not significant",
+   "source": "Zamparini 2025, Clin Oral Investig",
+   "claims": [
+    "c4",
+    "c13"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "When retreated teeth were lost, most had fractured. A returning lesion took only one.",
+   "tts": "When retreated teeth were lost, most had fractured. A returning lesion took only one.",
+   "headline": "Most had fractured",
+   "visual": "The implant slides off to the right and the yardstick splits lengthwise into two shelves at y 940 and y 1290. Ten paper premolars pop up on them, two rows of five, each about 240 px tall. On 'fractured' eight crack from crown to root in a quick run and their halves lean apart. On 'returning lesion' the ninth gets a red bloom at its root tip. The tenth just tilts as its gum strip sags (periodontal). Exactly 8, 1 and 1.",
+   "number": "8 of 10",
+   "number_label": "lost to fracture",
+   "source": "Zamparini 2025, Clin Oral Investig",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "So ask first: is it restorable? If so, European guideline consensus favors root canal treatment over extraction.",
+   "tts": "So ask first: is it restorable? If so, European guideline consensus favors root canal treatment over extraction.",
+   "headline": "Is it restorable?",
+   "visual": "The ten teeth fold down and one large premolar, about 560 px tall, rises at center in bone and gum with its crown worn to a stump. On 'restorable' the yardstick drops, bends round the stump just above the gum and closes with a snap. On 'root canal treatment' the canal glows gold from crown to tip. On 'extraction' paper forceps swing in from the upper right, stop short of the tooth and fold away.",
+   "number": null,
+   "number_label": "expert consensus",
+   "source": "ESE S3 guideline 2023 (Duncan 2025, Br Dent J)",
+   "claims": [
+    "c15",
+    "c14"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Retreat or operate? The same guideline found no clear winner.",
+   "tts": "Retreat or operate? The same guideline found no clear winner.",
+   "headline": "Retreat or operate?",
+   "visual": "Same large tooth, two routes to the same red lesion. On 'Retreat' a paper file slides down through the stump into the canal and works twice. On 'operate' a round window flips open in the bone beside the root tip and light comes in from the side. On 'no clear winner' both routes glow with exactly the same gold, neither brighter, and the lesion between them stays in view.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE S3 guideline 2023 (Duncan 2025, Br Dent J)",
+   "claims": [
+    "c8",
+    "c9"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "No large trial settles this. Compare like with like, then judge the tooth that's left.",
+   "tts": "No large trial settles this. Compare like with like, then judge the tooth that's left.",
+   "headline": "Judge what's left",
+   "visual": "On 'large trial' a big cream frame drops in with only twenty tiny paper people inside it, ten blue and ten gold, and plenty of blank space, then slides away. On 'like with like' the implant slice returns at the right on the same ground line as the tooth. On 'tooth that's left' the gold band springs open, straightens and stands upright beside the stump as a yardstick, ticks only, no threshold marked. Hold there with tooth and implant both standing.",
+   "number": "20",
+   "number_label": "patients in the only RCT found",
+   "source": "Esposito 2018, Eur J Oral Implantol",
+   "claims": [
+    "c12",
+    "c3",
+    "c10",
+    "c15"
+   ]
+  }
+ ],
+ "ig_caption": "A root canal has failed. Would an implant last longer than retreating the tooth?\n\nOn survival, probably. In 124 failing root-filled premolars, 8-year survival was 98.2% with an implant and 85.1% with retreatment. The study wasn't randomized, and two other recent cohorts point the same way.\n\nSurvival is a low bar, though. An implant with bone loss or peri-implantitis still counts. Teeth are often judged on success: no symptoms and a healed lesion. Tooth success against implant survival isn't a fair match.\n\nJudged on success, the studies disagree. A 2025 meta-analysis put microsurgery at 80% and single implants at 78% at about 5 years or more, but indirectly. In the premolar cohort it was 80.5% with retreatment and 93.9% with implants (p = 0.057), and tooth success there meant no extraction or reintervention.\n\nOf the 10 retreated premolars lost, 8 had fractured and 1 had a recurrent lesion.\n\nFor a restorable tooth, European expert consensus prefers root canal treatment over extraction. The same guideline found no evidence that surgery and nonsurgical retreatment differ in effectiveness.\n\nThe only randomized trial found of retreatment against an implant had 20 patients, so no option is proven best. Compare like with like, then judge how much sound tooth is left.\n\nRefs\nKvist & Reit, J Endod 1999\nSetzer & Kim, J Dent Res 2014\nEsposito et al., Eur J Oral Implantol 2018\nDuncan et al., Int Endod J 2023\nDuncan & El-Karim, Br Dent J 2025\nKo et al., Restor Dent Endod 2025\nZamparini et al., Clin Oral Investig 2025\nChatzopoulos & Wolff, J Prosthodont 2026\nMota de Almeida et al., J Dent 2027 (online 2026)\n\n#endodontics #rootcanal #dentalimplants #dentalresident #dentistry",
+ "check_before_posting": [
+  "Zamparini 2025 (98% vs 85%) is one non-randomized Italian cohort of premolars only. The survival difference was borderline (HR 0.12, 95% CI 0.01 to 0.99, p = 0.049) and lost significance in the propensity-weighted check (p = 0.057). Teeth with less structure tended to go to implants.",
+  "'Probably' in beat 2 rests on three cohorts that favor implants (c13 full text, c1 and c2 abstract only). A 2025 systematic review with an earlier search called the survival question unclear (c17), so keep the word.",
+  "Success is not defined the same way across beats. Beat 4 uses the usual endodontic definition (no symptoms, healed lesion; Setzer and Kim 2014, a narrative argument by two endodontic authors). In Zamparini, tooth success meant only no extraction or reintervention, while implants also had to avoid mucositis and bone loss over 2 mm. Ko counted incomplete healing as microsurgery success. The caption states the Zamparini definition; the narration does not.",
+  "The 80% vs 78% figure is indirect, covers microsurgery and not nonsurgical retreatment, and rests on 4 microsurgery and 6 implant studies. The narration says 'indirect' in the next beat, so beats 5 and 6 must not be separated.",
+  "Newer long-term microsurgery cohorts report lower success (about 63% to 67%). They appear only as abstract-level caveats in the evidence file, so they are not in the narration or caption.",
+  "'Still led, just short of significance' is 8-year success of 80.5% vs 93.9%, HR 0.28, 95% CI 0.08 to 1.04, p = 0.057. It is not statistically significant, and the on-screen label must stay.",
+  "8 of 10 is ten events at one center, and only 68% of the retreated premolars were crowned. The study does not show that lost tooth structure caused the fractures. The 'So' that opens beat 8 is clinical reasoning, not a finding.",
+  "The European guideline line is expert consensus from an endodontic society. It says root canal treatment, not retreatment, and does not name implants. The wording was read in the authors' 2025 summary; the 2023 guideline itself was seen only as an abstract.",
+  "'No clear winner' between retreatment and surgery means no evidence of a difference, from low-quality evidence. It is not proof that they are equal. Kvist 1999 (abstract only) had surgery ahead at 1 year and no significant difference at 4 years, with older techniques.",
+  "'No large trial settles this' means none was found in the evidence search. The one randomized trial found, Esposito 2018 (abstract only), had 20 patients followed for 3 years.",
+  "Judging the tooth that is left is clinical reasoning supported by c10, c14 and c15. No source gives a tested rule for when to extract, so the yardstick must not show a cutoff. Periodontal support, root fracture, cost and patient preference also matter.",
+  "The last frame should not read as 'always save the tooth'. Keep the implant visible and upright beside it."
+ ]
+}
