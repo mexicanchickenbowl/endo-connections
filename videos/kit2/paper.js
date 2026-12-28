@@ -90,7 +90,7 @@ const font=(sz,w=700)=>`${sz}px Int${w}`;
 const measure=(t,sz,w=700,ls=0)=>{MEAS.font=font(sz,w);return MEAS.measureText(t).width+ls*[...t].length};
 function bakeText(t,o){const res=(o.res||1.25)*LO,sz=o.size||100,lines=String(t).split('\n'),ls=(o.ls??-.028)*sz,lh=(o.lh??.98)*sz,wd=Math.max(...lines.map(l=>measure(l,sz,o.weight||700,ls))),pad=sz*.18+8,cw=Math.ceil((wd+pad*2)*res),ch=Math.ceil((lh*lines.length+sz*.3+pad*2)*res),m=createCanvas(cw,ch),c=m.getContext('2d');
  c.scale(res,res);c.font=font(sz,o.weight||700);c.fillStyle='#fff';c.textBaseline='alphabetic';
- const al=o.align||'center';lines.forEach((l,i)=>{let x=pad+(al==='center'?(wd-measure(l,sz,o.weight||700,ls))/2:al==='right'?wd-measure(l,sz,o.weight||700,ls):0);for(const g of [...l]){c.fillText(g,x,pad+sz*.82+i*lh);x+=measure(g,sz,o.weight||700,0)+ls}});
+ const al=o.align||'center';lines.forEach((l,i)=>{let x=pad+(al==='center'?(wd-measure(l,sz,o.weight||700,ls))/2:al==='right'?wd-measure(l,sz,o.weight||700,ls):0);const W0=o.weight||700;let run='';[...l].forEach((g,k)=>{run+=g;c.fillText(g,x+measure(run,sz,W0,0)-measure(g,sz,W0,0)+ls*k,pad+sz*.82+i*lh)})});
  const r=finish(m,cw,ch,{color:'white',thick:Math.min(3,sz*.02),tex:.22,lit:.25,...o},res),hx=al==='center'?wd/2:al==='right'?wd:0,hh=lh*lines.length;
  return{...r,x:-hx-pad,y:-hh/2-pad,w:cw/res,h:ch/res,b:{x:-hx,y:-hh/2,w:wd,h:hh}}}
 function wrap(t,sz,max,w=700,ls=0){const o=[];let l='';for(const k of t.split(' ')){const n=l?l+' '+k:k;if(measure(n,sz,w,ls)>max&&l){o.push(l);l=k}else l=n}o.push(l);return o}
