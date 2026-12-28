@@ -14,6 +14,8 @@ blood markers after endodontic treatment.
   - `renders/endo-systemic-effects-reel-9x16-jack.mp4`: vertical 1080×1920, captions burned in.
   - `renders/endo-systemic-effects-short-16x9-jack.mp4`: landscape 1920×1080, captions embedded
     (also `renders/captions-short-jack.srt`).
+  - The same two with a music bed: `renders/endo-systemic-effects-reel-9x16-jack-music.mp4` and
+    `renders/endo-systemic-effects-short-16x9-jack-music.mp4`.
 - Style comparison (whiteboard / editorial / dark, same chart): `renders/style-comparison.mp4`
 - Literature note on persistent lesions and CRP: `RESEARCH-NOTE-persistent-lesions.md`
 
@@ -42,11 +44,20 @@ node render.mjs --theme whiteboard --mode full --format portrait --cut reel --vo
 node build-audio.mjs --video out/reel-jack-silent.mp4 --out out/reel-jack.mp4 --timings src/timings-reel-jack.json --name reel-jack --burned
 node render.mjs --theme whiteboard --mode full --cut reel --voice jack --out out/short-jack-silent.mp4 --workers 4
 node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack.mp4 --timings src/timings-reel-jack.json --name short-jack
+
+# the same two with the music bed
+npm run music:bed                                # audio/music/warm-curious-original.mp3 -> warm-curious-bed.mp3
+node build-audio.mjs --video out/reel-jack-silent.mp4 --out out/reel-jack-music.mp4 --timings src/timings-reel-jack.json --name reel-jack-music --burned --music audio/music/warm-curious-bed.mp3 --music-fade 0.5
+node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack-music.mp4 --timings src/timings-reel-jack.json --name short-jack-music --music audio/music/warm-curious-bed.mp3 --music-fade 0.5
 ```
 
 Music bed: add `--music <file>` to any `build-audio.mjs` line. The track is levelled to
 `--music-lufs` (default -27), dips while the narrator speaks so it sits about 17 dB under the voice,
-and fades out with the picture. The styles tried so far and their prompts are in `audio/music/options.json`.
+and fades out over the last `--music-fade` seconds (default 2). The music is an ElevenLabs Music
+instrumental ("warm and curious": felt piano, pizzicato strings, marimba, 96 BPM). It was timed to
+the Jack short cut, so its final chord lands just after the last word; another cut needs its own
+edit of the track. The prompt, the other two styles that were tried and the edit are in
+`audio/music/options.json`.
 
 The vertical layouts are in `src/full-portrait.js`. They keep the top 250 px and the bottom 430 px
 clear for the Reels header, caption and buttons; add `--captions 0` to render without burned-in captions.

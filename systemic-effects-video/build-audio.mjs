@@ -2,7 +2,7 @@
 // Lays the narration clips on one track at the times in the timings file (src/timings.json by default),
 // writes captions from the word timestamps, and muxes both onto the silent picture.
 // usage: node build-audio.mjs --video out/silent.mp4 --out out/final.mp4 [--timings src/timings-reel.json] [--name reel] [--burned]
-//        [--music audio/music/bed.mp3] [--music-lufs -27]   optional music bed, ducked under the voice
+//        [--music audio/music/bed.mp3] [--music-lufs -27] [--music-fade 2]   optional music bed, ducked under the voice
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -34,7 +34,7 @@ if (args.music) {
   const meter = spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', src, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
   const I = parseFloat(/I:\s+(-?[\d.]+) LUFS/.exec(meter.slice(meter.lastIndexOf('Summary:')))[1]);
   const gain = (parseFloat(args['music-lufs'] || -27) - I).toFixed(2);
-  const D = tm.total, fade = 2;
+  const D = tm.total, fade = parseFloat(args['music-fade'] || 2);   // seconds of fade-out at the end
   track = path.join(ROOT, `out/mix${tag}.wav`);
   const bed = path.join(ROOT, `out/music-bed${tag}.wav`);   // the ducked bed on its own, for level checks
   const fc = [
