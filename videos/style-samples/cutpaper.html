@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bricolage;font-weight:500;src:url(../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff2)}
+@font-face{font-family:Bricolage;font-weight:800;src:url(../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{display:flex;gap:60px;padding:60px;background:#777}
+.f{width:1080px;height:1920px;position:relative;overflow:hidden;flex:none;font-family:Bricolage}
+.f>svg{position:absolute;inset:0}
+h1{position:absolute;left:76px;top:120px;width:900px;font-weight:800;font-size:122px;line-height:.98;letter-spacing:-3px;color:var(--head)}
+.tag{position:absolute;font-weight:800;font-size:40px;line-height:1;padding:15px 22px 17px;color:var(--tagink);background:var(--tag);box-shadow:0 3px 0 rgba(0,0,0,.12),5px 12px 18px rgba(4,10,30,.45);transform:rotate(var(--r,0deg))}
+.tag.gold{background:var(--gold);color:#14213f}
+.tag small{display:block;font-weight:500;font-size:28px;margin-top:8px}
+.cap{position:absolute;left:76px;right:76px;bottom:136px;font-weight:800;font-size:50px;line-height:1.08;letter-spacing:-1px;color:#14213f}
+.src{position:absolute;left:76px;bottom:76px;font-weight:500;font-size:30px;color:#14213f;opacity:.8}
+#night{--head:#fff;--top1:#14213f;--top2:#1b3266;--bgA:#1f3f7a;--bgB:#e8b33a;--bone:#2a54a0;--bone2:#3f73c4;--gap:#0b1530;--root:#f6efdd;--canal:#14213f;--tag:#f6efdd;--tagink:#14213f;--gold:#f2bf47;--line:#fff}
+#day{--head:#14213f;--top1:#f6efdd;--top2:#e9dfc6;--bgA:#bcd0ee;--bgB:#f2bf47;--bone:#5b8bd0;--bone2:#2a54a0;--gap:#14213f;--root:#fffdf6;--canal:#14213f;--tag:#14213f;--tagink:#fff;--gold:#f2bf47;--line:#14213f}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="cut" x="-10%" y="-10%" width="120%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d"/><feDropShadow in="d" dx="6" dy="16" stdDeviation="14" flood-color="#040a1e" flood-opacity=".5"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0"/></filter>
+ <filter id="fibre"><feTurbulence type="fractalNoise" baseFrequency=".012 .35" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .22 0"/></filter>
+</defs></svg>
+<script>
+const frame=(id,head)=>`<div class="f" id="${id}"><svg viewBox="0 0 1080 1920">
+ <defs><linearGradient id="g${id}" x1="0" y1="0" x2=".25" y2="1"><stop offset=".25" stop-color="var(--bgA)"/><stop offset="1" stop-color="var(--bgB)"/></linearGradient></defs>
+ <rect width="1080" height="1920" fill="url(#g${id})"/>
+ <g filter="url(#cut)"><path fill="var(--bone2)" d="M-40,880 C200,800 380,900 560,850 S900,790 1120,860 V2000 H-40Z"/></g>
+ <g filter="url(#cut)"><path fill="var(--bone)" d="M-40,1010 C160,950 330,1040 540,990 S880,930 1120,1000 V2000 H-40Z"/></g>
+ <g transform="translate(205,560) scale(1.5)">
+  <path fill="var(--gap)" stroke="var(--gap)" stroke-width="26" stroke-linejoin="round" d="M120,0 Q140,400 220,555 Q255,640 300,646 Q322,642 332,616 L364,590 Q378,575 388,548 Q455,400 480,0Z"/>
+  <g filter="url(#cut)"><path fill="var(--root)" d="M120,-40 L120,0 Q140,400 220,555 Q255,640 300,646 Q322,642 332,616 L364,590 Q378,575 388,548 Q455,400 480,0 L480,-40Z"/></g>
+  <path fill="var(--canal)" d="M258,-40 L258,0 Q272,380 310,545 Q317,585 332,616 L364,590 Q336,570 322,545 Q334,380 342,0 L342,-40Z"/>
+  <path fill="none" stroke="#000" stroke-opacity=".35" stroke-width="5" d="M258,0 Q272,380 310,545 Q317,585 332,616"/>
+ </g>
+ <g filter="url(#cut)"><path fill="var(--gold)" d="M-40,1660 C180,1600 420,1690 640,1640 S960,1600 1120,1650 V2000 H-40Z" transform="translate(0,-75)"/></g>
+ <g filter="url(#cut)"><path fill="var(--top1)" d="M-40,-40 H1120 V560 C900,640 760,560 560,610 S220,670 -40,590Z"/></g>
+ <g stroke="var(--line)" stroke-width="5" stroke-linecap="round" fill="none"><path d="M692,1378 H770"/><path d="M745,1466 H800"/><path d="M640,1530 Q560,1560 470,1548"/><path d="M470,1378 H560 M470,1466 H560 M500,1378 V1466"/></g>
+ <g fill="var(--gold)" stroke="var(--canal)" stroke-width="5"><circle cx="680" cy="1378" r="15"/><circle cx="730" cy="1466" r="15"/><circle cx="655" cy="1529" r="15"/></g>
+ <rect width="1080" height="1920" filter="url(#fibre)" style="mix-blend-mode:soft-light"/>
+ <rect width="1080" height="1920" filter="url(#grain)" style="mix-blend-mode:overlay" opacity=".55"/>
+</svg>
+<h1>${head}</h1>
+<div class="tag" style="left:764px;top:1340px;--r:-2deg">Constriction</div>
+<div class="tag" style="left:800px;top:1432px;--r:1.5deg">Foramen</div>
+<div class="tag" style="left:340px;top:1496px;--r:-3deg">Apex</div>
+<div class="tag gold" style="left:70px;top:1352px;--r:2deg">0.5 to 0.67 mm<small>Kuttler 1955</small></div>
+<div class="cap">Working length targets the constriction, not the apex on the radiograph.</div>
+<div class="src">Kuttler, JADA 1955</div></div>`;
+document.body.insertAdjacentHTML('beforeend',frame('night','Where does the canal end?')+frame('day','Where does the canal end?'));
+</script></body></html>
