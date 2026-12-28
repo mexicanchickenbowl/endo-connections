@@ -88,9 +88,11 @@ function bakeShape(shape,o){const b=G.bbox(shape),res=(o.res||(b.w*b.h>9e5?1:1.2
 const MEAS=createCanvas(8,8).getContext('2d');
 const font=(sz,w=700)=>`${sz}px Int${w}`;
 const measure=(t,sz,w=700,ls=0)=>{MEAS.font=font(sz,w);return MEAS.measureText(t).width+ls*[...t].length};
-function bakeText(t,o){const res=(o.res||1.25)*LO,sz=o.size||100,lines=String(t).split('\n'),ls=(o.ls??-.028)*sz,lh=(o.lh??.98)*sz,wd=Math.max(...lines.map(l=>measure(l,sz,o.weight||700,ls))),pad=sz*.18+8,cw=Math.ceil((wd+pad*2)*res),ch=Math.ceil((lh*lines.length+sz*.3+pad*2)*res),m=createCanvas(cw,ch),c=m.getContext('2d');
+// where each glyph of a line goes: letters are kerned ("To", "We"), figures are not, because a tucked-in point made 7.1 read as 71
+const adv=(l,sz,w=700,ls=0)=>{const g=[...l],X=[0];for(let i=1;i<g.length;i++){const a=measure(g[i-1],sz,w);X[i]=X[i-1]+a+ls+(/\d/.test(g[i-1]+g[i])?0:measure(g[i-1]+g[i],sz,w)-a-measure(g[i],sz,w))}return{X,w:g.length?X[g.length-1]+measure(g[g.length-1],sz,w)+ls:0}};
+function bakeText(t,o){const res=(o.res||1.25)*LO,sz=o.size||100,lines=String(t).split('\n'),ls=(o.ls??-.028)*sz,lh=(o.lh??.98)*sz,wd=Math.max(...lines.map(l=>adv(l,sz,o.weight||700,ls).w)),pad=sz*.18+8,cw=Math.ceil((wd+pad*2)*res),ch=Math.ceil((lh*lines.length+sz*.3+pad*2)*res),m=createCanvas(cw,ch),c=m.getContext('2d');
  c.scale(res,res);c.font=font(sz,o.weight||700);c.fillStyle='#fff';c.textBaseline='alphabetic';
- const al=o.align||'center';lines.forEach((l,i)=>{let x=pad+(al==='center'?(wd-measure(l,sz,o.weight||700,ls))/2:al==='right'?wd-measure(l,sz,o.weight||700,ls):0);const W0=o.weight||700;let run='';[...l].forEach((g,k)=>{run+=g;c.fillText(g,x+measure(run,sz,W0,0)-measure(g,sz,W0,0)+ls*k,pad+sz*.82+i*lh)})});
+ const al=o.align||'center';lines.forEach((l,i)=>{let x=pad+(al==='center'?(wd-adv(l,sz,o.weight||700,ls).w)/2:al==='right'?wd-adv(l,sz,o.weight||700,ls).w:0);const X=adv(l,sz,o.weight||700,ls).X;[...l].forEach((g,k)=>c.fillText(g,x+X[k],pad+sz*.82+i*lh))});
  const r=finish(m,cw,ch,{color:'white',thick:Math.min(3,sz*.02),tex:.22,lit:.25,...o},res),hx=al==='center'?wd/2:al==='right'?wd:0,hh=lh*lines.length;
  return{...r,x:-hx-pad,y:-hh/2-pad,w:cw/res,h:ch/res,b:{x:-hx,y:-hh/2,w:wd,h:hh}}}
 function wrap(t,sz,max,w=700,ls=0){const o=[];let l='';for(const k of t.split(' ')){const n=l?l+' '+k:k;if(measure(n,sz,w,ls)>max&&l){o.push(l);l=k}else l=n}o.push(l);return o}
@@ -191,5 +193,5 @@ function holeOf(m){if(m.w*m.h<4e4)return null;const n=40,c=createCanvas(n*4,n*4)
 function mixShadow(m,q,so){const i=Math.min(1,Math.floor(q)),u=q-i,L=[[m.sh[i],1-u],[m.sh[i+1],u]].filter(e=>e[1]>=.02),P=Math.max(...L.map(e=>e[0].p)),a=L[0][0],r=a.c.width/a.w,w=m.w+2*P,h=m.h+2*P,c=createCanvas(Math.ceil(w*r),Math.ceil(h*r)),x=c.getContext('2d');x.scale(c.width/w,c.height/h);for(const[s,al]of L){x.globalAlpha=al*so;x.drawImage(s.c,P-s.p,P-s.p,s.w,s.h)}return{c,p:P,w,h}}
 function resample(p,n){const L=[0],q=[...p,p[0]];for(let i=1;i<q.length;i++)L.push(L[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]));const T=L[L.length-1],o=[];let j=1;for(let i=0;i<n;i++){const d=T*i/n;while(L[j]<d)j++;const u=(d-L[j-1])/((L[j]-L[j-1])||1);o.push([lerp(q[j-1][0],q[j][0],u),lerp(q[j-1][1],q[j][1],u)])}return o}
 function align(a,b){const n=b.length;let best=0,bd=1e18,rev=false;for(const r of[false,true]){const c=r?[...b].reverse():b;for(let k=0;k<n;k+=3){let d=0;for(let i=0;i<n;i+=6){const q=c[(i+k)%n];d+=(a[i][0]-q[0])**2+(a[i][1]-q[1])**2}if(d<bd){bd=d;best=k;rev=r}}}const c=rev?[...b].reverse():b;return a.map((_,i)=>c[(i+best)%n])}
-module.exports={Scene,Node,G,E,PAL,W,H,mix,rng,noise1,lerp,clamp,measure,wrap,font,createCanvas,hex,rgb,TEX,roughen,trace};
+module.exports={Scene,Node,G,E,PAL,W,H,mix,rng,noise1,lerp,clamp,measure,adv,wrap,font,createCanvas,hex,rgb,TEX,roughen,trace};
 if(process.env.KIT_RICH!=='0')RICH=require('./material.js').enrich;

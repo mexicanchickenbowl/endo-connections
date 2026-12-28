@@ -22,7 +22,7 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Being finished: do not post an older copy.
 15. One visit or two? (`07-one-visit-or-two`): one visit or two. Ready to post.
 16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Ready to post.
-17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Being finished: do not post an older copy.
+17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Ready to post.
 18. Tiny access, stronger tooth? (`12-small-access-stronger-tooth`): ninja access tested. Not ready: pictures still need fixes.
 19. Cold or EPT? (`09-cold-or-ept`): cold or EPT. Being finished: do not post an older copy.
 20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
@@ -35,7 +35,7 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 27. Looks short. Already through. (`01-where-canal-ends`): where the canal ends. Not ready: pictures still need fixes.
 28. Patency: help or harm? (`32-patency-or-not`): patency. Not ready: pictures still need fixes.
 29. Bigger apex, better healing? (`35-how-big-should-the-apex-be`): apical size. Being finished: do not post an older copy.
-30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Being finished: do not post an older copy.
+30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Ready to post.
 31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
 32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
 33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Being finished: do not post an older copy.
@@ -1139,7 +1139,7 @@ Refs: Zhang B et al. BMC Oral Health 2025. Torabinejad M et al. J Endod 2015. Du
 
 ## 18-can-a-pulp-grow-back: Can a pulp grow back?
 
-**Being finished: do not post an older copy.** 63 seconds. Caption 1752 of 2,200 characters.
+**Ready to post.** 63 seconds. Caption 1752 of 2,200 characters.
 
 ### Caption
 
@@ -1255,7 +1255,7 @@ Bashir AF et al. Aust Endod J 2025
 
 ## 20-who-gets-a-flare-up: Who gets a flare-up?
 
-**Being finished: do not post an older copy.** Caption 1892 of 2,200 characters.
+**Being finished: do not post an older copy.** 56 seconds. Caption 1892 of 2,200 characters.
 
 ### Caption
 
@@ -1523,7 +1523,7 @@ Dahlstrand Rudin et al., Int Endod J 2024
 
 ## 24-vertical-root-fracture: Fracture line. Intact root.
 
-**Being finished: do not post an older copy.** Caption 1574 of 2,200 characters.
+**Being finished: do not post an older copy.** 54 seconds. Caption 1574 of 2,200 characters.
 
 ### Caption
 
@@ -2491,7 +2491,7 @@ Fosbøl et al., Am Heart J 2026
 
 ## 39-hole-in-the-floor: Through the floor. Tooth lost?
 
-**Being finished: do not post an older copy.** 56 seconds. Caption 1675 of 2,200 characters.
+**Ready to post.** 56 seconds. Caption 1675 of 2,200 characters.
 
 ### Caption
 

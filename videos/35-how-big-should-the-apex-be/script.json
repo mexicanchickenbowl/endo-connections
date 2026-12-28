@@ -80,7 +80,7 @@
   {
    "id": "b6",
    "say": "The AAE sets no standard size. It depends on the canal, your irrigation and your obturation.",
-   "tts": "The American Association of Endodontists sets no standard size. It depends on the canal, your irrigation and your obturation.",
+   "tts": "The American Association of Endodontists sets no standard size. It depends on the canal, your irrigation and your ob-tur-ation.",
    "headline": "No standard size",
    "visual": "The wide root from the drawer turns to face us and becomes a thick dentin disc seen end-on, 330 px across, at (790, 960), with a slightly oval 150 px opening. A second disc with a 50 px opening slides in at (290, 960). On 'standard' one gold disc, 100 px across, swings down on a thread, bumps against the small opening and can't go in, then swings right and on 'size' drops straight through the wide one and out of sight. On 'canal' both openings get a thin gold rim. On 'irrigation' a curl of sky-blue paper washes around inside each opening. On 'obturation' two orange gutta-percha discs, each cut to its own canal, drop in and seat with a tap. No labels; the two different orange plugs are the answer.",
    "number": null,
@@ -107,7 +107,7 @@
   {
    "id": "b8",
    "say": "Past three, extra healing is unproven, and in extracted molars, bigger files thinned dentin near the furcation.",
-   "tts": "Past three, extra healing is unproven, and in extracted molars, bigger files thinned dentin near the furcation.",
+   "tts": "Past three, extra healing is unproven, and in extracted molars, bigger files thinned dentin near the fur-cation.",
    "headline": "Unproven gain, thinner dentin",
    "visual": "On 'Past three' three more steps unfold beyond the flag (x 415 to 670, same width and risers) in translucent tracing paper with dashed edges; on 'unproven' they sway and never lock into the solid flight. On 'extracted' the molar lifts clear of its lesion and a small LAB tag drops onto it. Push in on its furcation, which becomes one big slab of dentin 420 px wide between a dark canal on the left and the furcation notch on the right (420 px = 1 mm). On 'bigger' files of growing width pass down the canal, and with each pass a thin strip peels off the canal side, curls and falls. On 'thinned' the slab reaches 252 px (0.6 mm) and a gold bracket closes in to its new width. Only the first and last widths are measured data; the strips between are equal and schematic.",
    "number": "1 mm to 0.6 mm",
