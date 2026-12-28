@@ -1,7 +1,7 @@
 {
  "question": "Can you have a root canal while pregnant, and are the anesthetic, the x-rays and the pain medicine safe for the baby?",
- "bottom_line": "Yes: ACOG and the ADA both support a needed root canal at any stage of pregnancy, and the human data available, which are strongest at 13 to 21 weeks and observational for the root canal itself, have not shown harm from dental treatment with local anesthetic. The x-ray dose reaching the fetus is tiny, delay carries its own risk if infection spreads, and the main change to the usual plan is pain medicine, with NSAIDs limited from about 20 weeks and avoided from 30 weeks.",
- "tension": "Patients and many clinicians still put off care because they fear the anesthetic and the x-rays, and that fear has a real source: a 2004 JAMA case-control study linked dental x-rays in pregnancy to low birth weight, and a 2007 British cohort saw a weaker version of the same signal. Against that stand measured fetal doses under 1% of the yearly public limit, a trial-based safety analysis and an anesthetic cohort in which root canals were the most common treatment, and two professional bodies that say not to wait. Even the bodies differ on one visible detail, the lead apron.",
+ "bottom_line": "Yes: ACOG and the ADA both support a needed root canal at any stage of pregnancy, and the observational human data available, strongest at 13 to 21 weeks and thin in the first trimester, show no significant increase in harm with dental treatment or dental local anesthetic. The x-ray dose estimated to reach the fetus is a small fraction of the yearly public limit, waiting carries its own risk if infection spreads, and the main change to the usual plan is the painkiller, with NSAIDs limited from 20 weeks and avoided from 30.",
+ "tension": "Many pregnant patients think a root canal has to wait: in a 2026 survey of 130 pregnant women, 36% said it is not safe at any stage and only 20% said it is safe throughout. The worry is not baseless, because a 2004 JAMA case-control study linked dental x-rays in pregnancy to low birth weight, and a 2007 British cohort saw a weaker version of the same signal. Against that stand phantom doses to the fetus under 1% of the yearly public limit, a 2024 systematic review that found the JAMA study at high risk of bias, a safety analysis inside a US trial, an anesthetic cohort in which root canals were the most common treatment, and two professional bodies that say treatment can go ahead at any time. Even the guidance disagrees on one visible detail, the lead apron.",
  "claims": [
   {
    "id": "c1",
@@ -13,8 +13,8 @@
    "population": "Pregnant patients in general",
    "caveat": "Expert committee opinion, not trial data. It covers treatment that is needed now, not elective work. Published 2013; the ACOG page lists it as reaffirmed 2025, but the wording quoted here was read in a PDF of the 2017 reaffirmation.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-opened: exact wording confirmed on p.3 of the ACOG PDF (2017 reaffirmation) and repeated in its recommendations on p.4. The ACOG site lists number 569 as 'REAFFIRMED 2025'. No replacement document found in a December 2026 search."
   },
   {
    "id": "c2",
@@ -24,23 +24,23 @@
    "where": "ADA Oral Health Topics: Pregnancy (last updated July 14, 2025)",
    "source": "s2",
    "population": "Pregnant patients in general",
-   "caveat": "Organization statement. The first-trimester human data behind it are thinner than the wording suggests (see c5).",
+   "caveat": "Organization statement. The first-trimester human data behind it are thinner than the wording suggests (see c5). The page carries a disclaimer that its content is not official ADA policy, but the same page reprints the policy statement adopted in 2024: 'preventive, diagnostic, restorative and surgical dental treatment rendered to promote health and eliminate disease is safe throughout pregnancy'. The page advises pregnant patients and staff to avoid nitrous oxide.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Exact sentence confirmed on the live ADA page (last updated July 14, 2025). Added the page disclaimer and the 2024 adopted ADA policy, which is the stronger citation."
   },
   {
    "id": "c3",
    "text": "In the safety analysis of a US multicenter trial, preterm birth was about as common in women who completed essential dental treatment at 13 to 21 weeks (12.5%) as in women who did not need any (12.8%).",
    "number": "12.5% vs 12.8%",
-   "quote": "No. (%) of subjects with event 43 (12.8) 15 (11.5) 43 (12.5)",
-   "where": "Table 2, p.690, section 'Delivery Before 37 Weeks' Gestation'. Columns in order: EDT not needed, needed but not completed, completed. Propensity score-adjusted OR for any EDT vs not needed: 1.12 (0.71 - 1.75), P = .64",
+   "quote": "Delivery Before 37 Weeks’ Gestation [...] No. of subjects 336 131 345 No. (%) of subjects with event 43 (12.8) 15 (11.5) 43 (12.5)",
+   "where": "Table 2, p.690. Columns in order: EDT not needed, needed but not completed, completed. Unadjusted OR completed vs not needed 0.97 (0.62 - 1.53); propensity score-adjusted OR for any EDT vs not needed 1.12 (0.71 - 1.75), P = .64",
    "source": "s3",
    "population": "823 pregnant US women with periodontitis; treatment given at 13 to 21 weeks",
    "caveat": "The trial randomized women to periodontal treatment, NOT to essential dental treatment, so this is an adjusted observational comparison inside a trial. The adjusted OR compares any essential treatment, partial or complete, with none needed.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 2 re-read in the full PDF: 43 of 336 versus 43 of 345. Unadjusted OR for completed versus not needed 0.97 (0.62 - 1.53). Quote extended to show the denominators."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Conclusions (351 women completing treatment: Abstract, Methods; treatment types: p.687)",
    "source": "s3",
    "population": "823 pregnant US women with periodontitis; 351 received complete essential dental treatment at 13 to 21 weeks",
-   "caveat": "Few root canals: the paper reports a mean of 0.1 teeth per woman treated with endodontic therapy (p.688). The authors state they had 'relatively little statistical power' for infrequent outcomes such as stillbirth and anomalies (p.694). Nothing here covers the first trimester.",
+   "caveat": "No significant increase is not proof of no increase: serious adverse events occurred in 7.6% of women who needed no treatment and 10.3% who completed it, adjusted OR for any treatment 1.15 (0.69 - 1.89). Few root canals: a mean of 0.1 teeth per treated woman had endodontic therapy (p.688). The authors state 'relatively little statistical power' for infrequent outcomes such as stillbirth and anomalies (p.694). The type and amount of anesthetic used at these visits were not recorded, and women with very extensive needs were excluded. Nothing here covers the first trimester.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Conclusion sentence, treatment types (p.687), 0.1 teeth with endodontic therapy (p.688) and the power limitation (p.694) all confirmed in the full text. Added the serious adverse event rates, which were numerically higher with treatment, and two limits that were missing."
   },
   {
    "id": "c5",
@@ -63,23 +63,23 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "Pregnancies followed by the Israeli Teratology Information Services, 1999 to 2005",
-   "caveat": "Not significant is not the same as proven equal: the exposed rate is numerically higher and the cohort is small for rare anomalies. The abstract gives no confidence interval. Abstract only; JADA later published a correction (2015;146(12):874) whose content could not be opened.",
+   "caveat": "Not significant is not the same as proven equal: the exposed rate is numerically higher and the cohort is small for rare anomalies. No confidence interval in the abstract. Abstract only. JADA published an erratum (2015;146(12):874) and critical letters in the same issue (Dower, pp.867-868; Best, pp.868-869) whose text could not be opened. A 2026 systematic review (da Cunha, Curr Rev Clin Exp Pharmacol 21:133-146, doi 10.2174/0127724328349965250407082245, abstract only) found no significant differences across 5 studies and 1,954 patients, but by the numbers it probably includes this cohort and s3, so do not count it as independent confirmation.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Numbers confirmed in the PubMed abstract. The December 2015 item is a publisher-registered erratum (doi 10.1016/j.adaj.2015.10.003), still paywalled, so what it changed is unknown. Newer support found: a 2026 systematic review."
   },
   {
    "id": "c6",
-   "text": "In that cohort, root canal treatment was the most common dental treatment, at 43%, which makes it the closest human safety data to the question.",
+   "text": "In that cohort, root canal treatment was the most common dental treatment, at 43%, so the anesthetic data include many women who were having endodontic care.",
    "number": "43%",
    "quote": "The most common types of dental treatment were endodontic treatment (43%), tooth extraction (31%), and tooth restoration (21%).",
    "where": "Abstract, Results",
    "source": "s4",
    "population": "210 pregnancies exposed to dental local anesthetic",
-   "caveat": "Outcomes are not reported separately for the endodontic patients in the abstract. 'Closest to the question' is our reading of the literature, not a statement by the authors.",
+   "caveat": "Outcomes are not reported separately for the endodontic patients in the abstract. The share is of treatment types among exposed pregnancies.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the PubMed abstract. Wording softened: a small cohort that studied only endodontic emergencies exists (c14), so this is not the single closest study."
   },
   {
    "id": "c7",
@@ -89,49 +89,49 @@
    "where": "Abstract, Results",
    "source": "s5",
    "population": "1117 low-birth-weight cases and 4468 controls, dental insurance enrollees, Washington State, 1993 to 2000",
-   "caveat": "Association, not cause. Rests on 21 exposed case mothers. The 0.4 mGy figure is an estimated dose to the mother's thyroid, not to the fetus. A 2024 systematic review (Gamba, Imaging Sci Dent, doi 10.5624/isd.20230177) rated this study at high risk of bias for confounding and exposure measurement. This is NOT a randomized trial.",
+   "caveat": "Association, not cause. Rests on 21 exposed case mothers. The association was stronger for term low birth weight: OR 3.61 (95% CI, 1.46-8.92), from 10 exposed cases. The 0.4 mGy figure is an estimated dose to the mother's thyroid, not to the fetus. A 2024 systematic review (s12) rated this study at high risk of bias for confounding and exposure measurement. This is NOT a randomized trial.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the PubMed abstract. Added the stronger term low-birth-weight result, which the first draft left out. The thyroid basis of the 0.4 mGy figure and the bias rating were confirmed in the full text of the 2024 review (s12)."
   },
   {
    "id": "c8",
    "text": "A British cohort of 7,375 children saw a similar weak signal between dental x-rays and low birth weight at term, no link with birth weight overall, and no link between dental care itself and birth outcomes.",
    "number": "OR 1.9 (95% CI 1.0-3.4)",
-   "quote": "The association observed could result from the underlying indication for x-rays rather than radiation.",
-   "where": "Discussion (OR 1.9, 95%CI 1.0-3.4 for term low birthweight: Abstract and Results)",
+   "quote": "However, receiving dental x-rays during pregnancy was associated with a higher probability of term low birthweight (OR 1.9, 95%CI 1.0–3.4). [...] The association observed could result from the underlying indication for x-rays rather than radiation.",
+   "where": "Results (first sentence, and Table 2); Discussion (second sentence)",
    "source": "s6",
    "population": "ALSPAC cohort, Avon, UK, children born 1991 to 1992",
-   "caveat": "The interval touches 1.0. X-rays were self-reported by questionnaire 33 months after birth, with no dose record and no reason for the x-ray. Film-era exposures. Do not hide this study: it is partial support for c7.",
+   "caveat": "The interval touches 1.0 and rests on 14 exposed cases. X-rays were self-reported by questionnaire 33 months after birth, with no dose record and no reason for the x-ray. No association with preterm birth (OR 1.2, 0.8-1.8). Film-era exposures. Do not hide this study: it is partial support for c7.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the full text, including Table 2: 14 of 108 term low-birth-weight mothers reported x-rays. Quote replaced so that it now carries the number, not only the authors' interpretation."
   },
   {
    "id": "c9",
-   "text": "Phantom measurements put the unshielded fetal dose from a dental x-ray exam below 1% of the 1 mSv yearly limit for a member of the public.",
+   "text": "In one phantom study, the unshielded fetal dose from a dental x-ray exam was below 1% of the 1 mSv yearly limit for a member of the public.",
    "number": "under 1%",
    "quote": "The foetal dose levels without lead shielding were <1% of the annual dose limit of 1 mSv for a member of the public.",
    "where": "Abstract, Conclusions (range 0.009 to 6.9 microgray: Abstract, Results; intraoral views 0.009 to 0.553 microgray: Table 4)",
    "source": "s7",
    "population": "LAB DATA: anthropomorphic female phantom, no patients",
-   "caveat": "Phantom dosimetry, one set of machines, single examinations. A root canal usually needs several periapical images. The top of the range (6.9 microgray) was a large-field cone beam scan.",
+   "caveat": "Phantom dosimetry, one maker's machines, single examinations. The authors measured high in the abdomen to give an upper estimate. A root canal usually needs several periapical images. The top of the range (6.9 microgray) was an extra-large-field cone beam scan. A 2026 computer simulation of one bitewing at 25 weeks gave a highest fetal organ dose of 27 nanogray (Andersson and Maroussi, Radiat Prot Dosimetry 202:410-414, doi 10.1093/rpd/ncaf174). Not every phantom study agrees: the 2024 review (s12) reports 19.8 to 75.6 microgray at the uterus for one panoramic machine without a shield (Rottke 2013, not opened in full), higher than 1% but still under a tenth of the limit. So say 'a tiny dose' or 'under 1% in one phantom study', not 'always under 1%'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the abstract, Tables 4 and 5 and the conclusion. Reworded to 'one phantom study', because another phantom study reported higher panoramic values. Added a 2026 simulation of an intraoral exposure."
   },
   {
    "id": "c10",
-   "text": "Advice on lead aprons has changed: the ADA now says abdominal and thyroid shielding is no longer recommended, while the older ACOG text still mentions shielding both.",
+   "text": "Advice on lead aprons has changed: the ADA now says abdominal and thyroid shielding is no longer recommended, while the ACOG opinion, first published in 2013, describes dental x-rays with both shielded.",
    "number": "no longer recommended",
    "quote": "Radiographs are considered safe for the pregnant patient, at any stage during pregnancy; shielding (abdominal or thyroid) is no longer recommended.",
    "where": "ADA Oral Health Topics: Pregnancy. ACOG wording, p.3: 'dental X-rays (with shielding of the abdomen and thyroid)'",
    "source": "s2",
    "population": "Pregnant dental patients",
-   "caveat": "State rules may still require shielding: the radiology academy statement the ADA cites (Benavides 2023, doi 10.1016/j.adaj.2023.06.015) asks that state and local authorities be contacted to update their regulations. Many offices will still offer an apron.",
+   "caveat": "State rules may still require shielding: the 2023 radiology academy statement (Benavides, doi 10.1016/j.adaj.2023.06.015) asks that state and local authorities be contacted to update regulations. The ADA press release of Feb 1, 2024 says the change applies 'to all patients, regardless of age or health status (like pregnancy)'. The ACOG wording was read in the 2017 copy; the 2025 reaffirmation could not be opened in full. Many offices will still offer an apron.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "ADA sentence confirmed on the live page; ACOG wording confirmed in the 2017 PDF, but the current ACOG page is gated, so 'still mentions' was changed to say which copy was read. The ADA expert panel and radiology academy statements were both checked."
   },
   {
    "id": "c11",
@@ -141,36 +141,89 @@
    "where": "FDA Drug Safety Communication, October 15, 2020",
    "source": "s8",
    "population": "Pregnant patients at about 20 weeks or later",
-   "caveat": "The reasons are rare but serious fetal kidney problems with low amniotic fluid from about 20 weeks, and early closure of the ductus arteriosus from 30 weeks. Low-dose (81 mg) aspirin prescribed for certain pregnancy conditions is an exception. It is not a statement that NSAIDs are risk-free before 20 weeks.",
+   "caveat": "The FDA headline and its advice to patients are stricter: avoid NSAIDs at 20 weeks or later unless a health care professional advises them. If one is needed between 20 and 30 weeks, the FDA says lowest effective dose and shortest duration. The reasons are rare but serious fetal kidney problems with low amniotic fluid from about 20 weeks, and early closure of the ductus arteriosus from about 30 weeks. Low-dose (81 mg) aspirin prescribed for certain pregnancy conditions is an exception. It is not a statement that NSAIDs are risk-free before 20 weeks.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Exact sentence confirmed on the live FDA page. No later FDA revision found in a December 2026 search."
   },
   {
    "id": "c12",
    "text": "Dental infection that spreads in pregnancy can be dangerous: a 2021 systematic review collected 69 severe cases, with 9 fetal deaths and 4 maternal deaths, and noted that delayed or ineffective treatment was a frequent feature.",
    "number": "69 severe cases",
-   "quote": "Frequently a delay in starting a treatment or an ineffective therapeutic approach have been detected, causing progress of the infectious process",
-   "where": "Discussion (69 cases, 'death of the fetus in 9 cases (13%), and maternal death in 4 cases (5.8%)': Abstract)",
+   "quote": "A total of 69 cases were included in the qualitative analysis. [...] death of the fetus in 9 cases (13%), and maternal death in 4 cases (5.8%). [...] Frequently a delay in starting a treatment or an ineffective therapeutic approach have been detected, causing progress of the infectious process",
+   "where": "Abstract (counts); Discussion (delay sentence)",
    "source": "s9",
    "population": "Pregnant women with severe spreading odontogenic infection; 69.5% from African countries",
-   "caveat": "Case reports and small retrospective series of women who already had severe infection, so publication bias is heavy. These percentages are NOT the risk of an ordinary toothache and there is no denominator.",
+   "caveat": "Case reports and small retrospective series, published since 1994, of women who already had severe infection, so publication bias is heavy. The delay remark cites 3 of the 21 papers. These percentages are NOT the risk of an ordinary toothache and there is no denominator.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the full text; the 9 fetal and 4 maternal deaths also add up across its Tables 3 and 4. Quote now includes the counts."
+  },
+  {
+   "id": "c13",
+   "text": "In a 2026 survey of 130 pregnant women in Türkiye, about 1 in 3 thought a root canal is not safe at any stage of pregnancy, and only 1 in 5 thought it is safe throughout.",
+   "number": "36% / 20%",
+   "quote": "Most participants (92.31%) believed that the treatment of toothache and dental infections during pregnancy is necessary, yet 36.15% identified root canal treatment as not safe at any stage of pregnancy.",
+   "where": "Results, text above Table 7; Table 7: 'Safe throughout pregnancy 26 (20%)', 'Not safe at any stage 47 (36.15%)'",
+   "source": "s10",
+   "population": "130 pregnant women in online support groups, Türkiye",
+   "caveat": "Small convenience sample recruited through WhatsApp groups, 26% response rate, one country. It describes beliefs, not outcomes. Name the survey; do not turn it into 'one in three pregnant women'.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Read in full text on PMC."
+  },
+  {
+   "id": "c14",
+   "text": "In a small Chinese cohort of pregnant women with acute endodontic pain, 34 had the canals opened, cleaned and dressed under local anesthetic and 28 chose to wait until after the birth. Two days later median pain was 0.5 versus 3.0 out of 10, with no significant difference in birth weight or gestational age at delivery.",
+   "number": "0.5 vs 3.0 out of 10",
+   "quote": "Two days later, the median VNRS dropped to 0.5 in the transitional group, and the median VNRS dropped to 3.0 in the nontreatment group. [...] there was no difference between the two groups in terms of delivery gestational age, neonatal birth weight, body length or head circumference.",
+   "where": "Results, Pain Perception (Table 2) and Safety Outcomes (Table 4)",
+   "source": "s11",
+   "population": "62 pregnant women with symptomatic irreversible pulpitis or symptomatic apical periodontitis in posterior teeth, one maternity hospital, Shenzhen; 21% under 13 weeks",
+   "caveat": "Not randomized: women chose their group, and more of the untreated group had apical periodontitis (12 of 28 versus 7 of 34). 62 women is far too few to detect rare harm. Women without birth-outcome data were excluded, which could hide losses. The treatment was a first-stage procedure with a calcium hydroxide dressing, not a completed root canal. All patients or families refused x-rays.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: the only peer-reviewed comparative study found that is specific to endodontic emergencies in pregnancy. Read in full text on PMC. A similar 87-patient uncontrolled series from Beijing (doi 10.21203/rs.3.rs-10845392/v1) is still a preprint and was not used."
+  },
+  {
+   "id": "c15",
+   "text": "A 2024 systematic review of dental imaging in pregnancy found only seven eligible studies, and concluded that imaging should not be restricted when it is clinically indicated.",
+   "number": "7 studies",
+   "quote": "Dental imaging examinations of pregnant women should not be restricted if clinically indicated.",
+   "where": "Abstract, Conclusion ('Ultimately, 7 articles underwent quantitative-qualitative analysis': Abstract, Results)",
+   "source": "s12",
+   "population": "3 retrospective studies of pregnant women and 4 phantom studies",
+   "caveat": "Thin evidence: no meta-analysis, and the three human studies were retrospective with little or no fetal dose information. The review has some unit and count slips in its text, so quote its conclusion, not its dose figures.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier and promoted from a caveat, because it outranks a single phantom study. Read in full text on PMC."
+  },
+  {
+   "id": "c16",
+   "text": "For pain, ACOG says acetaminophen remains the pain reliever of choice in pregnancy, at the lowest effective dose for the shortest necessary time.",
+   "number": "of choice",
+   "quote": "ACOG reaffirms that acetaminophen remains the analgesic and antipyretic of choice during pregnancy. Judicious use at the lowest effective dose for the shortest necessary duration, in consultation with an obstetrician–gynecologist or other obstetric care professional, remains consistent with best practice.",
+   "where": "ACOG Practice Advisory, ACOG Recommendation (September 2025, page marked reaffirmed 2026)",
+   "source": "s13",
+   "population": "Pregnant patients in general",
+   "caveat": "CONTESTED IN PUBLIC. In September 2025 the FDA started a label change over a possible association with autism and ADHD, while stating that 'a causal relationship has not been established'. A January 2026 systematic review (D'Antonio, Lancet Obstet Gynaecol Womens Health 2:e190-e198, doi 10.1016/S3050-5038(25)00211-0) found no association in sibling-comparison studies (autism OR 0.98, 95% CI 0.93-1.03); other 2026 reviews that pool all study types report small positive associations. The final FDA label wording could not be confirmed. If used, attribute it to ACOG and leave autism out of the narration.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier so the painkiller point has an alternative to name. Advisory, FDA release and the 2026 review abstract all opened."
   }
  ],
  "sources": [
   {
    "id": "s1",
    "short": "ACOG Committee Opinion 569, 2013 (reaffirmed 2025)",
-   "full": "American College of Obstetricians and Gynecologists Committee on Health Care for Underserved Women. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. Obstet Gynecol 2013;122:417-22.",
+   "full": "American College of Obstetricians and Gynecologists Committee on Health Care for Underserved Women. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. Obstet Gynecol 2013;122:417-22. Text read in the 2017 reaffirmation copy.",
    "design": "Professional society committee opinion",
    "n": "",
    "followup": "",
    "pmid": "",
    "doi": "",
-   "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan"
+   "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan",
+   "url2": "https://www.pdshealth.com/content/dam/sg/mbc/womens-health/Oral_Health_Care_During_Pregnancy_and_Through_the_Lifespan.pdf"
   },
   {
    "id": "s2",
@@ -192,12 +245,13 @@
    "followup": "From 13 to 21 weeks through pregnancy outcome",
    "pmid": "18519992",
    "doi": "10.14219/jada.archive.2008.0250",
-   "url": "https://doi.org/10.14219/jada.archive.2008.0250"
+   "url": "https://doi.org/10.14219/jada.archive.2008.0250",
+   "url2": "https://provost.columbia.edu/sites/provost.columbia.edu/files/content/Faculty%20Advancement/DM%20Publications/2008%20-%20Examining%20the%20Safety%20of%20Dental%20Treatment%20in%20Pregnant%20Women.pdf"
   },
   {
    "id": "s4",
    "short": "Hagai 2015, J Am Dent Assoc",
-   "full": "Hagai A, Diav-Citrin O, Shechtman S, Ornoy A. Pregnancy outcome after in utero exposure to local anesthetics as part of dental treatment: a prospective comparative cohort study. J Am Dent Assoc 2015;146(8):572-80. Correction: J Am Dent Assoc 2015;146(12):874.",
+   "full": "Hagai A, Diav-Citrin O, Shechtman S, Ornoy A. Pregnancy outcome after in utero exposure to local anesthetics as part of dental treatment: a prospective comparative cohort study. J Am Dent Assoc 2015;146(8):572-80. Correction: J Am Dent Assoc 2015;146(12):874, doi 10.1016/j.adaj.2015.10.003 (content not seen).",
    "design": "Prospective comparative cohort (teratology information service)",
    "n": "210 exposed, 794 comparison pregnancies",
    "followup": "Through pregnancy outcome",
@@ -259,16 +313,60 @@
    "pmid": "34205661",
    "doi": "10.3390/tropicalmed6020106",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293338/"
+  },
+  {
+   "id": "s10",
+   "short": "Atav 2026, Healthcare (Basel)",
+   "full": "Atav A, Gunes A, Ovsay E, Topbaş C. Evaluation of pregnant women's perspectives on root canal treatment: a cross-sectional study. Healthcare (Basel) 2026;14(9):1138.",
+   "design": "Cross-sectional online survey",
+   "n": "130",
+   "followup": "",
+   "pmid": "42121581",
+   "doi": "10.3390/healthcare14091138",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13164007/"
+  },
+  {
+   "id": "s11",
+   "short": "Zhang 2022, Int J Womens Health",
+   "full": "Zhang F, Cheng R, Yang X, Lian X, Wen P. Pain relief effects and safety of transitional therapy in the treatment of posterior teeth of pregnant women with symptomatic irreversible pulpitis and symptomatic apical periodontitis. Int J Womens Health 2022;14:1897-1904.",
+   "design": "Prospective nonrandomized cohort, single hospital",
+   "n": "62 (34 treated, 28 untreated)",
+   "followup": "Pain at 2 days; birth outcomes",
+   "pmid": "36605256",
+   "doi": "10.2147/IJWH.S378358",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9809172/"
+  },
+  {
+   "id": "s12",
+   "short": "Gamba 2024, Imaging Sci Dent",
+   "full": "Gamba TO, Visioli F, Bringmann DR, Rados PV, da Silveira HLD, Flores IL. Impact of dental imaging on pregnant women and recommendations for fetal radiation safety: a systematic review. Imaging Sci Dent 2024;54(1):1-11.",
+   "design": "Systematic review without meta-analysis",
+   "n": "7 studies (3 retrospective human, 4 phantom)",
+   "followup": "",
+   "pmid": "38571778",
+   "doi": "10.5624/isd.20230177",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10985525/"
+  },
+  {
+   "id": "s13",
+   "short": "ACOG Practice Advisory, 2025",
+   "full": "American College of Obstetricians and Gynecologists. Acetaminophen use in pregnancy and neurodevelopmental outcomes. Practice Advisory, September 2025 (page marked reaffirmed 2026).",
+   "design": "Professional society practice advisory",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.acog.org/clinical/guidance/practice-advisory/2025/09/acetaminophen-use-in-pregnancy-and-neurodevelopmental-outcomes/"
   }
  ],
  "limits": [
   "No randomized trial has compared root canal treatment with no treatment in pregnancy, and one is unlikely for ethical reasons. In the OPT trial, essential dental treatment was not randomized.",
-  "Root canals were a small share of the trial-based data, and the cohort where they were common does not report their outcomes separately in its abstract.",
+  "Root canals were a small share of the trial-based data, the cohort where they were common does not report their outcomes separately in its abstract, and the one comparative study of endodontic emergencies in pregnancy has 62 women who chose their own group.",
   "Rare outcomes such as miscarriage, stillbirth and birth defects are underpowered in every study here. The OPT data start at 13 weeks, so first-trimester evidence rests mostly on one cohort of 112 first-trimester exposures.",
-  "The x-ray and birth weight studies used older film-era exposures and could not separate radiation from the reason the x-ray was taken. The low fetal dose comes from a phantom, not from patients.",
+  "The x-ray and birth weight studies used older film-era exposures and could not separate radiation from the reason the x-ray was taken. The low fetal dose comes from phantoms and simulation, not from patients, and phantom studies differ in the exact figure.",
   "Published severe-infection cases cannot tell us how often an untreated tooth becomes dangerous in pregnancy.",
-  "None of this shows that treating a tooth improves birth outcomes.",
-  "Acetaminophen is left out of the claims on purpose. ACOG's September 2025 advisory calls it the analgesic of choice in pregnancy at the lowest effective dose for the shortest time, while the FDA began a label change the same month about a possible association with autism and ADHD. Any mention in the video needs its own check."
+  "None of this shows that treating a tooth improves birth outcomes. Apical periodontitis has been associated with adverse pregnancy outcomes in a 2021 systematic review (doi 10.1111/iej.13538, abstract only), but it had only 3 small observational studies, and a later case-control study of 200 women found no association (doi 10.47391/jpma.0921, abstract only).",
+  "The acetaminophen question is still moving. ACOG's advice is in c16, but the FDA's final label wording could not be confirmed, so recheck it on the day of posting."
  ],
  "do_not_say": [
   "A randomized trial proved root canals are safe in pregnancy.",
@@ -280,6 +378,10 @@
   "Ibuprofen is fine before 20 weeks, or NSAIDs are banned in pregnancy.",
   "You must wear a lead apron, or lead aprons are never needed. State rules differ.",
   "The anesthetic cohort showed identical rates of birth defects. (It showed no significant difference.)",
-  "Acetaminophen causes autism, or acetaminophen is proven risk-free."
+  "Acetaminophen causes autism, or acetaminophen is proven risk-free.",
+  "A study showed completed root canals are safe in pregnancy. (The 62-woman cohort tested a first-stage dressing and was not randomized.)",
+  "The x-ray dose to the baby is zero, or always under 1% of the limit.",
+  "One in three pregnant women think root canals are unsafe, without naming the small Turkish survey.",
+  "The 2026 anesthetic review as separate confirmation of the trial and the Israeli cohort. It probably contains both."
  ]
 }

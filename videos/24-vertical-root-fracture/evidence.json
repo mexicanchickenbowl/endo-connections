@@ -1,7 +1,7 @@
 {
  "question": "A root-filled tooth still has a lesion, a draining tract or a deep pocket. How do you tell a failed root canal from a vertical root fracture, how much does each sign tell you, how good is CBCT in root-filled teeth, and what confirms it?",
- "bottom_line": "In a root-filled tooth, a deep, narrow, isolated pocket and bone loss running up the side of the root raise the suspicion of a vertical root fracture, but no single sign, and no line on a CBCT, proves it or rules it out. Read the scan for the pattern of bone loss, and see the fracture directly, by surgical exploration, inside the root under magnification, or on the extracted root, before calling it certain.",
- "tension": "The scan is the test most dentists reach for: 85.7% of 517 surveyed dentists would request a CBCT when they suspect a fracture. But the thing people look for on it, the fracture line, is its weakest part in a root-filled tooth. In one patient study the same five observers had 17% average sensitivity when hunting for the line on axial slices and 84% when they used the CBCT with the clinical findings. In a surgical study, a line showed up on 56 of 65 fractured teeth and on 56 of 65 teeth that had no fracture. The disagreement is real: a 2021 meta-analysis of patient studies pools CBCT at 78% sensitivity and 80% specificity, far better than those two studies suggest for the line, and small studies on particular scanners report higher still. Second tension: dentists are taught that a sinus tract points to a fracture. Pooled data say it does (odds ratio 4.87), one surgical study found tracts just as often without a fracture (16 of 65 versus 15 of 65), and one small study suggests the useful clue is how high on the root the tract opens. A viewer should care because a false line can cost a patient a tooth that only had a failed root canal.",
+ "bottom_line": "In a root-filled tooth, a deep, narrow, isolated pocket and bone loss running up the side of the root raise the suspicion of a vertical root fracture, but no single sign proves it, and a fracture line that does or does not show up on CBCT does not settle it either way. Read the scan for the pattern of bone loss, and see the fracture directly, by surgical exploration, inside the root under magnification, or on the extracted root, before calling it certain.",
+ "tension": "The scan is the test most dentists reach for: in one Brazilian survey, 85.7% of 517 dentists would request a CBCT when they suspect a fracture. But the thing people look for on it, the fracture line, is its weakest part in a root-filled tooth. In one patient study the same five observers had 17% average sensitivity when hunting for the line on axial slices and 84% when they used the CBCT with the clinical findings. In a second patient study the line showed in only a third of 27 confirmed fractures, while vertical bone loss showed in 25 of the 27. In a surgical study, a line showed up on 56 of 65 fractured teeth and on 56 of 65 teeth that had no fracture. The disagreement is real: a 2021 meta-analysis of patient studies pools CBCT at 78% sensitivity and 80% specificity, far better than those studies suggest for the line, and small studies on particular scanners report higher still. Second tension: dentists are taught that a sinus tract points to a fracture. Pooled data say it does (odds ratio 4.87), one surgical study found tracts just as often without a fracture (16 of 65 versus 15 of 65), and one small study suggests the useful clue is how high on the root the tract opens. A viewer should care because a false line can cost a patient a tooth that only had a failed root canal.",
  "claims": [
   {
    "id": "c1",
@@ -13,8 +13,8 @@
    "population": "517 Brazilian dentists answering an online questionnaire; 72.3% endodontists",
    "caveat": "Self-reported habit, one country, not a random sample, so say 'in one survey'. Use it for the hook, not as evidence that CBCT works. Same survey, after evaluating a fracture on CBCT: 'The most cited clinical management in cases of VRF evaluated in the CBCT exam was the extraction (59.6%), followed by surgical exposure for direct visualization (17.2%)'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the full text (PMC12424595): Table 2 lists CBCT 443 of 517, 85.7%. The 59.6% extraction and 17.2% surgical exposure figures are also there. Invited by email and social media, so not a representative sample."
   },
   {
    "id": "c2",
@@ -24,49 +24,49 @@
    "where": "Abstract, Results",
    "source": "s2",
    "population": "88 patients with symptoms typical of a fracture in root-filled teeth, all later extracted: 65 fractured, 23 not fractured; 5 blinded observers",
-   "caveat": "The comparison is not 'line versus bone pattern' alone. The 84% session used the CBCT AND clinical data ('they were asked to state the diagnosis according to the CBCT and clinical data'); the 17% session used axial slices only. Every tooth was already suspected and was extracted, which can inflate accuracy. Large spread between observers (± values). Specificity 'did not differ significantly (P = 0.50)' and its value is not in the abstract. Abstract only. Authors' conclusion: 'Cone-beam computed tomography was helpful in VRF diagnosis even when it was not possible to visualize the fracture line.'",
+   "caveat": "The comparison is not 'line versus bone pattern' alone. The 84% session used the CBCT AND clinical data ('they were asked to state the diagnosis according to the CBCT and clinical data'); the 17% session used axial slices only. Every tooth was already suspected and was extracted, which can inflate accuracy. Large spread between observers (± values). Specificity 'did not differ significantly (P = 0.50)' and its value is not in the abstract. The study's own aim was to compare finding the line with diagnosing 'according to characteristic patterns of associated bone resorption'. Other patient studies land in between: Chavda 2014 (PMID 25154316, 21 teeth, 13 examiners) 27% sensitivity and 83% specificity; Dias 2020 (PMID 32417290, 85 teeth, surgical reference) 65.6% sensitivity and 64% accuracy. Abstract only. Authors' conclusion: 'Cone-beam computed tomography was helpful in VRF diagnosis even when it was not possible to visualize the fracture line.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed word for word in the PubMed abstract; full text not open. Both sessions, the 65 and 23 split and the P values match. Added two in vivo studies (Chavda 2014, Dias 2020) so the 17% is not presented as the only estimate."
   },
   {
    "id": "c3",
-   "text": "In a surgical study of 130 failed root-filled teeth, a dark line showed on CBCT in 56 of 65 teeth with a fracture and in 56 of 65 teeth without one, so in that study the line did not separate the two.",
+   "text": "In a surgical study of 130 root-filled teeth with signs that could suggest a fracture, a dark line showed on CBCT in 56 of 65 teeth with a fracture and in 56 of 65 teeth without one, so in that study the line did not separate the two.",
    "number": "56 of 65 and 56 of 65",
    "quote": "Based on the finding of fracture lines on CBCT scans, sensitivity, specificity, and accuracy were 86.2%, 13.8%, and 50%, respectively.",
    "where": "Abstract, Results. Counts: Table 1 (image), row 'CBCT hypodense lines, Present': non-VRF 56 (50.0), VRF 56 (50.0), P = 1.000; also Results text ('56 teeth with visualized hypodense lines' in the fracture group, '56 teeth with appearing hypodense lines and bone loss' in the non-fracture group)",
    "source": "s1",
    "population": "130 root-filled teeth in 130 patients with persistent or emergent apical periodontitis referred for microsurgery, Colombia, 2017 to 2020; 3D Accuitomo 80, 0.125 mm voxel; fracture checked by flap, dye and microscope",
-   "caveat": "This is the least favorable study for the line. Its 13.8% specificity is an outlier: the pooled figure is 80% (c4), and Byakova found the opposite problem, missed lines rather than false ones (c2). So the safe message is 'the line misleads in both directions', not '86% of clean teeth show a line'. The sample was built with a case/control ratio of 1, so 50% fractured is by design and is not a prevalence. Single center.",
+   "caveat": "This is the least favorable study for the line. Its 13.8% specificity is an outlier: the pooled figure is 80% (c4), and Byakova found the opposite problem, missed lines rather than false ones (c2). So the safe message is 'the line misleads in both directions', not '86% of clean teeth show a line'. These were not ordinary failed root canals: the abstract describes 'signs/symptoms of VRFs', and only fractures without visible separation were included. The two examiners who read the scans had also done the clinical exam, so the readings were not blinded, and the 'line' only had to appear on two consecutive slices. The sample size was planned at a 1:1 case to control ratio and came out exactly 65 and 65; the paper does not explain how, so never use 50% as a prevalence. Single center.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the full text and the Table 1 image: 56 (50.0) and 56 (50.0), P = 1.000, and the 86.2/13.8/50 figures match. Changed 'failed root-filled teeth' to teeth with signs that could suggest a fracture, because that is who was enrolled. Added that readers were not blinded and that the 1:1 split is unexplained."
   },
   {
    "id": "c4",
-   "text": "Pooling eight patient studies checked by direct inspection, CBCT had a sensitivity of 78% and a specificity of 80% for vertical root fracture in root-filled teeth, so it misses about 1 in 5 fractures and flags about 1 in 5 sound roots.",
+   "text": "Pooling eight patient studies checked by direct inspection, CBCT had a sensitivity of 78% and a specificity of 80% for vertical root fracture in root-filled teeth, so it misses about 1 in 5 fractures and flags about 1 in 5 roots with no fracture.",
    "number": "78% and 80%",
    "quote": "CBCT imaging had a pooled sensitivity and specificity of 0.78 (95% confidence interval [CI], 0.64-0.88) and 0.80 (95% CI, 0.63-0.91), respectively, and an accuracy of 0.86 (95% CI, 0.83-0.89). CBCT imaging also had pooled positive and negative likelihood ratios of 4 and 0.2, respectively. In GRADE analysis, the quality of evidence was low for sensitivity and moderate for specificity when CBCT imaging was used for the diagnosis of VRF.",
    "where": "Abstract, Results",
    "source": "s3",
    "population": "Root-filled teeth in 8 clinical studies, search to June 2020; case reports and lab studies excluded",
-   "caveat": "This is the counterweight to c2 and c3 and must be given if either is used. GRADE low for sensitivity, moderate for specificity. The abstract does not say whether each study scored the line, the bone pattern or both, so do not label this '78% for seeing the line'. The '1 in 5' wording is arithmetic from the pooled values (22% and 20%), with wide intervals. The authors still conclude that 'CBCT imaging is still not a good tool for diagnosing VRFs in root-filled teeth compared with direct visualization.' Abstract only.",
+   "caveat": "This is the counterweight to c2 and c3 and must be given if either is used. GRADE low for sensitivity, moderate for specificity. The abstract does not say whether each study scored the line, the bone pattern or both, so do not label this '78% for seeing the line'. The '1 in 5' wording is arithmetic from the pooled values (22% and 20%), with wide intervals. The abstract's negative likelihood ratio of 0.2 is a little better than its own pooled values imply (0.22 divided by 0.80 is 0.275), so do not quote the likelihood ratios. Seven of the eight studies had moderate risk of bias for the scan reading and the reference test. The authors still conclude that 'CBCT imaging is still not a good tool for diagnosing VRFs in root-filled teeth compared with direct visualization.' Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed word for word in the PubMed abstract; full text not open. No newer meta-analysis limited to human readers and patient studies was found to 2026. The newer ones pool artificial intelligence models; Habibzadeh 2023 (PMID 37264339) reports only simple averages (71.5% sensitivity, 75.6% specificity without a post) and says in vivo studies are lacking. Direction unchanged."
   },
   {
    "id": "c5",
-   "text": "Across 14 sources and 2,877 root-filled teeth, a deeper probing depth was the sign most strongly associated with a vertical root fracture, with an odds ratio of about 13.",
+   "text": "Across 14 sources and 2,877 root-filled teeth, a deeper probing depth was the clinical sign most strongly associated with a vertical root fracture, with an odds ratio of about 13.",
    "number": "OR 13.24",
    "quote": "the presence of sinus tracts (OR = 4.87; 95% confidence interval [CI], 1.58-15.0), increased periodontal probing depths (OR = 13.24; 95% CI, 5.44-32.22), swelling/abscess (OR = 2.86; 95% CI, 1.74-4.70), and tenderness to percussion (OR = 1.76; 95% CI, 1.18-2.61) were significantly associated with the presence of a VRF",
    "where": "Abstract, Results",
    "source": "s4",
    "population": "2,877 endodontically treated teeth, 489 with and 2,388 without a fracture; systematic review with separate meta-analyses for each sign; search October 2022",
-   "caveat": "An odds ratio, not '13 times more likely'. Wide interval (5 to 32). Observational studies, and the 2,877 is the total across analyses; the abstract does not give the number behind each sign. 'Strongest' means the largest pooled estimate; the intervals overlap. Abstract only. The newest surgical data point the same way with smaller size: adjusted OR 2.37 for probing of 5 mm or more in Promchouy 2026 (s7).",
+   "caveat": "An odds ratio, not '13 times more likely'. Wide interval (5 to 32). Observational studies, and the 2,877 is the total across analyses; the abstract does not give the number behind each sign. 'Strongest' means the largest pooled estimate among the four clinical signs; the intervals overlap, and the abstract gives no pooled figure for bone loss on the scan. Do not say probing beats imaging: in two independent surgical datasets the bone-loss pattern had the larger association (See 2019, c15; Promchouy 2026, aOR 4.05 for an isolated radiolucency along the side of the root versus 2.37 for probing). Abstract only. Dias 2020 (PMID 32417290, 85 suspected teeth) found nearly the same size for a localized pocket, odds ratio 13.5.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Numbers confirmed word for word in the PubMed abstract. 'The sign most strongly associated' was too broad, since only clinical signs were pooled, so it now says 'clinical sign'. Two surgical datasets rank bone loss above probing."
   },
   {
    "id": "c6",
@@ -75,11 +75,11 @@
    "quote": "Probing depth ≥5 mm: Yes 14 (23.7) 45 (76.3); No 51 (71.8) 20 (28.2); <0.001",
    "where": "Table 1 (published as an image; columns are non-VRF group n = 65, VRF group n = 65, P-value). Results text confirms a significantly greater proportion with 'probing depth ≥5 mm in the VRF group'",
    "source": "s1",
-   "population": "130 root-filled teeth with persistent or emergent apical periodontitis referred for microsurgery, half of them fractured by design",
-   "caveat": "Researcher's arithmetic from the table, label it as such if used: sensitivity 69%, specificity 78%, positive likelihood ratio about 3.2 (95% CI about 2.0 to 5.3). The percentages printed in the table (76.3%) are row percentages in a sample that was half fractured, so do not quote 76% as the chance of a fracture in practice. A normal probing depth does not rule a fracture out: in Kasahara 2020 (s5) all 11 fractured teeth probed 3 mm or less, by study design.",
+   "population": "130 root-filled teeth with persistent or emergent apical periodontitis referred for microsurgery, half of them fractured",
+   "caveat": "Researcher's arithmetic from the table, label it as such if used: sensitivity 69%, specificity 78%, positive likelihood ratio about 3.2 (95% CI about 2.0 to 5.3). The percentages printed in the table (76.3%) are row percentages in a sample that was exactly half fractured, so do not quote 76% as the chance of a fracture in practice. A normal probing depth does not rule a fracture out: in Kasahara 2020 (s5) all 11 fractured teeth probed 3 mm or less, by study design.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read directly from the Table 1 image: Yes 14 (23.7) and 45 (76.3), No 51 (71.8) and 20 (28.2). Recomputed 69% sensitivity, 78% specificity, likelihood ratio 3.2 (2.0 to 5.3)."
   },
   {
    "id": "c7",
@@ -89,10 +89,10 @@
    "where": "Discussion, probing depth paragraph; Table 1 rows: 'Narrow BL' 77.0 (95% CI 67.4 to 86.6), 'Narrow MD' 12.8 (4.3 to 27.4), 'Wide or furcation' 9.6 (4.2 to 14.9)",
    "source": "s6",
    "population": "228 teeth with an isolated probing depth of 5 mm or more in 221 patients at one specialist endodontic clinic in Tokyo, 2012 to 2020; 32 of the 228 had never had a root canal. Narrow meant about 2 mm or less of sideways probe movement",
-   "caveat": "One operator, one clinic, unadjusted, and the probability depends on who walks into that clinic. Overall only 32% of these isolated deep pockets were fractures (73 of 228), so most were something else. The ABSTRACT says 288 teeth; the methods, results, tables and percentages all use 228, so use 228. The authors warn that older fractures widen: 'Historical VRFs can develop wider periodontal pockets, whereas more recent VRFs can present with a limited or absent periodontal pocket'. Source says buccolingual; house wording is facial.",
+   "caveat": "Counts worked out from the paper: 57 of 74 narrow facial or lingual pockets, 5 of 39 narrow mesial or distal, 11 of 115 wide or furcation. One operator, one clinic, unadjusted, and the same person probed the tooth, suspected the fracture and confirmed it, so the pocket shape could steer who was checked. The probability also depends on who walks into that clinic. Overall only 32% of these isolated deep pockets were fractures (73 of 228), so most were something else. The ABSTRACT says 288 teeth; the methods, results, tables and percentages all use 228, so use 228. The authors warn that older fractures widen: 'Historical VRFs can develop wider periodontal pockets, whereas more recent VRFs can present with a limited or absent periodontal pocket'. Source says buccolingual; house wording is facial.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the open PDF: Table 1 gives 77.0 (67.4 to 86.6) and 9.6 (4.2 to 14.9), and the text gives 57 of 73 and 104 of 155, which reproduce both percentages. 228 is right; 288 appears only in the abstract."
   },
   {
    "id": "c8",
@@ -101,11 +101,11 @@
    "quote": "J-shaped hypodensity 12 (26.1) 34 (73.9)†",
    "where": "Table 1 (published as an image; columns are non-VRF group n = 65, VRF group n = 65; dagger = P <0.001). Results text: 'revealed significantly greater proportion of J-shaped hypodensities and smaller proportion of periapical hypodensities (all P <0.001, χ2 post hoc comparison test) in the VRF group'",
    "source": "s1",
-   "population": "130 root-filled teeth with persistent or emergent apical periodontitis referred for microsurgery, half fractured by design. J-shaped was defined as loss along the side of the root that 'extended apically and to the opposite side of the root'",
-   "caveat": "Researcher's arithmetic: sensitivity 52%, specificity 82%, positive likelihood ratio about 2.8 (95% CI about 1.6 to 5.0). A plain lesion at the apex pointed the other way: 36 of 65 without a fracture, 10 of 65 with one. Supporting: Arkhipova 2024 (PMID 38185244, 84 single-rooted premolars, abstract) found bone loss in the middle and coronal thirds, facially and lingually, more often with fracture than with apical periodontitis (P < .001). Pattern is a CBCT finding here; do not assume the same numbers for a periapical film.",
+   "population": "130 root-filled teeth with persistent or emergent apical periodontitis referred for microsurgery, half of them fractured. J-shaped was defined as loss along the side of the root that 'extended apically and to the opposite side of the root'",
+   "caveat": "Researcher's arithmetic: sensitivity 52%, specificity 82%, positive likelihood ratio about 2.8 (95% CI about 1.6 to 5.0). A plain lesion at the apex pointed the other way: 36 of 65 without a fracture, 10 of 65 with one. Supporting: Arkhipova 2024 (PMID 38185244, 84 single-rooted premolars, abstract) found bone loss in the middle and coronal thirds, facially and lingually, more often with fracture than with apical periodontitis (P < .001). See 2019 (c15) found the same sign to be the strongest of all in a separate surgical sample. Pattern is a CBCT finding here; do not assume the same numbers for a periapical film.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read directly from the Table 1 image: J-shaped 12 (26.1) and 34 (73.9), periapical 36 and 10. Recomputed 52% sensitivity, 82% specificity, likelihood ratio 2.8 (1.6 to 5.0). Arkhipova 2024 abstract confirmed."
   },
   {
    "id": "c9",
@@ -114,11 +114,11 @@
    "quote": "The location of the sinus tract was significantly more coronal in vertically fractured than in non-fractured teeth (Mann-Whitney U-test, P < 0.0001).",
    "where": "Abstract; counts in Table 1, 'Location of sinus tract': VRF apical 0 (0), mid-root 7 (77.8), gingival marginal 2 (22.2); non-VRF apical 28 (82.4), mid-root 6 (17.7), gingival marginal 0 (0). Presence of a tract: VRF 9 (81.8), non-VRF 34 (50.7), P = 0.099",
    "source": "s5",
-   "population": "78 anterior and premolar teeth in 74 patients, probing 3 mm or less, no fracture suspected before surgery; Tokyo, 2016 to 2018; 11 fractures found under the microscope",
-   "caveat": "Only 11 fractured teeth and 9 tracts, so give it as a clue, never as a rate, and never as '100%'. Mid-root tracts also occurred without a fracture (6 of 34). Retrospective; molars, teeth with multiple tracts and cases already diagnosed as fractured were excluded. Tracts were numerically more common with a fracture here (9 of 11 versus 34 of 67), and the study was too small to settle it. On presence alone the evidence conflicts: Quintero-Álvarez Table 1 found tracts in 16 of 65 fractured and 15 of 65 unfractured teeth (P = 0.837), while the 2023 meta-analysis found an association (OR 4.87, 95% CI 1.58 to 15.0). Older series agree on position but only in a minority: Tamse 1999 (PMID 10687518) reported a tract nearer the gingival margin in 34.8% of 92 fractured teeth.",
+   "population": "78 anterior and premolar teeth in 74 patients, probing 3 mm or less, no fracture diagnosed before surgery; Tokyo, 2016 to 2018; 11 fractures found under the microscope",
+   "caveat": "Only 11 fractured teeth and 9 tracts, so give it as a clue, never as a rate, and never as '100%'. Mid-root tracts also occurred without a fracture (6 of 34). Retrospective; molars, teeth with multiple tracts and cases already diagnosed as fractured were excluded. Tracts were numerically more common with a fracture here (9 of 11 versus 34 of 67), and the study was too small to settle it. On presence alone the evidence conflicts: Quintero-Álvarez Table 1 found tracts in 16 of 65 fractured and 15 of 65 unfractured teeth (P = 0.837), while the 2023 meta-analysis found an association (OR 4.87, 95% CI 1.58 to 15.0). An older series agrees on position: in Tamse 1999 (PMID 10687518, 92 fractured teeth, no comparison group) 34.8% had a tract, and it 'frequently appeared closer to the gingival margin than to the apical area'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the full PDF, Table 1: fractured 0, 7 and 2; not fractured 28, 6 and 0; tract present 9 of 11 and 34 of 67, P = 0.099. Corrected 'suspected' to 'diagnosed', and corrected Tamse 1999: 34.8% is the share with a tract, not the share with a high tract."
   },
   {
    "id": "c10",
@@ -128,23 +128,28 @@
    "where": "Results; counts in Table 2 (published as an image): 'Having more than three diagnostic criteria' 20 (31.3) non-VRF, 44 (68.7) VRF",
    "source": "s1",
    "population": "Same 130 teeth; eight criteria counted: sinus tract, tenderness to percussion, tenderness to palpation, mobility, swelling or abscess, probing of 5 mm or more, CBCT line, J-shaped lesion",
-   "caveat": "The authors' abstract calls more than three criteria 'practically pathognomonic'. Their own Table 2 does not support that, since 31.3% of those teeth had no fracture. One of the eight criteria was the CBCT line, which did not discriminate at all here. The 44 of 64 share only applies to a sample that is half fractured. Adjusted odds ratio 9.62 (95% CI 3.05 to 30.32).",
+   "caveat": "The authors' abstract calls more than three criteria 'practically pathognomonic'. Their own Table 2 does not support that, since 31.3% of those teeth had no fracture. One of the eight criteria was the CBCT line, which did not discriminate at all here. The 44 of 64 share only applies to a sample that is half fractured, and would be lower where fractures are less common. Adjusted odds ratio 9.62 (95% CI 3.05 to 30.32).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read directly from the Table 2 image: 20 (31.3) and 44 (68.7), OR 8.80 (2.89 to 26.79), adjusted 9.62 (3.05 to 30.32). The footnote lists the eight criteria. The table contradicts the authors' 'practically pathognomonic'."
   },
   {
    "id": "c11",
-   "text": "In one surgical cohort, about 32% of root-filled teeth that went to endodontic surgery had a vertical root fracture.",
-   "number": "31.63%",
-   "quote": "VRF prevalence was 31.63% among RFT undergoing endodontic surgery.",
-   "where": "Abstract, Results",
+   "text": "Across four hospital or referral groups of root-filled teeth sent for endodontic surgery, the share with a vertical root fracture ran from about 7% to about 32%.",
+   "number": "7% to 32%",
+   "quote": "Promchouy 2026: 'VRF prevalence was 31.63% among RFT undergoing endodontic surgery.' | See 2019: '330 root-filled teeth with endodontic failures were subjected to endodontic microsurgery over a six-year period. VRFs were identified in 61 teeth.' | Ran 2025: 'Of the 941 teeth, 112 VRF teeth (11.9%) were identified during endodontic surgery or after tooth extraction.' | Maddalone 2018: 'The sample consisted of 944 root filled teeth' and 'Sixty-eight teeth with VRF were identified.'",
+   "where": "Abstracts of all four studies",
    "source": "s7",
-   "population": "411 root-filled teeth that had endodontic surgery, 2005 to 2022; 130 fractures",
-   "caveat": "Not 'a third of failed root canals': these were teeth selected for endodontic surgery. Other surgical cohorts are far lower: 68 of 944 teeth (7.2%, researcher's arithmetic) in Maddalone 2018 (PMID 29478245). Who gets them: age had a small association here (aOR 1.02), along with an overfilled canal (aOR 2.11) and a canal space wider than a third of the root (aOR 1.52). Tooth type: maxillary second premolars and mesial roots of mandibular molars led in Tamse 1999 (27.2% and 24% of 92 teeth), but the 2023 meta-analysis found no tooth type or post effect that held up. Posts conflict directly: 16.2% with a post versus 1.2% without in Maddalone 2018, no pooled association in Haupt 2023, and more fractures WITHOUT posts in Quintero-Álvarez 2021. Abstract only.",
+   "population": "Teeth referred for or having endodontic surgery: 411 (Thailand), 330 (Taiwan), 941 (China), 944 (Italy)",
+   "caveat": "Not 'the share of failed root canals that are fractured': these teeth were selected for surgery, and teeth already diagnosed as fractured may have been extracted without surgery. 18.5% (61 of 330) and 7.2% (68 of 944) are arithmetic from the counts; Lee 2023 also cites 7.2% for the Italian study. In Italy 32 of the 68 were found at screening and never had surgery. Who gets them, in Promchouy 2026: age had a small association (aOR 1.02), along with an overfilled canal (aOR 2.11) and a canal space wider than a third of the root (aOR 1.52). Tooth type: maxillary second premolars and mesial roots of mandibular molars led in Tamse 1999 (27.2% and 24% of 92 teeth), but the 2023 meta-analysis found no tooth type or post effect that held up. Posts conflict directly: 16.2% with a post versus 1.2% without in Maddalone 2018, no pooled association in Haupt 2023, and more fractures WITHOUT posts in Quintero-Álvarez 2021. Abstracts only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "The 31.63% is confirmed, but on its own it is the highest of the four surgical groups found. Rewritten as a range with See 2019 and Ran 2025 added and Maddalone 2018 promoted to a source. All four abstracts read; full texts not open.",
+   "also_sources": [
+    "s12",
+    "s13",
+    "s14"
+   ]
   },
   {
    "id": "c12",
@@ -154,10 +159,49 @@
    "where": "Prevalence section. Same paragraph: 'The mesial and distal aspects of the root surface cannot usually be visualized during surgical exploration, meaning a VRF may be missed'",
    "source": "s8",
    "population": "Narrative review of vertical root fractures in root-filled teeth, literature to March 2022",
-   "caveat": "Expert synthesis, not a trial; no study shows that one route to confirmation gives patients better outcomes. A third route exists and was the commonest in Lee 2023 (s6): taking out the root filling and looking inside with dye under a microscope, which confirmed 65 of 73 fractures ('VRF was confirmed by tooth extraction (3/73), the surgical approach (5/73), and reRCT (65/73)'). The review also warns that extraction itself can crack a root. On CBCT the same review says: 'At present, there is insufficient justification to perform a CBCT to detect VRFs within the root of a tooth. However, there is good evidence to indicate that CBCT can detect the subtle radiographic signs of periradicular bone loss indicative of a VRF'. Supporting: Walton 2017 (PMID 28129797, 42 fractured roots, abstract) concluded that 'flap reflection is usually required for identification' and found no probing defect in 21% of patients.",
+   "caveat": "Expert synthesis, not a trial; no study shows that one route to confirmation gives patients better outcomes. A third route exists and was the commonest in Lee 2023 (s6): taking out the root filling and looking inside with dye under a microscope, which confirmed 65 of 73 fractures ('VRF was confirmed by tooth extraction (3/73), the surgical approach (5/73), and reRCT (65/73)'). The review also warns that extraction itself can crack a root. A fourth route is a periodontal endoscope passed into the pocket: 84.3% sensitivity (59 of 70) in Yang 2025 (s11), but it is not standard equipment and that paper's specificity count does not add up. On CBCT the same review says: 'At present, there is insufficient justification to perform a CBCT to detect VRFs within the root of a tooth. However, there is good evidence to indicate that CBCT can detect the subtle radiographic signs of periradicular bone loss indicative of a VRF'. Supporting: Walton 2017 (PMID 28129797, 42 fractured roots, abstract) concluded that 'flap reflection is usually required for identification' and found no probing defect in 21% of patients.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quotes confirmed in the full text (PMC9324143). The review adds that surgery is limited to the facial and, when reachable, the palatal aspect. Lee's 3, 5 and 65 of 73 and Walton's 21% with no probing defect also confirmed."
+  },
+  {
+   "id": "c13",
+   "text": "In a 2019 patient study of 27 confirmed fractures in root-filled teeth, CBCT showed the fracture line in a third of them, but vertical bone loss on the facial or lingual side in 25 of the 27.",
+   "number": "33% vs 25 of 27",
+   "quote": "Sensitivity, specificity, and accuracy were 33.3%, 100%, and 37.9%, respectively, based on the direct finding of a fracture line on CBCT images. However, vertical buccopalatal (lingual) bone loss was found in 25 of 27 teeth with VRFs.",
+   "where": "Abstract, Results",
+   "source": "s10",
+   "population": "29 root-filled teeth with a suspected fracture in 29 patients, 27 confirmed at periodontal exploration or extraction; subtle fractures",
+   "caveat": "The cleanest line-versus-bone comparison found, because both were read on the same scans without mixing in clinical data. It shows how often bone loss is present when there IS a fracture, not how often it is a false alarm: only 2 teeth had no fracture and the abstract does not report their bone loss. For false alarms use c8 (J-shaped loss in 12 of 65 teeth with no fracture). The 100% specificity rests on those 2 teeth, so do not quote it. A third is 9 of 27 by arithmetic. Abstract only. Source says buccopalatal; house wording is facial.",
+   "level": "abstract",
+   "verifier_note": "Added by the verifier. Read word for word in the PubMed abstract (PMID 31030978). Supports the bottom line more directly than c2, whose 84% also used clinical findings.",
+   "verified": true
+  },
+  {
+   "id": "c14",
+   "text": "In a 2025 prospective study of 112 teeth with a deep isolated pocket and no fracture line on CBCT, 70 turned out to have a vertical root fracture.",
+   "number": "70 of 112",
+   "quote": "An examination of the 112 S-VRFs revealed 70 VRFs (62.5%, 70/112)",
+   "where": "Results; inclusion criteria in Methods: 'presented with an isolated periodontal pocket depth exceeding 6 mm' and 'exhibited no evidence of definitive fracture lines on two-plane CBCT reconstructions'",
+   "source": "s11",
+   "population": "112 teeth in one dental hospital in Xi'an, China, 2022 to 2023, with swelling, a sinus tract or biting pain; 101 of the 112 were root-filled; 115 enrolled, 3 lost to follow-up",
+   "caveat": "These teeth were already highly suspicious and came by convenience sampling, so this is not the chance of fracture after any clean scan. About 10% had no root filling, so do not say 'root-filled teeth' without 'most'. Fractures were confirmed by endoscope, flap, inside the tooth or after extraction, and a few by failure within 1 year. The paper has internal errors (it reports specificity as 59 of 59 although only 42 teeth had no fracture, and lists all pockets as 8 mm or deeper against an entry cut-off of more than 6 mm), so use only the 70 of 112 count, which adds up (59 + 3 + 3 + 3 + 2).",
+   "level": "fulltext",
+   "verifier_note": "Added by the verifier. Read in the full text (PMC12717767). Direct evidence that a scan with no visible line does not clear a tooth with a deep isolated pocket.",
+   "verified": true
+  },
+  {
+   "id": "c15",
+   "text": "In a Taiwanese surgical study comparing 59 fractured with 177 unfractured root-filled teeth, a J-shaped or halo pattern of bone loss had the strongest link to a fracture, ahead of a pocket of 5 mm or more, a sinus tract, and swelling.",
+   "number": null,
+   "quote": "J-shaped or \"halo\" radiolucency demonstrated the greatest association with VRF, followed by periodontal pocket depth ≥5 mm, sinus tract, and periodontal swelling or abscess.",
+   "where": "Abstract, Results",
+   "source": "s12",
+   "population": "Case-control sample drawn from 330 root-filled teeth that had endodontic microsurgery over six years; controls matched for age and sex",
+   "caveat": "Association in teeth already chosen for surgery. The abstract gives no odds ratio for each sign and does not say whether the pattern was read on CBCT or periapical films. Stacking helps: teeth with three or four of these signs had '11.64 times higher risks', but this is a case-control logistic model, so it is an odds ratio and should not be spoken as 'times more likely'. Abstract only.",
+   "level": "abstract",
+   "verifier_note": "Added by the verifier. Read word for word in the PubMed abstract (PMID 30193836); publisher full text was blocked. Corrects any impression from c5 that probing outranks the bone pattern.",
+   "verified": true
   }
  ],
  "sources": [
@@ -259,31 +303,90 @@
    "pmid": "40950510",
    "doi": "10.4317/jced.63012",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12424595/"
+  },
+  {
+   "id": "s10",
+   "short": "Zhang 2019, J Endod",
+   "full": "Zhang L, Wang T, Cao Y, Wang C, Tan B, Tang X, Tan R, Lin Z. In Vivo Detection of Subtle Vertical Root Fracture in Endodontically Treated Teeth by Cone-beam Computed Tomography. J Endod 2019;45(7):856-862.",
+   "design": "In vivo diagnostic accuracy study; periodontal exploration or extraction as reference standard",
+   "n": "29 teeth, 29 patients (27 fractured)",
+   "followup": "None (cross-sectional)",
+   "pmid": "31030978",
+   "doi": "10.1016/j.joen.2019.03.006",
+   "url": "https://doi.org/10.1016/j.joen.2019.03.006"
+  },
+  {
+   "id": "s11",
+   "short": "Yang 2025, BMC Oral Health",
+   "full": "Yang M, Sun X, Fang G, Xue Y, Dong Q. Role of periodontal endoscopy in clinical decision-making for teeth with suspected vertical root fractures. BMC Oral Health 2025;25(1):1917.",
+   "design": "Prospective diagnostic cohort, single center, convenience sample",
+   "n": "112 teeth analyzed of 115 enrolled (70 fractured)",
+   "followup": "1 year for teeth without a fracture found",
+   "pmid": "41420171",
+   "doi": "10.1186/s12903-025-07182-w",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717767/"
+  },
+  {
+   "id": "s12",
+   "short": "See 2019, J Formos Med Assoc",
+   "full": "See WK, Ho JC, Huang CF, Hung WC, Chang CW. The association between clinical diagnostic factors and the prevalence of vertical root fracture in endodontic surgery. J Formos Med Assoc 2019;118(3):713-720.",
+   "design": "Matched case-control study within a surgical cohort",
+   "n": "330 teeth had surgery (61 fractured); 59 cases and 177 controls analyzed",
+   "followup": "None (cross-sectional)",
+   "pmid": "30193836",
+   "doi": "10.1016/j.jfma.2018.08.022",
+   "url": "https://doi.org/10.1016/j.jfma.2018.08.022"
+  },
+  {
+   "id": "s13",
+   "short": "Ran 2025, J Endod",
+   "full": "Ran S, Wang Q, Wang J, Huang J, Zhou W, Zhang P, Yuan K, Cheng Y, Gu S, Zhu J, Huang Z. Diagnosis of In Vivo Vertical Root Fracture in Endodontically Treated Teeth Using Machine Learning Techniques. J Endod 2025;51(10):1393-1404.",
+   "design": "Retrospective surgical cohort, prediction model tested by cross-validation only",
+   "n": "941 teeth, 887 patients (112 fractured)",
+   "followup": "None (cross-sectional)",
+   "pmid": "40374035",
+   "doi": "10.1016/j.joen.2025.05.004",
+   "url": "https://doi.org/10.1016/j.joen.2025.05.004"
+  },
+  {
+   "id": "s14",
+   "short": "Maddalone 2018, Int Endod J",
+   "full": "Maddalone M, Gagliani M, Citterio CL, Karanxha L, Pellegatta A, Del Fabbro M. Prevalence of vertical root fractures in teeth planned for apical surgery. A retrospective cohort study. Int Endod J 2018;51(9):969-974.",
+   "design": "Retrospective cohort of consecutive surgical referrals",
+   "n": "944 teeth, 768 patients (68 fractured)",
+   "followup": "None for the fracture diagnosis",
+   "pmid": "29478245",
+   "doi": "10.1111/iej.12910",
+   "url": "https://doi.org/10.1111/iej.12910"
   }
  ],
  "limits": [
   "Almost every study sampled teeth already suspected of fracture, referred for surgery or extracted, so sensitivity, specificity and percentages will not transfer directly to a general practice patient.",
   "The best designed patient studies are small. Specificity in particular often rests on few unfractured teeth, and the sinus tract location finding rests on 9 tracts.",
   "CBCT results depend on the scanner, voxel size, root filling and post. One clinical study (Metska 2012, PMID 22980175) got 100% sensitivity on one machine and 75% on another.",
-  "Byakova 2019, PradeepKumar 2021, Haupt 2023 and Promchouy 2026 were read as abstracts only. Quintero-Álvarez, Kasahara, Lee, Patel and Scardini were read in full text.",
-  "The 2025 update of the AAE and AAOMR joint position statement on CBCT (J Endod 2026;52(1):4-13, PMID 41412684) could not be opened. What it says about vertical root fracture is unknown here and must not be quoted or implied.",
+  "The studies mostly deal with narrow fractures that are hard to see. A root whose fragments have separated can be plain on an ordinary film, and the poor CBCT figures do not describe that case.",
+  "Byakova 2019, PradeepKumar 2021, Haupt 2023, Promchouy 2026, Zhang 2019, See 2019, Ran 2025 and Maddalone 2018 were read as abstracts only. Quintero-Álvarez (with its table images), Kasahara, Lee, Patel, Scardini and Yang were read in full text.",
+  "No guideline text on this topic was read. The 2025 update of the AAE and AAOMR joint position statement on CBCT (J Endod 2026;52(1):4-13, PMID 41412684) and the 2019 European Society of Endodontology CBCT statement (PMID 31301231) could not be opened. What they say about vertical root fracture must not be quoted or implied.",
   "Signs change with time. An early or short fracture can have normal probing and little bone loss, so absence of signs does not clear the tooth.",
   "Direct inspection is not perfect: a flap cannot show every root surface, and an extraction can create a crack.",
-  "A 2026 prediction tool (Chalermchaicharoenkit 2026, PMID 42741958, 415 roots) combines signs with an AuROC of 0.84, but it has only been tested on its own data and appears to share its 130 fractures with Promchouy 2026, so do not count the two as independent.",
+  "A 2026 prediction tool (Chalermchaicharoenkit 2026, PMID 42741958, 415 roots) combines signs with an AuROC of 0.84 (0.81 after internal correction), but it has only been tested on its own data and appears to share its 130 fractures with Promchouy 2026, so do not count the two as independent.",
   "No study found here shows that a particular diagnostic pathway improves tooth survival or patient outcomes."
  ],
  "do_not_say": [
   "'CBCT cannot diagnose a root fracture' or 'CBCT is useless'. The line is unreliable; the bone pattern helps.",
   "'A clean CBCT rules out a fracture' or 'a line on CBCT means it is fractured'.",
-  "'A J-shaped lesion means fracture', or 'pathognomonic' for any single sign. A deep isolated probing defect and a J-shaped lesion have both resolved after root canal treatment in a reported case with no fracture found (Alhomrany 2026, PMID 43217365).",
+  "'A J-shaped lesion means fracture', or 'pathognomonic' for any single sign. A deep isolated probing defect and a J-shaped lesion have both resolved after root canal treatment in a reported case with no fracture found, in a tooth that had not been root-filled before (Alhomrany 2026, PMID 43217365).",
   "'84% from the bone pattern alone'. Observers also had the clinical data.",
-  "'13 times more likely'. It is an odds ratio of 13, with an interval of 5 to 32.",
-  "'A third of failed root canals are fractured'. That was one surgical cohort; another found about 7%.",
+  "'13 times more likely'. It is an odds ratio of 13, with an interval of 5 to 32. The same goes for the 11.64 in See 2019.",
+  "'A third of failed root canals are fractured'. That was the highest of four surgical groups, which ran from about 7% to 32%, and all were teeth chosen for surgery.",
   "'A sinus tract means fracture', or '100% of fracture tracts are coronal'. It was 9 of 9 teeth.",
   "'Posts cause root fractures' or 'root canals cause root fractures'. The post studies conflict and all of this is association.",
-  "'Half of failed root canals were fractured' from Quintero-Álvarez. The half was set by the study design.",
+  "'Half of failed root canals were fractured' from Quintero-Álvarez. The sample was planned at one fractured tooth to one unfractured, so the half means nothing about how common fractures are.",
   "'Always extract' or 'hopeless'. Treatment is outside this evidence file, and a 2026 cohort followed 479 fractured teeth treated with adhesive repair (Sugaya 2026, PMID 43037829).",
   "'The AAE recommends' anything on this topic. The current statement was not read.",
-  "'288 teeth' for Lee 2023. Use 228."
+  "'288 teeth' for Lee 2023. Use 228.",
+  "'63% of teeth with a clean scan are fractured'. The 70 of 112 in Yang 2025 were teeth with a deep isolated pocket and symptoms.",
+  "'Probing is the best sign'. It was the strongest clinical sign in the 2023 meta-analysis, but two surgical studies found a stronger link with the pattern of bone loss.",
+  "'Bone loss is 93% accurate' from Zhang 2019. 25 of 27 is how often it was present in fractured teeth, with no usable false-alarm rate."
  ]
 }

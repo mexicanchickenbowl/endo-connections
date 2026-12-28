@@ -1,11 +1,11 @@
 {
  "question": "Which adults with a toothache or a dental abscess need systemic antibiotics, and which need dental treatment instead?",
- "bottom_line": "For otherwise healthy adults, pain from an inflamed pulp, or a localized abscess that is treated the same day, is not a reason for routine systemic antibiotics, although the trials behind that are small and low certainty. Fever, malaise, cellulitis, or swollen lymph nodes change the answer, and so can a localized abscess that cannot be treated promptly, but the antibiotic goes with urgent treatment and does not replace it.",
- "tension": "Same tooth, same localized abscess, two answers. The ADA panel recommends against antibiotics if the abscess can be treated today (strong), but suggests them if it cannot (conditional). Both rest on very low certainty evidence, and Cochrane found no placebo trials at all for the second situation. A viewer should care because that is where practice seems to slip: in Wales, a shortage of clinical time was associated with about 10 times the odds of an antibiotic when there was no sign of spreading infection. Meanwhile US general dentists prescribed at the same rate in 2022 as in 2018, a year before the ADA guideline. A second disagreement is about how to read small trials: the authors of the emergency department trial called penicillin neither necessary nor beneficial, while Cochrane says of its own small trials that a benefit cannot be confirmed or ruled out.",
+ "bottom_line": "For otherwise healthy adults, pain from an inflamed pulp, or a localized abscess that is treated at the same visit, is not a reason for routine systemic antibiotics, although the trials behind that are small and of low to very low certainty. Fever, malaise, cellulitis, or swollen lymph nodes change the answer, and in the ADA's judgment so does a localized abscess that cannot be treated at that visit, but the antibiotic goes with urgent treatment and never replaces it.",
+ "tension": "Same tooth, same localized abscess, two answers. The ADA recommends against antibiotics if the abscess can be treated at that visit (strong), but suggests them right away, plus an urgent referral, if it cannot (conditional). The ADA repeated that split in an August 2026 decision aid. Both answers rest on very low certainty evidence, and Cochrane found no placebo trials at all for the second one. The AAE is more hesitant there: its 2017 statement says it is not known whether an antibiotic would help enough to justify a prescription when the tooth cannot be treated, and suggests a stand-by prescription as one option. A viewer should care because that is where practice seems to slip: in Wales, a shortage of clinical time was associated with about 10 times the odds of an antibiotic when there was no sign of spreading infection. US general dentists prescribed at the same per-person rate in 2022 as in 2018, even though the ADA guideline came out in 2019. A second disagreement is about how to read small trials: the authors of the emergency department trial called penicillin neither necessary nor beneficial, while Cochrane says of its own small trials that a benefit cannot be confirmed or ruled out.",
  "claims": [
   {
    "id": "c1",
-   "text": "For healthy adults with symptomatic irreversible pulpitis, the ADA guideline recommends against oral antibiotics, even when treatment is not available that day.",
+   "text": "For healthy adults with symptomatic irreversible pulpitis, the ADA guideline recommends against oral antibiotics, even when the tooth cannot be treated at that visit.",
    "number": "Strong recommendation, low certainty",
    "quote": "The expert panel recommends dentists do not prescribe oral systemic antibiotics for immunocompetent adults with symptomatic irreversible pulpitis with or without symptomatic apical periodontitis (Strong recommendation, low certainty of the evidence).",
    "where": "Recommendation 1 (question 1: definitive treatment not immediately available)",
@@ -13,21 +13,21 @@
    "population": "Immunocompetent adults, symptomatic irreversible pulpitis with or without symptomatic apical periodontitis",
    "caveat": "A strong recommendation resting on low certainty evidence. The panel weighed small or uncertain benefit against harm. The matching recommendation for when treatment is available that day (Recommendation 4) is conditional, very low certainty. Quote is from the PMC author manuscript; the published article can differ by a word or two.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote, strength and certainty confirmed in the PMC full text and Table 2. Table 2 defines not immediately available as not an option at the same visit, so 'that day' was changed to 'that visit'. The panel's reason: the inflamed pulp is not an infection."
   },
   {
    "id": "c2",
-   "text": "Only one placebo trial, with 40 people, has tested antibiotics for irreversible pulpitis pain. Over 7 days, the median summed change in pain was the same in both groups.",
+   "text": "As of its 2019 update, Cochrane had found only one placebo trial, with 40 people, of antibiotics for the pain of untreated irreversible pulpitis. Over 7 days, the median summed change in pain was the same in both groups.",
    "number": "Median 6.0 vs 6.0 (n = 40)",
    "quote": "There was a close parallel distribution of the pain ratings in both the intervention (median 6.0, interquartile range (IQR) 10.5), and for placebo (median 6.0, IQR 9.5) over the seven-day study period. There was insufficient evidence to claim or refute a benefit for penicillin for pain intensity.",
    "where": "Abstract, Main results",
    "source": "s2",
    "population": "40 adults with untreated irreversible pulpitis, penicillin plus analgesics vs placebo plus analgesics, 7 days",
-   "caveat": "Low certainty, underpowered. The 6.0 is a summed pain intensity difference (SPID) built from 0 to 3 ratings over the week, per Summary of findings table 1, so it is a change score and not a pain level. Never say 6 out of 10. Cochrane says the benefit is neither shown nor ruled out. The trial's own authors were blunter and called penicillin ineffective for pain relief (Nagle 2000, PMID 11077389, abstract only).",
+   "caveat": "Low certainty, underpowered. The 6.0 is a summed pain intensity difference (SPID) built from 0 to 3 ratings over the week, so it is a change score and not a pain level. Never say 6 out of 10. Cochrane says the benefit is neither shown nor ruled out. The trial's own authors were blunter and called penicillin ineffective for pain relief (Nagle 2000, PMID 11077389, abstract only). The Cochrane search ended February 18, 2019.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the abstract; the SPID definition, 0 to 3 scale and P = 0.776 confirmed in the full text. The original wording implied no other trial exists to date, so it is now dated to the 2019 review. PubMed searches to December 2026 found no later version of the review and no later placebo trial in untreated pulpitis."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results",
    "source": "s3",
    "population": "195 adults enrolled at one US urban emergency department, 134 analyzed, 5 to 7 day follow-up",
-   "caveat": "Outcomes are missing for 61 of 195 people enrolled (31%). The diagnosis was undifferentiated dental pain, not confirmed pulpitis or apical periodontitis, and Cochrane left this trial out for that reason. No confidence interval is given in the abstract. Our own calculation from the counts puts the difference at about -0.6 percentage points, 95% CI roughly -11 to 9, so this does not prove the two are equal. Do not put our calculation on screen as the paper's result.",
+   "caveat": "Outcomes are missing for 61 of 195 people enrolled (31%). The diagnosis was undifferentiated dental pain, not confirmed pulpitis or apical periodontitis, and Cochrane left this trial out for that reason. No confidence interval is given in the abstract. Our own calculation from the counts puts the difference at about -0.6 percentage points, 95% CI roughly -11 to 10, so this does not prove the two are equal. Do not put our calculation on screen as the paper's result. Brennan 2006 (J Am Dent Assoc, PMID 16457000) is a second report of the same 195 people, so do not count it as another trial.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Counts, percentages, p value and follow-up confirmed in the PubMed abstract. Full text not open. Confidence interval recalculated two ways (Wald -10.6 to 9.4, Newcombe -11.1 to 10.2). Cochrane's exclusion confirmed in its excluded studies table, where the trial is listed under Brennan 2006: 'Not all participants met inclusion criteria for clinical diagnosis. No subgroup data available'."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Main results; also Summary of findings table 2",
    "source": "s4",
    "population": "62 adults (61 in the 24 hour pain analysis) with a localized apical abscess or symptomatic necrotic tooth, all treated with debridement and given oral analgesics; US university dental schools",
-   "caveat": "Very low certainty. The whole review holds 3 trials and 134 participants. Cochrane calls the evidence for this comparison very uncertain, so say no clear difference, not no effect. Treatment was done in specialist endodontic departments. The third trial (72 people, one preoperative dose of clindamycin, symptomatic apical periodontitis) also found no difference, at low certainty.",
+   "caveat": "Very low certainty. The whole review holds 3 trials and 134 participants. Cochrane calls the evidence for this comparison very uncertain, so say no clear difference, not no effect. Patients were treated in specialist endodontic departments, and one of the two trials lost more than 20% of its participants. The third trial (72 people, one preoperative dose of clindamycin, symptomatic apical periodontitis) also found no difference, at low certainty. A broader 2021 meta-analysis of oral antibiotics versus placebo around endodontic treatment of necrotic teeth (8 trials, 690 people, PMID 32681652, abstract only) also found no significant difference in pain.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the abstract; 61 participants in the 24, 48 and 72 hour pain analyses confirmed in the full text. Both trials were at US dental schools (Iowa and Ohio State). Added the attrition problem and the larger 2021 meta-analysis."
   },
   {
    "id": "c5",
@@ -63,36 +63,36 @@
    "where": "Abstract, Main results",
    "source": "s4",
    "population": "Adults with symptomatic apical periodontitis or acute apical abscess",
-   "caveat": "Search ran to November 25, 2022. Two registered trials were completed but unreported at that time. The emergency department trial in c3 comes closest but did not confirm the diagnosis. Absence of trials is not evidence that antibiotics fail in this setting.",
+   "caveat": "Search ran to November 25, 2022. The emergency department trial in c3 comes closest but did not confirm the diagnosis. Absence of trials is not evidence that antibiotics fail in this setting.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed. Removed the line about two completed but unreported trials (NCT03007342, NCT03033147): both tested amoxicillin-clavulanate alongside endodontic treatment, so they would not fill this gap. PubMed searches to December 2026 found no adult placebo trial without dental treatment."
   },
   {
    "id": "c6",
-   "text": "If a localized abscess can be treated the same day, the ADA guideline recommends against adding oral antibiotics in healthy adults.",
+   "text": "If a localized abscess can be treated at the same visit, the ADA recommends against adding oral antibiotics in healthy adults.",
    "number": "Strong recommendation, very low certainty",
    "quote": "The expert panel recommends dentists do not prescribe oral systemic antibiotics as an adjunct to definitive, conservative dental treatment for immunocompetent adults with pulp necrosis and symptomatic apical periodontitis or localized acute apical abscess (Strong recommendation, very low certainty)",
    "where": "Recommendation 3 (question 3: definitive treatment available)",
    "source": "s1",
    "population": "Immunocompetent adults, pulp necrosis with symptomatic apical periodontitis or localized acute apical abscess, treated the same visit",
-   "caveat": "Treatment here means pulpotomy, pulpectomy, nonsurgical root canal treatment, or incision for drainage. Extraction was outside the guideline's scope. Localized means no fascial space or lymph node involvement, fever, or malaise.",
+   "caveat": "Treatment in the 2019 guideline means pulpotomy, pulpectomy, nonsurgical root canal treatment, or incision for drainage; extraction was outside its scope. The ADA's August 2026 decision aid (s8) keeps the same answer, 'NO SYSTEMIC ANTIBIOTICS', and does list extraction as a treatment option. Localized means no fascial space or lymph node involvement, fever, or malaise.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote, strength and certainty confirmed in the PMC full text and Table 2, which specifies 'same visit'. Reaffirmed in the 2026 ADA decision aid, which I opened."
   },
   {
    "id": "c7",
-   "text": "If that same localized abscess cannot be treated the same day, the ADA panel suggests amoxicillin or penicillin VK plus an urgent referral.",
+   "text": "If that same localized abscess cannot be treated at that visit, the ADA suggests an antibiotic right away plus an urgent referral.",
    "number": "Conditional recommendation, very low certainty",
    "quote": "The expert panel suggests dentists prescribe oral amoxicillin (500 milligrams, three times a day, 3–7d) or oral penicillin VK (500 milligrams, four times a day, 3–7d) for immunocompetent adults with pulp necrosis and localized acute apical abscess (Conditional recommendation, very low certainty). Clinicians should additionally provide urgent referral as definitive, conservative dental treatment should not be delayed (Table 2).",
    "where": "Recommendation 2b (question 2: definitive treatment not immediately available)",
    "source": "s1",
    "population": "Immunocompetent adults, pulp necrosis with localized acute apical abscess, treatment not immediately available",
-   "caveat": "The guideline review found no eligible studies for this scenario, so this is panel judgment. It covers the abscess only. For symptomatic apical periodontitis without an abscess, the panel suggests no antibiotic, with a delayed prescription if treatment is not feasible (Recommendation 2a). Penicillin allergy needs a different drug.",
+   "caveat": "The guideline review found no eligible studies for this scenario, so this is panel judgment. The panel also said that withholding antibiotics is feasible if treatment can be done within a day or two. It covers the abscess only. For pulp necrosis with symptomatic apical periodontitis and no abscess, the panel suggests no immediate antibiotic, with a delayed prescription if treatment is not feasible (Recommendation 2a). Penicillin allergy needs a different drug. Keep doses off screen.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PMC full text. Reaffirmed in the ADA decision aid updated August 31, 2026: 'DCDT not immediately available + pulp necrosis + localized acute apical abscess -> Refer Urgently + immediate prescribing'. The ADA's 2026 web summary is worded more strictly (systemic antibiotics only with clear systemic involvement or severe immunocompromise) and leaves this exception out, so expect viewers to raise it."
   },
   {
    "id": "c8",
@@ -102,36 +102,36 @@
    "where": "p.3 of the AAE PDF",
    "source": "s5",
    "population": "Endodontic patients with signs of systemic involvement",
-   "caveat": "Expert guidance, not a trial result. The abscess trials excluded or barely included these patients. The ADA agrees through a good practice statement and also lists fascial space or local lymph node involvement in Table 1. The AAE separately addresses immunocompromised patients and those with previous endocarditis.",
+   "caveat": "Expert guidance, not a trial result. The AAE's website lists this 2017 statement as Under Review (December 2026), so check for a replacement before posting. The ADA agrees on systemic involvement and lists fever, malaise, and fascial space or lymph node involvement; the 2019 ADA guideline put the management of cellulitis outside its scope, but the 2026 ADA decision aid covers systemic or spreading infection with urgent treatment and antibiotics as an adjunct. The abscess trials excluded or barely included these patients.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed on p.3 of the AAE PDF. Added the Under Review status, seen on the AAE guidelines page, and the ADA scope limit on cellulitis."
   },
   {
    "id": "c9",
-   "text": "Trismus with trouble breathing or swallowing suggests spread into deep fascial spaces. The AAE lists hospitalization and IV antibiotics.",
-   "number": "Trismus, dyspnea, dysphagia",
-   "quote": "Trismus, dyspnea and dysphagia",
-   "where": "p.5 table, row 'Trismus, dyspnea and dysphagia': spread to poorly vascularized fascial spaces; action is hospitalization, culture and sensitivity, together with IV antibiotics",
-   "source": "s5",
-   "population": "Patients with an unfavorable response to empirical antibiotics after root canal debridement and incision for drainage",
-   "caveat": "The table is about patients who are getting worse after treatment, and it groups the three signs. It does not say trismus alone means hospital. The ADA also advises urgent evaluation when deeper space infection or an immediate threat to life is a concern.",
+   "text": "Trismus, trouble swallowing, a voice change, or a threatened airway calls for urgent referral to an emergency department or oral surgeon. Outpatient antibiotics alone are not enough.",
+   "number": "Trismus, dysphagia, voice change, airway compromise",
+   "quote": "Urgent Referral: Deep-space infection, rapidly spreading cellulitis, trismus, dysphagia, voice change, airway compromise, or sepsis concern → refer urgently to ED/OMFS. Do not rely on outpatient oral antibiotics alone.",
+   "where": "Urgent Referral box, top of the one-page decision aid",
+   "source": "s8",
+   "population": "Immunocompetent adults with odontogenic infection",
+   "caveat": "Expert guidance, not a trial result. The aid says urgent referral; it does not say every such patient is admitted. The AAE's 2017 table (p.5) lists hospitalization with IV antibiotics for trismus, dyspnea and dysphagia in patients who respond poorly to empirical antibiotics after debridement and drainage.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "The original claim was accurate but rested on an AAE table about treatment failures. Replaced with the current ADA wording, which applies at first presentation. I read the ADA PDF itself (updated August 31, 2026)."
   },
   {
    "id": "c10",
-   "text": "US general dentists wrote 75.5 antibiotic prescriptions per 1,000 people in 2018, and the same in 2022. The ADA guideline came out in 2019.",
+   "text": "Antibiotic prescriptions from US general dentists ran at 75.5 per 1,000 people in 2018, and at the same rate in 2022. The ADA guideline came out in 2019.",
    "number": "75.5 per 1,000 people in both years",
    "quote": "Dentists prescribed 24.65 million antibiotics in 2018 compared with 25.17 million in 2022, resulting in 75.5 prescriptions per 1,000 people for both years.",
    "where": "Abstract, Results; also Results text and table",
    "source": "s6",
-   "population": "All US outpatient oral antibiotic prescriptions from general dentists, 2018 through 2022, IQVIA Xponent",
-   "caveat": "The data have no diagnoses, so nobody can say how many were unnecessary. Counts include prophylaxis and exclude dental specialists. The period spans the pandemic. A flat rate does not show that the guideline had no effect.",
+   "population": "Oral antibiotic prescriptions from US general dentists dispensed by retail pharmacies, 2018 through 2022, IQVIA Xponent (projected to all retail prescriptions)",
+   "caveat": "The data have no diagnoses, so this study cannot say how many were unnecessary. Counts include prophylaxis and exclude dental specialists. The period spans the pandemic, and prescriptions dipped 5.1% from 2019 to 2020. A flat rate does not show that the guideline had no effect; clindamycin use fell 14.8% over the period.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the abstract, Results and Table. Changed 'wrote' to a dispensed-prescription wording, because the database counts prescriptions filled. Over the same years prescriptions from all US prescribers fell 5.4%."
   },
   {
    "id": "c11",
@@ -143,8 +143,8 @@
    "population": "568 adults with acute dental conditions seen by general dental practitioners in Wales, UK",
    "caveat": "The 65.6% is a share of antibiotic prescriptions, not of patients. Older data from one country, before the ADA guideline, judged against UK guidelines. Acute conditions included periodontal ones. No confidence interval in the abstract.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the PubMed abstract. The authors' repository copies could not be opened, so no confidence interval or data collection dates were seen."
   },
   {
    "id": "c12",
@@ -154,10 +154,62 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "568 adults with acute dental conditions seen by general dental practitioners in Wales, UK",
-   "caveat": "Association, not cause. Odds, not risk, so never say 10 times more likely. The abstract gives no confidence interval, and an odds ratio this large from 568 patients is probably imprecise.",
+   "caveat": "Association, not cause. Odds, not risk, so never say 10 times more likely. The abstract gives no confidence interval, and an odds ratio this large from 568 patients is probably imprecise. Failure of previous operative treatment had an even larger odds ratio (13.57), so do not call lack of time the strongest factor.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the PubMed abstract, P < 0.05 only. Added that it was not the largest association."
+  },
+  {
+   "id": "c13",
+   "text": "The AAE is less sure than the ADA about an abscess that cannot be treated at that visit. Its 2017 statement says it is not known whether an antibiotic would help enough to justify a prescription, and suggests a stand-by prescription as one option.",
+   "number": null,
+   "quote": "In these cases, it is not known whether systemic antibiotic therapy would provide sufficient relief of symptoms and prevention of spread of infection to warrant a prescription, since etiology of the infection may not have been fully addressed.",
+   "where": "p.2 of the AAE PDF, 'Use of antibiotics in the absence of adequate debridement and surgical drainage'",
+   "source": "s5",
+   "population": "Endodontic infections when local debridement and drainage cannot be done at presentation, or may not be complete",
+   "caveat": "Expert guidance, two years older than the ADA guideline, which AAE experts helped write and the AAE publicly supported. The AAE website lists the statement as Under Review (December 2026). Call it uncertainty, not a recommendation against. The stand-by prescription is filled only if the patient sees signs of spreading infection.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Quote and stand-by prescription passage read on p.2 of the AAE PDF."
+  },
+  {
+   "id": "c14",
+   "text": "The European Society of Endodontology's 2023 guideline strongly recommends treating the tooth, not prescribing a systemic antibiotic, for emergency symptomatic pulpitis or apical periodontitis.",
+   "number": "Strong recommendation, expert-based evidence",
+   "quote": "For the emergency management of symptomatic pulpitis or apical periodontitis in a restorable tooth, we recommend either vital pulp treatment or root canal treatment, rather than extraction or systemic antibiotic prescription",
+   "where": "Expert consensus-based recommendation 3, p.22 of the repository PDF",
+   "source": "s9",
+   "population": "Patients with symptomatic pulpitis or apical periodontitis in a restorable tooth",
+   "caveat": "Strong recommendation, but the quality of evidence is stated as expert-based. The background text limits antibiotics to an adjunct with endodontic treatment in selected cases, including apical abscess with systemic involvement, apical abscess in medically compromised patients, and progressive infections.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Read in the University of Birmingham repository copy of the guideline."
+  },
+  {
+   "id": "c15",
+   "text": "The ADA's 2026 decision aid says antibiotics are added to dental treatment and never take its place.",
+   "number": null,
+   "quote": "Clinical Pearl: Antibiotics are adjunctive to — never a substitute for — definitive dental treatment.",
+   "where": "Clinical Pearl box, top of the one-page decision aid",
+   "source": "s8",
+   "population": "Immunocompetent adults with odontogenic or selected periodontal infections",
+   "caveat": "Expert guidance. This is a one-page aid based on a 2026 clinical practice statement, not a new guideline. The JADA article itself is paywalled and was not read.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. This is the most current ADA source and supports the closing line."
+  },
+  {
+   "id": "c16",
+   "text": "One 2026 trial points the other way: 60 adults with irreversible pulpitis had less pain for the first day after root canal treatment if they took an antibiotic beforehand. The difference was gone by 48 hours.",
+   "number": "n = 60",
+   "quote": "Post-operatively, during the first 24 hours, Group A (with antibiotics) reported consistently lower pain scores than Group B (without antibiotics).",
+   "where": "Results; Table 2",
+   "source": "s10",
+   "population": "60 healthy adults, vital mandibular first premolars with irreversible pulpitis, single-visit root canal treatment, one center in India",
+   "caveat": "Weak counter-evidence, better suited to the caption than the video. The control group got no placebo and no blinding is described, so expectation could explain a difference in self-reported pain. The paper contradicts itself on the drug: the abstract says one 500 mg dose of amoxicillin, the methods say amoxicillin-clavulanate twice daily for three days before treatment. Pain was already low in both groups at 24 hours (mean 0.40 vs 1.30 on a 0 to 10 scale). It tests pain after root canal treatment, not antibiotics for a toothache.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier as the main disagreeing trial found. Verified as an accurate report of what the paper says, not as a finding to rely on. It does not change the answer."
   }
  ],
  "sources": [
@@ -208,7 +260,7 @@
   {
    "id": "s5",
    "short": "AAE statement 2017, J Endod",
-   "full": "American Association of Endodontists. AAE Position Statement: AAE Guidance on the Use of Systemic Antibiotics in Endodontics. J Endod 2017;43(9):1409-1413",
+   "full": "American Association of Endodontists. AAE Position Statement: AAE Guidance on the Use of Systemic Antibiotics in Endodontics. J Endod 2017;43(9):1409-1413 (listed as Under Review on the AAE website, December 2026)",
    "design": "Specialty society position statement (expert guidance)",
    "n": "Not applicable",
    "followup": "Not applicable",
@@ -237,31 +289,68 @@
    "pmid": "26507098",
    "doi": "10.1111/cdoe.12199",
    "url": "https://pubmed.ncbi.nlm.nih.gov/26507098/"
+  },
+  {
+   "id": "s8",
+   "short": "ADA decision aid 2026",
+   "full": "American Dental Association. Antibiotic Stewardship: A Prescribing Decision Aid for Odontogenic and Selected Periodontal Infections in Immunocompetent Adults (Treatment, Not Prophylaxis). Updated August 31, 2026. Based on: ADA Council on Scientific Affairs. Antibiotic stewardship: balancing patient care and public health. Clinical Practice Statement. J Am Dent Assoc 2026;157(10):1236-1240",
+   "design": "Professional society decision aid based on a clinical practice statement (expert guidance)",
+   "n": "Not applicable",
+   "followup": "Not applicable",
+   "pmid": "42569978",
+   "doi": "10.1016/j.adaj.2026.07.013",
+   "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/resources/research/2026/ada_antibioticstewardship.pdf"
+  },
+  {
+   "id": "s9",
+   "short": "ESE S3 guideline 2023, Int Endod J",
+   "full": "Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: The European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J 2023;56 Suppl 3:238-295",
+   "design": "S3-level clinical practice guideline; the antibiotic recommendation is expert consensus",
+   "n": "Not applicable",
+   "followup": "Not applicable",
+   "pmid": "37772327",
+   "doi": "10.1111/iej.13974",
+   "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/207844217/iej.13974.pdf"
+  },
+  {
+   "id": "s10",
+   "short": "Talekar 2026, Bioinformation",
+   "full": "Talekar S, Arora S, Patil A, Bhagwat S, Khose A, Sachdev SS. Effect of pre-treatment systemic antibiotics on post-operative pain following single-visit root canal therapy in vital mandibular first premolars: A randomized controlled trial. Bioinformation 2026;22(5):2910-2915",
+   "design": "RCT, no placebo, blinding not described",
+   "n": "60",
+   "followup": "7 days",
+   "pmid": "42662313",
+   "doi": "10.6026/973206300222910",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13519428/"
   }
  ],
  "limits": [
   "The placebo evidence is tiny: one trial of 40 people for irreversible pulpitis, and three trials with 134 people for symptomatic apical periodontitis and apical abscess. Certainty is low to very low, so a modest benefit cannot be ruled out.",
   "There are no placebo trials of antibiotics without dental treatment for confirmed symptomatic apical periodontitis or acute apical abscess. The advice for when treatment is not available is panel judgment.",
   "The trials do not cover spreading infection or systemic involvement in any useful number. Advice to use antibiotics there is expert consensus, and Cochrane says placebo trials in higher risk patients are unlikely to be feasible or ethical.",
-  "The ADA recommendations are for immunocompetent adults. They do not settle care for children or immunocompromised patients, and extraction was outside the guideline's scope.",
+  "The ADA recommendations are for immunocompetent adults. They do not settle care for children or immunocompromised patients, and the 2019 guideline left out extraction and cellulitis.",
   "The US prescribing data have no diagnoses, include prophylaxis, and leave out dental specialists, so they cannot show how many prescriptions were appropriate.",
-  "The Welsh study is older, from one country, and only its abstract was read. Its associations do not show cause.",
+  "The Welsh study predates the ADA guideline, comes from one country, and only its abstract was read. Its associations do not show cause.",
   "The trials followed people for about a week. They cannot measure rare harms such as anaphylaxis or C. difficile infection, or any effect on resistance.",
-  "The ADA planned to update the 2019 guideline within five years. A PubMed and web search in December 2026 found no replacement, and the ADA's current antibiotics page still points to the 2019 guideline."
+  "The 2019 ADA guideline has not been replaced. In August 2026 the ADA added a clinical practice statement and a one-page decision aid that keep the same split for a localized abscess. The aid was read in full; the JADA statement is paywalled and was not.",
+  "The AAE's 2017 statement is listed as Under Review on the AAE website, so its wording may soon change."
  ],
  "do_not_say": [
   "Antibiotics do not work for toothache, or are proven useless. The trials are too small to prove no effect.",
   "Any version of no difference without the size of the trial or the word clear.",
-  "A localized abscess never needs antibiotics. That holds in the ADA guideline only when it can be treated the same day.",
+  "A localized abscess never needs antibiotics. In the ADA guidance that holds only when it can be treated at the same visit.",
   "Any swelling needs antibiotics.",
   "25 million unnecessary prescriptions, or any count of unnecessary US prescriptions. The data have no diagnoses.",
   "The ADA guideline failed, or had no effect. The study shows a flat rate, not a cause.",
   "Dentists short on time are 10 times more likely to prescribe. It is an odds ratio, and an association.",
   "65.6% of patients got an unnecessary antibiotic. The figure is a share of antibiotics prescribed.",
-  "Trismus alone means hospital. The AAE table lists trismus together with dyspnea and dysphagia, in patients who are getting worse after treatment.",
+  "Trismus means hospital admission. The ADA's 2026 aid says urgent referral to an emergency department or oral surgeon. Hospitalization is from the AAE table on patients who respond poorly after treatment.",
   "Pain was 6 out of 10 in both groups. The Cochrane figure is a summed change score, not a pain level.",
-  "Finish the whole course no matter what. The ADA guideline tells patients to stop 24 hours after symptoms resolve, with clinician follow-up.",
-  "Use clindamycin for penicillin allergy because the AAE lists it. The ADA's current advice is to avoid clindamycin when a safer option exists (ada.org/antibiotics).",
-  "Anything that applies this advice to immunocompromised patients or children, or that reads as telling a patient to stop or refuse a prescribed antibiotic."
+  "Finish the whole course no matter what. The 2019 ADA guideline says stop 24 hours after symptoms resolve, and the 2026 decision aid says 24 to 48 hours after systemic signs and symptoms resolve, with reevaluation within 3 days.",
+  "Use clindamycin for penicillin allergy because the AAE's 2017 statement calls it the first choice. The ADA's 2026 aid reserves it for when azithromycin is unsuitable, because of the C. difficile risk.",
+  "Anything that applies this advice to immunocompromised patients or children, or that reads as telling a patient to stop or refuse a prescribed antibiotic.",
+  "The ADA issued a new antibiotic guideline in 2026, or changed its answer. It issued a practice statement and a decision aid; the guideline is still the 2019 one.",
+  "The AAE says not to prescribe when the tooth cannot be treated. It says the benefit is not known.",
+  "Antibiotics before a root canal cut pain. The one 2026 trial that found this had no placebo and contradicts itself on which drug was given."
  ]
 }

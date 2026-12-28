@@ -1,0 +1,156 @@
+{
+ "slug": "07-one-visit-or-two",
+ "title": "Necrotic tooth: one visit or two?",
+ "cover_headline": "One visit or two?",
+ "cover_visual": "Two identical paper teeth side by side in one jaw, each with a red lesion at the root tip. The left canal is already filled orange. A gold calendar page printed VISIT 2 hangs on two rings in the gap between them, tilted mid-swing.",
+ "hero": "The gold VISIT 2 calendar page hanging between twin teeth, which stand for the same case treated in one visit or two. The page is the decision, so it changes every time the argument does: it swings in as the question, unfolds into the chalk-white calcium hydroxide ribbon it stands for, rips in half when the flare-up reviews disagree, tucks behind the guideline, and comes back whole only for the canal that stays wet. The twin teeth and their two red lesions stay alive throughout and always shrink in lockstep, so the main finding can be read with the sound off.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Does a second visit help a necrotic tooth heal?",
+   "tts": "Does a second visit help a necrotic tooth heal?",
+   "headline": "One visit or two?",
+   "visual": "Frame 1 is already moving. Two identical single-rooted teeth stand in one jaw, at x 300 and x 780, crowns near y 650 and root tips near y 1110, dark necrotic canals, equal red lesions (radius about 70) under each tip. Orange gutta-percha is already sliding down the left canal. On 'second visit' a gold calendar page printed VISIT 2 swings down on two rings in the gap at (540, 770). On 'heal' both lesions pulse once together.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2022 Cochrane review pooled ten trials of necrotic teeth and found no clear difference.",
+   "tts": "A twenty twenty-two Cochrane review pooled ten trials of necrotic teeth and found no clear difference.",
+   "headline": "Healing: no clear difference",
+   "visual": "On 'ten trials' ten small cream sheets flip up one after another into a single row along the lower bone (y 1275, x 110 to 970). The right canal gets its orange filling as the VISIT 2 page flips once. On 'no clear difference' bone-colored paper closes in around both red lesions in lockstep, leaving two patches of exactly the same small size.",
+   "number": "10 trials",
+   "number_label": "924 necrotic teeth",
+   "source": "Mergoni 2022, Cochrane",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Early pain after filling looked about the same too.",
+   "tts": "Early pain after filling looked about the same too.",
+   "headline": "Early pain: about equal",
+   "visual": "The camera eases up toward the crowns. On 'pain' two gold lightning bolts of the same size drop in, one above each tooth at y 700, and throb in time with each other. On 'same' they shrink together at the same rate and settle as two small matching bolts.",
+   "number": "72 h",
+   "number_label": "after filling, necrotic teeth",
+   "source": "Mergoni 2022, Cochrane",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "The case for waiting leans on a 1997 study: teeth that cultured clean before filling healed more often.",
+   "tts": "The case for waiting leans on a nineteen ninety-seven study: teeth that cultured clean before filling healed more often.",
+   "headline": "Why wait? Bacteria",
+   "visual": "New view. The two canals slide apart and each drops a paper point into a round cream culture dish, at x 310 and x 770, y 760. On 'cultured clean' the left dish stays empty while purple paper colonies pop up in the right one. On 'healed' a bone-colored column rises under each dish from one shared baseline, drawn to scale at 94 and 68.",
+   "number": "94%",
+   "number_label": "vs 68% if bacteria grew",
+   "source": "Sjögren 1997, Int Endod J",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "But across eight pooled studies, calcium hydroxide didn't reliably clear the bacteria.",
+   "tts": "But across eight pooled studies, calcium hydroxide didn't reliably clear the bacteria.",
+   "headline": "Not a reliable clean",
+   "visual": "The dish with colonies opens into a giant close-up of one canal, a tall dark channel about 260 px wide with two narrow side branches and purple microbes along the walls. The VISIT 2 page unfolds into a chalk-white ribbon of calcium hydroxide that spirals down the channel. On 'reliably' the ribbon stops, some microbes in its path fade, and a cluster tucked in the side branches keeps wriggling.",
+   "number": "8 studies",
+   "number_label": "257 cases, cultures",
+   "source": "Sathorn 2007, Int Endod J",
+   "claims": [
+    "c15"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Reviews clash on flare-ups: more with one visit in 2017, more with several in 2026.",
+   "tts": "Reviews clash on flare-ups: more with one visit in twenty seventeen, more with several in twenty twenty-six.",
+   "headline": "Reviews clash on flare-ups",
+   "visual": "Pull back to the twin teeth, now standing on two torn halves of the VISIT 2 page. On 'clash' the page rips down the middle between them. On '2017' a tall red and gold paper flame leaps up beside the one-visit tooth with a small 2017 tab. On '2026' that same flame jumps across the tear to the other tooth and its tab flips to 2026.",
+   "number": null,
+   "number_label": null,
+   "source": "Schwendicke 2017; Ohshima 2026",
+   "claims": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Harder teeth tend to get more visits, which may explain the newer result.",
+   "tts": "Harder teeth tend to get more visits, which may explain the newer result.",
+   "headline": "Harder teeth, more visits",
+   "visual": "The flame stays on the right. Small paper teeth file in from the left edge. On 'harder teeth' the ones with hooked roots and thin, narrowed canals turn away from the one-visit side and stack up under the flame, lifting it higher, while a straight-rooted one stops on the left. On 'explain' the flame shrinks to show the crooked pile it was standing on.",
+   "number": null,
+   "number_label": null,
+   "source": "Ohshima 2026, Int Endod J",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "For asymptomatic lesions, the 2023 European guideline recommends one visit.",
+   "tts": "For asymptomatic lesions, the twenty twenty-three European guideline recommends one visit.",
+   "headline": "European guideline: one visit",
+   "visual": "The pile slides away. On 'asymptomatic' the pain bolt beside the left tooth folds shut and its small red lesion sits still. A thick blue booklet with a gold spine slides in at (560, 960) and opens like a pop-up card with the left tooth standing on its fold. On 'one visit' the torn half of the VISIT 2 page tucks behind the cover and a gold check lands on the crown.",
+   "number": "3 trials",
+   "number_label": "behind its pooled estimate",
+   "source": "Duncan 2023, ESE guideline",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "But finding no difference isn't proof they're equal. Seven of those ten trials had a high risk of bias.",
+   "tts": "But finding no difference isn't proof they're equal. Seven of those ten trials had a high risk of bias.",
+   "headline": "Not proof they're equal",
+   "visual": "The ten cream sheets from the second beat fly back and lock end to end as planks of a footbridge between the two crowns, spanning x 300 to 780 at y 800. On 'seven' exactly seven planks flip over one by one to a frayed amber back while three stay cream. The bridge sags in the middle and sways but holds.",
+   "number": "7 of 10",
+   "number_label": "trials at high risk of bias",
+   "source": "Mergoni 2022, Cochrane",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "With clean, dry canals and no acute symptoms, finishing today is reasonable. If they stay wet, dress and rebook.",
+   "tts": "With clean, dry canals and no acute symptoms, finishing today is reasonable. If they stay wet, dress and rebook.",
+   "headline": "Dry: finish. Wet: rebook.",
+   "visual": "The bridge drops away and the opening picture returns. On 'dry' a cream paper point lifts out of the left canal unmarked, orange fills the canal from the tip up and a gold cap closes the crown. On 'wet' the paper point from the right canal comes out with a blue, soaked tip. On 'dress' the chalk-white ribbon drops into that canal, and on 'rebook' the VISIT 2 page, whole again, swings back onto its rings beside that tooth. Hold.",
+   "number": null,
+   "number_label": null,
+   "source": "Duncan 2023; Tsai 2026",
+   "claims": [
+    "c7",
+    "c16",
+    "c15"
+   ]
+  }
+ ],
+ "ig_caption": "Does a second visit help a necrotic tooth heal?\n\nTrials haven't shown that it does. The 2022 Cochrane review pooled ten trials of necrotic teeth (924 teeth) and found no clear difference in radiographic failure: RR 0.83, 95% CI 0.61 to 1.14. Pain in the first 72 hours after filling was similar too (RR 0.97).\n\nWhy wait at all? In a 1997 study of 55 teeth, 94% healed when no bacteria grew before filling and 68% when they did. All were treated in one visit, so it never compared visits. A 2007 meta-analysis found that calcium hydroxide didn't significantly cut positive cultures.\n\nFlare-ups: a 2017 meta-analysis found more with one visit, on evidence its authors called very weak. A 2026 one found more with several, where harder cases may be part of the reason.\n\nThe 2023 European guideline strongly recommends one visit for asymptomatic apical periodontitis after adequate treatment. Its estimate pools three trials.\n\nLimits: seven of Cochrane's ten trials were at high risk of bias, and no difference found isn't proof of equivalence. Across all teeth, vital ones included, pain in the first week was more common after one visit. A 2026 CBCT trial (42 completed) was too small to settle healing. None of this covers acute infection or medically complex patients.\n\nAt the chair: clean, dry, no acute symptoms, one visit is reasonable. Canals that stay wet get calcium hydroxide and a second visit.\n\nRefs\nSjögren et al., Int Endod J 1997\nSathorn et al., Int Endod J 2007\nSchwendicke and Göstemeyer, BMJ Open 2017\nMergoni et al., Cochrane 2022\nDuncan et al., Int Endod J 2023\nOhshima et al., Int Endod J 2026\nSabeti et al., J Endod 2026\nTsai and Kim, J Endod 2026\n\n#endodontics #rootcanal #dentalresident #endodontist #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Sjögren 1997, Sathorn 2007, Tsai 2026 and Sabeti 2026. An erratum to Sjögren 1997 exists and its content was not seen.",
+  "'No clear difference' is Cochrane's necrotic-tooth subgroup for radiographic FAILURE (RR 0.83, 0.61 to 1.14). It has no GRADE rating of its own. Never present 0.83 as a 17% benefit.",
+  "Early pain means the first 72 hours after filling in necrotic teeth, so pain between visits isn't counted. Across all teeth the same review found more first-week pain after one visit (RR 1.55, 1.14 to 2.09). That is in the caption and not the narration.",
+  "Sjögren 1997 treated every tooth in one visit. It links bacteria at filling with healing and does not compare visits. 'The case for waiting leans on' is a simplification of the authors' inference. A 39-patient 2002 trial (Peters and Wesselink) found that a positive culture did not influence outcome.",
+  "'Didn't reliably clear the bacteria' stands for a pooled risk difference of -21% (95% CI -47% to 6%, P = .12) in before-and-after studies. The estimate leans toward some effect, so don't shorten it to 'calcium hydroxide doesn't work'.",
+  "The canal close-up in b5 is schematic. The number of microbes left is not data.",
+  "Flare-ups: the 2017 result lost significance when one trial was removed. The 2026 result is mostly non-randomized and low certainty. Both cover mixed diagnoses, not only necrotic teeth.",
+  "The ESE recommendation is graded strong but its estimate rests on three pooled trials. The largest reported no significant difference in its own abstract (Paredes-Vieyra 2012, 96.6% vs 89.0%, P = .05). It covers asymptomatic apical periodontitis with adequate clinical procedures only.",
+  "'If they stay wet, dress and rebook' is practice-based. It rests on a US survey (92.6% chose multiple visits when canals could not be dried, 14.5% response rate) and not on outcome trials.",
+  "The 2026 CBCT trial is in the caption only. Don't post its 50% vs 25% strict-healing figure without P = .121 and the 86.4% vs 90% loose result."
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "question": "A tooth does not respond to cold, or to the electric pulp tester. Which test do you trust more, and does no response mean the pulp is necrotic?",
- "bottom_line": "Test with cold first and add the electric pulp test: when both agree the answer is usually right, and when they disagree neither one settles it. No response means the nerve did not answer; it raises the probability of necrosis but does not prove it, least of all in the first months after trauma, so look for a second sign before opening the tooth.",
- "tension": "A 28-study meta-analysis scores cold and the electric pulp test (EPT) almost level on overall accuracy, yet they fail in opposite directions: EPT misses more necrotic pulps, while cold more often gets no answer from a vital one. A direct comparison in 656 patients breaks the near-tie clearly in favor of cold. Pulse oximetry and laser Doppler beat both in the pooled data because they look for blood flow and not nerve response, but the 2023 European guideline says no eligible dental pulse oximeter is on the market, and one laser Doppler study in children found it could not tell vital from non-vital teeth. Viewers care because an irreversible procedure often hangs on a tooth that said nothing.",
+ "bottom_line": "Start with cold and add the electric pulp test: when both agree the answer is usually right, and when they disagree neither one settles it, so look for a second sign before opening the tooth. No response means the nerve did not answer, which raises the probability of necrosis without proving it; in the first months after trauma it is a warning to recheck the tooth, and not a diagnosis on its own.",
+ "tension": "A 28-study meta-analysis scores cold and the electric pulp test (EPT) almost level on overall accuracy, but they make different mistakes: EPT gets a response from more necrotic pulps, while cold more often gets silence from a vital one. The first half of that holds in most studies that ran both tests. The second half does not: some found EPT better on vital teeth (Weisleder 2009, Ghouth 2019), others found cold better (Jespersen 2014, Patro 2022). After trauma the sources also split on what silence means: one cohort of 121 teeth found an early lack of response was not associated with later necrosis, while two larger cohorts (469 and 404 incisors) found it raised the risk many times over, yet even in the highest-risk group reported, about 45% of the silent teeth did not go on to necrosis. Pulse oximetry and laser Doppler score higher because they look for blood flow and not nerve response, but the 2023 European guideline says no eligible dental pulse oximeter is on the market. Viewers care because an irreversible procedure often hangs on a tooth that said nothing.",
  "claims": [
   {
    "id": "c1",
@@ -11,36 +11,36 @@
    "where": "Abstract, Results and Conclusions. Values are listed in the order cold, EPT, heat, laser Doppler, pulse oximetry",
    "source": "s1",
    "population": "Teeth from 28 clinical studies with pulp status confirmed by histology, access cavity inspection, or an existing root filling (for non-vital teeth)",
-   "caveat": "Mostly indirect comparison: the tests were not all run on the same teeth. Accuracy is adjusted to a standardized 42.8% prevalence of non-vital pulps (per the Evidence-Based Dentistry commentary, PMID 30903124). Nearly all included studies were rated low quality (see limits). Abstract only; full text is paywalled. Certainty (our reading): low.",
+   "caveat": "The abstract does not say that cold and EPT were compared on the same teeth, so treat this as an indirect comparison. A later review (Patro 2022, s12) also notes that this one did not compare blood-flow tests with sensibility tests directly. Accuracy is adjusted to a standardized 42.8% prevalence of non-vital pulps (per the Evidence-Based Dentistry commentary, PMID 30903124). Heterogeneity was significant for cold, heat and EPT, and nearly all included studies were rated low quality (see limits). Abstract only; full text is paywalled. Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Re-opened the PubMed abstract: 28 studies, adjusted accuracy 0.84, 0.82, 0.72, 0.97, 0.97 confirmed in the stated order. Prevalence of 42.8% and 'all but three studies ... low quality' confirmed in PMID 30903124. No correction or retraction found on Crossref."
   },
   {
    "id": "c2",
-   "text": "The two tests fail in opposite directions. With a necrotic pulp, cold was correct 87% of the time and EPT only 72%, so EPT still got a response from more than one in four necrotic teeth. With a vital pulp, EPT was correct 93% of the time and cold 84%.",
+   "text": "In the 2018 pooled data the two tests make opposite mistakes. With a necrotic pulp, cold was correct 87% of the time and EPT only 72%, so EPT still got a response from more than one in four necrotic teeth. With a vital pulp, EPT was correct 93% of the time and cold 84%.",
    "number": "87% vs 72%",
    "quote": "EPT showed high accuracy when testing vital teeth (specificity = 0.93) but low accuracy when assessing nonvital teeth (sensitivity = 0.72). CPT had moderate accuracy when evaluating vital (specificity = 0.84) and nonvital (sensitivity = 0.87) teeth.",
    "where": "Abstract, Conclusions",
    "source": "s1",
    "population": "As c1",
-   "caveat": "Sensitivity here means detecting a non-vital pulp by NO response. 'More than one in four' is 1 minus 0.72. 95% CIs, taken from the Dental Elf summary (s10): cold sensitivity 0.810 to 0.909 and specificity 0.773 to 0.895; EPT sensitivity 0.647 to 0.783 and specificity 0.877 to 0.959. The missed-necrosis weakness of EPT is the firmer half. The EPT advantage in vital teeth is NOT consistent: Jespersen 2014 (c3) found EPT specificity 0.74, and a 2022 meta-analysis of paired studies (Patro, PMC9367848) also pooled it at 0.74 against 0.82 for cold. Certainty (our reading): low.",
+   "caveat": "Sensitivity here means detecting a non-vital pulp by NO response. 'More than one in four' is 1 minus 0.72. 95% CIs from the Dental Elf summary (s10): cold sensitivity 0.810 to 0.909 and specificity 0.773 to 0.895; EPT sensitivity 0.647 to 0.783 and specificity 0.877 to 0.959. The missed-necrosis weakness of EPT is the firmer half (see c14). The EPT advantage in vital teeth is NOT consistent. For it, correct in vital teeth: Weisleder 2009, EPT 92% and cold 76% (figures via s19, because that paper defines sensitivity the other way round); Ghouth 2019 in children (s9), EPT 89.2% to 97.6% and cold 73% to 81.1%; and, by a small margin, Priya 2026 (s18), 84% and 80%. Level: Petersson 1999, 93% each; Villa-Chávez 2013, 100% each; Farid 2015, 88% each. Against it: Jespersen 2014, EPT 74% and cold 90%; Almutairi 2021 (30 crowned teeth), 72% and 86%; Patro 2022, EPT 74% (five studies) and cold 82% (three studies). Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract confirmed (EPT 0.72 and 0.93; cold 0.87 and 0.84). CIs confirmed on the Dental Elf page. Reworded: this was stated as a settled fact, and studies that ran both tests split on the vital-tooth half, so the claim is now tied to the pooled data. Checked against eight single studies and one later meta-analysis."
   },
   {
    "id": "c3",
-   "text": "In a direct clinical comparison with 656 patients, cold spray was right 90% of the time and the electric pulp test 75%.",
+   "text": "In one US endodontic clinic, in a study of 656 patients, cold spray was right 90% of the time and the electric pulp test 75%.",
    "number": "90% vs 75%",
    "quote": "Data were collected from 656 patients seen in the University of Iowa College of Dentistry Endodontic graduate clinic. [...] The Endo Ice results showed accuracy, 0.904; sensitivity, 0.916; specificity, 0.896; positive predictive value, 0.862; and negative predictive value, 0.937. The EPT results showed accuracy, 0.75; sensitivity, 0.84; specificity, 0.74; positive predictive value, 0.58; and negative predictive value, 0.90.",
    "where": "Abstract, Methods and Results",
    "source": "s4",
    "population": "Patients in one US endodontic graduate clinic; vital tissue in the pulp chamber was the reference",
-   "caveat": "One center, teeth already referred to endodontics. The reported predictive values imply different proportions of necrotic teeth for the two tests (our back-calculation: about 41% for cold, 30% for EPT), so EPT was probably not done on every tooth and this may not be a strictly paired comparison. Say 'the same clinic', not 'the same teeth'. The authors called both tests accurate and reliable. Certainty (our reading): low to moderate.",
+   "caveat": "One center, teeth already referred to endodontics. The reported predictive values imply different proportions of necrotic teeth for the two tests (our back-calculation: about 41% for cold, 30% for EPT), so EPT was probably not done on every tooth and this may not be a strictly paired comparison. Say 'the same clinic', never 'the same teeth'. Other studies found a much smaller gap: 85% and 84% in 75 patients (Farid 2015, PMID 27004343). Three found EPT ahead: teeth with endodontic-periodontal lesions (s18: EPT sensitivity 88% and specificity 84%, cold 85% and 80%), children's incisors (s9, see c12), and traumatized teeth at the final visit (c9). One small study found a wider gap in favor of cold: 87% and 67% in 30 crowned teeth (Almutairi 2021, PMC8461491). The authors called both tests accurate and reliable. Certainty (our reading): low to moderate.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract confirmed: accuracy 0.904 and 0.75, 656 patients. Reworded: 'direct clinical comparison' implied the same teeth, which the abstract does not show. Recomputed the implied prevalence (41% cold, 30% EPT); the reported EPT figures would also give an accuracy of 77%, not 75%, so the EPT numbers do not reconcile exactly. This is one of the widest gaps found, so do not present it as typical."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results",
    "source": "s3",
    "population": "150 patients starting root canal treatment in a US undergraduate clinic; blood in the pulp chamber at access was the reference",
-   "caveat": "Three tests were used: carbon dioxide snow, tetrafluoroethane spray and EPT. 'Mixed' therefore means any disagreement among the three, not only cold against EPT. The number of teeth in the mixed group is not in the abstract. All teeth were already planned for root canal treatment. Certainty (our reading): low, one study.",
+   "caveat": "Three tests were used: carbon dioxide snow, tetrafluoroethane spray and EPT. 'Mixed' therefore means any disagreement among the three, not only cold against EPT. The number of teeth in the mixed group is not in the abstract. All teeth were already planned for root canal treatment. The 90% also means one in ten teeth silent to all three tests was vital. Related: in 175 teeth with endodontic-periodontal lesions (s18), calling a pulp necrotic only when all four tests agreed (cold, heat, EPT and pulse oximetry) was right for 97.3% of vital teeth but caught only 68% of necrotic ones. Against: in 30 crowned teeth (Almutairi 2021, PMC8461491) agreement between cold and EPT did not beat the single tests. Certainty (our reading): low, one study.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract confirmed word for word. The mixed group's size is still unknown because the full text is paywalled. Agreement as a principle has some support elsewhere and one small study against it; both are now in the caveat."
   },
   {
    "id": "c5",
@@ -63,10 +63,10 @@
    "where": "Results, Single tests; Table 2: PPV 81 (95% CI 76 to 85), NPV 88 (84 to 92), sensitivity 89 (85 to 92), specificity 80 (75 to 84)",
    "source": "s5",
    "population": "Adults aged 19 to 70 needing primary root canal treatment, 46 general dentists and 16 endodontists in the US and Scandinavia; 49% of pulps were non-vital",
-   "caveat": "'One in five' is 100 minus 81. Every tooth was already planned for root canal treatment and half had non-vital pulps, so the 81% would be lower in routine screening of unsuspicious teeth. The same dentist did the test and judged the bleeding, unblinded. Specificity was lower at age 50 and over (72%, CI 64 to 79) than under 50 (85%, CI 79 to 89) (Table 4). Few trauma cases. Certainty (our reading): moderate for everyday use.",
+   "caveat": "'One in five' is 100 minus 81. Every tooth was already planned for root canal treatment and half had non-vital pulps, so the 81% would be lower in routine screening of unsuspicious teeth. The same dentist did the test and judged the bleeding, unblinded; there was no set technique. Vital pulps were read correctly less often by general dentists (specificity 66%, CI 57 to 73) than by endodontists (89%, CI 84 to 93), and less often at age 50 and over (72%, CI 64 to 79) than under 50 (85%, CI 79 to 89) (Table 4). Case mix may explain part of both gaps. Few trauma cases. EPT was not studied. Certainty (our reading): moderate for everyday use.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Full text re-read (PMC4884138). Quote, Table 2 and the age split in Table 4 all confirmed. The cold-test rows cover 702 of the 708 teeth. Added the endodontist versus general dentist split from Table 4."
   },
   {
    "id": "c6",
@@ -78,8 +78,8 @@
    "population": "Patients suspected of having pulpitis",
    "caveat": "The recommendation is framed for suspected pulpitis, not for trauma. The guideline panel judged that pooling was inappropriate because the studies were so different: 'calculation of effect sizes and confidence intervals was regarded as inappropriate'. That is a direct contrast with the neat pooled percentages in c1 and c2. Certainty: low (GRADE, as published).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Guideline PDF re-opened: recommendation wording, Weak grade, Low certainty, 12 studies and 3,035 teeth confirmed on printed p. 25; the sentence declining to pool is on the same page. No later version or correction found."
   },
   {
    "id": "c7",
@@ -89,36 +89,36 @@
    "where": "Section 5.1, Sensibility tests (open copy hosted by the AAPD). Reference numbers removed from the quote",
    "source": "s6",
    "population": "Traumatized permanent teeth",
-   "caveat": "Consensus guideline. The 'not conclusive' sentence is about traumatized teeth; outside trauma, no response is much more informative (see c4 and c5). The guideline still advises testing at the first visit and at every follow-up.",
+   "caveat": "Consensus guideline. The 'not conclusive' sentence is about traumatized teeth; outside trauma, no response is much more informative (see c4 and c5). The same section adds that 'Initial testing is also a good predictor for the long-term prognosis of the pulp', which fits c15. It advises testing at the first visit and at every follow-up.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Section 5.1 re-read in the AAPD-hosted copy; quote exact apart from the removed reference numbers. Added the guideline's own counterweight sentence. A newer trauma guideline exists (AAE 2026, see limits) and could not be read."
   },
   {
    "id": "c8",
-   "text": "After trauma the nerve can stay silent for months while the blood supply survives. In 17 recently traumatized incisors, none responded to cold or EPT on the day of testing, 29% responded at 28 days, and 94% at three months. Pulse oximetry read vital from the first day.",
+   "text": "After trauma the nerve can stay silent for months while the blood supply survives. In 17 recently traumatized incisors, none responded to thermal or electric testing on day 0, 29% responded at 28 days, 82% at two months, and 94% at three months. Pulse oximetry read vital from the first day.",
    "number": "0% to 94%",
    "quote": "The proportion of recently traumatized teeth showing a positive responsiveness in thermal/electric pulp tests increased from no teeth showing responsiveness on day 0 to 29.4% teeth on the 28th day, 82.35% of teeth at 2 months, and 94.11% teeth at 3 months. However, pulse oximeter gave positive vitality readings that remained constant over the study period from day 0 to 6 months in all patients.",
    "where": "Abstract",
    "source": "s7",
    "population": "17 recently traumatized maxillary incisors, followed for 6 months",
-   "caveat": "Only 17 teeth, and all had positive oximeter readings throughout, so this shows how long the nerve can stay silent in teeth that keep their blood supply. It is NOT the recovery rate for all injured teeth. Injury types are not in the abstract. Certainty (our reading): very low to low, small single study, though IADT cites it and c9 points the same way.",
+   "caveat": "Only 17 teeth, and all had positive oximeter readings throughout, so this shows how long the nerve can stay silent in teeth that keep their blood supply. It is NOT the recovery rate for all injured teeth, and it must not be used to suggest that silence after trauma is harmless (see c15). Injury types are not in the abstract. Certainty (our reading): very low to low, small single study, though IADT cites it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE for trauma. Abstract confirmed. 94% is 16 of 17 teeth. 'On the day of testing' changed to 'on day 0' to match the source."
   },
   {
    "id": "c9",
-   "text": "In 121 traumatized front teeth followed for at least two years or until necrosis was diagnosed, a response soon after the injury was a good sign of vitality, but a lack of response was not linked to later necrosis.",
+   "text": "In one cohort of 121 traumatized front teeth followed for at least two years or until necrosis was diagnosed, 52 teeth gave no response at the first visit but showed no other sign of necrosis. A response soon after the injury was a good sign of vitality, while a lack of response was not associated with later necrosis.",
    "number": "52 of 121",
    "quote": "At the first appointment, 68 teeth responded positively to sensibility tests, one tooth was necrotic and 52 teeth did not respond to sensibility tests but showed no other signs of necrosis. [...] While a positive response shortly after trauma was a good predictor of vitality, a lack of response was not associated with subsequent necrosis.",
    "where": "Abstract, Results",
    "source": "s8",
    "population": "121 permanent anterior teeth in 78 patients at a Brazilian dental trauma clinic",
-   "caveat": "52 of 121 is the number with no response and no other sign of necrosis at the first visit. Type of injury mattered: displaced teeth that did not respond tended to develop necrosis (P = 0.008), so silence plus displacement needs close follow-up. The authors tell clinicians to look for more before treating: 'The clinician must be aware of additional signs of crown discoloration and radiographic changes before initiating endodontic treatment.' In this trauma cohort EPT was the more accurate test at the final visit (89% against 77.9% for cold), which runs against c3. Certainty (our reading): low.",
+   "caveat": "CONTRADICTED by two larger Danish cohorts (c15), where no response to EPT at the first examination raised the risk of necrosis several-fold. Even here the type of injury mattered: displaced teeth that did not respond tended to develop necrosis (P = 0.008). The authors tell clinicians to look for more before treating: 'The clinician must be aware of additional signs of crown discoloration and radiographic changes before initiating endodontic treatment.' EPT was the more accurate test at the final visit (89% against 77.9% for cold), which runs against c3; shortly after trauma both were poor (57.6% and 55.9%). Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "USE ONLY WITH c15. Abstract confirmed, but this was the file's only outcome evidence for silence after trauma, and larger cohorts contradict it. Reworded to report an association in one cohort and added the conflict."
   },
   {
    "id": "c10",
@@ -128,23 +128,23 @@
    "where": "Abstract, Results",
    "source": "s1",
    "population": "As c1",
-   "caveat": "Small studies, often comparing clearly healthy teeth with root-filled teeth, which flatters a test. The 95% CI for pulse oximetry sensitivity is wide: 0.796 to 0.997 (Dental Elf summary, s10). Always pair this with c11 or c12. Certainty (our reading): low.",
+   "caveat": "Mostly small, low-quality studies; some compared healthy teeth with root-filled teeth, which flatters a test. The 95% CI for pulse oximetry sensitivity is wide: 0.796 to 0.997 (Dental Elf summary, s10). In traumatized teeth, a 2019 systematic review (Lima, J Endod, PMID 30878165, abstract) favored blood-flow tests in all five studies but found high risk of bias and called for better trials. Always pair this with c11 or c12. Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Abstract and CIs confirmed. Reworded the comment on study design, which was not in the cited sources as written."
   },
   {
    "id": "c11",
-   "text": "Pulse oximetry is not a chairside option for most clinicians yet: the 2023 European guideline says no eligible commercial dental device is available and that using one would be off-label.",
+   "text": "Pulse oximetry is not a chairside option for most clinicians yet: the 2023 European guideline says eligible commercial devices are not available and that using one on a tooth would be off-label.",
    "number": "",
    "quote": "eligible commercially available devices for this specific test are currently not available. Therefore, at the moment, application of pulse oximetry would represent an off-label use and require modification of a probe for dental purposes.",
    "where": "R1.1, Applicability, printed p. 26 of the open repository copy (PDF p. 27)",
    "source": "s2",
    "population": "Not applicable",
-   "caveat": "Written in 2023 from a European perspective. Newer adapted sensors have been studied (for example a 2025 J Endod smartphone oximeter study, PMID 40921351, 30 affected premolars), but we found no source showing routine dental availability.",
+   "caveat": "Written in 2023 from a European perspective. Adapted sensors are still being studied (for example a 2025 J Endod smartphone oximeter study, PMID 40921351, 30 affected premolars). We found no source showing routine dental availability, but did not search regulatory databases.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Confirmed on printed p. 26. IADT 2020 section 5.2 says the same about the lack of dental sensors. A web search in December 2026 found no cleared dental pulse oximeter, but it was not a regulatory database search."
   },
   {
    "id": "c12",
@@ -154,23 +154,62 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s9",
    "population": "74 children aged 8 to 16 with one root-treated or extirpated maxillary incisor and a vital tooth on the other side",
-   "caveat": "One study in children, with one device and cut-off. Published after the search date of the 2018 meta-analysis, so it is not in the 97%. Certainty (our reading): low to moderate for this setting.",
+   "caveat": "One study in children, with one device and cut-off. The abstract also reports a significant difference in average Flux values between vital and non-vital teeth, so the failure is in classifying the individual tooth. Published after the search date of the 2018 meta-analysis, so it is not in the 97%. Certainty (our reading): low to moderate for this setting.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SIDE POINT, not needed for cold versus EPT. Abstract confirmed."
   },
   {
    "id": "c13",
-   "text": "A tooth with a necrotic canal can still answer to cold. In 1,488 teeth, the only responses to cold among pulpless or diseased teeth came from multirooted teeth that probably still had vital tissue in at least one canal.",
-   "number": "1,488 teeth",
+   "text": "A multirooted tooth with disease in one canal can probably still answer to cold. In a study of 60 adults, the only responses to cold among teeth that were root-filled, under root canal treatment or had an apical radiolucency came from multirooted teeth that probably still had vital tissue in at least one canal.",
+   "number": "",
    "quote": "This study investigated the positive and negative responses of 1488 teeth in 60 patients to two electric pulp testers and a cold thermal pulp test. [...] the only false positive responses to cold in the three subgroups were in multirooted teeth with probable vital tissue remaining in at least one canal",
    "where": "Abstract, findings (a) to (c)",
    "source": "s11",
    "population": "1,488 teeth in 60 adults; three subgroups were root canal treated, under treatment, or had a confirmed apical radiolucency",
-   "caveat": "In this paper 'false positive' means a diseased tooth that DID respond, the reverse of its meaning in the meta-analyses. An older study (1994). 'Probable' vital tissue is the authors' inference. Certainty (our reading): low.",
+   "caveat": "In this paper 'false positive' means a diseased tooth that DID respond, the reverse of its meaning in the meta-analyses. 1,488 is the total number of teeth tested, not the number diseased. The paper also explains part of EPT's weakness: when a response at a reading above the patient's own gingival reading was counted as no response, the difference in such errors between cold and EPT was no longer significant (p = 0.07). An older study (1994). Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Abstract confirmed. Softened 'can still answer' because remaining vital tissue is the authors' inference, and removed 1,488 as the headline number: it is all teeth tested, and the abstract does not say how many were diseased."
+  },
+  {
+   "id": "c14",
+   "text": "In most studies that ran both tests on the same set of teeth, EPT missed more necrotic pulps than cold did. In a 2013 study of 110 teeth, cold identified 88% of the necrotic pulps and EPT 76%.",
+   "number": "88% vs 76%",
+   "quote": "A total of 110 teeth were tested: 60 teeth with vital pulp and 50 teeth with necrotic pulps (disease prevalence of 45%). [...] The sensitivities of the diagnostic tests were 0.88 for the cold test, 0.86 for the heat test, and 0.76 for the electrical test, and the specificity was 1.0 for all 3 tests.",
+   "where": "Abstract, Methods and Results",
+   "source": "s13",
+   "population": "110 teeth, 50 with necrotic pulps; direct pulp inspection was the reference",
+   "caveat": "Same direction in necrotic teeth elsewhere: Petersson 1999 (s14, 75 teeth) 83% and 72%; Weisleder 2009 (150 teeth, via s19) 92% and 75%; Almutairi 2021 (30 crowned teeth, EPT bridged to the root) 87% and 66%. Nearly level in Farid 2015 (75 patients): 84% and 82%. Exceptions, with EPT slightly ahead: Priya 2026 in teeth with endodontic-periodontal lesions (s18), 85% for cold and 88% for EPT; Ghouth 2019 in children (s9), 81.1% to 91.9% and 83.8% to 94.6%. Patro 2022 (s12) pooled both at 79%, but from different sets of studies; in the three studies there that ran both tests, our own count from its Table 3 is 71 of 90 (79%) for cold and 62 of 90 (69%) for EPT. No confidence intervals in the abstract. This is our narrative count, not a systematic one. Both tests read every vital tooth correctly here (specificity 1.0), which other studies do not reproduce. Certainty (our reading): low to moderate.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE. ADDED by verifier: head-to-head support for the firmer half of c2. Abstracts of s13, s14, s9 and Farid 2015 and full texts of s12, s18 and Almutairi 2021 opened; Weisleder figures read on the UTHSCSA page and matched to the values quoted in PMC8272274."
+  },
+  {
+   "id": "c15",
+   "text": "After trauma, silence is a warning sign even though it is not proof. In a Danish cohort of 469 incisors with concussion injuries, mature teeth that also had a crown fracture and gave no response to EPT at the first visit had a 55% risk of pulp necrosis, so roughly 45% of them did not go on to necrosis.",
+   "number": "55%",
+   "quote": "no response to EPT at the initial examination [hazard ratio 30.7 (95% CI: 7.7-121), P < 0.0001]. [...] If the tooth had both a crown fracture and gave no response to EPT, the risk further increased to 55.0% (95% CI: 34.3-75.8).",
+   "where": "Abstract, Results",
+   "source": "s15",
+   "population": "469 permanent incisors with concussion in 358 patients; the 55% applies to teeth with a crown fracture and no response to EPT, which from the context means mature teeth with no pulp exposure",
+   "caveat": "Directly contradicts c9. The size of the 55% subgroup and the length of follow-up are not in the abstract, and the CI is wide (34.3 to 75.8). 'Roughly 45%' is our subtraction. A companion cohort of 404 incisors with subluxation agrees: no response to EPT raised the hazard of necrosis in mature teeth (hazard ratio 8, 95% CI 3.3 to 19.5) and immature teeth (21, 2.5 to 172.5) (s16). Tested with EPT, not cold. Do not speak the hazard ratios as absolute risk. If the diagnosis of necrosis relied partly on the lack of response, the link would be inflated; the abstract does not say. Association, not causation. Certainty (our reading): low to moderate.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE for trauma. ADDED by verifier: the strongest evidence found against the original file's trauma message."
+  },
+  {
+   "id": "c16",
+   "text": "A 2026 scoping review of 78 studies concluded that cold testing was generally more reliable than the electric pulp test, particularly in traumatized and restored teeth, and that results should be read together with clinical and radiographic findings.",
+   "number": "78 studies",
+   "quote": "Of 2679 records identified, 78 studies were included. [...] Cold testing was generally more reliable than electric pulp testing, particularly in traumatized and restored teeth. [...] Test results should be interpreted together with clinical and radiographic findings.",
+   "where": "Abstract, Study selection and Conclusions",
+   "source": "s17",
+   "population": "Studies of how trauma and orthodontic, surgical, periodontal and restorative treatment affect pulp tests in human teeth",
+   "caveat": "A scoping review maps the literature; the abstract reports no pooled accuracy and no study quality rating, so this is the authors' summary and not a measured effect. For traumatized teeth it conflicts with c9, where EPT was more accurate at the final visit. Certainty (our reading): low.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE. ADDED by verifier: the newest review found (November 2026). Abstract only."
   }
  ],
  "sources": [
@@ -200,8 +239,8 @@
    "id": "s3",
    "short": "Weisleder 2009, J Am Dent Assoc",
    "full": "Weisleder R, Yamauchi S, Caplan DJ, Trope M, Teixeira FB. The validity of pulp testing: a clinical study. J Am Dent Assoc. 2009;140(8):1013-7.",
-   "design": "Clinical diagnostic accuracy study, direct pulp inspection as reference (core source)",
-   "n": "150 patients",
+   "design": "Clinical diagnostic accuracy study, direct pulp inspection as reference (core source). Defines sensitivity as a response in a vital tooth, the reverse of the other studies",
+   "n": "150 patients (150 teeth per s19)",
    "followup": "None (cross-sectional)",
    "pmid": "19654254",
    "doi": "10.14219/jada.archive.2009.0312",
@@ -255,7 +294,7 @@
    "id": "s8",
    "short": "Bastos 2014, Dent Traumatol",
    "full": "Bastos JV, Goulart EM, de Souza Cortes MI. Pulpal response to sensibility tests after traumatic dental injuries in permanent teeth. Dent Traumatol. 2014;30(3):188-92.",
-   "design": "Clinical cohort (supporting source)",
+   "design": "Clinical cohort (supporting source; contradicted by s15 and s16)",
    "n": "121 teeth in 78 patients",
    "followup": "At least 24 months or until necrosis was diagnosed",
    "pmid": "24112609",
@@ -266,7 +305,7 @@
    "id": "s9",
    "short": "Ghouth 2019, J Endod",
    "full": "Ghouth N, Duggal MS, Kang J, Nazzal H. A Diagnostic Accuracy Study of Laser Doppler Flowmetry for the Assessment of Pulpal Status in Children's Permanent Incisor Teeth. J Endod. 2019;45(5):543-548.",
-   "design": "Cross-sectional diagnostic accuracy study (core source, disagrees with the pooled estimate)",
+   "design": "Cross-sectional diagnostic accuracy study (supporting source, disagrees with the pooled estimate for laser Doppler; also gives cold and EPT on the same teeth)",
    "n": "74 children",
    "followup": "None (cross-sectional)",
    "pmid": "30879774",
@@ -289,11 +328,99 @@
    "short": "Peters 1994, J Endod",
    "full": "Peters DD, Baumgartner JC, Lorton L. Adult pulpal diagnosis. I. Evaluation of the positive and negative responses to cold and electrical pulp tests. J Endod. 1994;20(10):506-11.",
    "design": "Clinical study (supporting source, explains false responses)",
-   "n": "1,488 teeth in 60 patients",
+   "n": "1,488 teeth in 60 patients (number diseased not in the abstract)",
    "followup": "None (cross-sectional)",
    "pmid": "7714424",
    "doi": "10.1016/S0099-2399(06)80048-8",
    "url": "https://doi.org/10.1016/S0099-2399(06)80048-8"
+  },
+  {
+   "id": "s12",
+   "short": "Patro 2022, Int J Environ Res Public Health",
+   "full": "Patro S, Meto A, Mohanty A, et al. Diagnostic Accuracy of Pulp Vitality Tests and Pulp Sensibility Tests for Assessing Pulpal Health in Permanent Teeth: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2022;19(15):9599.",
+   "design": "Systematic review and meta-analysis (supporting source, disagrees with s1 on EPT in vital teeth)",
+   "n": "10 studies, 5 pooled (EPT from 5, cold from 3)",
+   "followup": "Not applicable; searches to December 2020",
+   "pmid": "35954958",
+   "doi": "10.3390/ijerph19159599",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9367848/"
+  },
+  {
+   "id": "s13",
+   "short": "Villa-Chávez 2013, J Endod",
+   "full": "Villa-Chávez CE, Patiño-Marín N, Loyola-Rodríguez JP, Zavala-Alonso NV, Martínez-Castañón GA, Medina-Solís CE. Predictive values of thermal and electrical dental pulp tests: a clinical study. J Endod. 2013;39(8):965-9.",
+   "design": "Clinical diagnostic accuracy study, direct pulp inspection as reference (core source)",
+   "n": "110 teeth",
+   "followup": "None (cross-sectional)",
+   "pmid": "23880259",
+   "doi": "10.1016/j.joen.2013.04.019",
+   "url": "https://doi.org/10.1016/j.joen.2013.04.019"
+  },
+  {
+   "id": "s14",
+   "short": "Petersson 1999, Endod Dent Traumatol",
+   "full": "Petersson K, Söderström C, Kiani-Anaraki M, Lévy G. Evaluation of the ability of thermal and electrical tests to register pulp vitality. Endod Dent Traumatol. 1999;15(3):127-31.",
+   "design": "Clinical diagnostic accuracy study (supporting source)",
+   "n": "75 teeth (59 needing treatment, 16 intact)",
+   "followup": "None (cross-sectional)",
+   "pmid": "10530156",
+   "doi": "10.1111/j.1600-9657.1999.tb00769.x",
+   "url": "https://doi.org/10.1111/j.1600-9657.1999.tb00769.x"
+  },
+  {
+   "id": "s15",
+   "short": "Lauridsen 2012, Dent Traumatol (concussion)",
+   "full": "Lauridsen E, Hermann NV, Gerds TA, Ahrensburg SS, Kreiborg S, Andreasen JO. Combination injuries 1. The risk of pulp necrosis in permanent teeth with concussion injuries and concomitant crown fractures. Dent Traumatol. 2012;28(5):364-70.",
+   "design": "Clinical cohort, Kaplan-Meier and Cox regression (core source for trauma prognosis)",
+   "n": "469 incisors in 358 patients",
+   "followup": "Not stated in the abstract",
+   "pmid": "22221538",
+   "doi": "10.1111/j.1600-9657.2011.01102.x",
+   "url": "https://doi.org/10.1111/j.1600-9657.2011.01102.x"
+  },
+  {
+   "id": "s16",
+   "short": "Lauridsen 2012, Dent Traumatol (subluxation)",
+   "full": "Lauridsen E, Hermann NV, Gerds TA, Ahrensburg SS, Kreiborg S, Andreasen JO. Combination injuries 2. The risk of pulp necrosis in permanent teeth with subluxation injuries and concomitant crown fractures. Dent Traumatol. 2012;28(5):371-8.",
+   "design": "Clinical cohort, Kaplan-Meier and Cox regression (supporting source)",
+   "n": "404 incisors in 289 patients",
+   "followup": "Not stated in the abstract",
+   "pmid": "22221513",
+   "doi": "10.1111/j.1600-9657.2011.01101.x",
+   "url": "https://doi.org/10.1111/j.1600-9657.2011.01101.x"
+  },
+  {
+   "id": "s17",
+   "short": "Afkhami 2026, J Dent",
+   "full": "Afkhami F, Rostami G, Hashemi N, Peters OA. Diagnostic implications of dental interventions for pulp testing in endodontics: a scoping review. J Dent. 2026;177:107161.",
+   "design": "Scoping review (newest review found)",
+   "n": "78 studies",
+   "followup": "Not applicable; final search July 1, 2026",
+   "pmid": "43000097",
+   "doi": "10.1016/j.jdent.2026.107161",
+   "url": "https://doi.org/10.1016/j.jdent.2026.107161"
+  },
+  {
+   "id": "s18",
+   "short": "Priya 2026, Cureus",
+   "full": "Priya NT, Vanapatla A, Puppala C, et al. Diagnostic Accuracy of Individual and Multimodal Pulp Sensibility Tests Compared With Radiographic Assessment for the Diagnosis of Pulpal Health: A Prospective Diagnostic Accuracy Study. Cureus. 2026;18(8):e113914.",
+   "design": "Prospective diagnostic accuracy study in teeth with endodontic-periodontal lesions (counter-evidence, used in caveats only; single center, no molars, and the paper gives its study period as both six months and May 2023 to April 2024)",
+   "n": "175 teeth in 98 patients",
+   "followup": "None (cross-sectional)",
+   "pmid": "42694367",
+   "doi": "10.7759/cureus.113914",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13539165/"
+  },
+  {
+   "id": "s19",
+   "short": "Fayazi 2013, UTHSCSA critically appraised topic",
+   "full": "Fayazi S, Battle-Siatita S. Critically appraised topic comparing the electric pulp tester with the cold test. UT Health San Antonio CATs Library, no. 2533. Submitted August 5, 2013.",
+   "design": "Secondary summary, used only for the per-test figures of s3, which are not in its abstract",
+   "n": "",
+   "followup": "Not applicable",
+   "pmid": "",
+   "doi": "",
+   "url": "https://cats.uthscsa.edu/found_cats_view.php?id=2533"
   }
  ],
  "limits": [
@@ -301,18 +428,27 @@
   "Most teeth tested were already planned for root canal treatment, so close to half had non-vital pulps. In routine screening of teeth with nothing else wrong, a no-response result would be wrong more often than these percentages suggest.",
   "These tests separate vital from non-vital. They do not grade inflammation, and they do not tell reversible from irreversible pulpitis.",
   "The reference in most studies was bleeding in the pulp chamber, which can misclassify a multirooted tooth with partial necrosis.",
-  "No study found shows that choosing one test over the other changes treatment decisions or tooth survival.",
-  "Test technique, crowns, older age, canal calcification, orthodontic movement and recent injury all shift results. Pulp canal obliteration is a common trap: a 2012 review (McCabe and Dummer, Int Endod J, PMID 21999441, abstract) says 'Routine pulp sensibility tests are unreliable in the presence of pulp canal obliteration' and that 'only approximately 7-27% of teeth with PCO will develop pulp necrosis with radiographic signs of periapical disease'."
+  "We found no study showing that choosing one test over the other changes treatment decisions or tooth survival.",
+  "Test technique, crowns, older age, canal calcification, orthodontic movement and recent injury all shift results. Crowns lower cold's accuracy a little (86.6% against 91.5% in uncrowned teeth, 825 patients, Hazard 2021, Int Endod J, PMID 33550601, abstract). Pulp canal obliteration is a common trap: a 2012 review (McCabe and Dummer, Int Endod J, PMID 21999441, abstract) says 'Routine pulp sensibility tests are unreliable in the presence of pulp canal obliteration' and that 'only approximately 7-27% of teeth with PCO will develop pulp necrosis with radiographic signs of periapical disease'.",
+  "What silence means after trauma is contested. Bastos 2014 found no link with later necrosis; the two Lauridsen 2012 cohorts found a strong one. All three were read as abstracts only.",
+  "The American Association of Endodontists published new trauma guidelines in 2026 (Sigurdsson 2026, J Endod 52:1237-1253, PMID 41941956, doi 10.1016/j.joen.2026.04.002). They have no abstract and the publisher page blocked access, so nothing here reflects them. Read their advice on pulp testing before posting anything about trauma.",
+  "After a full pulpotomy these rules do not carry over: a 2026 scoping review of 35 studies (PMC13639861) reports a 'markedly higher positive response rate obtained with EPT compared with cold testing after full pulpotomy'.",
+  "Most of the accuracy studies, including the 2018 meta-analysis, could be read only as abstracts. Pigg 2016, Almutairi 2021, Patro 2022 and Priya 2026 were read in full, and the ESE and IADT guidelines in their pulp-testing sections."
  ],
  "do_not_say": [
   "No response means the pulp is dead (or necrotic).",
   "Cold is a vitality test, or EPT measures vitality. Both are sensibility tests.",
-  "EPT beats cold for vital teeth, as a settled fact. The 0.93 specificity is contradicted by 0.74 in two other sources.",
+  "EPT beats cold for vital teeth, or cold beats EPT for vital teeth, as a settled fact. The pooled 0.93 for EPT is supported by Weisleder 2009 and Ghouth 2019 and contradicted by Jespersen 2014 and Patro 2022 (0.74 in both).",
   "The electric pulp tester reading tells you how healthy or inflamed the pulp is.",
   "94% of traumatized teeth recover. That figure is response returning in 17 selected teeth that all had positive oximeter readings.",
   "Pulse oximetry is 97% accurate, without adding that no standard dental device was available and the studies were small.",
   "'False positive' or 'false negative' without explaining it. The meta-analyses call NO response a positive test, while trauma papers call a response positive, so the terms flip between sources. Say 'a dead tooth that responds' or 'a living tooth that stays silent'.",
   "Anything from Sabharwal 2025 (Int J Clin Pediatr Dent, PMC12131048). It pools pulse oximetry specificity as 0.08 while its own table lists 94% to 100% per study; its Table 2 shows zero true negatives beside 100% specificity, which points to a data entry error.",
-  "When cold and EPT disagree it is exactly 50/50. The figures were 54% and 46%, in one study using three tests."
+  "When cold and EPT disagree it is exactly 50/50. The figures were 54% and 46%, in one study using three tests.",
+  "Cold is right 90% of the time and EPT 75%, as if that were the general gap. It is one clinic and one of the widest gaps found; the pooled figures are 84% and 82%.",
+  "No response after trauma is nothing to worry about, or does not predict necrosis. The larger cohorts say it does.",
+  "A tooth that stays silent after trauma is 30 times more likely to die. That is a hazard ratio in one subgroup with a CI from 7.7 to 121.",
+  "Weisleder's own 'sensitivity' and 'specificity' values. That paper defines them the other way round; quote only the percentages in c4.",
+  "EPT always misses more necrotic pulps than cold. Most studies that ran both tests found that, but Priya 2026 and Ghouth 2019 did not."
  ]
 }

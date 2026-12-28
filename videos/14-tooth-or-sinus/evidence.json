@@ -1,7 +1,7 @@
 {
  "question": "A patient has one-sided maxillary sinusitis. How often is a tooth the cause, how often is that missed, what points to the tooth, and does treating the tooth clear the sinus?",
- "bottom_line": "When one maxillary sinus is completely opacified, a dental cause is common (45% in a prospective ENT series) and is often missing from the CT report, so test the pulps and image the upper posterior teeth even when nothing hurts. Treating the infected tooth is an essential step and is followed by sinus resolution in roughly half to three quarters of patients in most series, but the rest need ENT care, so diagnose and follow up jointly.",
- "tension": "The AAE position statement says treat the tooth first and keep sinus surgery for cases that do not clear. Several ENT cohorts found sinus surgery cleared disease faster and more often than dental treatment alone (Kwon 2024), while Gata 2021 found the reverse. Part of the gap is definition: endodontic studies often count CBCT mucosal thickening next to a periapical lesion, while ENT studies count purulent sinusitis seen on endoscopy. None of the comparisons is randomized. A second tension is about the numbers themselves: the widely repeated claim that periapical films miss 86% of cases traces to 6 of 7 films in one 21-patient series.",
+ "bottom_line": "When one maxillary sinus is completely opacified, a dental cause is common (45% in a prospective ENT series) and the CT report often does not mention it, so test the pulps of the upper posterior teeth and image them, ideally with CBCT, even when nothing hurts. An infected tooth needs treatment, but treating it does not reliably clear the sinus (77% resolved after extraction in one prospective series; 13% improved without extraction or sinus surgery in another, where most patients never completed root canal treatment), so confirm the sinusitis with ENT, plan together and recheck.",
+ "tension": "The sharpest conflict is about root canal treatment. In one 2025 study, 76% of teeth showed complete CBCT healing of the sinus after root canal treatment (Szczurowski), while in a 2023 prospective ENT cohort only 13% of patients with symptomatic sinusitis improved without extraction or sinus surgery (Kwiatkowska). They measured different things: the first counted a CBCT finding, with or without symptoms, and the second counted symptomatic sinusitis and required symptoms, endoscopy and imaging all to improve. In the second study most patients also never had a complete root canal treatment. The next conflict is about order. The AAE says treat the tooth first and keep sinus surgery for cases that do not clear. In chronic disease, Kwon 2024 found sinus surgery cleared more cases than dental therapy (25 of 31 vs 13 of 23), while Gata 2021 found the reverse (1 failure in 25 with dental treatment vs 8 in 20 with surgery alone). None of these comparisons is randomized. A smaller point: the widely repeated claim that dental films miss 86% of cases traces to 6 of 7 films in one 21-patient series.",
  "claims": [
   {
    "id": "c1",
@@ -13,8 +13,8 @@
    "population": "134 patients with unilateral sinus disease and complete maxillary opacification on CT, August 2015 to November 2018, diagnosed with nasal endoscopy, CT, and dental examination and imaging",
    "caveat": "ENT referral series with complete opacification, so it does not describe every patient with sinus symptoms. The 19% is my sum of 17% and 2%. Higher figures exist: a retrospective series of 190 unilateral cases (Matsumoto 2015, PMID 25638394) reported 72.6%. Lower figures exist in mostly asymptomatic implant candidates (PMID 41105467, 7.8% of unilateral opacifications).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract re-read; quote, 134, 45% and dates match. 45% of 134 is 60 patients, 95% CI about 37 to 53% (my calculation). Matsumoto 72.6% (138 of 190) and the 7.8% figure were also re-read in their abstracts. Keep 'completely opacified' and 'ENT series' with the number."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "Adults in observational CT or CBCT studies; 38 studies included, 31 pooled",
    "caveat": "Covers maxillary sinusitis on CT, not only one-sided disease. Only 12 of 38 studies met every quality item, definitions varied, and a tooth lesion beside a cloudy sinus on CT does not prove cause. The authors say half 'may be' odontogenic. The very low GRADE certainty quoted in the abstract refers to the associations.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Abstract re-read; both figures and intervals match. 12 of 38 studies met every quality item, and very low GRADE certainty applies to the associations. Say 'about half on CT studies', not 'half of all sinusitis'. A 2026 single-center study (PMID 42893428, doi 10.1177/01455613261497899, abstract) found CT signs of a dental contribution in 50 of 84 affected sinuses, judged on CT alone, which fits this range."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results",
    "source": "s3",
    "population": "105 confirmed odontogenic sinusitis cases, from 252 suspected cases among 3400 sinus CT scans, January 2018 to January 2024",
-   "caveat": "Retrospective, and cases included sinus augmentation complications as well as periapical lesions. The miss rate varies by study: Turfe 2019 found 65.5% of CT reports silent on dental pathology, and Longhini 2011 found 14 of 21 (67%). Counterpoint: in general rhinosinusitis imaging, Wuokko-Landen 2024 (PLoS One, PMID 38687757, doi 10.1371/journal.pone.0299489, full text) reports 'From the 300 original reports, 233 (77.7%) mentioned the maxillary teeth.'",
+   "caveat": "Retrospective, and cases included sinus augmentation complications as well as periapical lesions. The miss rate varies by study. Higher or similar: Turfe 2019 found 65.5% of CT reports silent on dental pathology, and Longhini 2011 found 14 of 21 (67%). Lower: Elwany 2021 (PMID 34470684, n=74, abstract) says 'Dental pathology was missed on initial computed tomography evaluation in 24 patients (32.4 per cent)'. In general rhinosinusitis imaging, Wuokko-Landen 2024 (PLoS One, PMID 38687757, doi 10.1371/journal.pone.0299489, full text) found apical periodontitis in 46 of 300 original reports (15.3%) versus 70 (23.3%) on re-reading. Do not quote that paper's figure for how many reports mention teeth: its text gives two figures that conflict.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract re-read; 23.8% is 25 of 105, 95% CI about 17 to 33% (my calculation). 'Confirmed' here means expert consensus that the CT showed a dental abnormality able to cause the sinusitis, not proof by treatment. Caveat widened because other studies found lower miss rates. Say 'in one four-center study'."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "21 patients with odontogenic maxillary sinusitis diagnosed on sinus CT over 30 months; 7 had dental films before CT",
-   "caveat": "The AAE statement (s7, p.1-2) repeats this as 'routine general dental examination using periapical radiographs failed to diagnose odontogenic maxillary sinusitis in 86% of the cases' without giving the denominator. Never show 86% without 6 of 7. The abstract says 'dental films' and 'plain dental X-rays', not specifically periapical films.",
+   "caveat": "The AAE statement (s7, p.2) repeats this as 'routine general dental examination using periapical radiographs failed to diagnose odontogenic maxillary sinusitis in 86% of the cases' without giving the denominator. Never show 86% without 6 of 7. The abstract says 'dental films' and 'plain dental X-rays', not specifically periapical films. The weakness of dental films is still real: see c5.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE if the 86% myth is used. Abstract re-read; 6 of 7 and 14 of 21 match. Corrected the AAE page: the sentence is on p.2 of the PDF, not p.1-2. 95% CI for 6 of 7 is about 49 to 97% (my calculation). The AAE does not state the denominator beside the figure. The Longhini abstract also contains an internal typo ('12 of 23 (57%)'), which does not affect these figures."
   },
   {
    "id": "c5",
@@ -65,21 +65,21 @@
    "population": "Records of 145 patients (mean age 52 years) referred to a university oral imaging center, with periapical and CBCT images of the posterior maxilla",
    "caveat": "CBCT is the reference standard here, not histology, so some CBCT findings may be false positives. Referral sample. The 3% is about seeing extension to the sinus, not about seeing the lesion at all. Low 2008 (J Endod, PMID 18436034, doi 10.1016/j.joen.2008.02.022, abstract) points the same way: 'CBT showed significantly more lesions (34%, p < 0.001) than PA radiography.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Abstract last sentence re-read and exact. Low 2008 quote also re-read. The 3% concerns seeing the extension into the sinus, so never shorten it to 'films find 3%'."
   },
   {
    "id": "c6",
-   "text": "In one-sided sinus disease, a foul smell raised the odds of a dental source about sixfold, and pus in the middle meatus on endoscopy raised them about 18-fold.",
+   "text": "In one-sided sinus disease, a foul smell was associated with about six times the odds of a dental source, and pus in the middle meatus on endoscopy with about 18 times the odds.",
    "number": "OR 6.1",
    "quote": "middle meatal pus on endoscopy (OR= 17.67, 95% CI-5.69, 54.87; p = 0.001), foul smell (OR= 6.11, 95% CI-1.64, 22.82; p=.007), facial pressure (OR= 3.55, 95% CI-1.25, 10.12; p = 0.018), and any frontal opacification on CT (OR= 5.19, 95% CI-1.68, 16.06; p = 0.004).",
    "where": "Abstract, Results (multivariate analysis)",
    "source": "s6",
    "population": "131 consecutive patients with unilateral sinus disease and partial or complete maxillary opacification; 65 odontogenic, 66 not",
-   "caveat": "These are odds ratios, not risk ratios or probabilities, and the confidence intervals are wide. Association in an ENT referral cohort. Sphenoid opacification pointed away from a dental source (OR 0.14).",
+   "caveat": "These are odds ratios, not risk ratios or probabilities, and the confidence intervals are wide (1.6 to 22.8 for smell, 5.7 to 54.9 for pus). Association in an ENT referral cohort. Sphenoid opacification pointed away from a dental source (OR 0.14). No smell does not rule out a tooth: foul smell or odor was present in only 48% in Longhini 2011 (s4) and 23.3% in Kwon 2024 (s10).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE for the pus and smell signs. Abstract re-read; all odds ratios and intervals match. Reworded: the draft said smell 'raised the odds', which reads as cause. Added that absence of smell does not clear the tooth."
   },
   {
    "id": "c7",
@@ -89,10 +89,10 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "21 patients with odontogenic maxillary sinusitis, mean symptom duration 2.6 years",
-   "caveat": "Small, but larger series agree: Elwany 2021 (J Laryngol Otol, PMID 34470684, doi 10.1017/S0022215121002310, n=74, abstract) says 'Dental pain was reported in only 31.1 per cent of patients.' The AAE explanation (s7, p.3) is that infection drains into the sinus, 'eliminating pressure', and that source teeth are necrotic or have failing root canal treatment. That mechanism is expert reasoning.",
+   "caveat": "Small, but larger series agree: Elwany 2021 (J Laryngol Otol, PMID 34470684, doi 10.1017/S0022215121002310, n=74, abstract) says 'Dental pain was reported in only 31.1 per cent of patients', and Kwon 2024 (s10, full text, Table I) lists dental pain in 18 of 172 (10.5%). The AAE explanation (s7, p.3) is that infection drains into the sinus, 'eliminating pressure', and that source teeth are necrotic or have failing root canal treatment. That mechanism is expert reasoning.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract re-read; 6 of 21 matches. 'Most do not report tooth pain' also holds in Elwany (31.1%), Kwon full text Table I (18 of 172, 10.5%) and a 30-patient surgical series by Kwiatkowska 2024 (40%). AAE p.3 mechanism wording confirmed."
   },
   {
    "id": "c8",
@@ -102,14 +102,14 @@
    "where": "p.7",
    "source": "s7",
    "population": "Position statement on maxillary sinusitis of endodontic origin (MSEO)",
-   "caveat": "Expert position, not a graded guideline. The study it leans on here is Tomomatsu 2014 (PMID 25042902, n=39), where 20 patients were cured by initial treatment and 19 needed an operation; that abstract defines initial treatment as antibiotics and/or treatment of the tooth, not root canal treatment alone. The same page says 'thorough dental treatment alone may not resolve all cases of MSEO'.",
+   "caveat": "Expert position, not a graded guideline, and it predates every treatment comparison listed here. The AAE allows an exception: 'Contemporaneous dental and surgical sinus treatment with appropriate antibiotics should only be considered in severely acute cases requiring immediate drainage.' The study it leans on here is Tomomatsu 2014 (PMID 25042902, n=39), where 20 patients were cured by initial treatment and 19 needed an operation; that abstract defines initial treatment as antibiotics and/or treatment of the tooth, not root canal treatment alone. The same page says 'thorough dental treatment alone may not resolve all cases of MSEO'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. PDF re-read; quote is exact on p.7. Added the AAE's own exception for severe acute cases, which the draft left out. No newer AAE revision was found; the AAE news page confirms approval in April 2018, and the served PDF is a re-typeset copy."
   },
   {
    "id": "c9",
-   "text": "A multidisciplinary consensus of ENT and dental specialists found the evidence no better than level C, so it recommends that the ENT, the dental provider and the patient decide the order of treatment together.",
+   "text": "A multidisciplinary consensus of ENT and dental specialists rated the evidence no higher than level C, and recommends that the ENT, the dental provider and the patient weigh dental treatment and sinus surgery together.",
    "number": null,
    "quote": "Strong consensus was reached that ODS management should involve shared decision-making between the otolaryngologist, dental provider, and patient, where the benefits and risks of dental treatment and ESS are discussed.",
    "where": "Abstract, Conclusion (level C: Abstract, Methods)",
@@ -117,8 +117,8 @@
    "population": "Evidence review to December 2019 (16 articles) plus a modified Delphi process",
    "caveat": "Methods sentence: 'aggregate levels of evidence for recommendations were no higher than level C'. Predates the 2021 to 2026 cohorts. A later review by the lead author (Craig 2022, PMC9126162, full text) says the panel concluded that primary sinus surgery should be considered when the sinusitis burden is significant, followed by dental treatment. The companion diagnostic consensus (PMID 33583151, doi 10.1002/alr.22777) says diagnosis generally needs an otolaryngologist to confirm sinusitis and a dental provider to confirm the tooth.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Abstract re-read; quote and level C sentence match. Reworded: the draft said the panel wants them to decide 'the order of treatment', but the abstract supports discussing the benefits and risks of dental treatment and surgery, not order specifically. Strong consensus was reached on 9 of 10 statements."
   },
   {
    "id": "c10",
@@ -130,21 +130,21 @@
    "population": "96 patients with chronic odontogenic rhinosinusitis caused by apical periodontitis; follow-up at 2 weeks, 3 months and 6 months",
    "caveat": "This is EXTRACTION, not root canal treatment. No control group, and symptom-based resolution. Craig 2022 (PMC9126162) notes that pretreatment nasal endoscopy was not reported, so some patients may not have had infectious sinusitis. Useful chairside detail from the same abstract: 'persistence of malodor after 2 weeks is the strongest indication' for sinus surgery.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract re-read; 74 of 96 matches, 95% CI about 68 to 84% (my calculation). A critical letter by Craig, Saibene and Felisati exists (PMID 33334132, doi 10.1177/1945892420965474); it has no abstract and I could not read it. Always say extraction."
   },
   {
    "id": "c11",
-   "text": "In a 2024 retrospective comparison of 172 patients, sinus surgery cleared more cases than dental therapy alone: 81% versus 57% in chronic disease.",
+   "text": "In a 2024 retrospective study, among patients with chronic disease, sinus surgery alone cleared 25 of 31 (81%) and dental therapy alone cleared 13 of 23 (57%).",
    "number": "57% vs 81%",
    "quote": "ESS outperformed dental therapy (96.6% vs 65.5% for acute ODS, p = 0.011; 80.6% vs 56.5% for chronic ODS, p = 0.046)",
    "where": "Abstract, Results",
    "source": "s10",
-   "population": "172 patients with odontogenic sinusitis: 90 acute (3 months or less), 82 chronic",
-   "caveat": "Not randomized, so do not say surgery caused the better result. In the full text, dental therapy was 87% extraction and 12% root canal treatment, implants were 45% of causes, and follow-up was 3.4 months. Combined treatment did best in chronic disease (100% vs 80.6% for surgery alone). Direct counter-evidence, Gata 2021 (s11, n=45, periapical cause, patient-chosen treatment): 'The failure rate was 40% for patients treated with ESS compared to 4% (one patient) for dental treatment.'",
+   "population": "54 chronic cases (over 3 months) treated with one approach alone: 23 dental therapy, 31 sinus surgery. They come from one Seoul center's 172 patients treated 2001 to 2020 (90 acute, 82 chronic)",
+   "caveat": "Not randomized, so do not say surgery caused the better result. This is not mainly a root canal study: dental therapy was 87% extraction (of a tooth, or an implant or graft) and 12% root canal treatment, and implants were 45% of causes against 31% for periapical lesions. Follow-up was 3.4 months, and 19 of 172 were lost. Success needed symptoms, endoscopy and imaging all clear. Combined treatment did best in chronic disease (100% vs 80.6% for surgery alone). Craig 2019 (Laryngoscope, PMID 31012972, doi 10.1002/lary.28001, prospective, n=37, patient-chosen, abstract) also found faster improvement with surgery first. Direct counter-evidence: Gata 2021 (c14).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE for the order debate. Full text and abstract re-read. Fixed a misleading denominator: the draft attached 57% vs 81% to 172 patients, but the comparison is 13 of 23 vs 25 of 31. The reported p of 0.046 is fragile: from those counts I get 0.055 (chi-square) and 0.074 (Fisher), so do not say 'significantly'. The acute gap (19 of 29 vs 28 of 29) holds up on the same check (Fisher p 0.005)."
   },
   {
    "id": "c12",
@@ -154,10 +154,75 @@
    "where": "Abstract, Results",
    "source": "s12",
    "population": "114 teeth in 114 patients referred for root canal treatment 2016 to 2024, one operator, one protocol; 75.44% (n = 86) were first retreatments and only 9 were primary treatments",
-   "caveat": "Disease was defined on CBCT (periapical osteoperiostitis and/or mucosa thicker than 2 mm), with or without symptoms and without ENT endoscopy, and healing meant a CBCT periapical index of 0 with mucosa under 2 mm. This is healing of a CBCT finding, not cure of purulent sinusitis. Patients who had ENT medical or surgical treatment around the root canal treatment were excluded, which may favor the result. Early scans can mislead: in Nurbakhsh 2011 (J Endod, PMID 22000452, doi 10.1016/j.joen.2011.07.007, abstract) 'Three months after treatment, mucositis was fully resolved in 3 of 10 subjects (30%)'. A 2026 paper from the same group (PMID 41899375) probably overlaps, so do not count it as independent.",
+   "caveat": "Disease was defined on CBCT (periapical osteoperiostitis and/or mucosa thicker than 2 mm), with or without symptoms and without ENT endoscopy, and healing meant a CBCT periapical index of 0 with mucosa under 2 mm. This is healing of a CBCT finding, not cure of purulent sinusitis. The 114 teeth were selected from 397 teeth in 310 patients, and anyone given nasal drops, antibiotics or sinus surgery during observation was excluded, which may favor the result. Early scans can mislead: in Nurbakhsh 2011 (J Endod, PMID 22000452, doi 10.1016/j.joen.2011.07.007, abstract) 'Three months after treatment, mucositis was fully resolved in 3 of 10 subjects (30%)'. A 2026 paper from the same operator (PMID 41899375, 103 of 136, 75.7%) overlaps, so do not count it as independent.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE, but only with its definition on screen. Full text re-read; 87 of 114 matches, 95% CI about 68 to 83% (my calculation). Healing was lower with longer follow-up (38 of 42 at 6 to 12 months, 49 of 72 after that), and second or later retreatments healed in only 2 of 19. Must be paired with c13 if used as a treatment result."
+  },
+  {
+   "id": "c13",
+   "text": "In a prospective cohort of 68 symptomatic patients whose sinusitis came with a periapical lesion, 13% improved with conservative care: nasal steroids, saline rinses and root canal treatment. The other 87% went on to tooth extraction, sinus surgery or both.",
+   "number": "13%",
+   "quote": "Results showed that 9 (13%) patients improved after conservative treatment and 59 (87%) required further surgical intervention.",
+   "where": "Abstract, Results",
+   "source": "s13",
+   "population": "68 symptomatic patients with odontogenic sinusitis and periapical lesions at one Warsaw ENT center, confirmed by nasal endoscopy, cold testing and tomography, followed at least 12 months",
+   "caveat": "Never say root canal treatment fails 87% of the time. 'Surgical intervention' here means 'either FESS and/or tooth extraction', and it was also offered to patients who refused root canal treatment because of cost. In Table 4, 23 of the patients who had surgery never had root canal treatment and 26 had an incomplete one. Among the 16 with a complete root canal treatment, 5 (31%, my calculation) avoided surgery. No control group, and success needed symptoms, endoscopy and imaging all to improve. The paper is inconsistent by one patient: the abstract says 9 and 59, the Results text says 8 and 60. A companion paper (PMID 39417259) reports the same 68 patients.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier: the draft did not cite the strongest direct conflict with c12. Full text read. Always say that surgery includes extraction, and that most patients (49 of 68) never had a complete root canal treatment."
+  },
+  {
+   "id": "c14",
+   "text": "In a 2021 retrospective comparison of 45 patients with a periapical cause, 1 of 25 failed after dental treatment alone and 8 of 20 failed after sinus surgery alone.",
+   "number": "4% vs 40%",
+   "quote": "The failure rate was 40% for patients treated with ESS compared to 4% (one patient) for dental treatment.",
+   "where": "Abstract, Results (confirmed in full text)",
+   "source": "s11",
+   "population": "45 patients with odontogenic sinusitis from periapical disease who had already failed medical treatment; patients chose dental treatment (25) or sinus surgery (20)",
+   "caveat": "Small, retrospective and patient-chosen, so do not say dental treatment caused the better result. Dental treatment mixed root canal treatment, with or without periradicular surgery, and extraction, and the exact procedures were not known. Follow-up averaged 19.5 weeks. The surgery group had no dental treatment, so the source stayed in place.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE for the order debate. Split out of the c11 caveat, where it could not be used as a claim. Full text read; 1 of 25 and 8 of 20 match. The gap holds on my check (Fisher p 0.006), but selection remains the main problem."
+  },
+  {
+   "id": "c15",
+   "text": "Thickened sinus lining next to a diseased tooth is common on CT and, by itself, is generally not sinusitis. Pus on nasal endoscopy is what confirms it.",
+   "number": null,
+   "quote": "The recent consensus was reached that this is generally not ODS unless there is endoscopic evidence of purulence in the middle meatus or maxillary sinus.",
+   "where": "Full text, diagnostic scenario 4 ('Confirmed dental pathology, but only maxillary sinus mucosal thickening on CT', Figure 4)",
+   "source": "s14",
+   "population": "Narrative review by one ENT author, citing a multidisciplinary diagnostic consensus",
+   "caveat": "Expert consensus, not a diagnostic accuracy study. The review puts mucosal thickening at 45% to 100% of patients with maxillary dental pathology or prior dental work. Endodontic studies often use a different definition (mucosa over 2 mm on CBCT), which explains much of the gap between c12 and c13. Edema or polyps in the middle meatus also count as endoscopic signs in this review.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier to support the definition point, which the draft made without a citable claim. In the quote, 'this' refers to the scenario heading given in 'where'."
+  },
+  {
+   "id": "c16",
+   "text": "To find the tooth, a review by ENT, endodontic and infectious disease specialists favors cold pulp testing plus cone-beam CT.",
+   "number": null,
+   "quote": "For endodontic evaluations, cold pulp testing and cone-beam CT imaging are most optimal for confirming pulpal and periapical disease.",
+   "where": "Abstract, Results",
+   "source": "s15",
+   "population": "Multidisciplinary review of medical and dental literature on odontogenic sinusitis of endodontic origin",
+   "caveat": "A review conclusion, not a pooled accuracy estimate. Cold testing cannot judge a tooth that already has a root canal filling. The AAE statement (s7) supports the same logic: 'Only those teeth with an infected necrotic pulp or failing endodontic treatment will generate MSEO' (p.6) and 'a determination of etiology cannot be made based on radiographic examination alone' (p.5). The abstract also warns that some patients have subtle or absent dental pathology on CT.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE for the chairside step. Added by the verifier: the draft's bottom line told viewers to test pulps without a claim behind it. Abstract and both AAE quotes read. The sentence about root-filled teeth is general clinical knowledge, not from this source."
+  },
+  {
+   "id": "c17",
+   "text": "In a 2026 prospective study of 40 adults whose sinusitis persisted more than 2 months after the tooth was extracted, 14 days of amoxicillin-clavulanate cleared it in only 12.5%.",
+   "number": "12.5%",
+   "quote": "Ultimately, 12.5% achieved resolution following antibiotics alone. Of the 35 unresolved patients, 28 underwent ESS, and 96.4% resolved after primary ESS alone.",
+   "where": "Abstract, Results",
+   "source": "s16",
+   "population": "40 adults at several centers with odontogenic sinusitis persisting more than 2 months after extraction; median of one earlier antibiotic course",
+   "caveat": "No control group, and these are the patients extraction had not cleared, so it does not apply to untreated or acute cases. 57.5% felt better for a time, with symptoms returning at a median of 7 days. This is not an argument against antibiotics for spreading infection.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "SUPPORTING. Added by the verifier: newest evidence found (online 25 November 2026), and better support for the antibiotics point than the AAE's opinion sentence. Abstract only."
   }
  ],
  "sources": [
@@ -230,7 +295,7 @@
   {
    "id": "s7",
    "short": "AAE Position Statement 2018, MSEO",
-   "full": "American Association of Endodontists. AAE Position Statement: Maxillary Sinusitis of Endodontic Origin. 2018. The PDF now served is re-typeset and marked (c) 2026, with the 2018-era content and references",
+   "full": "American Association of Endodontists. AAE Position Statement: Maxillary Sinusitis of Endodontic Origin. Approved April 2018. The PDF now served is re-typeset and marked (c) 2026, with the 2018-era content and references",
    "design": "Specialty society position statement (special committee with an ENT consultant)",
    "n": "",
    "followup": "",
@@ -264,8 +329,8 @@
    "id": "s10",
    "short": "Kwon 2024, Acta Otorhinolaryngol Ital",
    "full": "Kwon KW, Gwak JW, Chung YS. Retrospective comparison of first-line treatments for odontogenic sinusitis based on duration of symptoms. Acta Otorhinolaryngol Ital 2024;44(2):91-99",
-   "design": "Retrospective comparative cohort",
-   "n": "172 patients",
+   "design": "Retrospective comparative cohort, single center",
+   "n": "172 patients; chronic comparison 23 dental vs 31 sinus surgery",
    "followup": "3.4 months",
    "pmid": "38420842",
    "doi": "10.14639/0392-100X-N2648",
@@ -292,28 +357,76 @@
    "pmid": "41095856",
    "doi": "10.3390/jcm14196778",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12524935/"
+  },
+  {
+   "id": "s13",
+   "short": "Kwiatkowska 2023, J Clin Med",
+   "full": "Kwiatkowska MA, Szczygielski K, Brociek-Piłczyńska A, Chloupek A, Jurkiewicz D. The Influence of Endodontic Lesions on The Clinical Evolution of Odontogenic Sinusitis-A Cohort Study. J Clin Med 2023;12(3):1103",
+   "design": "Prospective single-center cohort, no control group",
+   "n": "68 patients",
+   "followup": "At least 12 months",
+   "pmid": "36769751",
+   "doi": "10.3390/jcm12031103",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9918245/"
+  },
+  {
+   "id": "s14",
+   "short": "Craig 2022, World J Otorhinolaryngol Head Neck Surg",
+   "full": "Craig JR. Odontogenic sinusitis: A state-of-the-art review. World J Otorhinolaryngol Head Neck Surg 2022;8(1):8-15",
+   "design": "Narrative review, single author",
+   "n": "",
+   "followup": "",
+   "pmid": "35619928",
+   "doi": "10.1002/wjo2.9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9126162/"
+  },
+  {
+   "id": "s15",
+   "short": "Craig 2021 review, Am J Otolaryngol",
+   "full": "Craig JR, Tataryn RW, Cha BY, Bhargava P, Pokorny A, Gray ST, Mattos JL, Poetker DM. Diagnosing odontogenic sinusitis of endodontic origin: A multidisciplinary literature review. Am J Otolaryngol 2021;42(3):102925",
+   "design": "Multidisciplinary literature review",
+   "n": "",
+   "followup": "",
+   "pmid": "33486208",
+   "doi": "10.1016/j.amjoto.2021.102925",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33486208/"
+  },
+  {
+   "id": "s16",
+   "short": "Wils 2026, Int Forum Allergy Rhinol",
+   "full": "Wils B, Kwiatkowska M, Chapurin N, Lu YT, Chen YW, Fu CH, Lin CF, Jin J, Saibene AM, Craig JR. Low Oral Antibiotic Efficacy for Persistent Odontogenic Sinusitis Following Dental Extraction. Int Forum Allergy Rhinol 2026, online 25 November 2026",
+   "design": "Multicenter prospective cohort, no control group",
+   "n": "40 patients",
+   "followup": "Reassessed at about 2 months, then 2 to 3 months later",
+   "pmid": "43084356",
+   "doi": "10.1002/alr.70312",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43084356/"
   }
  ],
  "limits": [
-  "No randomized trial comparing tooth-first with sinus-surgery-first treatment was found. Treatment comparisons are retrospective or non-randomized, and sicker patients may have been steered to one arm.",
-  "The best data on dental treatment clearing purulent sinusitis are for extraction. A 2024 review (Pannkuk, PMID 39214736, doi 10.1016/j.otc.2024.07.002) says evidence is lacking on primary endodontic treatment for purulent odontogenic sinusitis.",
-  "The half to three quarters range summarizes most series, not all. Outliers run both ways: Gata 2021 had one failure in 25 with dental treatment, while an ENT cohort (Yassin-Kassab 2023, PMID 37187016) had 27 of 33 patients go on to sinus surgery after primary dental treatment.",
-  "One ENT series (Zhao 2023 online, PMID 37681249, doi 10.1177/01455613231196105, n=48, 6 months, abstract) reported 97.1% success in the dental-disease group with sinus surgery alone and almost no dental treatment. It is short and leaves the diseased tooth in place, but it argues against saying the sinus can never clear without dental treatment.",
+  "No published randomized trial comparing tooth-first with sinus-surgery-first treatment was found. Treatment comparisons are retrospective or patient-chosen, and sicker patients may have been steered to one arm. One small registered trial (NCT06130176, 36 patients planned) is testing dental surgery, sinus surgery and both together; its record showed recruiting, with no results.",
+  "The evidence that root canal treatment itself clears purulent sinusitis is thin. A 2024 review (Pannkuk, PMID 39214736, doi 10.1016/j.otc.2024.07.002, abstract) says 'Published evidence is lacking on the success of primary endodontic treatment for purulent ODS'. The better success data are for extraction.",
+  "Success after dental treatment varies widely between studies, so no single figure should be presented as the answer. Many series fall between about half and three quarters: Craig 2022 (s14) puts published success at 'only about 50%–60% of cases', Yoo 2021 (PMID 32722916) cured 22 of 33 with dental plus medical treatment, and Simuntis 2020 reached 77%. Outliers run both ways: 24 of 25 in Gata 2021, against 13% in Kwiatkowska 2023 and 27 of 33 going on to sinus surgery in Yassin-Kassab 2023 (PMID 37187016), a tertiary ENT clinic that sees the failures.",
+  "The sinus can sometimes clear before the tooth is treated. Zhao (Ear Nose Throat J 2026;105(4):NP333-NP339, PMID 37681249, doi 10.1177/01455613231196105, abstract) reported 97.1% success in 35 patients with dental disease after sinus surgery and almost no tooth treatment. Follow-up was 6 months and the diseased tooth stayed in place.",
   "Prevalence figures come mostly from ENT referral practices and vary with how sinusitis and a dental cause are defined.",
-  "Several key ENT papers and both consensus statements were read as abstracts only.",
-  "Turfe 2019 reports 65.5% of CT reports silent on dental pathology, which does not fit a denominator of 60; the abstract does not explain it."
+  "Read as abstracts only: Turfe, Vitali, Schneider, Longhini, Shahbazian, Goyal, the Craig 2020 consensus, Simuntis, the Craig 2021 review and Wils.",
+  "Turfe 2019 reports 65.5% of CT reports silent on dental pathology, which does not fit a denominator of 60. It may reflect only the reports available, but the abstract does not explain it, so it is not used as a claim.",
+  "The full text of the 2025 AAO-HNSF adult sinusitis guideline (doi 10.1002/ohn.1344) could not be opened. Its published summary of key action statements does not mention teeth, but that does not show the guideline ignores them."
  ],
  "do_not_say": [
   "Dental X-rays miss 86% of cases (without saying it was 6 of 7 films).",
   "Most sinusitis is dental, or one-sided sinusitis means it is the tooth. In Turfe 2019 more than half were not dental and 19% had inverted papilloma or cancer.",
   "A normal periapical film or a clean CT report rules out the tooth.",
-  "No toothache means no tooth problem.",
+  "No toothache, or no bad smell, means no tooth problem.",
   "Mucosal thickening on CBCT is sinusitis.",
   "Root canal treatment cures 76% of sinusitis. That figure is CBCT healing in one operator's patients.",
+  "Root canal treatment fails 87% of the time. In Kwiatkowska 2023 most of those patients never completed root canal treatment.",
   "Extraction results (77%) described as root canal results.",
-  "Sinus surgery works better because patients did better after it. The comparisons are not randomized.",
+  "57% vs 81% in 172 patients. The comparison is 13 of 23 vs 25 of 31, and mostly extractions.",
+  "Sinus surgery works better (Kwon), or treating the tooth works better (Gata), because patients did better after it. Neither comparison is randomized.",
   "Treating the tooth always clears the sinus, or sinus surgery is never needed.",
-  "Antibiotics will fix it. The AAE calls them 'utterly ineffective as a definitive solution' (p.6), apart from spreading infection.",
-  "A foul smell makes it six times more likely. It is an odds ratio."
+  "Antibiotics will fix it. The AAE calls them 'utterly ineffective as a definitive solution' (p.6), apart from spreading infection, and in Wils 2026 only 12.5% cleared.",
+  "A foul smell makes it six times more likely. It is an odds ratio.",
+  "Current sinusitis guidelines ignore teeth. The 2025 guideline full text was not checked."
  ]
 }

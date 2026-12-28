@@ -1,7 +1,7 @@
 {
  "question": "Can a chronic apical lesion raise the risk of heart disease, and does root canal treatment lower that risk?",
- "bottom_line": "Adults with apical periodontitis are somewhat more likely to also have cardiovascular disease, but that evidence is very low certainty, is weaker and inconsistent in studies that follow people forward, and does not show that the lesion causes heart disease. Treat the lesion because it is an infection that needs treatment: C-reactive protein appears to fall afterward in small uncontrolled studies, but no trial has shown that root canal treatment prevents a heart attack or stroke.",
- "tension": "The same US cohort (ARIC) gave two answers from the same 1996 to 1998 dental exam. The 2009 snapshot tied two or more root canals to 62% higher odds of already having coronary heart disease (only in people with 25 or more teeth); the 2020 paper followed that cohort for a median of 15.8 years and found no significant link with coronary disease, stroke, heart failure or venous clots. It matters because patients ask whether a lesion or an old root canal is hurting their heart, and about a century ago the focal infection theory answered that kind of question by pulling teeth. Note that both ARIC papers measured root canal TREATMENT by self-report, not lesions on a radiograph.",
+ "bottom_line": "Adults with apical periodontitis are somewhat more likely to also have cardiovascular disease, but that evidence is very low certainty, is inconsistent in studies that follow people forward, and does not show that the lesion causes heart disease. Treat the lesion because it is an infection that needs treatment: C-reactive protein appears to fall afterward in small uncontrolled studies, but no trial has shown that root canal treatment prevents a heart attack or stroke.",
+ "tension": "The same US cohort (ARIC) gave two answers from the same 1996 to 1998 dental exam. The 2009 snapshot tied two or more root canals to 62% higher odds of already having coronary heart disease, only in people with 25 or more teeth. The 2020 paper followed the cohort for a median of 15.8 years, left out people who already had heart disease, and found no significant link with coronary disease, stroke, heart failure or venous clots. In the same 25-or-more-teeth group the hazard ratio for two or more root canals was 0.95 (c13). It matters because patients ask whether a lesion or an old root canal is hurting their heart, and about a century ago the focal infection theory answered that kind of question by pulling teeth. Note that both ARIC papers measured root canal TREATMENT by self-report, not lesions on a radiograph.",
  "claims": [
   {
    "id": "c1",
@@ -10,24 +10,24 @@
    "quote": "Risk for CVD diagnosis in patients with chronic endodontic infection was 1.38 times those without infection (RR = 1.38; 95% CIs: 1.06, 1.80; p = 0.008). Risk of bias ranged from moderate to serious, while the quality of the evidence was graded as very low.",
    "where": "Abstract (also Results 3.4, 3.5 and Table 3)",
    "source": "s1",
-   "population": "Adults in 10 observational studies, mostly cross-sectional, with radiographic apical periodontitis and hard cardiovascular outcomes",
-   "caveat": "Association only. Relative risk, not absolute. I2 was 92.2% (Table 3), publication bias was detected (Egger p = 0.003), and the 95% prediction interval was 0.55 to 3.49, so it includes no effect. The text gives p = 0.008 and Table 3 gives p < 0.001. A 2026 umbrella review of meta-analyses (s18, abstract) lands in the same place: RR 1.32 (95% CI 1.07 to 1.63), certainty low to moderate; it re-pools existing meta-analyses rather than adding new patients.",
+   "population": "Adults in 10 observational studies, mostly cross-sectional; lesions confirmed clinically, on radiographs or from records; cardiovascular diagnoses, some of them self-reported",
+   "caveat": "Association only. Relative risk, not absolute; the paper's illustrative figures are 41 per 1000 versus 56 per 1000. I2 was 92.2% (Table 3), publication bias was detected (Egger p = 0.003), and the 95% prediction interval was 0.55 to 3.49, so it includes no effect. One cross-sectional study with a self-reported outcome (Messing 2019, 666,768 people) supplies nearly all of the 670,668 participants. In fairness to the other side, the four studies at moderate risk of bias showed a stronger link (RR 1.86, 95% CI 1.37 to 2.52). The text gives p = 0.008 and Table 3 gives p < 0.001. Two umbrella reviews of meta-analyses land in the same place: RR 1.32 (95% CI 1.07 to 1.63), certainty low to moderate (s18, abstract), and RR 1.32 (1.00 to 1.62) (Talekar 2025, PMID 40588073, abstract). They re-pool existing meta-analyses rather than adding new patients.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. Quote, RR, interval, I2, Egger, prediction interval and GRADE all match. Corrected the population line, which said radiographic lesions and hard outcomes only; Table 1 lists the largest study's outcome as self-reported. Added the absolute figures and the moderate-risk-of-bias subgroup, which the draft had left out."
   },
   {
    "id": "c2",
-   "text": "When the same review looked only at the cohort studies, the ones that follow people over time, the link was no longer visible.",
+   "text": "When the same review looked only at the two cohort studies, the ones that follow people over time, the link was no longer significant.",
    "number": "RR 1.08 (95% CI 0.64 to 1.83)",
    "quote": "although the effect was not obvious solely for the two cohort studies eligible for inclusion in the analysis (two studies, subgroup analysis: RR = 1.08; 95%CIs: 0.64, 1.83; p = 0.78)",
    "where": "Results 3.4",
    "source": "s1",
-   "population": "Two cohort studies with radiographic lesions and hard cardiovascular outcomes",
-   "caveat": "Only two studies, so the interval is wide and a real effect is not excluded; the authors warn of low power, and the meta-regression did not show that study design explained the difference (p = 0.61). A separate 2022 meta-analysis (s2, full text) shows the same split: cross-sectional OR 1.53 (95% CI 1.02 to 2.29), case-control OR 1.24 (0.67 to 2.29), two cohorts RR 1.27 (0.71 to 2.27). Say 'no longer significant' or 'no clear link', never 'disproved'.",
+   "population": "Two cohort studies with documented apical lesions and cardiovascular outcomes",
+   "caveat": "Only two studies, so the interval is wide and a real effect is not excluded; the authors warn of low power, and the meta-regression did not show that study design explained the difference (p = 0.61). A separate 2022 meta-analysis (s2, full text) shows the same split: cross-sectional OR 1.53 (95% CI 1.02 to 2.29), case-control OR 1.24 (0.67 to 2.29), two cohorts RR 1.27 (0.71 to 2.27). Two studies cannot settle it: say 'no longer significant' or 'no clear link', never 'disproved'. A larger cohort with a different exposure, unfinished root canals, did find a link (see c7).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed word for word in the full text, Results 3.4, as is the meta-regression p = 0.61. Changed 'no longer visible' to 'no longer significant' because the interval is wide. The s2 figures match its abstract and article page."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results (also Table 3)",
    "source": "s3",
    "population": "6,651 dentate middle-aged and older US adults, ARIC visit 4 (1996 to 1998)",
-   "caveat": "Cross-sectional subgroup finding. Exposure is self-reported root canal treatment, not a radiographic lesion. Odds, not risk. It cannot show which came first.",
+   "caveat": "Cross-sectional subgroup finding; the split at 25 teeth was a planned interaction, and one root canal in the same group was not significant (OR 1.37, 95% CI 0.83 to 2.26). Only 395 people (5.9%) had coronary disease. Exposure is self-reported root canal treatment, not a radiographic lesion. Odds, not risk. It cannot show which came first.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. OR, interval, n and the 24-or-fewer-teeth sentence match the abstract and Table 3."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results (also Results text and Table 2)",
    "source": "s4",
    "population": "6,638 dentate ARIC participants before exclusions (6,274 analyzed for CHD); mean age about 63 at baseline",
-   "caveat": "Exposure is self-reported root canal treatment, a proxy. The authors say 'Successful ET may resolve the EI and resulting inflammation related to CVD risk and may explain the absence of significant findings', so this does not clear untreated lesions. Venous clots were followed a median of 14.0 years. The printed CHD interval (0.87 to 1.44) is not symmetric around 1.16 on a log scale, so it may contain a typo; do not put that interval on screen.",
+   "caveat": "Exposure is self-reported root canal treatment, a proxy. The authors say 'Successful ET may resolve the EI and resulting inflammation related to CVD risk and may explain the absence of significant findings', so this does not clear untreated lesions. Venous clots were followed a median of 14.0 years. The printed CHD interval (0.87 to 1.44) is not symmetric around 1.16 on a log scale, so it may contain a typo; do not put that interval on screen. In one subgroup (one root canal, 24 or fewer teeth) ischemic stroke was nominally lower, HR 0.53 (0.31 to 0.89); treat that as chance, not protection.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. Follow-up, event counts and hazard ratios match the abstract and Table 2. The CHD interval is printed as 0.87 to 1.44 in both places, so the oddity is in the paper, not in this file."
   },
   {
    "id": "c5",
@@ -65,8 +65,8 @@
    "population": "805 patients with a first heart attack and 805 matched controls, recruited 2010 to 2014",
    "caveat": "Abstract only; hazard ratios are not in the abstract and the publisher page could not be opened. The inverse result for primary lesions is counterintuitive and must not be told as protection. Panoramic radiographs miss lesions. The same group's earlier case-control analysis (s6, abstract) pointed the other way in one age group: any primary periapical lesion had an adjusted OR of 1.57 (95% CI 1.08 to 2.29) for a first heart attack in patients under 65.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract read; the publisher page returned an access error, so the full text was not seen. Quote, 285 events and about 8 years match. The abstract also says tooth loss is 'a strong indicator of an increased risk for future cardiovascular events'. The s6 odds ratio matches its abstract."
   },
   {
    "id": "c6",
@@ -76,23 +76,23 @@
    "where": "Results, accepted manuscript (University of Helsinki repository); hazard ratios in Table 3 and the abstract",
    "source": "s7",
    "population": "471 dentate Finnish adults with cardiac symptoms who had coronary angiography, mean age about 63",
-   "caveat": "Only 69 deaths, 41 of them cardiovascular, over a mean of 7.81 years. Do not claim root canals protect the heart: in the same model removable dentures also looked protective (cardiovascular HR 0.20, 95% CI 0.06 to 0.72), and the authors say the findings 'might partly be explained by utilization of health care services'. Socioeconomic status was not controlled.",
+   "caveat": "Only 69 deaths, 41 of them cardiovascular, over a mean of 7.81 years. Apical rarefactions: HR 0.80 (95% CI 0.49 to 1.14) for all-cause and 0.74 (0.35 to 1.21) for cardiovascular death. Do not claim root canals protect the heart: in the same paper removable dentures also looked protective (cardiovascular HR 0.20, 95% CI 0.06 to 0.72), and the authors say the findings 'might partly be explained by utilization of health care services'. They call socioeconomic status 'an important confounding factor that could not be controlled for in this cohort'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Accepted manuscript read in the University of Helsinki repository. Quote, Table 3 hazard ratios, death counts and the socioeconomic status limit all confirmed. Changed 'in the same model' to 'in the same paper' for dentures, since they come from a different model than root canal fillings."
   },
   {
    "id": "c7",
-   "text": "Evidence on the other side: in the Baltimore Longitudinal Study of Aging, adults with three or more sites of apical periodontitis or root canal treatment had a higher risk of a later cardiovascular event.",
+   "text": "Evidence on the other side: in the Baltimore Longitudinal Study of Aging, adults with three or more teeth that had apical periodontitis or a root canal treatment had a higher risk of a later cardiovascular event.",
    "number": "RR 1.77 (95% CI 1.04 to 3.02)",
    "quote": "hypertension (RR = 2.0, 95% CI = 1.16-3.46) and EB ≥3 (RR = 1.77, 95% CI = 1.04-3.02) were independently associated with incident CVE.",
    "where": "Abstract, Results",
    "source": "s8",
    "population": "278 dentate US adults, mean age 55, followed a mean of 17.4 years; 62 had a cardiovascular event",
-   "caveat": "Small study. 'Endodontic burden' adds lesions and root canal treated teeth together. Taken alone, neither was significant: 'the presence of AP (RR=1.46, 95%CI=0.91-2.33) and RCT (RR=1.25, 95%CI=0.80-1.94) were not associated with incident CVE' (Results, full text). A second positive cohort (s9, 708 men, up to 32 years) linked incident lesions to coronary disease only in men 40 or younger.",
+   "caveat": "Small study of mostly well-educated volunteers; only 37 people were in the three-or-more group and 13 of them had events. One or two such teeth showed nothing (RR 0.99, 95% CI 0.61 to 1.60). 'Endodontic burden' adds lesions and root canal treated teeth together. Taken alone and unadjusted, neither was significant: 'the presence of AP (RR=1.46, 95%CI=0.91-2.33) and RCT (RR=1.25, 95%CI=0.80-1.94) were not associated with incident CVE' (Results, full text). Three more cohorts point the same way. In s9 (abstract, 708 men, up to 32 years) incident lesions were linked to coronary disease only in men 40 or younger. In s20 (abstract, 283,590 people in Taiwan, mean 6.01 years) cardiovascular hospitalization was higher with 1 or 2 unfinished root canals (HR 1.22, 95% CI 1.11 to 1.35) and with 3 or more (HR 3.61, 2.36 to 5.51); leaving treatment unfinished also marks people who engage less with care. In s22 (abstract, 34,683 US men in health professions) any root canal treatment went with more coronary disease (RR 1.21, 95% CI 1.05 to 1.40), but only among dentists (RR 1.38), not among nondentists (RR 1.03).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. RR, interval and counts match. Changed 'sites' to 'teeth': the abstract says sites, but the full text counts teeth. Added group sizes, the null result for 1 to 2 teeth, and two cohorts the draft had missed (Taiwan, s20, and the Health Professionals Follow-up Study, s22)."
   },
   {
    "id": "c8",
@@ -102,49 +102,49 @@
    "where": "Abstract, Results",
    "source": "s10",
    "population": "Otherwise healthy adults with apical periodontitis; 16 studies and 596 patients in the review, 6 studies in the meta-analysis",
-   "caveat": "Before and after comparison, borderline p value. The 6-month studies are not randomized against no treatment, so time, regression to the mean and other care could contribute. A blood marker is not a heart attack. The newest study (s12, December 2026, n = 33, abstract) reported that 'hsCRP remained unchanged (p > 0.05)' at 6 months.",
+   "caveat": "Before and after comparison, borderline p value. The 6-month studies are not randomized against no treatment, so time, regression to the mean and other care could contribute. A blood marker is not a heart attack. The newest study (s12, December 2026, n = 33, abstract) reported that 'hsCRP remained unchanged (p > 0.05)' at 6 months. A May 2026 meta-analysis (Silva Araujo, Clin Oral Investig, PMID 42068431, full text) rates the certainty very low; its pooled CRP difference of 0.76 (95% CI -0.15 to 1.67) compares treated patients with healthy controls, so do not quote it as a before and after change.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract read. Values, Z, p, 16 studies and 596 patients match. Searched for newer reviews and added the May 2026 one after reading its full text."
   },
   {
    "id": "c9",
-   "text": "A 2026 meta-analysis confirmed the C-reactive protein drop at six months but found no significant change in the other inflammatory markers it could pool, and rated the certainty low.",
+   "text": "A 2026 meta-analysis also found the C-reactive protein drop at six months but no significant change in the other inflammatory markers it could pool, and it rated the certainty low.",
    "number": "1 of 4 markers",
    "quote": "A significant reduction in hs-CRP was observed 6 months after endodontic treatment. However, there was no association between endodontic treatment of teeth with AP and the reduction in the other biomarkers evaluated in this systematic review and meta-analysis. Furthermore, the certainty of evidence was classified as low",
    "where": "Abstract, Conclusion (also Results 3.4)",
    "source": "s11",
    "population": "Adults with apical periodontitis; 20 studies and 642 patients in the review, 6 studies in the meta-analysis",
-   "caveat": "The four pooled markers were hs-CRP, IL-6, TNF-alpha and IL-1 beta; '1 of 4' is a count from Results 3.4, not a phrase in the paper. hs-CRP at 6 months rests on 3 studies (MD 1.46, 95% CI 0.96 to 1.97) and was not significant at 1 month (p = 0.06). The only 2 randomized trials included had 3 days of follow-up. This partly disagrees with s10, which reported a fall in IL-1 beta at 12 months.",
+   "caveat": "The four pooled markers were hs-CRP, IL-6, TNF-alpha and IL-1 beta; '1 of 4' is a count from Results 3.4, not a phrase in the paper. hs-CRP at 6 months rests on 3 studies (MD 1.46, 95% CI 0.96 to 1.97) and was not significant at 1 month (p = 0.06). The only 2 randomized trials included had 3 days of follow-up. This partly disagrees with s10, which reported a fall in IL-1 beta at 12 months. It covers much the same small literature as s10, so do not present the two as independent confirmation. Ten of its 18 observational studies were rated poor quality.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. Quote, four pooled markers, MD 1.46 (0.96 to 1.97) from 3 studies, the 1-month p = 0.06 and the 3-day follow-up of the 2 trials all match. Changed 'confirmed' to 'also found' because the two reviews are not independent."
   },
   {
    "id": "c10",
-   "text": "Whether root canal treatment lowers the rate of heart attacks or strokes has not been tested in a randomized trial that has reported.",
+   "text": "No randomized trial has yet shown whether root canal treatment lowers the rate of heart attacks or strokes.",
    "number": null,
    "quote": "Randomized controlled trials examining whether endodontic treatment reduces cardiovascular event rates in high-risk patients would provide definitive evidence for clinical decision-making.",
-   "where": "Discussion, future directions",
+   "where": "Section 'Summary and Interpretation of Evidence'",
    "source": "s13",
    "population": "Narrative review of apical periodontitis and cardiovascular disease, 2026",
-   "caveat": "Absence claim: supported by this review plus our own PubMed, Europe PMC and ClinicalTrials.gov searches on December 28, 2026, which found none. Phrase it as 'no trial has shown'. One registered randomized trial (s14, NCT07343804, 80 patients with stable coronary disease, immediate versus 3-month delayed root canal treatment) measures hsCRP and IL-6 at 3 months, not events; it was listed as recruiting when last verified in January 2026.",
+   "caveat": "Absence claim: it rests on this review plus literature and registry searches on December 28, 2026, so phrase it as 'no trial has shown'. The same section says of the inflammation findings, 'whether this translates to meaningful cardiovascular risk reduction remains unproven'. The review is a weak source: its own literature search stops at December 2023 and some of its citations are misdescribed. The American Association of Endodontists says the same in its 2026 fact sheet (s21): 'further research is needed to determine whether these biochemical changes translate into measurable reductions in cardiometabolic disease risk'. One registered randomized trial (s14, NCT07343804, 80 patients with stable coronary disease, immediate versus 3-month delayed root canal treatment) measures hsCRP and IL-6 at 3 months, not events; it was listed as recruiting when last verified in January 2026.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the full text, but the section name was wrong and is fixed. I repeated the PubMed search with a randomized trial filter (37 records) and the ClinicalTrials.gov search: no trial with cardiovascular events found. I did not repeat the Europe PMC search."
   },
   {
    "id": "c11",
-   "text": "In the early 1900s the focal infection theory blamed oral infection for distant disease and drove tooth extraction; when it was checked in 200 patients with rheumatoid arthritis, extraction did not significantly change the course of the disease.",
+   "text": "In the early 1900s the focal infection theory blamed oral infection for distant disease and drove tooth extraction. Then a former supporter reported on 200 patients with rheumatoid arthritis: removing teeth or tonsils had not significantly changed the disease.",
    "number": "200 patients",
    "quote": "Russell Cecil, originally a prominent proponent of the focal infection theory, found that neither tonsillectomy nor complete tooth extraction significantly affected the course of the disease in a cohort of 200 patients with rheumatoid arthritis.",
    "where": "Section 'Criticism and decline'",
    "source": "s15",
    "population": "Historical series of 200 patients with rheumatoid arthritis (Cecil and Angevine, Ann Intern Med 1938), as reported by the review",
-   "caveat": "Secondary: the 1938 paper itself was not opened. That test was arthritis, not heart disease, so say so. The same review says proponents came close to 'outlawing salvage dentistry, endodontics, and prosthodontics in the US, resulting in the virtual cessation of teaching endodontics'. A second review (s16, abstract) says 'a lack of concrete evidence, combined with the urgency with which clinicians embraced this approach without regard for appropriate case selection, led to its demise within 30 years'.",
+   "caveat": "Secondary: the 1938 paper itself was not opened, and how many of the 200 had teeth removed is not known here, so never say all 200 did. That series was arthritis, not heart disease, so say so. The same review says proponents almost succeeded in 'outlawing salvage dentistry, endodontics, and prosthodontics in the US, resulting in the virtual cessation of teaching endodontics'. A second review (s16, abstract) says 'a lack of concrete evidence, combined with the urgency with which clinicians embraced this approach without regard for appropriate case selection, led to its demise within 30 years'.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed word for word in the s15 full text. Verified only as what the review reports. Reworded so it does not imply a controlled test or that all 200 had extractions. A 2026 correction to s15 exists (doi 10.1016/j.identj.2026.111421); I could not open it, so I do not know what it changes."
   },
   {
    "id": "c12",
@@ -154,10 +154,36 @@
    "where": "AHA news release on the scientific statement, December 16, 2025 (EurekAlert 1110033; same sentence in the News-Medical copy)",
    "source": "s17",
    "population": "Periodontal disease, not apical periodontitis",
-   "caveat": "Indirect: this is marginal periodontitis and must be labeled as gum disease. The release also says 'a cause-and-effect relationship has not been confirmed'. The statement's full text (Circulation 2026) returned an access error, so the wording is from the release. The abstract of the 2012 AHA statement (PMID 22514251) says the same: 'there is no evidence that they prevent ASVD or modify its outcomes.'",
+   "caveat": "Indirect: this is marginal periodontitis and must be labeled as gum disease. The release also says 'a cause-and-effect relationship has not been confirmed'. For balance, it adds that treatment 'may contribute to the prevention and improved management of ASCVD'. The statement's full text (Circulation 2026) returned an access error, so the wording is from the release. The abstract of the 2012 AHA statement (PMID 22514251) says the same: 'there is no evidence that they prevent ASVD or modify its outcomes.'",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both sentences confirmed on the EurekAlert release. The Circulation paper returned an access error, so this stays secondary. Added the more favorable line from the same release."
+  },
+  {
+   "id": "c13",
+   "text": "The group that showed the link in the 2009 snapshot, people with 25 or more teeth, showed no significant link with later coronary disease when the cohort was followed forward.",
+   "number": "HR 0.95 (95% CI 0.64 to 1.42) for two or more root canals",
+   "quote": "Similarly, among those with more than 24 teeth, no statistically significant associations were observed between those with a single ET (HR = 1.15 (0.77, 1.74)) or multiple ETs (HR = 0.95 (0.64, 1.42)) and CHD risk after adjustment for confounding (Model 3).",
+   "where": "Results text (also Table 2)",
+   "source": "s4",
+   "population": "ARIC participants with more than 24 teeth and no coronary disease at baseline",
+   "caveat": "Best like-for-like comparison with c3. Self-reported root canal treatment, not lesions. A subgroup with 57 coronary events among people with multiple root canals, so a modest effect in either direction is not excluded. The 2009 paper counted existing disease and this one counted new disease, so the two results can both be right.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Full text read; quote is word for word."
+  },
+  {
+   "id": "c14",
+   "text": "Genetic studies, which try to separate cause from coincidence, have not established that endodontic disease causes disease elsewhere in the body.",
+   "number": "10 studies",
+   "quote": "current evidence does not definitively establish broad causal effects between endodontic disease and systemic health",
+   "where": "Abstract, Conclusion",
+   "source": "s19",
+   "population": "10 Mendelian randomization studies of endodontic disease, 2023 to 2025, literature searched to May 2026",
+   "caveat": "Not proof of no effect. The review notes isolated findings, 'including a single lacunar-stroke analysis' (Zheng 2025, PMID 40379944: OR 1.20, 95% CI 1.03 to 1.41, for genetically predicted pulp and periapical disease). The review also says the key assumptions of the method are often weak for endodontic disease.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Abstract read for both papers; the full text of s19 was not seen."
   }
  ],
  "sources": [
@@ -176,7 +202,7 @@
    "id": "s2",
    "short": "Noites 2022, Rev Cardiovasc Med",
    "full": "Noites R, Teixeira M, Cavero-Redondo I, Alvarez-Bueno C, Ribeiro F. Apical Periodontitis and Cardiovascular Disease in Adults: A Systematic Review with Meta-Analysis. Rev Cardiovasc Med 2022;23(3):100.",
-   "design": "Systematic review and meta-analysis pooled by study design (supports c2)",
+   "design": "Systematic review and meta-analysis pooled by study design (supports c2 caveat)",
    "n": "15 studies, 673,083 adults",
    "followup": "Mean over 17 years in the 2 cohorts",
    "pmid": "35345267",
@@ -198,7 +224,7 @@
    "id": "s4",
    "short": "Cowan 2020, J Public Health Dent",
    "full": "Cowan LT, Lakshminarayan K, Lutsey PL, Beck J, Offenbacher S, Pankow JS. Endodontic therapy and incident cardiovascular disease: The Atherosclerosis Risk in Communities (ARIC) study. J Public Health Dent 2020;80(1):79-91.",
-   "design": "Prospective cohort",
+   "design": "Prospective cohort (supports c4 and c13)",
    "n": "6,638",
    "followup": "Median 15.8 years (14.0 for venous thromboembolism)",
    "pmid": "31965569",
@@ -236,7 +262,7 @@
    "followup": "Mean 7.81 years",
    "pmid": "33275782",
    "doi": "10.1111/iej.13458",
-   "url": "https://doi.org/10.1111/iej.13458"
+   "url": "http://hdl.handle.net/10138/340018"
   },
   {
    "id": "s8",
@@ -319,7 +345,7 @@
    "id": "s15",
    "short": "Peřina 2024, Int Dent J",
    "full": "Peřina V, Šmucler R, Němec P, Barták V. Update on Focal Infection Management: A Czech Interdisciplinary Consensus. Int Dent J 2024;74(3):510-518.",
-   "design": "Consensus statement with historical review",
+   "design": "Consensus statement with historical review; a 2026 correction (doi 10.1016/j.identj.2026.111421) could not be opened",
    "n": "",
    "followup": "",
    "pmid": "38044216",
@@ -358,16 +384,61 @@
    "pmid": "42412382",
    "doi": "10.1007/s10266-026-01480-7",
    "url": "https://doi.org/10.1007/s10266-026-01480-7"
+  },
+  {
+   "id": "s19",
+   "short": "Wang 2026, Int Endod J",
+   "full": "Wang Y, Wu B, Liu L, Yang F, Peng Y, Cao Y, Huang D, Bashir NZ. Leveraging Mendelian Randomisation for Causal Inference in Endodontics. Int Endod J 2026 (online November 10, 2026).",
+   "design": "Narrative and systematic review of Mendelian randomization studies (abstract only)",
+   "n": "10 studies",
+   "followup": "",
+   "pmid": "43006218",
+   "doi": "10.1111/iej.70303",
+   "url": "https://doi.org/10.1111/iej.70303"
+  },
+  {
+   "id": "s20",
+   "short": "Lin 2015, J Endod",
+   "full": "Lin PY, Chien KL, Chang HJ, Chi LY. Unfinished Root Canal Treatments and the Risk of Cardiovascular Disease. J Endod 2015;41(12):1991-6.",
+   "design": "Retrospective population-based cohort, Taiwan (abstract only; supports c7 caveat)",
+   "n": "283,590; 3,626 cardiovascular hospitalizations",
+   "followup": "Mean 6.01 years",
+   "pmid": "26472681",
+   "doi": "10.1016/j.joen.2015.08.031",
+   "url": "https://doi.org/10.1016/j.joen.2015.08.031"
+  },
+  {
+   "id": "s21",
+   "short": "AAE 2026, Root Canal Safety fact sheet",
+   "full": "American Association of Endodontists. Root Canal Safety. Fact Sheet, 2026 revision.",
+   "design": "Professional association fact sheet, not a systematic guideline (supports c10 caveat)",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2023/10/RootCanalSafety_FactSheet_2026_final.pdf"
+  },
+  {
+   "id": "s22",
+   "short": "Joshipura 2006, J Endod",
+   "full": "Joshipura KJ, Pitiphat W, Hung HC, Willett WC, Colditz GA, Douglass CW. Pulpal inflammation and incidence of coronary heart disease. J Endod 2006;32(2):99-103.",
+   "design": "Prospective cohort, Health Professionals Follow-up Study (abstract only; supports c7 caveat)",
+   "n": "34,683 men",
+   "followup": "",
+   "pmid": "16427454",
+   "doi": "10.1016/j.joen.2005.10.039",
+   "url": "https://doi.org/10.1016/j.joen.2005.10.039"
   }
  ],
  "limits": [
   "Everything linking lesions to heart disease in people is observational. Smoking, diabetes, age, income and access to dental care travel with both conditions, and adjustment is uneven across studies.",
   "Many studies count root canal treated teeth instead of active lesions. A treated, healed tooth and an untreated infected tooth are different exposures, so the ARIC results do not settle the question for untreated lesions.",
-  "The forward-looking evidence is mixed, not uniformly null: ARIC found no significant link, the Swedish follow-up found no increase with untreated lesions, the Finnish cohort found none for deaths, but the Baltimore cohort and young men in the VA cohort showed higher risk.",
+  "The forward-looking evidence is mixed, not uniformly null. ARIC found no significant link, the Swedish follow-up found no increase with untreated lesions, and the Finnish cohort found none for deaths. The Baltimore cohort, men 40 or younger in the VA cohort, people with unfinished root canals in a large Taiwan cohort, and dentists (but not other men) in a US health professions cohort showed higher risk.",
   "Most cohorts read lesions on panoramic radiographs taken once, which miss lesions and cannot show how long a lesion was present.",
   "The treatment studies measure blood markers over months in small groups without an untreated arm. None can say whether a person avoided a heart attack.",
   "This is about atherosclerotic heart disease. Infective endocarditis in high-risk cardiac patients is a separate question with its own prophylaxis guidance and is not covered here.",
-  "No current AAE or ESE position statement specifically on apical periodontitis and cardiovascular risk was found, so no endodontic guideline is cited."
+  "No AAE or ESE position statement or guideline specifically on apical periodontitis and cardiovascular risk was found. The AAE's 2026 Root Canal Safety fact sheet touches on it and is cited only for its statement that more research is needed.",
+  "Several sources were read as abstracts only (s5, s6, s9, s10, s12, s16, s18, s19, s20, s22), and the 1938 arthritis series and the 2026 AHA statement are quoted through other documents."
  ],
  "do_not_say": [
   "An apical lesion causes heart disease, a heart attack or a stroke.",
@@ -379,6 +450,9 @@
   "Inflammation is cured after root canal treatment. One marker fell on average; the others did not change significantly in the 2026 meta-analysis.",
   "Extract the tooth to be safe for the heart. No evidence here supports that, and it repeats the focal infection reasoning.",
   "The American Heart Association has ruled on apical periodontitis. Its statement is about gum disease.",
-  "The 200-patient series tested heart disease. It was rheumatoid arthritis."
+  "The 200-patient series tested heart disease. It was rheumatoid arthritis.",
+  "Every follow-up study was negative. Four cohorts found higher risk in at least one group.",
+  "Genetic studies prove there is no causal link. They have not established one, which is different.",
+  "All 200 arthritis patients had their teeth pulled. The source does not say how many did."
  ]
 }

@@ -1,20 +1,20 @@
 {
  "question": "In a mature permanent molar with symptoms of irreversible pulpitis, is full pulpotomy as dependable as root canal treatment, and what decides between them at the chair?",
- "bottom_line": "When the bleeding stops and the tooth can be sealed and restored, full pulpotomy and root canal treatment show similar success at about one year, but the evidence is low certainty and has not shown they are equivalent. In the newest trials pulpotomy failed more often in the first month (about 5% vs 0.5%), and past two years the comparison rests essentially on one trial that lost a third of its patients.",
- "tension": "At one year the pooled trials look like a tie (90.5% vs 85.2%, not significantly different), yet the newest international trials show more early failures and slightly more pain after pulpotomy, while smaller, earlier trials found pulpotomy hurt less on day 1. The success figures also describe mainly teeth whose bleeding stopped: that test removed 25 of 86 teeth in one trial and 8 of 208 in another. A viewer cares because the choice is made after the pulp chamber is open, not when the diagnosis is written down.",
+ "bottom_line": "When the bleeding stops and the tooth can be sealed and restored, full pulpotomy and root canal treatment show similar success at 12 to 18 months in mature molars, but the evidence is low certainty and has not shown they are equivalent. In the newest trials pulpotomy failed more often in the first month (about 5% vs 0.5%), and beyond 18 months the head-to-head evidence found here comes from one trial that lost a third of its patients.",
+ "tension": "At 12 to 18 months the pooled trials look like a tie (90.5% vs 85.2%, not significantly different), yet the newest international trials show more early failures and slightly more pain after pulpotomy, while smaller, earlier trials found pulpotomy hurt less on day 1. The success figures also describe mainly teeth whose bleeding stopped: that test ruled out 25 of 86 teeth in one trial and 8 of 208 in another. How long to wait for it is itself disputed: a 2025 guideline favors six minutes or less, while other studies found no link between bleeding time and outcome. A viewer cares because the choice is made after the pulp chamber is open, not when the diagnosis is written down.",
  "claims": [
   {
    "id": "c1",
-   "text": "Across five randomized trials (659 teeth analyzed), overall success at 12 to 18 months was 90.5% after pulpotomy and 85.2% after root canal treatment, with no statistically significant difference.",
+   "text": "Across five randomized trials (659 mature molars analyzed), overall success at 12 to 18 months was 90.5% after pulpotomy and 85.2% after root canal treatment, with no statistically significant difference.",
    "number": "90.5% vs 85.2%",
    "quote": "overall success (90.5% vs. 85.2%; RR 1.03, 95% CI 0.94–1.13; RD 2.9 percentage points, 95% CI −5.0 to 10.9) likewise did not differ significantly.",
    "where": "Abstract, Results",
    "source": "s2",
-   "population": "Mature permanent teeth with symptomatic irreversible pulpitis; mostly molars whose bleeding was controlled within 10 min",
-   "caveat": "Low certainty (GRADE). Half the teeth (342 of 659) come from one trial with hand step-back files and saline as the only irrigant in the root canal arm; without it the apparent radiographic edge disappears (RR 0.99, 95% CI 0.96-1.03). Do not subtract the two crude percentages on screen: the pooled risk difference is 2.9 points, not 5.3. Teeth converted to root canal treatment during the visit are generally not in these figures.",
+   "population": "Mature permanent molars with symptomatic irreversible pulpitis whose bleeding could be controlled within 10 min and which could be restored directly",
+   "caveat": "Low certainty (GRADE). The two percentages are unweighted totals (296/327 and 283/332), not model estimates; the pooled risk difference is 2.9 points, not 5.3, so do not subtract them on screen. Half the teeth (342 of 659) come from one trial with hand step-back files and saline as the only irrigant in the root canal arm; without it overall success is RR 0.99 (95% CI 0.95-1.04). For two trials the reviewers estimated overall success as a lower bound. One trial (Koli, 60 teeth) was a hybrid: pulpotomy only in roots without a lesion, root canal treatment in the others. Available cases only: 82 of 741 randomized teeth were lost.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the full text (PMC13903109). Abstract, Results and Tables 4 and 5 agree. Corrected 'mostly molars' to molars: Table 3 lists molars for all five pooled trials. Replaced the radiographic sensitivity figure with the overall-success one (RR 0.99, 0.95-1.04). Added the unweighted-total, lower-bound and hybrid-trial caveats."
   },
   {
    "id": "c2",
@@ -24,10 +24,10 @@
    "where": "Results, certainty of evidence (GRADE). The Abstract adds: \"the available evidence is insufficient to establish that the two treatments are equivalent.\"",
    "source": "s2",
    "population": "Same five randomized trials",
-   "caveat": "Sample-size target set by the review authors from an 85.2% success rate in the root canal arm.",
+   "caveat": "Sample-size target set by the review authors from an 85.2% success rate in the root canal arm. For a 5-point decrease the target is higher, about 1,790.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text confirmed. 1,340 is the target for a 5-point increase; a 5-point decrease, the direction that matters for pulpotomy, needs about 1,790."
   },
   {
    "id": "c3",
@@ -36,11 +36,11 @@
    "quote": "Early failure was significantly more common for participants who underwent pulpotomy treatment (10/192; 5.2%) compared with RCT (1/193; 0.5%) (p = 0.0141)",
    "where": "Abstract, Results",
    "source": "s1",
-   "population": "410 randomized, 385 analyzed; mature molars and premolars, moderate to severe spontaneous pain, no apical radiolucency",
-   "caveat": "Per-protocol analysis. Absolute difference about 4.7 points (95% CI about 1.4 to 8.8, researcher's Newcombe calculation, not in the paper). Nine of the ten pulpotomy failures were persistent pain. This is a 4-week outcome; the trials' primary 12-month result was not found in print as of December 28, 2026.",
+   "population": "410 randomized, 385 analyzed; mature molars and premolars, no apical radiolucency. Inclusion asked for moderate to severe spontaneous pain, though Table 1 records stimulated pain in 162 of 385.",
+   "caveat": "Per-protocol analysis, unblinded. Absolute difference about 4.7 points (95% CI about 1.4 to 8.8, Newcombe calculation, not in the paper). Nine of the ten pulpotomy failures were persistent pain; the tenth was a fracture needing extraction. The 8 teeth whose bleeding never stopped are not among the 10 (see c7). This is a 4-week outcome; the trials' primary 12-month result was not found in print as of December 28, 2026.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text (PMC13674818) and abstract agree on 10/192, 1/193 and p = 0.0141. Interval recalculated and reproduced. Eight countries confirmed in Table 1."
   },
   {
    "id": "c4",
@@ -49,11 +49,11 @@
    "quote": "with a mean NRS of 1.7 (p = 0.0034) and from day 3 to day 7, with a mean NRS of 0.7 (p = 0.0471), compared with participants treated with pulpotomy, who had mean NRS of 2.4 and 1.2 respectively at the same time points.",
    "where": "Results, postoperative pain",
    "source": "s1",
-   "population": "PROVE participants with pain scores; 11-point numeric rating scale",
-   "caveat": "Statistically significant but small. The authors say the gap \"is modest and may not exceed the minimal clinically important difference of 1–2 units\". Pain fell sharply in both arms. Patients and operators could not be blinded.",
+   "population": "363 PROVE participants with complete pain scores; 11-point numeric rating scale",
+   "caveat": "Statistically significant but small. The authors say the gap \"is modest and may not exceed the minimal clinically important difference of 1–2 units\". No confidence interval is printed. Pain fell sharply in both arms from about 6.3 at baseline. Patients and operators could not be blinded. Painkiller use pointed the same way: 51.1% (70/137) after pulpotomy vs 33.3% (46/138) after root canal treatment at day 3.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote and both comparisons confirmed in Results 3.1; n = 363 from the Figure 2 legend. Added the painkiller result from Results 3.2."
   },
   {
    "id": "c5",
@@ -63,23 +63,23 @@
    "where": "Abstract; same estimate in Results, Secondary Outcomes (four trials, I2 = 80.79%)",
    "source": "s3",
    "population": "Four randomized trials with day-1 pain; the review holds five trials and 832 participants",
-   "caveat": "Fragile and heterogeneous. Day 7: MD -0.31, 95% CI -0.71 to 0.10. Search ended February 2026, so PROVE is not included. PROVE did not report day 1, so the two results are not a direct contradiction on the same day.",
+   "caveat": "Fragile and heterogeneous: significance is lost if any one of three of the four trials is removed. Teeth switched to root canal treatment are left out: the UK trial enters as 61 completed pulpotomies, not the 86 assigned. Day 7: MD -0.31, 95% CI -0.71 to 0.10, I2 = 97%. The review rated all five trials low risk of bias, which is generous for unblinded pain scores (s2 rated the two trials it shares with this pool 'some concerns'). Search ended February 2026, so PROVE is not included. PROVE did not report day 1, so the two results are not a direct contradiction on the same day.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text (PMC13560766) confirmed. Direction independently supported by s2 section 3.4.2 (significantly lower day-1 pain in two trials). The 2010 Asgary report in its day-7 pool is the Odontology paper (PMID 20652790), not the retracted J Dent Res one; the day-1 pool does not use either."
   },
   {
    "id": "c6",
    "text": "In a UK hospital trial, 25 of the 86 teeth assigned to pulpotomy, about 29%, were switched to root canal treatment because the bleeding could not be controlled.",
    "number": "25 of 86 (29%)",
    "quote": "One hundred sixty-eight participants presenting with symptoms of IP were randomized to either pulpotomy (n = 86) or RCT (n = 82). Two participants were excluded, 61 participants underwent full pulpotomy with Biodentine (35.7%), 80 had RCT (46.8%), and 25 were randomized to have pulpotomy which progressed to RCT (PRCT) due to uncontrollable bleeding (14.6%).",
-   "where": "Abstract, Methods; protocol in Methods: \"repeated up to five times if bleeding did not cease. After this time if haemostasis was not achieved then RCT was initiated.\"",
+   "where": "Abstract, Methodology paragraph; protocol in Methods: \"left for 2 min until haemostasis was achieved. This was repeated up to five times if bleeding did not cease. After this time if haemostasis was not achieved then RCT was initiated.\"",
    "source": "s4",
-   "population": "Three UK hospital centers; molars; periapical lesions on CBCT were not excluded",
-   "caveat": "The 29% is the researcher's calculation from 25/86 (95% CI about 21 to 39%); the paper prints 14.6% because it divides by all participants. Always show 25 of 86. The rate varies widely between trials (see c7).",
+   "population": "Three UK hospital centers; molars; 23% of teeth had an established periapical lesion on CBCT and these were not excluded",
+   "caveat": "The 29% is calculated from 25/86 (95% CI about 21 to 39%); the paper prints 14.6% because it divides by all participants, and says \"one in four\" in the Discussion. Always show 25 of 86. Converted teeth had significantly more CBCT radiolucencies than completed pulpotomies. The rate varies widely between trials (see c7).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text (PMC11629050) confirmed: 61 + 25 = 86, so both exclusions came from the root canal arm and 86 is the right denominator. Stopping rule is about 10 minutes."
   },
   {
    "id": "c7",
@@ -89,40 +89,40 @@
    "where": "Figure 1 (CONSORT flow diagram), pulpotomy arm: \"Allocated to pulpotomy (n= 208)\", \"Received allocated intervention (n= 192)\"",
    "source": "s1",
    "population": "Teeth allocated to pulpotomy, eight countries",
-   "caveat": "3.8% is the researcher's calculation (95% CI about 2 to 7%). A further 3 teeth had pulp necrosis. These teeth were removed from the analysis, so they do not count as failures in c3. Text is inside an image: the verifier must open Figure 1. Case mix, operators and protocol differ from the UK trial, so the reason for the gap is not established.",
+   "caveat": "3.8% is calculated (95% CI about 2 to 7%). Three more teeth had pulp necrosis and 3 had no pulp exposure. These teeth were removed from the analysis, so they do not count as failures in c3. Case mix, imaging (periapical films here, CBCT in the UK trial), operators and protocol differ, so the reason for the gap is not established.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the Figure 1 image: allocated to pulpotomy 208, received 192, 'no haemostasis (n=8)', necrosis 3, pulp not exposed 3, post space needed 1, withdrew 1. The apical radiolucency exclusion is in Methods 2.5."
   },
   {
    "id": "c8",
-   "text": "In PROVE, pulpotomies that failed early had taken longer to stop bleeding, 7 minutes on average against 4, but no cutoff in minutes has been validated.",
+   "text": "In PROVE, pulpotomies that failed early had taken longer to stop bleeding, 7 minutes on average against 4, but studies disagree on whether bleeding time predicts the outcome.",
    "number": "7.0 vs 4.0 min",
    "quote": "Patients who failed had a mean time to haemostasis of 7.0 min (range 4–10 min) compared with 4.0 min (range 1–10) for those who did not fail.",
-   "where": "Results, early failure; Discussion: \"no evidence‐based haemostasis time limit has been established to distinguish reliably between reversible and non‐reversible pulpal inflammation.\"",
+   "where": "Results 3.3, early failure (p = 0.0006). Discussion: \"no evidence‐based haemostasis time limit has been established to distinguish reliably between reversible and non‐reversible pulpal inflammation.\"",
    "source": "s1",
-   "population": "PROVE pulpotomy arm; 10 early failures",
-   "caveat": "Association only, on 10 failures, with overlapping ranges. Disagreeing evidence: a 2026 review of 23 trials (Hoang, Sci Rep, PMID 42426147, abstract) found that full pulpotomy success \"was not clearly associated with patient age or bleeding time.\"",
+   "population": "PROVE pulpotomy arm; 10 early failures; bleeding time recorded for 187 of 192",
+   "caveat": "Association only, unadjusted, on 10 failures, with overlapping ranges. Agreeing (abstracts): a 50-tooth 2026 cohort linked bleeding beyond 350 s to failure (PMID 42995471); see also the guideline in c13. Disagreeing (abstracts): no association in 156 full pulpotomies (Taha 2022, PMID 35152464), in a 2025 trial of full and deep pulpotomy (Shah, PMID 39887741), in 123 partial pulpotomies with bleeding up to 15 min (Sulaiman 2026, PMID 42388091), and a 2026 review of 23 trials found success \"was not clearly associated with patient age or bleeding time\" (Hoang, PMID 42426147).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Numbers confirmed in full text. The original wording 'no cutoff in minutes has been validated' was removed: it stretched the PROVE sentence, which is about telling reversible from irreversible inflammation, and it missed the AAPD 2025 six-minute recommendation (now c13)."
   },
   {
    "id": "c9",
-   "text": "Past two years there is essentially one randomized comparison. At 5 years success was 78.1% after pulpotomy and 75.3% after root canal treatment, with about a third of patients lost; counting earlier failures, both fall to about two thirds.",
-   "number": "78.1% vs 75.3% at 5 years; 66.8% vs 66.3% counting earlier failures",
-   "quote": "Among the available cases, success was 78.1% and 75.3% for PT and RCT, respectively. When earlier failures were included, it was 66.8% and 66.3%. Because one-third of the participants were lost to follow-up, these results were at high risk of attrition bias and should not be extrapolated to tooth retention",
-   "where": "Novozhilova 2026 (s2), Discussion, reporting the 5-year trial (s5). The trial's own abstract: \"The 5-year results revealed no significant differences in the successes of both study arms (P = 0.29); a total number of 271 patients were available (~33 % were lost to follow-up).\" The ESE guideline (s6, R2.2) gives the same 78.1% and 75.3%.",
+   "text": "Beyond 18 months, this search found only one randomized comparison. At 5 years, among the patients who came back, success was 78.1% after pulpotomy and 75.3% after root canal treatment, with about a third lost to follow-up.",
+   "number": "78.1% vs 75.3% at 5 years",
+   "quote": "Clinical success was high at year 1, 98% for both interventions, however, decreased over time to 78.1% (pulpotomy) and 75.3% (RCT) at 5 years.",
+   "where": "ESE guideline (s6), R2.2, Available evidence, reporting the 5-year trial (s5). The trial's own abstract: \"The 5-year results revealed no significant differences in the successes of both study arms (P = 0.29); a total number of 271 patients were available (~33 % were lost to follow-up).\" The AAPD guideline (s9, p.307) gives the pulpotomy count: \"78 percent (107 of 137)\".",
    "source": "s5",
-   "population": "407 molars randomized in 23 primary-care centers in Iran; 271 available at 5 years; CEM cement, amalgam restorations",
-   "caveat": "Percentages are secondary (from s2 and s6); only the abstract of the trial was read. One research group, one country. Root canal arm used hand files and cold lateral condensation, so it may not reflect current specialist treatment. Success is not tooth survival.",
+   "population": "407 mature molars randomized in 23 health-care centers in Iran; 271 available at 5 years (137 pulpotomy, 134 root canal treatment); CEM cement, amalgam restorations",
+   "caveat": "Percentages are secondary; only the trial's abstract was read. One research group, one country. The root canal arm used hand files and cold lateral condensation, so it may not reflect current specialist treatment. Success among returning patients, not tooth survival. Do not use 66.8% and 66.3% (see verifier note).",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Original claim FAILED in part and was corrected. s2 calls 66.8% and 66.3% success 'when earlier failures were included', but 137/205 = 66.8% and 134/202 = 66.3%: these are the follow-up rates, not success (arm counts from the table in PMC8228104). s2 also contradicts itself later (71% and 66%). The 'both fall to about two thirds' statement was deleted. 78.1% and 75.3% are consistent in s2, s6, the Tomson 2023 abstract (PMID 36209498) and PMC8228104."
   },
   {
    "id": "c10",
-   "text": "In a 4-year cohort, cumulative survival of the pulpotomy slipped from 97.4% at 1 year to 83.8% at 4 years, and only 10 of the 23 failures were classed as endodontic.",
+   "text": "In a single-arm 4-year cohort, cumulative survival of the pulpotomy slipped from 97.4% at 1 year to 83.8% at 4 years, and only 10 of the 23 failures were classed as endodontic.",
    "number": "83.8% at 4 years; 10 of 23 failures endodontic",
    "quote": "The cumulative survival rates of pulpotomy were generally high (ie, 98%, 97.4%, 93%, and 83.8% at 6 months and 1, 2, and 4 years, respectively). [...] Over the 4 years, 23 cases failed; only 10 of 23 failures were classified as endodontic failure, and the success of pulpotomy can be assumed to be 90%.",
    "where": "Abstract (two passages; the [...] marks skipped sentences). The abstract says failures were classed as \"endodontic or restorative failure\", so the other 13 were restorative.",
@@ -130,8 +130,8 @@
    "population": "100 teeth followed; 61 with irreversible and 39 with reversible pulpitis; mean age 25 years",
    "caveat": "Single arm, no root canal comparison, and 39% of teeth had reversible pulpitis only. The authors' 90% is an assumption that ignores restorative failures. Severe preoperative pain was the only significant predictor of failure in the multivariate analysis.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Confirmed in the abstract only; full text not open. 'Restorative' for the other 13 follows from the abstract's two failure classes and is not stated as a count."
   },
   {
    "id": "c11",
@@ -141,10 +141,10 @@
    "where": "Recommendation R2.2, evidence table: \"Grade of recommendation Weak\"; \"Postoperative pain: Low\"; \"Radiographic healing 1 year after treatment: Low\"; \"Survival and other outcomes not reported\"",
    "source": "s6",
    "population": "Permanent teeth with nontraumatic pulpitis associated with spontaneous pain",
-   "caveat": "Published in 2023, before PROVE and the 2026 meta-analysis. 21.2% of the group abstained because of a potential conflict of interest. Low applies to both rated outcomes: day-7 pain (2 trials) and radiographic healing at 1 year (1 trial at high risk of bias).",
+   "caveat": "Published in 2023, before PROVE and the 2026 meta-analysis. 21.2% of the group abstained because of a potential conflict of interest. Low applies to both rated outcomes: day-7 pain (2 trials) and radiographic healing at 1 year (1 trial at high risk of bias). Both trials come from one research group. The guideline's own commissioned review (Tomson 2023, PMID 36209498) graded the day-7 pain evidence High, so the rating is not unanimous.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the guideline PDF (early-view pages 32-33). Grade, certainty ratings, abstention and wording confirmed. Certainty conflict with the commissioned review added. The 2010 trial it cites is the Odontology report, not the retracted one."
   },
   {
    "id": "c12",
@@ -156,8 +156,34 @@
    "population": "Vital permanent teeth considered for vital pulp therapy",
    "caveat": "Expert position statement from 2021, not graded evidence.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the AAE PDF: Summary and immediate-restoration sentences on p.4, hemostasis on p.3. All three quotes exact."
+  },
+  {
+   "id": "c13",
+   "text": "The 2025 American Academy of Pediatric Dentistry guideline for permanent teeth says pulpotomy is likely to do better when the bleeding stops in six minutes or less: a conditional recommendation on low-certainty evidence.",
+   "number": "6 minutes or less",
+   "quote": "It is recommended to perform partial or full pulpotomy when hemostasis can be achieved in six minutes or less as the success is likely to be higher. This is a conditional recommendation with a low degree of certainty after 12 to 24 months.",
+   "where": "Clinical question #20, p.309 (also in the recommendation table and the Abstract)",
+   "source": "s9",
+   "population": "Permanent teeth treated with partial or full pulpotomy, not limited to irreversible pulpitis",
+   "caveat": "Contested. Several studies found no link between bleeding time and outcome (listed in c8), and the major trials waited up to 10 minutes. It describes the odds of success; it is not a test that the pulp is healthy, and it does not say that a tooth bleeding for 7 minutes must have root canal treatment. The evidence search ended June 30, 2024, before PROVE.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier; read in the AAPD open-access PDF. Missing from the original file and it qualifies the original c8."
+  },
+  {
+   "id": "c14",
+   "text": "The same 2025 guideline says pulpotomy is not indicated in irreversible pulpitis when the bleeding can't be controlled or infection has already reached the periapical tissues: a strong recommendation on moderate-certainty evidence.",
+   "number": "Strong recommendation, moderate certainty",
+   "quote": "Pulpotomy is not indicated in permanent teeth diagnosed as having IP and exhibiting uncontrolled bleeding or PPI due to infection. This is a strong recommendation with a moderate certainty of evidence based on 60-month data.",
+   "where": "Clinical question #8, p.307 (IP = irreversible pulpitis; PPI = preoperative periapical involvement)",
+   "source": "s9",
+   "population": "Permanent teeth with irreversible pulpitis",
+   "caveat": "The periapical part is contested and rests on one trial's pulpotomy arm at 5 years: 82% (84 of 102) without periapical involvement vs 66% (23 of 35) with it, P = 0.04 in the guideline group's reanalysis. That trial's own abstract (s5) reports no significant effect of a preoperative lesion (P > 0.05), and the UK trial (s4) enrolled teeth with lesions on purpose. The uncontrolled-bleeding part agrees with every trial protocol read here and with s2. No trial randomized teeth by either finding.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier; the most direct guideline statement on what decides it at the chair. Prefer the bleeding half on screen."
   }
  ],
  "sources": [
@@ -165,7 +191,7 @@
    "id": "s1",
    "short": "El Karim 2026 (PROVE), Int Endod J",
    "full": "El Karim IA, Duncan HF, Craig SG, Ballal V, Narkedamalli R, Taha NA, et al. Short-Term Outcomes of Full Pulpotomy Compared With Root Canal Treatment for Irreversible Pulpitis: The PROVE Study. Int Endod J 2026;59(11):2335-2345.",
-   "design": "Pooled analysis of linked randomized trials in 8 countries sharing one protocol; per-protocol analysis",
+   "design": "Pooled analysis of linked randomized trials in 8 countries sharing one protocol; per-protocol, unblinded; outcomes here are secondary and exploratory",
    "n": "410 randomized, 385 analyzed (192 pulpotomy, 193 root canal treatment)",
    "followup": "Pain to day 7; early failure to 4 weeks",
    "pmid": "42370524",
@@ -186,8 +212,8 @@
   {
    "id": "s3",
    "short": "Alhajeri 2026, Cureus",
-   "full": "Alhajeri AA, Salem SJ, Alfadhli F, Alkhashan D, Almusabehi S, Almutairi T, et al. The Effectiveness of Full Pulpotomy Versus Root Canal Therapy for Mature Teeth With Irreversible Pulpitis: A Systematic Review and Meta-Analysis. Cureus 2026;18(8):e114339.",
-   "design": "Systematic review and meta-analysis of randomized trials; primary outcome day-7 pain; no GRADE rating found",
+   "full": "Alhajeri AA, Salem SJ, Atash Y, Alfadhli F, Alkhashan D, Alkhabbaz S, et al. The Effectiveness of Full Pulpotomy Versus Root Canal Therapy for Mature Teeth With Irreversible Pulpitis: A Systematic Review and Meta-Analysis. Cureus 2026;18(8):e114339.",
+   "design": "Systematic review and meta-analysis of randomized trials; primary outcome day-7 pain; no GRADE rating; rated all five trials low risk of bias",
    "n": "5 trials, 832 participants (4 trials for day-1 pain)",
    "followup": "Pain at day 1 and day 7",
    "pmid": "42724711",
@@ -210,7 +236,7 @@
    "short": "Asgary 2015, Clin Oral Investig",
    "full": "Asgary S, Eghbal MJ, Fazlyab M, Baghban AA, Ghoddusi J. Five-year results of vital pulp therapy in permanent molars with irreversible pulpitis: a non-inferiority multicenter randomized clinical trial. Clin Oral Investig 2015;19(2):335-341.",
    "design": "Multicenter randomized non-inferiority trial, 23 centers; rated high risk of bias for clinical and radiographic outcome by the ESE guideline",
-   "n": "407 randomized, 271 available at 5 years",
+   "n": "407 randomized (205 pulpotomy, 202 root canal treatment), 271 available at 5 years",
    "followup": "5 years",
    "pmid": "24771228",
    "doi": "10.1007/s00784-014-1244-z",
@@ -248,17 +274,29 @@
    "pmid": "34352305",
    "doi": "10.1016/j.joen.2021.07.015",
    "url": "https://www.aae.org/wp-content/uploads/2021/05/VitalPulpTherapy_PositionStatement_v2.pdf"
+  },
+  {
+   "id": "s9",
+   "short": "Coll 2025 (AAPD guideline), Pediatr Dent",
+   "full": "Coll JA, Dhar V, Guelmann M, Crystal YO, Chen CY, Marghalani AA, et al. Guideline for Use of Vital Pulp Therapy in Permanent Teeth. Pediatr Dent 2025;47(5):299-311.",
+   "design": "Clinical practice guideline with GRADE, built on its own systematic review (evidence to June 30, 2024)",
+   "n": "",
+   "followup": "12 to 60 months depending on the question",
+   "pmid": "41121563",
+   "doi": "",
+   "url": "https://www.aapd.org/globalassets/media/policies_guidelines/g_vpt-permanentteeth.pdf"
   }
  ],
  "limits": [
   "Certainty is low (GRADE) for 12 to 18-month success and low in the ESE guideline for both pain and 1-year healing. This search found no trial showing non-inferiority beyond 12 to 18 months against modern root canal treatment.",
-  "Trials mostly analyzed teeth that received the assigned treatment. Teeth that bled past the time limit, or did not bleed at all, were usually removed, so success rates apply only after the pulp has passed that test. The PROVE protocol paper (PMID 38102685, https://doi.org/10.1186/s13063-023-07836-6) planned to count exclusions after randomization as failures; the published short-term analysis was per protocol.",
-  "PROVE's primary 12-month result (non-inferiority margin 10 points) was not found in print as of December 28, 2026. It could change the answer, so recheck before posting.",
-  "The 5-year randomized data come from one group in one country, with a third lost to follow-up, CEM cement, and hand files in the root canal arm. The percentages were read in two secondary sources, not in the trial's full text.",
-  "An earlier report of that same cohort (Asgary and Eghbal, J Dent Res 2010, PMID 20562409) was retracted. The notice (https://doi.org/10.1177/0022034511417399) gives duplicate submission to two journals as the reason and does not allege false data. It is not used here. No retraction flag is on the PubMed records for the 2-year or 5-year reports.",
+  "Trials mostly analyzed teeth that received the assigned treatment. Teeth that bled past the time limit, or did not bleed at all, were usually removed, so success rates apply only after the pulp has passed that test. The PROVE protocol paper (PMID 38102685, https://doi.org/10.1186/s13063-023-07836-6) said \"Every excluded patient after the randomisation will be included in the analysis as failure in the arm they are randomised to\"; the published short-term analysis was per protocol. By the protocol's rule the early count would be roughly 26 of 208 vs 7 of 202 (verifier's arithmetic from Figure 1, not in the paper; do not put on screen).",
+  "PROVE's primary 12-month result (non-inferiority margin 10 points) and the UK trial's 12 and 24-month results were not found in print as of December 28, 2026. Either could change the answer, so recheck before posting.",
+  "The 5-year randomized data come from one group in one country, with a third lost to follow-up, CEM cement, and hand files in the root canal arm. The percentages were read in secondary sources, not in the trial's full text, which could not be opened. Novozhilova 2026 reports the 5-year results inconsistently, so take the 5-year figures from the guidelines.",
+  "An earlier report of that same cohort (Asgary and Eghbal, J Dent Res 2010, PMID 20562409) is marked retracted in PubMed (notice PMID 21844531, https://doi.org/10.1177/0022034511417399). The researcher recorded the reason as duplicate submission; the verifier could not reopen the notice. It is not used here. A companion pain report from the same cohort (Odontology 2010, PMID 20652790) carries no flag and does feed the day-7 pool in s3 and the pain evidence in s6. No flag is on the PubMed records for the 1, 2 or 5-year reports.",
   "The PROVE paper also links early failure with molars, percussion tenderness and sleep disturbance. A recheck of its table reproduces those p values only when one tooth with missing data is treated as its own category; without it none is significant (Fisher p = 0.69, 0.47 and 0.51). Do not use them.",
-  "What decides it at the chair rests on trial protocols, guideline text and review authors' advice, not on trials that tested a decision rule. Novozhilova 2026 states that \"the absence of bleeding or uncontrolled bleeding should be an indication for RCT.\"",
-  "Results apply to restorable mature teeth with vital pulp. They do not apply to necrotic, non-restorable or immature teeth."
+  "What decides it at the chair rests on guidelines (c12 to c14), trial protocols and review authors' advice, not on trials that randomized a decision rule. Novozhilova 2026 states that \"the absence of bleeding or uncontrolled bleeding should be an indication for RCT.\"",
+  "Results apply to restorable mature teeth with vital pulp. They do not apply to necrotic, non-restorable or immature teeth.",
+  "A small randomized trial published December 16, 2026 (Sherif, Eur Endod J, PMID 43202572, abstract) points the same way as PROVE without settling it: at 6 months 30 of 34 pulpotomies and 15 of 15 root canal treatments were successful (13/14 and 17/20 vs 7/7 and 8/8 by severity group), not a significant difference. It is too small to change the answer."
  ],
  "do_not_say": [
   "Pulpotomy is as good as, equivalent to, or proven non-inferior to root canal treatment.",
@@ -266,12 +304,15 @@
   "Pulpotomy wins, 90% to 85%. The difference is not significant and leans on one trial with an outdated root canal protocol.",
   "Pulpotomy hurts less, or root canal treatment hurts less, without the day and the trial: the evidence conflicts and the gaps are small.",
   "Pulpotomy lasts 5 years, or 78% of teeth survive. The figure is treatment success among patients who came back, not tooth survival.",
-  "Pulpotomy succeeds 93% of the time past two years compared with root canal treatment. That is a pooled single-arm clinical figure, not a head-to-head result (the matching radiographic figure is 78.5%).",
+  "Pulpotomy succeeds 93% of the time at two years compared with root canal treatment. That is a pooled clinical figure for pulpotomy quoted from another review, not a head-to-head result (the matching radiographic figure is 79%).",
   "14.6% of pulpotomies were converted. The paper's 14.6% uses all participants; of teeth assigned to pulpotomy it is 25 of 86.",
   "One in three (or one in four) pulpotomies will have to be converted, as a general rule. PROVE recorded 8 of 208.",
-  "If bleeding stops within a set number of minutes, the pulp is healthy. No time limit has been validated.",
-  "Slow bleeding control causes failure. It is an association based on 10 early failures, and a 2026 review did not find it clearly.",
+  "If bleeding stops within a set number of minutes, the pulp is healthy. The six-minute figure is a conditional, low-certainty statement about the odds of success, and other studies found no link.",
+  "Slow bleeding control causes failure. It is an association based on 10 early failures, and several other studies did not find it.",
   "Molars, percussion tenderness or night pain predict pulpotomy failure (see limits).",
-  "PROVE proves long-term results. So far it reports 7-day pain and 4-week failure only."
+  "PROVE proves long-term results. So far it reports 7-day pain and 4-week failure only.",
+  "No time limit for bleeding has ever been recommended. The 2025 AAPD guideline names six minutes.",
+  "Counting earlier failures, five-year success is about two thirds. Those numbers (66.8% and 66.3%) are the share of patients who came back.",
+  "Every guideline agrees that a tooth with an apical lesion can't have a pulpotomy. That point is contested (see c14)."
  ]
 }

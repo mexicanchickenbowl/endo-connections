@@ -1,24 +1,24 @@
 {
  "question": "When filling a root canal, does a bioceramic (calcium silicate) sealer give better healing or less post-operative pain than an epoxy resin sealer?",
- "bottom_line": "In clinical studies, bioceramic and epoxy resin sealers give broadly similar healing, and any pain benefit from bioceramic is small and no longer detectable at 48 hours. Either is a reasonable choice, so choose on the case, the filling technique and future retreatment, because the lab advantages of bioceramic sealers have not been consistently shown to improve healing in patients and follow-up is still mostly short.",
- "tension": "The lab results split: bioceramic sealers look better on biology, epoxy resin dissolves less. In patients the gap mostly closes, but not completely. A 2026 meta-analysis found no significant difference when success meant complete healing, yet found fewer failures with bioceramic when a shrinking lesion also counted as success. The pain data split the same way: a 564-tooth trial found less pain with bioceramic at 24 hours, while an umbrella review of 13 reviews found the two similar. Viewers care because bioceramic sealers have been promoted on biocompatibility and bioactivity, and this asks whether that promise reaches the patient.",
+ "bottom_line": "In clinical studies, bioceramic and epoxy resin sealers give broadly similar healing: any edge for bioceramic is small and depends on how success is defined, and any pain benefit is small and short-lived. Either is a reasonable choice, so decide on the case, the filling technique and future retreatment, because the lab advantages of bioceramic sealers have not been consistently shown to improve healing in patients and most follow-up is still 1 to 2 years.",
+ "tension": "The lab results split: bioceramic sealers look better on biology, epoxy resin dissolves less. In patients the gap mostly closes, but not completely. A 2026 meta-analysis found no significant difference when success was judged by strict criteria, yet found fewer failures with bioceramic under loose criteria, which usually count a shrinking lesion as success. The pain data split the same way: a 564-tooth randomized trial found less pain with bioceramic at 24 hours, a double-blind randomized trial of 211 teeth found no difference, and an umbrella review of 13 reviews found the two similar. Viewers care because bioceramic sealers have been promoted on biocompatibility and bioactivity, and this asks whether that promise reaches the patient.",
  "claims": [
   {
    "id": "c1",
    "text": "The European Society of Endodontology's 2023 S3-level guideline does not pick a winner: for teeth with apical periodontitis, gutta-percha with an epoxy resin, zinc oxide-eugenol or calcium silicate sealer 'may be considered'.",
    "number": "any of 3 sealer types",
-   "quote": "**Root canal filling with Gutta–percha in combination with any of the included sealers (epoxy resin, ZOE or calcium silicate) may be considered",
-   "where": "Recommendation R3.5 (guideline page 42, open recommendation, strong consensus)",
+   "quote": "Root canal filling with Gutta–percha in combination with any of the included sealers (epoxy resin, ZOE or calcium silicate) may be considered",
+   "where": "Recommendation R3.5 (page 42 of the online-first PDF, open recommendation, strong consensus)",
    "source": "s2",
    "population": "Permanent teeth with apical periodontitis",
    "caveat": "Grade is 'Open', the weakest positive wording. For sealer type specifically it rested on 1 RCT (57 patients) for pain (low quality) and 1 retrospective study (177 teeth) for healing (very low quality). It predates most of the trials below. 12.1% of the group abstained for potential conflicts of interest.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Opened the guideline PDF on the Ghent University repository. Wording, 'Open' grade, strong consensus, 12.1% abstention, 1 RCT with 57 patients (pain, low) and 1 retrospective study with 177 teeth (healing, very low) all confirmed. The quote's leading footnote asterisks were removed. No newer guideline or Cochrane review on sealer type was found in PubMed."
   },
   {
    "id": "c2",
-   "text": "In a 2026 meta-analysis, when success meant complete healing (strict criteria), bioceramic sealers and other sealers did not differ significantly.",
+   "text": "In a 2026 meta-analysis, when success was judged by strict criteria (usually meaning complete healing), bioceramic sealers and other sealers did not differ significantly.",
    "number": "OR 0.89 (95% CI 0.67 to 1.19)",
    "quote": "whereas no significant difference between sealer types was observed when strict criteria were applied (OR=0.89, 95%CI:0.67-1.19, high level of evidence)",
    "where": "Abstract, Results",
@@ -26,12 +26,12 @@
    "population": "Clinical studies of root canal treatment, randomized and non-randomized; 14 articles assessed outcome by strict criteria",
    "caveat": "The odds ratio is for failure, so below 1 favors bioceramic. The comparator is 'other types of sealers' (epoxy resin and zinc oxide-eugenol), not epoxy resin alone. The whole review covers 55 articles and 5,913 teeth, but only 14 articles feed this result: do not attach 5,913 teeth to it. The abstract does not define 'strict'; complete healing is the usual meaning. The authors call this 'high level of evidence', while s15 and the guideline (s2) rate obturation evidence low to very low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote and numbers match the PubMed abstract word for word. Full text still not readable (publisher and Bern repository gave nothing), so definitions of strict and loose are not confirmed. Say 'strict criteria', or 'complete healing' only as the usual meaning. A smaller 2026 meta-analysis restricted to randomized trials in apical periodontitis agrees: 4 trials, RR for healing 1.05, 95% CI 0.89 to 1.23 (Mendoza 2026, doi 10.22037/iej.v21i1.50633, read in full; mixed comparators)."
   },
   {
    "id": "c3",
-   "text": "The same 2026 meta-analysis found fewer failures with bioceramic sealers when a lesion that was only shrinking also counted as success (loose criteria).",
+   "text": "The same 2026 meta-analysis found fewer failures with bioceramic sealers under loose criteria, which usually also count a lesion that is only shrinking as success.",
    "number": "OR 0.70 (95% CI 0.50 to 0.99)",
    "quote": "For treatment success defined according to loose criteria, use of HCSS resulted in significantly fewer failures than other types of sealers (OR=0.70, 95%CI:0.50-0.99,high level of evidence)",
    "where": "Abstract, Results",
@@ -39,8 +39,8 @@
    "population": "Clinical studies of root canal treatment, randomized and non-randomized; 21 articles assessed outcome by loose criteria",
    "caveat": "This is the strongest evidence against a flat 'no difference'. The upper limit is 0.99, so it is only just significant. An odds ratio of 0.70 is not '30% fewer failures': it is odds, and no absolute rates are in the abstract. Same comparator and definition caveats as c2.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote and numbers match the PubMed abstract word for word. The abstract does not define 'loose', so the claim text now says 'usually'. This is an odds ratio pooled from randomized and non-randomized studies, so it is an association at best and must not become '30% fewer failures'."
   },
   {
    "id": "c4",
@@ -52,8 +52,8 @@
    "population": "Mature permanent teeth having root canal treatment; 15 comparative clinical studies (11 randomized, 4 prospective controlled)",
    "caveat": "This is the cleaner comparator for the video question, because s1 mixed epoxy resin with zinc oxide-eugenol. Follow-up was no longer than 2 years, so 'survival' here is short-term. The abstract gives no pooled effect size or confidence interval. The authors describe inconsistent reporting. Search ended October 2023, so it misses s3, s5, s6 and s8.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Confirmed in the PubMed abstract, including the epoxy resin comparator, 11 randomized plus 4 prospective controlled trials, and follow-up of no more than 2 years."
   },
   {
    "id": "c5",
@@ -65,12 +65,12 @@
    "population": "91 teeth analyzed of 99 randomized (47 bioceramic, 44 epoxy resin), primary treatment and retreatment, all filled with a carrier-based technique (Thermafil Plus)",
    "caveat": "Group A is bioceramic, group B is epoxy resin. No confidence interval in the abstract; at this size a real difference of several points could be missed, so say 'no significant difference', not 'equal'. The bioceramic product tested (AH Plus Bioceramic) has since been withdrawn from the market according to s11, so avoid brand names. Certainty (our reading): low to moderate.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: All figures confirmed in the PubMed abstract and consistent with 41 of 47 and 40 of 44 teeth. Our own arithmetic puts the difference at about 4 points in favor of epoxy resin with a 95% interval of roughly -16 to +9 points, so the trial cannot show equality. A second randomized trial that also kept the technique the same agrees at 24 months (s18: 85% vs 88.2%, p > 0.05, but only 48.7% were recalled). Withdrawal of the tested product confirmed in the s11 full text."
   },
   {
    "id": "c6",
-   "text": "In a randomized trial followed for five years, strict success was 78% with a bioceramic sealer-based filling and 76% with epoxy resin and warm compaction.",
+   "text": "In a randomized trial followed for five years, strict success was 78% with bioceramic sealer-based filling and 76% with epoxy resin and warm compaction, not significantly different.",
    "number": "78% vs 76% at 5 years",
    "quote": "Success rates showed no significant differences between groups under both loose (overall: 83.9%; CWC: 81.8%; SBO: 87.0%) and strict criteria (overall: 76.8%; CWC: 75.8%; SBO: 78.3%).",
    "where": "Abstract, Results",
@@ -78,8 +78,8 @@
    "population": "56 teeth analyzed at a mean of 62 months (33 epoxy resin with continuous wave, 23 bioceramic sealer-based obturation)",
    "caveat": "SBO is the bioceramic arm, CWC the epoxy resin arm. Small, and 60 of 93 teeth were recalled (64.5%). Sealer and technique changed together, so this compares two filling strategies. It is the longest randomized follow-up of bioceramic versus epoxy resin that we found. Certainty (our reading): low.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: All figures confirmed in the PubMed abstract. They equal 18 of 23 and 25 of 33 teeth, so one tooth moves the bioceramic result by about 4 points. Teeth were randomized at the time of obturation. If spoken, name it as two filling strategies."
   },
   {
    "id": "c7",
@@ -91,8 +91,8 @@
    "population": "181 teeth in 167 participants, 12 to 22 months (mean 12.9), nonsurgical root canal treatment",
    "caveat": "SBO is the calcium silicate arm, WVC the resin arm. Sealer and technique changed together. The small lead flips with the imaging method: resin is ahead on periapical films, bioceramic on CBCT, neither significant. Bioceramic filling was faster (85 vs 160 seconds, P < .001), which is a technique effect. Certainty (our reading): low to moderate.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: All figures confirmed in the PubMed abstract. If only the CBCT numbers are spoken it looks like a lead for bioceramic, so also say the difference was not significant."
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "Patients having primary root canal treatment or retreatment",
-   "caveat": "Confidence was rated critically low in 10 of the 13 reviews, low in 2 and high in 1. Reviews on one question usually share trials, so do not present 13 reviews as 13 independent confirmations (overlap is not reported in the abstract). A correction was published (Int Endod J 2026;59(8):1736, doi 10.1111/iej.70127); we could not read what it changed.",
+   "caveat": "Confidence was rated critically low in 10 of the 13 reviews, low in 2 and high in 1. Reviews on one question usually share trials, so do not present 13 reviews as 13 independent confirmations (overlap is not reported in the abstract). The published correction only fixes a co-author's surname.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote confirmed in the PubMed abstract. The published correction was opened on PMC (PMC13373063): it only fixes a co-author's surname (Jacomovic to Jacimovic), so the findings are unaffected. A newer umbrella review of 17 systematic reviews (search to May 2026, 76% rated critically low quality) also called the sealers broadly equivalent for pain and healing, with only small benefits reported for bioceramic (Rayar 2026, doi 10.4103/JCDE.JCDE_542_26)."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "564 root canal-treated teeth (305 bioceramic, 259 epoxy resin); asymptomatic irreversible pulpitis, necrosis and previously treated teeth, with no or asymptomatic apical periodontitis",
-   "caveat": "NeoSealerFlo is the calcium silicate sealer. Mean pain intensity differed by under 1 point on a visual analog scale (4.05 vs 4.83; the abstract does not state the scale range). Arms are unequal (305 vs 259) and the abstract does not explain why or describe blinding. Other trials found no difference at 24 hours (s3, s11). Certainty (our reading): low to moderate.",
+   "caveat": "NeoSealerFlo is the calcium silicate sealer. Mean pain intensity differed by under 1 point on a visual analog scale (4.05 vs 4.83; the abstract does not state the scale range). Arms are unequal (305 vs 259) and the abstract does not explain why or describe blinding. Other randomized trials found no difference at 24 hours (s3, s11, and s19, which was double-blind with 211 teeth). In the other direction, s16 pooled 4 to 5 trials and found a small reduction at both 24 and 48 hours, so do not say pain is always equal by 48 hours. Certainty (our reading): low to moderate.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote and figures confirmed in the PubMed abstract. The 24-hour gap is only just significant: our arithmetic from the reported percentages gives p about 0.045 and a difference of about 8 points (95% interval roughly 0.2 to 16.5). 'No longer significant at 48 hours' is true of this trial only, not of the whole literature, so the bottom line was reworded."
   },
   {
    "id": "c10",
@@ -130,34 +130,34 @@
    "population": "27 laboratory studies of premixed calcium silicate sealers",
    "caveat": "LAB DATA. Label it as lab data on screen and in the narration. It says nothing about healing in patients. The same review found these sealers met the ISO requirements for most properties 'except for solubility'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote confirmed in the PubMed abstract. A 2026 review of 15 cell-culture studies points the same way (doi 10.7759/cureus.116629). LAB DATA only: label it."
   },
   {
    "id": "c11",
-   "text": "Epoxy resin wins a different lab test: pooled bench data show AH Plus dissolves less than calcium silicate sealers.",
+   "text": "Epoxy resin wins a different lab test: pooled bench data show the epoxy resin sealer AH Plus dissolves less than several calcium silicate sealers.",
    "number": "22 lab studies",
    "quote": "The meta-analysis demonstrated overall lower solubility of AH Plus. AH Plus presented lower solubility than Bio-C Sealer, BioRoot RCS, MTA Fillapex, Sealer Plus and Total Fill BC Sealer.",
    "where": "Abstract",
    "source": "s10",
    "population": "22 in vitro studies",
-   "caveat": "LAB DATA. Solubility in a dish has not been shown to cause failure in patients. MTA Fillapex and Sealer Plus are not pure calcium silicate sealers. No pooled number is in the abstract.",
+   "caveat": "LAB DATA. Solubility in a dish has not been shown to cause failure in patients. MTA Fillapex and Sealer Plus are not pure calcium silicate sealers (Sealer Plus is described elsewhere as epoxy resin-based). No pooled number is in the abstract.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: Quote confirmed in the PubMed abstract. Checked the product list: a cell-culture study in PubMed classes 'Sealer Plus' as an epoxy resin sealer (its calcium silicate version is 'Sealer Plus BC'), so the comparator list is not purely bioceramic. LAB DATA only: label it."
   },
   {
    "id": "c12",
-   "text": "In lab retreatment studies, neither sealer could be completely removed from the canal, and most canals filled with bioceramic sealer could still be retreated.",
+   "text": "In lab retreatment studies, neither sealer could be completely removed from the canal, and the studies disagree on which one leaves more behind.",
    "number": "15 lab studies",
-   "quote": "Following retreatment, in all of the studies pre-treatment working length was achieved, with both the types of endodontic sealers. However, none of the micro-CT studies reported complete removal of endodontic filling material from the root canals.",
-   "where": "Abstract, Results (author's conclusion: 'feasible in most cases using traditional instruments and techniques')",
+   "quote": "none of the studies reported complete removal of endodontic filling material from the root canals. [...] four studies reported greater volume of remaining filling material after retreatment of root canals filled with calcium-silicate based sealers, than with epoxy-resin based sealers [...] In comparison, 7 out of the 15 reviewed studies reported better outcomes with calcium-silicate based sealers than with epoxy-resin sealers",
+   "where": "Results, full text",
    "source": "s12",
    "population": "15 in vitro micro-CT studies on extracted human teeth, calcium silicate versus epoxy resin sealers",
-   "caveat": "LAB DATA, narrative synthesis, single author. Do not say 'just as easy to remove': the full text reports more residue in the bioceramic groups in most studies, no significant difference in 6, and mixed results for time. Bench work outside this review is less reassuring: in s13, working length was not regained in 70% of a small subgroup where the cone had been left 2 mm short in bioceramic sealer.",
+   "caveat": "LAB DATA on extracted teeth, narrative synthesis, single author, and the review is not internally consistent. Do not say 'just as easy to remove' or 'impossible to retreat'. Regaining patency can be hard: 14% of teeth with bioceramic and no solvent in one included study (Oltra 2017, 14 teeth per group), and in s13 working length was not regained in 70% of a small subgroup where the cone had been left 2 mm short in bioceramic sealer. Retreatment time was longer with bioceramic in 2 of the 3 studies that measured it.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verifier, 28 Dec 2026: REWRITTEN. The first version said working length was regained in all studies and that most bioceramic canals could still be retreated. The review's own Table 1 contradicts that: in Oltra 2017, bioceramic without solvent regained working length in 93% and patency in only 14% of teeth. Its text also contradicts itself on residue (results: 4 studies worse and 7 better with bioceramic; discussion: more residue with bioceramic except in 6 studies). Only the parts that hold up are kept."
   }
  ],
  "sources": [
@@ -165,7 +165,7 @@
    "id": "s1",
    "short": "Donnermeyer 2026, J Dent",
    "full": "Donnermeyer D, Ingold O, Meyer-Lückel H, Wolf TG, Wierichs RJ, Al-Haj Husain N. Short- and long-term clinical outcomes of hydraulic calcium silicate-based sealers: a systematic review and meta-analysis. J Dent 2027;176:107002 (online 29 August 2026).",
-   "design": "Systematic review and meta-analysis of randomized and non-randomized clinical studies (PROSPERO CRD420261365434)",
+   "design": "Systematic review and meta-analysis of randomized and non-randomized clinical studies (PROSPERO CRD420261365434); read as abstract only",
    "n": "55 articles, 53 cohorts, 5,913 teeth; outcome by loose criteria in 21, by strict criteria in 14, pain in 40",
    "followup": "Varies; not given in the abstract",
    "pmid": "42668107",
@@ -230,7 +230,7 @@
   {
    "id": "s7",
    "short": "Govindaraju 2026, Int Endod J",
-   "full": "Govindaraju L, Kalaiselvam R, Rajendran MR, Jakovljevic A, Jacomovic J, Duncan HF, Nagendrababu V. Does the Use of a Bioceramic Sealer Reduce Postoperative Pain Compared With an Epoxy Resin-Based Sealer After Primary Root Canal Treatment and Retreatment?-An Umbrella Review. Int Endod J 2026;59(3):341-350. Correction: Int Endod J 2026;59(8):1736.",
+   "full": "Govindaraju L, Kalaiselvam R, Rajendran MR, Jakovljevic A, Jacimovic J, Duncan HF, Nagendrababu V. Does the Use of a Bioceramic Sealer Reduce Postoperative Pain Compared With an Epoxy Resin-Based Sealer After Primary Root Canal Treatment and Retreatment?-An Umbrella Review. Int Endod J 2026;59(3):341-350. Correction (co-author's surname only): Int Endod J 2026;59(8):1736.",
    "design": "Umbrella review of systematic reviews, AMSTAR 2 (PROSPERO CRD42024616520)",
    "n": "13 systematic reviews",
    "followup": "Short-term pain; time points not given in the abstract",
@@ -274,7 +274,7 @@
   {
    "id": "s11",
    "short": "Tahmaz 2026, BMC Oral Health",
-   "full": "Tahmaz AU, Ersahan S, Erkan E, Hepsenoglu YE, Ozcelik F, Tekin A, Gundogar M. Endodontic treatment outcomes in apical periodontitis cases by the lateral condensation versus warm vertical compaction techniques: a one-year follow-up study. BMC Oral Health 2026;26(1).",
+   "full": "Tahmaz AU, Ersahan S, Erkan E, Hepsenoglu YE, Ozcelik F, Tekin A, Gundogar M. Endodontic treatment outcomes in apical periodontitis cases by the lateral condensation versus warm vertical compaction techniques: a one-year follow-up study. BMC Oral Health 2026;26(1):1164.",
    "design": "BACKGROUND, read in full. Four-arm randomized trial, 2 sealers x 2 techniques (NCT07106307, retrospectively registered)",
    "n": "168 single-rooted teeth with apical periodontitis",
    "followup": "1 year",
@@ -318,25 +318,71 @@
   {
    "id": "s15",
    "short": "Mushtaq 2026, Sci Rep",
-   "full": "Mushtaq A, Alsanafi S, Elmsmari F, González JA, Garcia-Font M, Abella Sans F, et al. Effect of root canal filling techniques and materials on endodontic treatment outcomes: a systematic review and meta-analysis. Sci Rep 2026;16(1).",
+   "full": "Mushtaq A, Alsanafi S, Elmsmari F, González JA, Garcia-Font M, Abella Sans F, et al. Effect of root canal filling techniques and materials on endodontic treatment outcomes: a systematic review and meta-analysis. Sci Rep 2026;16(1):9552.",
    "design": "BACKGROUND, read in full. Systematic review and meta-analysis of RCTs and cohort studies (PROSPERO CRD42024524608), mainly of filling techniques",
    "n": "84 studies, 11,965 samples",
    "followup": "6 months to over 3 years",
    "pmid": "41872366",
    "doi": "10.1038/s41598-026-37936-7",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009500/"
+  },
+  {
+   "id": "s16",
+   "short": "Dahikar 2025, Front Dent Med",
+   "full": "Dahikar M, Mandwe A, Banga KS, Maniangat Luke A, Arora S, Khanvilkar U, Pawar AM. Evidence synthesis of postoperative pain with bioceramic vs. epoxy resin sealers: umbrella review of randomized trials within existing systematic reviews. Front Dent Med 2025;6:1749298.",
+   "design": "BACKGROUND, read in full. Umbrella review with its own pooled analysis of trial data (GRADE). Added by verifier",
+   "n": "7 systematic reviews; 5 trials pooled at 24 h, 4 at 48 h",
+   "followup": "Up to 7 days",
+   "pmid": "41659194",
+   "doi": "10.3389/fdmed.2025.1749298",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12880009/"
+  },
+  {
+   "id": "s17",
+   "short": "Elmaasarawi 2025, Int Endod J",
+   "full": "Elmaasarawi A, Mekhemar M, Bartols A. Influence of different endodontic treatment protocols on tooth survival: A retrospective cohort study with multistate analysis and group balancing. Int Endod J 2025;58(10):1529-1550.",
+   "design": "BACKGROUND, read in full. Retrospective cohort, sealer type as one covariate. Added by verifier",
+   "n": "14,233 teeth, 1,975 with calcium silicate sealer",
+   "followup": "Treatments 1999 to 2024; calcium silicate sealer only from 2020",
+   "pmid": "40509940",
+   "doi": "10.1111/iej.14271",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12423491/"
+  },
+  {
+   "id": "s18",
+   "short": "Hu 2023, Aust Endod J",
+   "full": "Hu J, Zhu Y, Deng S, Wang Z, He F. Outcome of root canal treatment using warm vertical compaction with bioceramic and resin-based sealers: A randomised clinical trial. Aust Endod J 2023;49(Suppl 1):170-178.",
+   "design": "BACKGROUND, abstract only. Randomized trial, same warm vertical technique in both arms. Added by verifier",
+   "n": "76 teeth (43 vs 33)",
+   "followup": "24 months, 48.7% recalled",
+   "pmid": "36378149",
+   "doi": "10.1111/aej.12713",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36378149/"
+  },
+  {
+   "id": "s19",
+   "short": "Alzoubi 2024, Int Endod J",
+   "full": "Alzoubi F, Alajmi S, Alkandari A, Alqahtani S, Alanezi A, Setzer FC. Post-operative pain in non-surgical root canal treatment after sealer-based obturation versus warm vertical compaction: A randomized clinical trial. Int Endod J 2024;57(9):1168-1179.",
+   "design": "BACKGROUND, abstract only. Double-blind randomized trial (NCT04753138); same authors and same 195 participants and 212 teeth as s6, so not independent of it. Added by verifier",
+   "n": "194 participants, 211 teeth",
+   "followup": "7 days",
+   "pmid": "38813933",
+   "doi": "10.1111/iej.14102",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38813933/"
   }
  ],
  "limits": [
-  "Most trials changed two things at once: bioceramic with a single cone or sealer-based filling, resin with warm or lateral compaction (s5, s6). They compare filling strategies more than sealers. Trials that held the technique constant or varied it in both arms (s3, s11) also found no significant difference in success.",
-  "Follow-up is mostly 1 to 2 years. The longest randomized comparison with epoxy resin that we found has 56 teeth at 5 years (s5). We found no trial large enough or long enough to compare tooth survival.",
+  "Most trials changed two things at once: bioceramic with a single cone or sealer-based filling, resin with warm or lateral compaction (s5, s6). They compare filling strategies more than sealers. Trials that held the technique constant (s3, s18) or varied it in both arms (s11) also reported no significant difference in success.",
+  "Follow-up is mostly 1 to 2 years. The longest randomized comparison with epoxy resin that we found has 56 teeth at 5 years (s5). No trial is large or long enough to compare tooth survival. In a retrospective cohort of 14,233 teeth (s17), sealer type was not a significant factor in survival after adjustment, but bioceramic was used only from 2020, so it had shorter follow-up and arrived with other changes.",
   "'No significant difference' is not proof of equality. Most trials had well under 200 teeth, and several could miss a real difference of 5 to 10 percentage points.",
-  "The definition of success matters. In s11, success (healed plus healing, a loose definition) was 83% and 81% in the two epoxy resin groups and 90% and 95% in the two bioceramic groups (p = 0.175 across four groups), and the healing score was significantly better with bioceramic plus warm vertical than with epoxy resin plus lateral compaction. That leans the same way as c3 and should not be hidden.",
+  "The definition of success matters. In s11, success (healed plus healing, a loose definition) was 83% and 81% in the two epoxy resin groups and 90% and 95% in the two bioceramic groups (p = 0.175 across four groups), and the healing score was significantly better with bioceramic plus warm vertical than with epoxy resin plus lateral compaction. Adding up the paper's counts by sealer gives 78 of 84 (93%) with bioceramic and 69 of 84 (82%) with epoxy resin, about p = 0.04 on a simple uncorrected test. That sum is our arithmetic, not a result the authors reported, so do not quote it, but it leans the same way as c3 and should not be hidden.",
   "Retreatment may differ. Pooling 2 small randomized trials (67 teeth), s14 found the complete-healing estimate leaned toward conventional sealers (risk ratio 0.56, 95% CI 0.27 to 1.15), not significant, very low certainty.",
+  "Pain at 48 hours is not fully settled. s16 pooled 4 trials and found slightly less pain with bioceramic at 48 hours (standardized mean difference -0.29, 95% CI -0.42 to -0.16) and at 24 hours (-0.15, -0.28 to -0.03), which its authors called unlikely to be clinically meaningful. The paper is inconsistent: its abstract says 'no significant differences', and its table gives different confidence intervals from its text. Do not quote its numbers.",
+  "One finding leans against the usual bioceramic technique: in s15, success of primary treatment at 24 months was higher with cold lateral (by 5.0 points) and carrier-based filling (by 7.5 points) than with single cone, a difference gone beyond 3 years. That is a technique comparison across studies, certainty low to very low, not a sealer result.",
   "Bioceramic is a family of products with different compositions. Results for one do not automatically apply to another. Two of the trials (s3, s11) tested a product that s11 says has been withdrawn from the market; it gives no reason, and we could not confirm one.",
   "Extrusion findings conflict: more with bioceramic in s8 (50% vs 37%) and less in s3 (53% vs 66%). Leave extrusion out, or say it depends on technique.",
   "Certainty ratings conflict: s1 calls its outcome evidence high level, s15 rates the wider obturation evidence low to very low, and the guideline (s2) rates sealer evidence low to very low.",
-  "Read as abstract only: s1, s3, s4, s5, s6, s7, s8, s9, s10, s13. s1 is published open access, but the publisher and the university repository both blocked automated access, so its subgroups, definitions and funding were not checked. In its abstract the 6-hour pain effect is printed as 'OR=-0.27', which must be a mean-difference measure, so do not quote it.",
+  "Read as abstract only: s1, s3, s4, s5, s6, s7, s8, s9, s10, s13, s18, s19. s1 is published open access, but the publisher and the university repository both blocked automated access, so its subgroups, definitions and funding were not checked. In its abstract the 6-hour pain effect is printed as 'OR=-0.27', which must be a mean-difference measure, so do not quote it.",
   "Deliberately not used: a 2026 meta-analysis reporting about half the odds of pain with bioceramic (Sheng 2026, Front Med, doi 10.3389/fmed.2026.1762823). Its pooled values in the text do not match its own funnel plot captions (pain OR 0.48 in the text, but log OR -0.916, which equals 0.40, in the figure), and it has no GRADE assessment."
  ],
  "do_not_say": [
@@ -349,6 +395,9 @@
   "The higher solubility of bioceramic sealers makes root canal treatment fail.",
   "Bioceramic sealers cannot be retreated, or are just as easy to remove as resin.",
   "The guideline recommends bioceramic sealers (it says any of the included types may be considered).",
-  "Brand names, or that any product was withdrawn for a safety problem."
+  "Brand names, or that any product was withdrawn for a safety problem.",
+  "Any pain difference is always gone by 48 hours (true in one trial, not in every pooled analysis).",
+  "Working length or patency can always be regained through a bioceramic sealer.",
+  "Bioceramic sealers keep teeth longer, or do not (no trial has tested tooth survival)."
  ]
 }

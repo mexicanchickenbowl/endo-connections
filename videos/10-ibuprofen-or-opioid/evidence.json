@@ -1,24 +1,24 @@
 {
  "question": "After nonsurgical root canal treatment in adults, does ibuprofen with or without acetaminophen control pain as well as opioid combinations, and who should not take it?",
- "bottom_line": "For most adults who can take one, an NSAID with or without acetaminophen is the best supported first choice for pain after root canal treatment, and opioid combinations have not been shown to do better as a routine. The direct endodontic trials are few and small, much of the support is borrowed from third molar surgery, and patients who cannot take NSAIDs need a different plan.",
- "tension": "The habit says stronger pain needs a stronger pill, and in 2017 data about 15% of US root canal patients were prescribed an opioid. In a trial of 1,815 people, ibuprofen plus acetaminophen was at least as good as hydrocodone plus acetaminophen, but that was third molar surgery, and the 2024 ADA guideline does not cover pain after a root canal. The endodontic trials point the same way with much less certainty, disagree on whether acetaminophen adds anything to ibuprofen, and in one of them about 1 in 4 patients still moved to an opioid on day 1.",
+ "bottom_line": "For most adults who can take one, an NSAID with or without acetaminophen is the best supported first choice for pain after root canal treatment, and opioid combinations have not been shown to do better as a routine. The direct endodontic trials are few, small and mostly old, much of the support is borrowed from third molar surgery, and patients who cannot take NSAIDs need a different plan.",
+ "tension": "The habit says stronger pain needs a stronger pill, and in 2017 data about 15% of US root canal patients were prescribed an opioid. In a trial of 1,815 people, ibuprofen plus acetaminophen was at least as good as hydrocodone plus acetaminophen, but that was third molar surgery, and the 2024 ADA guideline does not cover pain after a root canal. After root canals the direct evidence is thin: a 1987 trial favored an NSAID over aspirin with codeine, and two reviews disagree on whether tramadol beats placebo. First-line pills are also not enough for everyone. In one trial of emergency patients, 34 to 41% ended up taking the backup opioid.",
  "claims": [
   {
    "id": "c1",
-   "text": "The 2024 ADA-endorsed guideline makes nonopioid medication first-line for acute dental pain and reserves opioids for when first-line therapy is not enough or NSAIDs are contraindicated.",
+   "text": "The 2024 guideline from the American Dental Association and two universities makes nonopioid medication first-line for acute dental pain. It reserves opioids for when first-line therapy is not enough or NSAIDs are contraindicated.",
    "number": null,
    "quote": "Nonopioid medications are first-line therapy for managing acute dental pain after tooth extraction(s) and the temporary management of toothache. The use of opioids should be reserved for clinical situations when the first-line therapy is insufficient to reduce pain or there is contraindication of nonsteroidal anti-inflammatory drugs.",
    "where": "Abstract",
    "source": "s1",
-   "population": "Adolescents, adults and older adults with pain after extraction, or toothache before definitive treatment",
-   "caveat": "Does not cover pain after root canal treatment (see c2). The toothache recommendation is conditional, low certainty.",
+   "population": "Adolescents, adults and older adults with pain after tooth extraction, or toothache before definitive treatment",
+   "caveat": "Does not cover pain after root canal treatment (see c2), so never use this claim without c2. The extraction and toothache recommendations are conditional, low certainty.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote confirmed word for word in the abstract. Changed 'ADA-endorsed' to the authorship the paper states, because the guideline text never uses the word endorsed."
   },
   {
    "id": "c2",
-   "text": "That guideline's toothache advice applies only before definitive treatment, and it lists root canal treatment as definitive treatment. Its evidence is borrowed from extraction trials.",
+   "text": "That guideline's toothache advice is only for when definitive treatment is not available, and it lists root canal treatment as definitive treatment. Its evidence is borrowed from extraction trials.",
    "number": null,
    "quote": "The panel failed to find direct evidence regarding the effect of analgesics on the temporary management of symptomatic pulpitis or periapical disease. Thus, the panel decided to inform these recommendations using indirect evidence from RCTs evaluating the effect of analgesics on post-operative pain after tooth extractions [...] These recommendations are applicable only to settings in which definitive dental treatment is not available. Definitive dental treatment includes pulpectomy, nonsurgical root canal treatment, incision for drainage of abscess, and tooth extraction.",
    "where": "Toothache section, Summary of Main Findings; Box 2 footnote *",
@@ -26,47 +26,34 @@
    "population": "Toothache of pulpal or periapical origin",
    "caveat": "Two passages joined at [...]. Applying the guideline after a root canal is extrapolation.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Both passages confirmed word for word in the full text. Tightened 'before definitive treatment' to the paper's own condition, 'not available'."
   },
   {
    "id": "c3",
-   "text": "Across 56 extraction trials, ibuprofen plus acetaminophen was in the most effective group for pain relief, while oxycodone 5 mg, codeine 60 mg and tramadol 37.5 mg plus acetaminophen were no better than placebo.",
+   "text": "Across 56 extraction trials with 9,095 people, ibuprofen plus acetaminophen was among the most effective options for pain relief. Oxycodone 5 mg alone, codeine 60 mg alone, and low-dose tramadol plus acetaminophen were no better than placebo.",
    "number": "1.68 points on a 0 to 4 scale (95% CI 1.06 to 2.31) vs placebo",
    "quote": "ibuprofen 200 to 400 mg plus acetaminophen 500 to 1,000 mg (mean difference compared to placebo [MDp], 1.68; 95% confidence interval [CI], 1.06-2.31), acetaminophen 650 mg plus oxycodone 10 mg (MDp, 1.19; 95% CI, 0.85-1.54), ibuprofen 400 mg (MDp, 1.31; 95% CI, 1.17-1.45), and naproxen 400-440 mg (MDp, 1.44; 95% CI, 1.07-1.80) were most effective for pain relief on a 0 to 4 scale. Oxycodone 5 mg, codeine 60 mg, and tramadol 37.5 mg plus acetaminophen 325 mg were no better than placebo.",
    "where": "Abstract; Results, Pain relief",
    "source": "s2",
-   "population": "Adults after surgical tooth extraction; 9,095 participants",
-   "caveat": "DISAGREEING DETAIL: one opioid combination, acetaminophen 650 mg plus oxycodone 10 mg, was also in the top group. Moderate to high certainty for this outcome, but only 9 of 85 RCTs were at low or probably low risk of bias. No pulpitis trials were found.",
+   "population": "People after surgical tooth extraction; 9,095 participants in this network; trials could enroll from age 12",
+   "caveat": "DISAGREEING DETAIL: one opioid combination, acetaminophen 650 mg plus oxycodone 10 mg, was also in the top group. IMPORTANT GAP: the review had no evidence on the familiar US pill, \"hydrocodone 5 mg plus acetaminophen 300 to 325 mg (i.e., Vicodin) was not available\". Codeine 60 mg WITH acetaminophen did beat placebo, by less (0.49; 95% CI 0.27 to 0.71). Moderate to high certainty for this outcome, but only 9 of 85 RCTs were at low or probably low risk of bias. No pulpitis trials were found.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "BACKUP. Quote and counts confirmed in the full text. Added 'alone' so the placebo result is not read as covering opioid combinations, and added the missing hydrocodone evidence, which the first version left out."
   },
   {
    "id": "c4",
-   "text": "In a double-blind trial of 1,815 adults after third molar surgery, ibuprofen plus acetaminophen gave less pain than hydrocodone plus acetaminophen over the first day and night, and was no worse overall.",
-   "number": "0.70 points lower on a 0 to 10 scale",
-   "quote": "those not taking opioids experienced significantly less pain (numeric rating scale ranging from 0 [no pain] through 10 [worst pain imaginable]) for first day and night (mean difference, -0.70; 95% CI, -0.94 to -0.45; P < .001) and second day and night (mean difference, -0.28; 95% CI, -0.52 to -0.04; P = .015), and experienced no more pain than participants taking opioids over the entire postoperative period (mean difference, -0.20; 98.75% CI, -0.45 to 0.05; P = .172).",
-   "where": "Abstract (results text labels the day 1 and day 2 intervals as 98.75% CI)",
+   "text": "In a double-blind trial of 1,815 adults after third molar surgery, ibuprofen plus acetaminophen gave slightly less pain than hydrocodone plus acetaminophen over the first day and night, and was no worse overall. Fewer people on it needed rescue pain medication.",
+   "number": "0.70 points lower on a 0 to 10 scale; rescue 2.89% vs 6.07%",
+   "quote": "those not taking opioids experienced significantly less pain (numeric rating scale ranging from 0 [no pain] through 10 [worst pain imaginable]) for first day and night (mean difference, -0.70; 95% CI, -0.94 to -0.45; P < .001) and second day and night (mean difference, -0.28; 95% CI, -0.52 to -0.04; P = .015), and experienced no more pain than participants taking opioids over the entire postoperative period (mean difference, -0.20; 98.75% CI, -0.45 to 0.05; P = .172). [...] Participants not taking opioids had less need for rescue analgesic (n = 26 [2.89%] vs n = 54 [6.07%]; odds ratio, 0.45; 95% CI, 0.28 to 0.73; P = .001)",
+   "where": "Abstract (results text labels the day 1 and day 2 intervals as 98.75% CI); Results, Secondary outcomes",
    "source": "s3",
    "population": "Adults, mean age 25.7, impacted mandibular third molar extraction; not root canal patients",
-   "caveat": "Statistically significant but small. The authors write that differences \"were less than 10% and, therefore, fell short of a meaningful clinical difference, which has been reported as 13%\". Say 'at least as good', not 'much better'.",
+   "caveat": "Two passages joined at [...]. Statistically significant but small. The authors write that differences \"were less than 10% and, therefore, fell short of a meaningful clinical difference, which has been reported as 13%\". Say 'at least as good', not 'much better'. People in BOTH groups could swap a dose for 400 mg of over-the-counter ibuprofen at any time, so this was not a pure opioid arm. In the missing-data analysis the day 2 result was noninferior, not superior. Rescue use was a secondary outcome, about 3 percentage points apart (26 vs 54 people). People with contraindications to the study drugs or a personal or family history of addiction were excluded.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c5",
-   "text": "In the same trial, fewer people on the nonopioid combination needed rescue pain medication.",
-   "number": "2.89% vs 6.07%",
-   "quote": "Participants not taking opioids had less need for rescue analgesic (n = 26 [2.89%] vs n = 54 [6.07%]; odds ratio, 0.45; 95% CI, 0.28 to 0.73; P = .001)",
-   "where": "Results, Secondary outcomes",
-   "source": "s3",
-   "population": "Adults after impacted third molar extraction",
-   "caveat": "Secondary outcome. Absolute difference about 3 percentage points. People with contraindications to the study drugs or a history of addiction were excluded.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Both quotes, 1,815 (909 and 906) and mean age 25.7 confirmed in the full text. Merged the old c5 (rescue medication, same trial) into this claim. Added the ibuprofen substitution, which the first version left out."
   },
   {
    "id": "c6",
@@ -76,36 +63,36 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "Adults after nonsurgical endodontic treatment; irreversible pulpitis or pulpal necrosis; 11 RCTs",
-   "caveat": "Abstract only. Very low to moderate confidence. 'Did not significantly decrease pain' is not proof of no effect.",
+   "caveat": "Abstract only. Very low to moderate confidence. 'Did not significantly decrease pain' is not proof of no effect. c7 and c15 point the other way for tramadol.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote confirmed word for word in the PubMed abstract. Full text not seen, so which opioids and how many opioid trials is unknown."
   },
   {
    "id": "c7",
-   "text": "DISAGREES: a 2026 network meta-analysis of single doses after root canal treatment found tramadol better than placebo at 24 hours, though naproxen had the larger estimate.",
+   "text": "DISAGREES with c6: a 2026 network meta-analysis of single doses after root canal treatment found tramadol better than placebo at 24 hours. Ibuprofen's estimate was about the same, and naproxen's was larger.",
    "number": "-1.39 (95% CI -2.41 to -0.38) vs placebo at 24 h",
    "quote": "Tramadol vs Placebo 24h −1.39 (−2.41, −0.38) Moderate",
    "where": "Table 6 (one table row); Table 5 for the other time points and the sensitivity analysis",
    "source": "s5",
    "population": "Adults after nonsurgical endodontic treatment; 5 RCTs, 347 participants pooled",
-   "caveat": "Fragile. Not significant at 6 to 8 h (-1.22; -2.61 to 0.17), and in the sensitivity analysis excluding one trial the 24 h effect was no longer significant (-1.00; -2.09 to 0.09). The same table gives naproxen -2.48 (-3.42 to -1.54) at 24 h. Significant global inconsistency; pain scale units not stated clearly, so do not translate the number.",
+   "caveat": "The 24 h result is fragile: with one inconsistent trial left out it was no longer significant (-1.00; -2.09 to 0.09). The 12 h result held up (-1.46; -2.35 to -0.57, and -1.60; -2.40 to -0.80 with that trial left out). Not significant at 6 to 8 h (-1.22; -2.61 to 0.17). At 24 h ibuprofen was -1.32 (-2.28 to -0.37) and naproxen -2.48 (-3.42 to -1.54). Significant global inconsistency at every time point. Trials mixed 10-point and 100 mm scales, so do not translate the number or put it on screen. One person extracted the data.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "BACKUP. Table row confirmed. Corrected the caveat, which called the tramadol result fragile in general; only the 24 h result is. Weak review: only 5 trials pooled, and the text assigns a drug arm to one trial that its own table does not show."
   },
   {
    "id": "c8",
-   "text": "After emergency root canal debridement, adding acetaminophen to ibuprofen did not reduce pain more than ibuprofen alone. About 1 in 4 patients in each group moved to an opioid escape medication on day 1.",
-   "number": "26% vs 23%",
-   "quote": "The number of patients taking the rescue/escape medication each day for the I and IA groups was as follows: day 1: 26% (13/49) versus 23% (12/53) [...] there was no statistically significant difference between ibuprofen 600 mg versus the combination of ibuprofen 600 mg/acetaminophen 650 mg as prescribed every 6 hours for the reduction of postoperative pain following endodontic debridement in patients with symptomatic irreversible pulpitis and symptomatic apical periodontitis.",
-   "where": "Results, text with Table 4; Conclusion",
+   "text": "After emergency root canal debridement, adding acetaminophen to ibuprofen did not reduce pain more than ibuprofen alone. Over the four days, 41% on ibuprofen and 34% on the combination went on to take the backup opioid.",
+   "number": "41% (20/49) vs 34% (18/53) took the backup opioid; on day 1 alone, 26% vs 23%",
+   "quote": "The total number of patients requiring the opioid-containing rescue medication was 41% (20/49) in the I group and 34% (18/53) in the IA group, with no significant difference ( p = .8149) noted between the 2 groups. [...] The number of patients taking the rescue/escape medication each day for the I and IA groups was as follows: day 1: 26% (13/49) versus 23% (12/53) [...] there was no statistically significant difference between ibuprofen 600 mg versus the combination of ibuprofen 600 mg/acetaminophen 650 mg as prescribed every 6 hours for the reduction of postoperative pain following endodontic debridement in patients with symptomatic irreversible pulpitis and symptomatic apical periodontitis.",
+   "where": "Results, text with Table 4 and its last rows; Conclusion",
    "source": "s6",
    "population": "Healthy adults 18 to 65 with moderate to severe pain, symptomatic irreversible pulpitis and symptomatic apical periodontitis",
-   "caveat": "I = ibuprofen, IA = ibuprofen/acetaminophen. Two passages joined at [...]. Escape drugs were hydrocodone or codeine with acetaminophen. The authors say days 2 to 4 were underpowered. 22 of 124 enrolled were not analyzed. Shows that first-line pills are not enough for everyone; the opioid was not compared with anything. Wells 2011 (PMID 22099891, doi 10.1016/j.joen.2011.08.026, abstract) also found no difference in necrotic teeth.",
+   "caveat": "I = ibuprofen, IA = ibuprofen/acetaminophen. Passages joined at [...]. These were emergency patients who arrived in moderate to severe pain, not all root canal patients. Backup drugs were hydrocodone or codeine with acetaminophen, given as a prescription at the visit, and patients stopped the study pills once they started them. The authors note patients may have chosen it because they expected it to work better. It shows that first-line pills were not enough for everyone; it does not show the opioid worked better, because nothing was compared with it. Days 2 to 4 were underpowered, and 22 of 124 enrolled were not analyzed. Wells 2011 (PMID 22099891, doi 10.1016/j.joen.2011.08.026, abstract, 71 patients with necrotic teeth) also found no difference, with about 20% of both groups needing escape medication.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Read in full on the PMC page. The first version used only the day 1 figures (about 1 in 4) and missed the whole-study total, which is the fairer number. Daily counts add up to the totals (13+6+1 = 20 and 12+4+2 = 18)."
   },
   {
    "id": "c9",
@@ -115,10 +102,10 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "57 patients with moderate to severe pain, pulpectomy at one graduate clinic",
-   "caveat": "Abstract only. Single dose, 8 hours, about 19 per group, and ibuprofen alone did not beat placebo, which is out of line with other evidence.",
+   "caveat": "Abstract only. Single dose, 8 hours, 57 people across three groups, and ibuprofen alone did not beat placebo, which is out of line with other evidence. A newer trial also found no significant difference between the combination and ibuprofen alone over 6 hours (Otakhoigbogie 2024, West Afr J Med 41(11):1129-1136, PMID 40231775, abstract, 80 patients in 4 groups).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "BACKUP. Quote confirmed word for word in the PubMed abstract. Removed 'about 19 per group', which was a calculation, not a reported number. Three of the four endodontic trials we found (Stamos 2019, Wells 2011, Otakhoigbogie 2024) saw no significant added benefit from the combination."
   },
   {
    "id": "c10",
@@ -128,23 +115,23 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "1,723 patients having nonsurgical root canal treatment",
-   "caveat": "Must be dated: \"Data were collected in 2017, before the ADA's 2018 opioid policy\". Volunteer dentists. RCT here means root canal therapy.",
+   "caveat": "Must be dated: \"Data were collected in 2017, before the ADA's 2018 opioid policy\". Volunteer dentists, who knew root canal outcomes were being studied. Opioids here were tramadol, hydrocodone, codeine and oxycodone. Dose and duration were not recorded. RCT in the quote means root canal therapy. Not universal: one US dental school reported 0.7% after endodontic procedures in 2013 to 2023 (Sangalli, J Dent Educ, PMID 40351004, doi 10.1002/jdd.13932, abstract).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote confirmed word for word in the abstract and full text; 263 of 1,723 is 15.3%."
   },
   {
    "id": "c11",
-   "text": "When NSAIDs are contraindicated, the guideline suggests acetaminophen alone, or acetaminophen with a low-dose opioid for the shortest time, rarely more than 3 days.",
+   "text": "When NSAIDs are contraindicated, the guideline suggests acetaminophen alone, or acetaminophen with a low-dose opioid at the lowest effective dose and for the shortest time, rarely more than 3 days.",
    "number": "rarely exceeds 3 days",
    "quote": "the panel suggests the postvisit use of acetaminophen alone at full therapeutic dose (eg, 1,000 mg) or 325 mg of acetaminophen plus a combination of 325 mg of acetaminophen with an opioid [...] (eg, 5–7.5 mg of hydrocodone or 5 mg of oxycodone) at the lowest effective dose, fewest tablets, and the shortest duration, which rarely exceeds 3 days (conditional, low certainty).",
    "where": "Box 2, recommendation 2.4",
    "source": "s1",
    "population": "Toothache before definitive treatment; Box 1 rec 1.4 is the surgical extraction equivalent",
-   "caveat": "Footnote markers removed at [...]. Conditional, low certainty. Not written for pain after root canal treatment. Do not put doses on screen. The panel also warns against the opioid option in people taking gabapentinoids or CNS-active medication.",
+   "caveat": "Footnote markers removed at [...]. Conditional, low certainty. Not written for pain after root canal treatment. Do not put doses on screen. The panel says not to offer the opioid option to people taking gabapentinoids or CNS-active medication, or already taking opioids.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Recommendation and footnote confirmed word for word in Box 2. Strengthened 'warns against' to match the footnote, which says 'should not be offered'."
   },
   {
    "id": "c12",
@@ -154,10 +141,62 @@
    "where": "Contraindications; Warnings (GI, Advanced Renal Disease, Fetal Toxicity)",
    "source": "s9",
    "population": "US prescription ibuprofen tablets",
-   "caveat": "Passages joined at [...]. Not a complete list: the label also warns about heart attack, stroke, heart failure, and bleeding risk with anticoagulants or oral corticosteroids. Screening is a medical history question, not something to settle from a video.",
+   "caveat": "Passages joined at [...]. Not a complete list: the label also warns about heart attack, stroke, heart failure, and bleeding risk with anticoagulants or oral corticosteroids. It gives people with a past ulcer or GI bleed who take NSAIDs a \"greater than 10-fold increased risk for developing a GI bleed\". Screening is a medical history question, not something to settle from a video.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. All five passages confirmed word for word in the DailyMed label."
+  },
+  {
+   "id": "c13",
+   "text": "In an older randomized trial after one-visit root canal treatment, more patients needed only a single dose of an NSAID, diflunisal, than of aspirin with codeine.",
+   "number": "almost 64% vs 32.9% needed only one dose",
+   "quote": "In this open-label, randomized study, diflunisal was judged superior to the aspirin-codeine combination in all major categories evaluated. [...] Almost 64% of patients receiving diflunisal needed only one dose, while 32.9% of patients using aspirin with codeine needed only one dose.",
+   "where": "Abstract",
+   "source": "s10",
+   "population": "179 patients (94 diflunisal, 85 aspirin with codeine) with asymptomatic or mildly symptomatic teeth, single-visit treatment",
+   "caveat": "Abstract only. From 1987, open label, mild cases. Diflunisal is a longer-acting NSAID, not ibuprofen, so needing fewer doses may partly reflect that (verifier's inference, not in the abstract). Codeine is a weak opioid. Side effects 20.2% vs 29.4%.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE. ADDED BY VERIFIER. A direct NSAID versus opioid combination trial after root canal treatment, which the first version missed. Quotes confirmed in the PubMed abstract. Related: Torabinejad 1994 (588 patients, PMID 7996097, doi 10.1016/S0099-2399(06)80098-1, abstract) lists ibuprofen among the drugs that beat placebo after canal instrumentation in patients with moderate to severe pain before treatment. It does not list a codeine combination, but it also lists penicillin and erythromycin, so it was not used as a claim."
+  },
+  {
+   "id": "c14",
+   "text": "In a 2026 trial of emergency endodontic patients, taking ibuprofen and acetaminophen on a schedule used about twice as much medication as taking it as needed, with no significant difference in pain.",
+   "number": "about twice as much medication",
+   "quote": "Patients assigned to the scheduled dosing regimen consumed approximately twice as much medication as those instructed to medicate on-demand (i.e., as needed). Despite this increased medication use, the level of pain relief was not significantly different between the 2 groups.",
+   "where": "Abstract, Conclusions",
+   "source": "s11",
+   "population": "126 patients analyzed (58 scheduled, 68 as needed) with symptomatic apical periodontitis, followed for 3 days",
+   "caveat": "Abstract only. 172 enrolled, so 46 are missing from the analysis. No opioid or placebo group. 'Not significantly different' does not prove the two are equal. Do not turn this into dosing advice for a viewer.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "BACKUP. ADDED BY VERIFIER. Newest endodontic trial found on this drug pair; online October 2026, print issue January 2027. Quote confirmed in the PubMed abstract."
+  },
+  {
+   "id": "c15",
+   "text": "DISAGREES with c6: in a small 1999 trial of emergency patients, an NSAID plus tramadol beat placebo at 6 and 24 hours. Even with placebo, pain after pulpectomy fell by 50% within 24 hours.",
+   "number": "50% reduction in pain by 24 h with pulpectomy and placebo",
+   "quote": "Pulpectomy combined with placebo medication resulted in a 50% reduction in pain by 24 h (p < 0.01). Patients treated with flurbiprofen and tramadol reported less pain, compared with placebo treatment at 6 and 24 h (p < 0.01 for both).",
+   "where": "Abstract",
+   "source": "s12",
+   "population": "49 endodontic emergency patients across 4 groups, all treated with pulpectomy",
+   "caveat": "Abstract only. Very small groups. The abstract does not say whether the combination beat the NSAID alone. The 50% drop is a before and after change that includes natural recovery and placebo effect, so do not say the pulpectomy alone caused it.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "BACKUP. ADDED BY VERIFIER as evidence against the bottom line. Quote confirmed in the PubMed abstract."
+  },
+  {
+   "id": "c16",
+   "text": "In a 200-person trial after third molar surgery, adding codeine to ibuprofen and acetaminophen did not add pain relief. Over 6 hours, 4 of 50 people on ibuprofen plus acetaminophen took rescue medication, against 28 of 50 on acetaminophen plus codeine.",
+   "number": "4 of 50 vs 28 of 50 took rescue medication",
+   "quote": "Analgesia following ibuprofen and paracetamol combination with or without codeine was comparable. Both were better than paracetamol combined with codeine. [...] Codeine added to ibuprofen/paracetamol does not seem to add analgesia in a sex-mixed study population. [...] Considerably fewer ibuprofen 400 mg/paracetamol 1000 mg and ibuprofen 400 mg/paracetamol 1000 mg/codeine 60 mg patients took rescue drugs than paracetamol 1000 mg/codeine 60 mg and placebo patients did (all p < 0.0005)",
+   "where": "Abstract, Results and Conclusion; Results, Number of patients taking rescue drug; counts in Table 1, row 'Patients/no tablets' (4/6, 28/51, 8/12, 38/85)",
+   "source": "s13",
+   "population": "200 adults aged 19 to 30, 50 per group, moderate or worse pain after third molar surgery; not root canal patients",
+   "caveat": "Passages joined at [...]. Paracetamol is acetaminophen. Single dose, 6 hours, one center in Norway, homogenous young population. Codeine is a weak opioid, so this does not cover hydrocodone or oxycodone. An earlier trial by the same group found acetaminophen plus codeine similar to ibuprofen alone (Lyngstad 2021, PMID 34655316, doi 10.1007/s00228-021-03231-9).",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "BACKUP, but the clearest picture in the file (4 of 50 against 28 of 50). ADDED BY VERIFIER. Read in full. A 2024 correction only replaced a duplicated supplementary figure."
   }
  ],
  "sources": [
@@ -177,7 +216,7 @@
    "short": "Miroshnychenko 2023, J Dent Res",
    "full": "Miroshnychenko A, Ibrahim S, Azab M, et al. Acute postoperative pain due to dental extraction in the adult population: a systematic review and network meta-analysis. J Dent Res 2023;102(4):391-401",
    "design": "Systematic review and network meta-analysis of RCTs, GRADE",
-   "n": "82 RCTs; pain relief network 56 RCTs, 9,095 participants",
+   "n": "85 RCTs in 82 publications; pain relief network 56 RCTs, 9,095 participants",
    "followup": "Pain relief at 6 hours; search to November 21, 2020",
    "pmid": "36631957",
    "doi": "10.1177/00220345221139230",
@@ -251,34 +290,83 @@
   },
   {
    "id": "s9",
-   "short": "Ibuprofen tablets US label, revised 12/2025",
-   "full": "Ibuprofen tablets, prescribing information. Strides Pharma Science Limited. DailyMed, set id a266a3c6-932f-476f-ae93-48a785c92286, revised 12/2025",
+   "short": "Ibuprofen tablets US label, revised 10/2025",
+   "full": "Ibuprofen tablets, prescribing information. Strides Pharma Science Limited. DailyMed, set id a266a3c6-932f-476f-ae93-48a785c92286, label text revised 10/2025 (DailyMed version dated 12/2025)",
    "design": "Regulatory drug label (class warnings for NSAIDs)",
    "n": "",
    "followup": "",
    "pmid": "",
    "doi": "",
    "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=a266a3c6-932f-476f-ae93-48a785c92286&type=display"
+  },
+  {
+   "id": "s10",
+   "short": "Morse 1987, Clin Ther",
+   "full": "Morse DR, Furst ML, Koren LZ, Bolanos OR, Esposito JV, Yesilsoy C. Comparison of diflunisal and an aspirin-codeine combination in the management of patients having one-visit endodontic therapy. Clin Ther 1987;9(5):500-511",
+   "design": "Open-label randomized trial",
+   "n": "179 (94 diflunisal, 85 aspirin with codeine)",
+   "followup": "Doses needed after treatment; length of follow-up not given in the abstract",
+   "pmid": "3664553",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3664553/"
+  },
+  {
+   "id": "s11",
+   "short": "Malueg 2026, J Endod",
+   "full": "Malueg M, Danko J, Drum M, Nusstein J, Sutherland S, Reader A, Chandrasena S. Efficacy of on-demand versus scheduled postoperative pain medication in endodontic patients with symptomatic apical periodontitis: a randomized controlled trial. J Endod 2027;53(1):1-9 (online October 21, 2026)",
+   "design": "Randomized controlled trial",
+   "n": "172 enrolled, 126 analyzed (58 scheduled, 68 on-demand)",
+   "followup": "3 days",
+   "pmid": "42906676",
+   "doi": "10.1016/j.joen.2026.10.006",
+   "url": "https://doi.org/10.1016/j.joen.2026.10.006"
+  },
+  {
+   "id": "s12",
+   "short": "Doroschak 1999, J Endod",
+   "full": "Doroschak AM, Bowles WR, Hargreaves KM. Evaluation of the combination of flurbiprofen and tramadol for management of endodontic pain. J Endod 1999;25(10):660-663",
+   "design": "Double-blind, placebo-controlled randomized trial, 4 groups",
+   "n": "49",
+   "followup": "24 hours reported in the abstract",
+   "pmid": "10687523",
+   "doi": "10.1016/S0099-2399(99)80350-1",
+   "url": "https://doi.org/10.1016/S0099-2399(99)80350-1"
+  },
+  {
+   "id": "s13",
+   "short": "Lyngstad 2023, Eur J Clin Pharmacol",
+   "full": "Lyngstad G, Skjelbred P, Swanson DM, Skoglund LA. Analgesic effect of oral paracetamol 1000 mg/ibuprofen 400 mg, paracetamol 1000 mg/codeine 60 mg, paracetamol 1000 mg/ibuprofen 400 mg/codeine 60 mg, or placebo on acute postoperative pain: a single-dose, randomized, and double-blind study. Eur J Clin Pharmacol 2023;79(8):1131-1141. NCT00921700",
+   "design": "Double-blind, placebo-controlled randomized trial, single dose, 4 groups",
+   "n": "200 (50 per group)",
+   "followup": "6 hours",
+   "pmid": "37349498",
+   "doi": "10.1007/s00228-023-03525-0",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10361915/"
   }
  ],
  "limits": [
-  "We did not find an endodontic trial comparing ibuprofen plus acetaminophen with a hydrocodone or oxycodone combination. The head-to-head result comes from third molar surgery.",
+  "We did not find an endodontic trial comparing ibuprofen plus acetaminophen with a hydrocodone or oxycodone combination. The head-to-head result comes from third molar surgery. One registered endodontic trial with a hydrocodone arm (NCT01982799) was withdrawn with no one enrolled.",
+  "The direct NSAID versus opioid trials we found after root canal treatment are old and used aspirin or acetaminophen with codeine. One of them, Kusner 1984 (ibuprofen versus aspirin with codeine, PMID 6589351), has no abstract online, so we do not know what it found.",
+  "The extraction network meta-analysis had no evidence on hydrocodone 5 mg plus acetaminophen.",
   "Third molar patients are young and healthy and have surgical pain; root canal patients often arrive already in pain from pulpitis or infection.",
   "Many trials measured single doses over 6 to 24 hours, so they say little about days 2 to 7.",
   "The endodontic network meta-analyses are small (11 RCTs; 5 pooled RCTs with 347 people), with very low to moderate certainty and inconsistency between trials.",
-  "Trials excluded people with NSAID contraindications, so there is little direct evidence on what works best for them.",
+  "Trials excluded people with NSAID contraindications, so there is little direct evidence on what works best for them. The newer nonopioid drug suzetrigine has only a four-patient endodontic case series so far (PMID 42641947).",
   "The 15% prescribing figure is from 2017 and may not reflect current practice.",
-  "Zanjir 2020 and Menhinick 2004 were read as abstracts only."
+  "Zanjir 2020, Menhinick 2004, Morse 1987, Malueg 2026 and Doroschak 1999 were read as abstracts only."
  ],
  "do_not_say": [
   "Opioids don't work, or are never needed after a root canal.",
   "The ADA guideline covers pain after root canal treatment.",
-  "Ibuprofen plus acetaminophen beat opioids after root canals. The head-to-head trial was in third molar surgery.",
-  "The combination is proven better than ibuprofen alone after a root canal. Trials disagree.",
+  "Ibuprofen plus acetaminophen beat hydrocodone after root canals. The head-to-head trial was in third molar surgery.",
+  "The combination is proven better than ibuprofen alone after a root canal. Trials disagree, and three of the four we found saw no significant difference.",
   "The trial showed a large or clinically meaningful difference. The authors say it fell short of that.",
+  "Hydrocodone with acetaminophen is no better than placebo. The review that ranked the pills had no evidence on it.",
+  "Four in 10 root canal patients need an opioid. That figure is from emergency patients who already held the prescription.",
   "Everyone can take ibuprofen, or any dose, schedule or instruction aimed at an individual.",
+  "As-needed dosing is proven equal to scheduled dosing. One trial found no significant difference.",
   "15% of root canal patients get an opioid today. The data are from 2017.",
-  "The nonopioid group had fewer of every side effect. Diarrhea was more common in that group.",
-  "No study has ever compared them. Say we did not find one."
+  "The nonopioid group had fewer of every side effect. In the trial's table, diarrhea was more common in that group (17.4% vs 11.0%).",
+  "No study has ever compared an NSAID with an opioid after a root canal. A few older ones have, with codeine. Say we did not find one with hydrocodone or oxycodone."
  ]
 }

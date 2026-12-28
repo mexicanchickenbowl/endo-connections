@@ -1,0 +1,144 @@
+{
+ "slug": "17-pull-it-fix-it-put-it-back",
+ "title": "Pull the tooth, fix it, put it back",
+ "cover_headline": "Pull it, put it back?",
+ "cover_visual": "Wide paper jaw with one sharp tooth-shaped hole in the middle. The lower molar hangs just above it, root tips trimmed and plugged in cream, with a gold paper arc curving from the tooth back down into the hole.",
+ "hero": "A tooth-shaped hole in the paper jaw, and the gold round-trip path the tooth takes out of it and back. The hole opens in beat 1. The path unfolds as an arc, closes into a clock face with one quarter filled for 15 minutes, tips flat into the dish that keeps the root wet, then opens again to carry the tooth home. The implant stands beside the hole as the other candidate and stays in view at the end.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Pull the tooth, fix it, put it back. Does it last?",
+   "tts": "Pull the tooth, fix it, put it back. Does it last?",
+   "headline": "Pull it, put it back?",
+   "visual": "Open on the jaw with the lower molar already sliding up out of its socket, leaving a sharp tooth-shaped hole in the gum and bone sheets. 'Pull': it clears the crest and hangs above the hole. 'Fix': paper scissors snip both root tips and two small cream plugs press into the cut ends. 'Put it back': it drops into the hole, overshoots and settles. On 'last' it lifts a few pixels and stays there, undecided.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "Often. A 2025 meta-analysis of intentional replantation estimates 91% survival at one year, 79% at four.",
+   "tts": "Often. A twenty twenty-five meta-analysis of intentional replantation estimates ninety-one percent survival at one year, seventy-nine percent at four.",
+   "headline": "Often, it survives",
+   "visual": "The jaw sinks to the bottom edge. Two paper stat blocks rise from one zero baseline, heights to scale (4 px per 1%): 364 px gold on '91%', 316 px steel on '79%', labeled '1 year' and '4 years'. The repaired tooth rests on the first block, then hops to the second. Draw no line between the blocks: each time point pools different studies.",
+   "number": "91% | 79%",
+   "number_label": "1 year | 4 years",
+   "source": "Zhang 2025, BMC Oral Health",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Single implants survive more often, though no trial has compared them head to head.",
+   "tts": "Single implants survive more often, though no trial has compared them head to head.",
+   "headline": "Implants survive more",
+   "visual": "The two blocks slide together and re-form as two plinths on one baseline, a paper implant with crown on the right (388 px, for 97%) and the tooth on the left (352 px, for 88%). No figures printed. On 'no trial' the backing sheet tears top to bottom between them and the halves drift apart, so the pair stands on separate pieces of paper.",
+   "number": null,
+   "number_label": "separate studies",
+   "source": "Torabinejad 2015, J Endod",
+   "claims": [
+    "c4",
+    "c14",
+    "c3"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "The 2023 European guideline says not routinely, but consider it before extraction if nothing else works.",
+   "tts": "The twenty twenty-three European guideline says not routinely, but consider it before extraction, if nothing else works.",
+   "headline": "Not routine, still possible",
+   "visual": "Back to the jaw, tooth seated. Two paper cards stand above it: a file (retreatment) and a small blade at the root tip (apical surgery). On 'not routinely' they stand upright in front and the gold return arc stays folded. On 'nothing else' both cards fold flat and drop away. Paper forceps come down from the top edge, and the gold arc unfolds over the socket, a path that leaves the hole and curves back into it.",
+   "number": null,
+   "number_label": "before extraction",
+   "source": "Duncan 2023, ESE guideline",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Only if it comes out gently and goes back in under 15 minutes.",
+   "tts": "Only if it comes out gently, and goes back in under fifteen minutes.",
+   "headline": "The clock starts",
+   "visual": "Forceps ease the tooth straight up in one slow, whole piece. As it travels, the gold arc closes into a ring and becomes a clock face around the empty socket. On '15 minutes' the minute hand sweeps from 12 to 3 and exactly one quarter of the dial fills gold, with the tooth riding the rim.",
+   "number": "15 min",
+   "number_label": "out of the mouth",
+   "source": "Duncan 2023, ESE guideline",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Small studies link speed to better outcomes, but weak pooled data haven't confirmed that cutoff.",
+   "tts": "Small studies link speed to better outcomes, but weak pooled data haven't confirmed that cutoff.",
+   "headline": "A target, still unproven",
+   "visual": "Same clock, camera pushes in on the 3 o'clock edge of the gold quarter. On 'speed' the tooth glides a little faster along the rim. On 'haven't confirmed' the crisp edge of the wedge softens into three overlapping translucent paper edges at 10, 15 and 30 minutes, the three cutoffs the review mixed. The hand wavers between them.",
+   "number": null,
+   "number_label": "10, 15 or 30?",
+   "source": "Cho 2016; Jang 2016; Zhang 2025",
+   "claims": [
+    "c5",
+    "c13",
+    "c6"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Skip the dry gauze. Keep the root wet and the socket walls untouched. Some roots still resorb.",
+   "tts": "Skip the dry gauze. Keep the root wet, and the socket walls untouched. Some roots still resorb.",
+   "headline": "Protect the ligament",
+   "visual": "The clock face tips flat in 3D and becomes a shallow round dish. 'Dry gauze': a cream woven square wrapped around the root peels off and flies away. 'Wet': blue paper waves fill the dish and close over the roots, crown above the surface, a thin gold ligament fringe standing up along the root. 'Untouched': a curette reaching for the empty socket slides back out. 'Resorb': two small scalloped bites open on the side of one root.",
+   "number": null,
+   "number_label": null,
+   "source": "Kratchman 1997; Torabinejad 2015",
+   "claims": [
+    "c12",
+    "c9"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "In a 2024 series, teeth with perio-endo lesions kept pace for a year, then fell far behind by year five.",
+   "tts": "In a twenty twenty-four series, teeth with perio endo lesions kept pace for a year, then fell far behind by year five.",
+   "headline": "Check the periodontium",
+   "visual": "Two teeth side by side, each on its own paper lift with a shared zero baseline. Left: bone up to the neck and a small lesion at the root tip. Right: bone sheet slides down one side of the root to join the lesion. On 'kept pace' both lifts stand level at 372 px (93%). On 'fell far behind' the left settles to 347 px and the right drops to 260 px; the figures appear on landing.",
+   "number": "87% vs 65%",
+   "number_label": "5-year survival",
+   "source": "Luo 2024, J Endod",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "When extraction is all that's left and periodontal support is sound, the first replacement to consider may be the tooth itself.",
+   "tts": "When extraction is all that's left, and periodontal support is sound, the first replacement to consider may be the tooth itself.",
+   "headline": "The tooth itself",
+   "visual": "The empty tooth-shaped hole again, full width, bone and gum level and intact around it. The implant waits at the right edge, still standing. On 'first replacement' the repaired tooth swings in along the gold arc, and on 'tooth itself' it drops home: only its own outline fits the hole. A thin gold ligament line closes around the roots. Hold still.",
+   "number": null,
+   "number_label": null,
+   "source": "Duncan 2023, ESE guideline",
+   "claims": [
+    "c3",
+    "c7"
+   ]
+  }
+ ],
+ "ig_caption": "Pull the tooth, fix it, put it back. Does it last?\n\nOften. In a 2025 meta-analysis of intentional replantation, pooled survival was 91% at 1 year and 79% at 4 years. Different studies feed each time point and certainty is low to very low, so read these as estimates.\n\nAgainst an implant: a 2015 review put survival at 97% for single implant crowns and 88% for replanted teeth. Those are separate patient groups. No head-to-head trial was found.\n\nWhen to consider it: the 2023 ESE guideline suggests against it as a routine alternative to retreatment or apical surgery. It may be considered rather than extraction when no other treatment is available, extraction can be atraumatic, and the tooth is out for less than 15 minutes.\n\nThe 15 minutes: two series from one Korean university linked faster return to better outcomes. A pooled analysis mixed three cutoffs and did not settle it.\n\nCase selection: in 157 teeth, 5-year survival was 87% with simple apical periodontitis and 65% with combined perio-endo lesions, in an unadjusted retrospective comparison.\n\nConsent: in 445 cases, 62 teeth with root cracks were not put back. Root resorption averaged 11% in the 2015 review, and ankylosis rates vary too widely to quote.\n\nRefs: Zhang B et al. BMC Oral Health 2025. Torabinejad M et al. J Endod 2015. Duncan HF et al. Int Endod J 2023. Cho SY et al. J Endod 2016. Jang Y et al. J Endod 2016. Luo Y et al. J Endod 2024. Zhu J et al. J Endod 2026. Kratchman S. Dent Clin North Am 1997.\n\n#endodontics #intentionalreplantation #endoresident #dentalimplants #evidencebaseddentistry",
+ "check_before_posting": [
+  "91% and 79% are pooled from different studies at each time point (95% CI 87 to 95% and 70 to 86%), so the scene must not draw a line or show one group shrinking. GRADE low to very low. That review also defines survival as symptom-free with a shrinking lesion, not simple retention.",
+  "The spoken script says 'estimates' for survival and 'weak' for the time data, but doesn't say outright that the survival evidence is low to very low certainty; the caption does.",
+  "Implant comparison is indirect and abstract-only (Torabinejad 2015, Noorani 2026). 'No trial has compared them' rests on the ESE guideline's empty review and a December 2026 search of PubMed and ClinicalTrials.gov.",
+  "ESE guideline: the half against routine use is a weak recommendation; the half allowing it over extraction is graded strong but is expert-based. It is European guidance, not an AAE document.",
+  "15 minutes: Cho 2016 and Jang 2016 are abstract-only, from the same university, with possible patient overlap. The 2025 pooled result (5 studies, 341 teeth) mixes 10, 15 and 30 minute cutoffs. It doesn't confirm or refute the limit.",
+  "Wet root, no gauze, no curettage of the socket is 1997 expert opinion (abstract-only). It has not been shown to raise survival. Splinting is left out because the 1997 source and current ESE guidance differ.",
+  "Perio-endo figures are abstract-only, single center, retrospective and unadjusted (86.7% vs 65.0% at 5 years; both 93.0% at 1 year). The comparison group is simple apical periodontitis, so do not label it 'healthy gums'.",
+  "The closing line is a clinical reading of the guideline plus the perio data, hedged with 'may'. It doesn't claim replantation equals an implant."
+ ]
+}

@@ -56,10 +56,10 @@ def main():
     def queue():
         if '--watch' not in sys.argv:yield from dirs;return
         # --watch <root> <list file>: record each folder named in the list file as it is added; stop at the line END
-        root,lf=dirs;done=set()
+        root,lf=dirs;done=set();i,n=map(int,os.environ.get('VPART','0/1').split('/'))  # VPART=0/2 takes every second line
         while True:
             L=[l.strip() for l in open(lf)] if os.path.exists(lf) else []
-            new=[l for l in L if l and l!='END' and l not in done]
+            new=[l for k,l in enumerate(L) if l and l!='END' and k%n==i and l not in done]
             if new:done.add(new[0]);yield root+'/'+new[0].split()[0]
             elif 'END' in L:return
             else:time.sleep(5)

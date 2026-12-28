@@ -1,0 +1,159 @@
+{
+ "slug": "16-lesion-still-there",
+ "title": "The lesion is still there at one year. Retreat?",
+ "cover_headline": "Still there. Retreat?",
+ "cover_visual": "Close-up of one root tip with its orange root filling, coming down into a stepped dark crater cut through layers of bone paper. A gold line marks where the crater's edge was on treatment day, and a clear band of new bone sits between that line and the smaller dark opening. A '1 year' tag hangs from the line. It should read at thumbnail size as a hole that is closing.",
+ "hero": "A stepped crater in layered bone paper around one root tip, with a gold line pinned at its treatment-day edge. The line never moves, so it works as the ruler: dark edge inside the line means healing, on the line means uncertain, past the line means step in. Build it as one root tip ending at (540, 880), a bone sheet with a hole of radius about 250 centred at (540, 1010), a dark sheet behind the hole, and 4 or 5 slightly irregular ring-shaped bone sheets that slide inward to close it in steps. Across the video the crater closes a step, multiplies into 41 of 100, 42 of 43 and 103 of 200, hides under a dark film beside a lookalike scar, tears red through the gold line, then folds back and closes ring by ring to a small spot.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "A lesion at one year can still be healing.",
+   "tts": "A lesion at one year can still be healing.",
+   "headline": "Still there. Retreat?",
+   "visual": "Close-up on one root tip. A cream-dentin root with an orange gutta-percha line comes down from the top of the stage and ends at (540, 880). Around it is a sheet of bone paper with a stepped, dark crater cut through it, centred at (540, 1010). A thin gold line is pinned around the crater's original edge, radius about 250. At t=0 the crater is open right out to the gold line and already moving: on 'healing' a ring of fresh, paler bone paper slides inward from the gold line and the dark opening closes to about radius 165. The gap between gold line and dark edge is the idea of the whole video. A small '1 year' tag swings from the gold line on 'one year'.",
+   "number": null,
+   "number_label": null,
+   "source": "Orstavik 1996, Int Endod J",
+   "claims": [
+    "c2",
+    "c1"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a 2013 pooled analysis, only 41% of teeth that started with lesions looked healthy by then.",
+   "tts": "In a twenty thirteen pooled analysis, only forty-one percent of teeth that started with lesions looked healthy by then.",
+   "headline": "Under half looked healthy",
+   "visual": "The camera pulls back and the crater shrinks to become the first cell in a 10 by 10 grid of small paper teeth, each with a dark spot at its root tip. On '41%' exactly 41 spots fill with bone paper in a sweep from top left and those teeth turn gold. The other 59 stay steel with their dark spots. The grid fills the left two thirds of the stage and the big 41% lands to its right.",
+   "number": "41%",
+   "number_label": "looked healthy at 1 year",
+   "source": "Huumonen & Orstavik 2013, Clin Oral Investig",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Retreat now, and you may be redoing a root canal that's working.",
+   "tts": "Retreat now, and you may be redoing a root canal that's working.",
+   "headline": "Maybe it's already working",
+   "visual": "One of the 59 dark-spot teeth grows back into the full close-up of the crater. On 'Retreat now' a paper file drops fast from the top and stops just above the orange root filling, quivering. On 'working' another thin ring of bone slides quietly into the crater below, and the file backs up out of frame. The filling is never touched.",
+   "number": null,
+   "number_label": null,
+   "source": "Orstavik 1996, Int Endod J",
+   "claims": [
+    "c2",
+    "c9"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "So look at direction. Compare it with the film from treatment day.",
+   "tts": "So look at direction. Compare it with the film from treatment day.",
+   "headline": "Check the direction",
+   "visual": "The close-up drops back into a cream-edged film frame on the right half of the stage, tagged '1 year'. On 'Compare' a second film slides in on the left, tagged 'day 0', with the same root and a bigger dark crater. On 'treatment day' the gold line peels off the left crater's edge, glides across and settles on the right film, leaving a clear band of new bone between line and lesion. Two small gold arrowheads in that band point inward.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE 2023 S3 guideline, Int Endod J",
+   "claims": [
+    "c8",
+    "c13"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "In a 2024 CBCT study, 42 of 43 lesions shrinking at one year were still smaller at four.",
+   "tts": "In a twenty twenty-four C B C T study, forty-two of forty-three lesions shrinking at one year were still smaller at four.",
+   "headline": "Shrinking tends to hold",
+   "visual": "The films slide away and a wide sheet of bone paper rises with exactly 43 small craters punched in it (rows of 9, 9, 9, 9 and 7), each with its own thin gold ring and a band of new bone already inside it. On '42 of 43' a wave runs across and 42 craters close a little further and turn gold-rimmed. One, near the end of the last row, stays steel and does not move. Do not show it growing, because the paper's abstract does not say it did. A small tag reads 'single-root teeth'.",
+   "number": "42 of 43",
+   "number_label": "still smaller at 4 years",
+   "source": "Zhang 2024, J Dent",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "But in a 2013 public clinic study, about half of lesions left alone got worse.",
+   "tts": "But in a twenty thirteen public clinic study, about half of lesions left alone got worse.",
+   "headline": "Half got worse",
+   "visual": "The sheet flips over like a page. The back is a navy sheet with exactly 200 small craters, 20 across and 10 down, each inside a gold ring. On 'about half' 103 of them burst past their rings in red torn paper, popping outward from the middle of the sheet in a quick ripple. The other 97 stay as they are, in steel. Same picture as the last beat, opposite result.",
+   "number": "51.5%",
+   "number_label": "worse after 4+ years",
+   "source": "Tsesis 2013, J Endod",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Scar is possible, but rare in surgical biopsies, and a radiograph can't confirm it.",
+   "tts": "Scar is possible, but rare in surgical biopsies, and a radiograph can't confirm it.",
+   "headline": "Could it be scar?",
+   "visual": "Two large craters side by side, centres near (300, 960) and (780, 960). On 'Scar' pale-blue paper strips weave across the left one like a basket, while the right one holds crumpled red paper for inflamed tissue. On 'rare' the 2.2% label drops in under the left one. On 'radiograph' a dark translucent film slides down over both, and the weave and the red vanish into two identical dark circles. Hold on the matching pair for a moment.",
+   "number": "2.2%",
+   "number_label": "scar, 93 surgical biopsies",
+   "source": "Caliskan 2016, Int Endod J",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "The 2006 European guideline calls a same-size or smaller lesion uncertain, and follows it for at least four years.",
+   "tts": "The two thousand six European guideline calls a same-size or smaller lesion uncertain, and follows it for at least four years.",
+   "headline": "Uncertain, so keep following",
+   "visual": "The film lifts off and the single root-tip crater from the opening is back, with its gold line. On 'same-size' the dark opening sits exactly on the gold line. On 'smaller' it draws in and shows a band of bone. On 'four years' four cream paper tabs marked 1, 2, 3 and 4 flip up one after another along the lower edge of the stage, and the camera drifts slowly closer. The opening does not fully close.",
+   "number": "4 years",
+   "number_label": "minimum follow-up, 2006",
+   "source": "ESE 2006, Int Endod J",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "If it's growing, painful, or draining, investigate and consider retreatment.",
+   "tts": "If it's growing, painful, or draining, investigate and consider retreatment.",
+   "headline": "When to step in",
+   "visual": "On 'growing' the crater tears outward in red layers and breaks straight through the gold line, which snaps at the upper right. On 'painful' the red edge throbs twice with a short ring of jagged paper. On 'draining' a narrow red channel cuts through the bone from the crater to the gum edge at the left side of the stage and ends in a small bump, the sinus tract. On 'investigate' a paper magnifier swings in over the broken line.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE 2006; Yu 2014, J Dent Res",
+   "claims": [
+    "c9",
+    "c15"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Otherwise, keep it on recall. Bone can take years to fill in.",
+   "tts": "Otherwise, keep it on recall. Bone can take years to fill in.",
+   "headline": "Give bone time",
+   "visual": "The magnifier leaves, the red layers fold back inside and the gold line joins up again. On 'recall' the '1 year' tag from the opening swings back into view on the line. On 'years' three rings of bone paper slide inward one after another, each slower than the last, until only a small dark spot is left at the root tip. Hold on that frame: gold line outside, bands of new bone, small spot in the middle, slow sway.",
+   "number": null,
+   "number_label": null,
+   "source": "Orstavik 1996, Int Endod J",
+   "claims": [
+    "c2",
+    "c8",
+    "c9"
+   ]
+  }
+ ],
+ "ig_caption": "The lesion is still there at one year. Retreat?\n\nOne film can't settle it. In pooled data from seven prospective studies, 41% of teeth that started with a clear lesion looked healthy at one year. A 2026 private-practice cohort of 637 teeth reported 80%, so case mix matters. In a 1996 cohort, full healing sometimes took four years.\n\nDirection tells you more. In a 2024 CBCT study of single-root teeth, 42 of 43 lesions that had shrunk at one year were still reduced at four. That isn't a case for routine CBCT at recall.\n\nWatching has risks too. In a public clinic, 51.5% of 200 lesions left alone scored worse at a second survey at least four years later. The abstract doesn't give the age of those root fillings, and poor fillings and restorations were associated with a worse course.\n\nScar made up 2.2% of 93 lesions removed surgically. Only histology confirms it, and its share among stable, symptom-free lesions is unknown.\n\nESE 2006 calls a same-size or smaller lesion uncertain and follows it until it resolves or for at least four years. The ESE 2023 recommendation extends review when healing is uncertain and names no number of years. A growing lesion, symptoms or signs of infection mean investigate and consider retreatment.\n\nLimits: cohorts and expert consensus. No randomized trial of retreatment against monitoring turned up in the search. A shrinking lesion still needs recall, because some failures appear after year one.\n\nRefs\nØrstavik, Int Endod J 1996\nESE, Int Endod J 2006\nHuumonen & Ørstavik, Clin Oral Investig 2013\nTsesis et al., J Endod 2013\nYu et al., J Dent Res 2014\nÇalışkan et al., Int Endod J 2016\nDuncan et al., Int Endod J 2023\nZhang et al., J Dent 2024\nCardinali et al., Clin Oral Investig 2026\n\n#endodontics #rootcanal #dentalresident #endodontist #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Huumonen & Orstavik 2013 (41%), Orstavik 1996, Zhang 2024 (42 of 43), Tsesis 2013 (51.5%) and Caliskan 2016 (2.2%). All three statistics spoken in the narration come from abstracts.",
+  "41% is one pooled dataset. A 2026 private-practice cohort (Cardinali) had 80% healed at one year. The narration names only the lower figure; the caption gives both.",
+  "42 of 43: retrospective, single-root teeth, change defined as 20% or more in CBCT volume, which a periapical film can't measure. Smaller does not mean healed. The on-screen 'single-root teeth' tag should stay.",
+  "42 of 43 and 51.5% are not a like-for-like comparison. The first follows lesions already shrinking at one year. The second compares two later surveys, and the abstract does not say how old the root fillings were.",
+  "Beat 3 ('may be redoing a root canal that's working') is an inference from the healing-time data. No study measured unnecessary retreatment at one year.",
+  "Beat 8 gives the 2006 schedule in short form. The guideline says until it resolves or for a minimum of 4 years, and usually treats a lesion that persists after that as post-treatment disease. The 2023 ESE recommendation names no number of years, though its background repeats the 2006 schedule. Both are expert consensus.",
+  "The 2.2% scar figure is from lesions selected for surgery, so it is not the scar rate among stable, symptom-free lesions. A small series of teeth operated on a second time found no inflammation in 8 of 19.",
+  "'Otherwise, keep it on recall' includes the unchanged lesion. Guidance supports that, but direct evidence on lesions unchanged at one year is thin.",
+  "'Draining' means a sinus tract. The 2006 guideline says 'signs and symptoms of infection'; sinus tract and pain are named as predictors of deterioration in Yu 2014, which are associations in lesions at least four years old.",
+  "The angle asked for Fristad 2004. It is not in the verified evidence file, so it is not cited.",
+  "Spoken statistics are 41%, 42 of 43 and about half. Study years and the one-year and four-year time points are extra spoken numbers."
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "question": "Who gets an endodontic flare-up, can prophylactic antibiotics prevent it, and does a flare-up change long-term healing?",
- "bottom_line": "True flare-ups, meaning pain or swelling bad enough to need an unscheduled visit and treatment, follow roughly 3 in 100 root canal treatments, and they cluster in teeth that already hurt or have non-vital pulps, although no factor predicts the individual patient well. Randomized trials have not shown that prophylactic antibiotics prevent flare-ups in asymptomatic non-vital teeth, and flare-ups have been linked to lower odds of periapical healing without proof that they cause failure or cost the patient the tooth.",
- "tension": "Two disagreements. (1) Antibiotics: a 1980s series from Temple University reported that antibiotics cut flare-ups from about 15% to about 2%, but its no-antibiotic group came from an earlier, separate study; when antibiotics were compared with concurrent controls in randomized trials, no significant benefit appeared (RR 0.58, 95% CI 0.22 to 1.54). (2) Healing: three classic outcome studies (Kerekes and Tronstad 1979, Byström 1987, Sjögren 1990) found that a flare-up had no influence on outcome, while the much larger prospective London Eastman study (Ng 2011) found that between-visit pain or swelling went with about half the odds of complete periapical healing. Viewers care because many still prescribe 'just in case' and many tell patients a flare-up means nothing for the long run.",
+ "bottom_line": "Severe flare-ups, meaning pain or swelling bad enough to need an unscheduled visit and treatment, follow roughly 3 in 100 root canal treatments, and they are more common in teeth that already hurt or have non-vital pulps, although a large retreatment study could not reliably predict which patient would have one. A small 1985 placebo-controlled trial found fewer flare-ups with penicillin, but later randomized trials and a 2022 meta-analysis have not confirmed a benefit from antibiotics given before treatment of asymptomatic non-vital teeth, and while flare-ups are associated with lower odds of periapical healing, that is not proof that they cause failure.",
+ "tension": "Two disagreements. (1) Antibiotics, trial against trial: a 1985 double-blind, placebo-controlled trial of 100 patients (Mata, c13) found significantly more flare-ups on placebo than on penicillin, and the same group later reported that antibiotics cut flare-ups from about 15% to about 2% by comparing separate studies (c8). A 1993 trial of 80 patients (c14) and a 2001 trial of 70 patients (c7) then found no benefit, and a 2022 meta-analysis of randomized trials found no significant reduction (RR 0.58, 95% CI 0.22 to 1.54, c6). The trials are small and used different regimens, so 'not confirmed' is fair and 'disproven' is not. (2) Healing: the prospective London Eastman study (Ng 2011, c9) found that between-visit pain or swelling went with about half the odds of complete periapical healing, in contrast to three earlier outcome studies that the same paper cites as finding no influence (Kerekes and Tronstad 1979, Byström 1987, Sjögren 1990, c10). Viewers care because 'just in case' antibiotics are a habit, and because patients ask whether a flare-up means the treatment failed.",
  "claims": [
   {
    "id": "c1",
@@ -11,23 +11,23 @@
    "where": "Results, section 3.3 (also Abstract)",
    "source": "s1",
    "population": "24,320 root canal treatment cases in 15 studies (1 RCT, 4 prospective and 10 retrospective observational studies); pediatric patients and immature teeth excluded",
-   "caveat": "This is a crude total (688 of 24,320), not a weighted pooled estimate, and mostly from retrospective records. The rate depends on the definition: the same paper notes that an older meta-analysis (Tsesis 2008, PMID 18793915, 6 studies, 982 patients) reported 8.4%, which may reflect broader definitions. Always say 'flare-up' with its definition; ordinary postoperative soreness is far more common.",
+   "caveat": "This is a crude total (688 of 24,320), not a weighted pooled estimate, and mostly from retrospective records. The rate depends on the definition: the same paper notes that an older meta-analysis (Tsesis 2008, PMID 18793915, 6 studies, 982 patients) reported 8.4%, which may reflect broader definitions. One included study (Nosrat 2023, s3) was retreatments only, used a 14-day window, and supplies 145 of the 688 flare-ups; Onay 2015 (s2) is also included. So c4 and c5 are not independent confirmation of c1 to c3. Always say 'flare-up' with its definition; ordinary postoperative soreness is far more common.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read in PMC. Number, denominator, range and definition confirmed; 688/24,320 = 2.83%. Without Nosrat the crude rate would be about 2.6% (my arithmetic), so 'roughly 3 in 100' holds. Newest synthesis found; no later review changes it."
   },
   {
    "id": "c2",
-   "text": "Pain before treatment was the strongest predictor of a flare-up: spontaneous preoperative pain was associated with nearly six times the risk, and preoperative percussion pain with about three and a half times the risk.",
+   "text": "Pain before treatment had the strongest association with a flare-up in the pooled data: spontaneous preoperative pain was associated with nearly six times the risk, and preoperative percussion pain with about three and a half times the risk.",
    "number": "RR 5.83 (95% CI 2.33 to 14.59)",
    "quote": "The presence of preoperative spontaneous pain was strongly associated with flare-ups (pooled RR = 5.83; 95% CI: 2.33-14.59)",
    "where": "Results, section 3.4 and Table 1; percussion pain RR 3.45 (95% CI 2.22-5.38) in the same section",
    "source": "s1",
    "population": "Adults having root canal treatment; only 3 studies contributed to each of these two pooled estimates",
-   "caveat": "GRADE very low for spontaneous pain (3 studies, I2 68%, wide CI) and low for percussion pain. Largest effect, thinnest evidence: say 'strongest link', not 'six times' without the uncertainty. Unadjusted relative risk, association only. Counter-evidence: Iqbal 2009 (6,580 patients, 26 flare-ups, PMID 19134037) had history of previous pain in its regression model and reported that variables other than periapical radiolucency and three or more visits had no statistically significant correlation. Supporting: Walton and Fouad 1992 (946 visits, 3.17% flare-ups, PMID 1402571) found more severe presenting symptoms positively correlated with flare-ups.",
+   "caveat": "GRADE very low for spontaneous pain (3 studies, I2 68%, wide CI) and low for percussion pain (3 studies, I2 64%). Largest effect, thinnest evidence: say 'strongest link', not 'six times' without the uncertainty. Relative risks were calculated from raw 2 x 2 counts, so they are unadjusted; association only. Counter-evidence: Iqbal 2009 (6,580 patients, only 26 flare-ups, PMID 19134037) had history of previous pain in its regression model and reported that variables other than periapical radiolucency and three or more visits had no statistically significant correlation. Supporting: Walton and Fouad 1992 (946 visits, 3.17% flare-ups, PMID 1402571) found more severe presenting symptoms positively correlated with flare-ups. The adjusted estimate for percussion pain in retreatments is smaller (c5, about double the odds).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text, section 3.4, Tables 1 and 2 confirmed. Changed 'strongest predictor' to 'strongest association': these are unadjusted pooled risks, and c5 shows prediction fails. Iqbal and Walton abstracts re-read and correctly described."
   },
   {
    "id": "c3",
@@ -37,23 +37,23 @@
    "where": "Results, section 3.4, Table 1; GRADE in Table 2",
    "source": "s1",
    "population": "11 non-randomized studies",
-   "caveat": "GRADE moderate, heterogeneity low (I2 17%). Mandibular teeth (RR 1.43, 95% CI 1.21-1.69) and retreatment (RR 1.64, 95% CI 1.18-2.29) were also rated moderate. Apical radiolucency RR 2.49 (95% CI 1.85-3.36) was rated low. Association, not cause; not adjusted for the other factors.",
+   "caveat": "GRADE moderate, heterogeneity low (I2 17%); small-study effects could not be fully excluded (Egger p = 0.075). Mandibular teeth (RR 1.43, 95% CI 1.21-1.69) and retreatment (RR 1.64, 95% CI 1.18-2.29) were also rated moderate. Apical radiolucency RR 2.49 (95% CI 1.85-3.36) was rated low. The review still calls the certainty of its evidence low overall. Association, not cause; not adjusted for the other factors.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text, section 3.4 and Tables 1 and 2 confirmed: 11 non-randomized studies, moderate certainty. Added the borderline Egger test and the authors' own 'overall low' verdict."
   },
   {
    "id": "c4",
-   "text": "Even in the higher-risk group the absolute risk is small: in one specialist's 1,819 treated teeth, flare-ups followed 5% to 6% of necrotic teeth and 2.2% of teeth with irreversible pulpitis.",
-   "number": "5.2% to 6% vs 2.2%",
+   "text": "Even in the higher-risk group the absolute risk is small: in one specialist's 1,819 treated teeth, flare-ups followed about 5% of necrotic teeth and about 2% of teeth with irreversible pulpitis.",
+   "number": "about 5% vs 2.2%",
    "quote": "Pulpal necrosis without periapical pathosis was the most common indication for flare-ups (6 %) followed by pulpal necrosis with periapical pathosis (5.2 %) and irreversible pulpitis (2.2 %)",
    "where": "Results and Table 3 (4 of 67, 31 of 601, 24 of 1,108 teeth)",
    "source": "s2",
    "population": "1,819 teeth in 1,410 patients treated by one endodontic specialist, 2002 to 2008; overall flare-up incidence 3.2% (59 teeth)",
-   "caveat": "Retrospective, single operator, unadjusted. The 6% rests on only 4 flare-ups in 67 teeth. In this study a periapical lesion did not add risk among necrotic teeth, which conflicts with the pooled result for apical radiolucency (RR 2.49) in s1.",
+   "caveat": "Retrospective, single operator, unadjusted, and one of the 15 studies inside c1. About 5% is 35 of 668 necrotic teeth combined (my arithmetic from Table 3: 4 of 67 without and 31 of 601 with a periapical lesion). Do NOT repeat the paper's conclusion that absence of a lesion in necrotic teeth is a risk factor: it rests on 4 flare-ups (6% vs 5.2%, no real difference), and teeth diagnosed with acute apical periodontitis were classed as 'without periapical pathology', so that small group was already symptomatic. The paper's p value compares all four diagnosis groups. This study does not support the pooled apical radiolucency result (RR 2.49) in s1.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text and Table 3 confirmed. Replaced '5% to 6%' with 'about 5%' because the 6% is 4 of 67 teeth; Fisher exact for 4/67 vs 31/601 is p = 0.77 (my calculation)."
   },
   {
    "id": "c5",
@@ -63,10 +63,10 @@
    "where": "Abstract, Results; same abstract: 'moderate-severe preoperative pain on percussion (AOR = 2.13; 95% CI, 1.31-3.50)' and 'Incidence of flare-ups was 3.95% (n = 145)'",
    "source": "s3",
    "population": "3,666 nonsurgical retreatment patients, 3 endodontists in 2 endodontic offices, 2016 to 2022; multivariable analysis on 2,846 complete cases",
-   "caveat": "Retreatments only, not primary treatment. Flare-up here was moderate to severe pain with or without swelling within 14 days leading to an unscheduled appointment. Precision 0.13 means that of the patients the model flagged, about 13% actually had a flare-up. Do not say 'AI predicts flare-ups 13% of the time'. s1 rated this the only included study at low risk of bias.",
+   "caveat": "Retreatments only, not primary treatment. Flare-up here was moderate to severe pain with or without swelling within 14 days leading to an unscheduled appointment. Precision 0.13 means that of the patients the model flagged, about 13% actually had a flare-up. Do not say 'AI predicts flare-ups 13% of the time'. One model in one data set: say 'could not reliably predict', not 'unpredictable'. This study is also inside c1, where it was the only study rated at low overall risk of bias.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; every number confirmed. Full text not accessible. No later prediction study with better performance turned up in PubMed."
   },
   {
    "id": "c6",
@@ -76,10 +76,10 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "Asymptomatic non-vital teeth; two RCTs used prophylactic antibiotics (6 RCTs in the whole review: 4 on asymptomatic teeth, N = 310; 2 on symptomatic teeth, N = 61)",
-   "caveat": "GRADE low. The wide CI includes both a meaningful benefit and harm, so the honest wording is 'trials have not shown a benefit', not 'proven useless'. The authors call for more RCTs on antibiotics given after treatment. Agrees with Shamszadeh 2021 (8 RCTs, n = 690, PMID 32681652): no significant effect of prophylactic antibiotics on postoperative pain at 6 to 72 hours. The June 2022 correction (PMID 35750741) only fixes the copyright line; no data changed (checked).",
+   "caveat": "GRADE low. The wide CI includes both a meaningful benefit and harm, so the honest wording is 'trials have not shown a benefit', not 'proven useless'. Applies to a dose given BEFORE treatment: the authors say the effect of antibiotics given after treatment on flare-ups in these teeth is still unanswered, which is the gap Mata 1985 (c13) sits in. Do not count c6 and c7 as independent: Pickenpaugh 2001 is in this review's reference list and may be one of the two pooled trials. Agrees with Shamszadeh 2021 (8 RCTs, n = 690, PMID 32681652): no significant effect of antibiotics on postoperative pain at 6 to 72 hours. The June 2022 correction (PMID 35750741) is one notice covering six articles in the issue; the notice text was not readable, so do not describe what it changed.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed verbatim. Full text not accessible (publisher page unavailable), so I could not confirm which two trials were pooled. Removed the original statement that the correction only fixes a copyright line: I could not see its wording."
   },
   {
    "id": "c7",
@@ -89,49 +89,49 @@
    "where": "Abstract",
    "source": "s5",
    "population": "70 patients, asymptomatic necrotic tooth with periapical radiolucency; 5.5-day diary",
-   "caveat": "Small trial with 7 events, so it cannot exclude a modest effect. Flare-up was defined here as moderate to severe pain or swelling recorded in a diary, not an unscheduled visit, hence the 10% rate. Useful timing from the same abstract: flare-ups 'began approximately 30 h after endodontic treatment and persisted for an average of 74 h'.",
+   "caveat": "Small trial with 7 events, so it cannot exclude a modest effect. Group sizes are not in the abstract, so give counts, not percentages per group. Flare-up was defined here as moderate to severe pain or swelling recorded in a diary, not an unscheduled visit, hence the 10% rate. Single pre-treatment dose, unlike the multi-day course in Mata 1985 (c13). Useful timing from the same abstract: flare-ups 'began approximately 30 h after endodontic treatment and persisted for an average of 74 h'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: 70 patients, 4 vs 3, p = 0.80, double-blind with placebo."
   },
   {
    "id": "c8",
-   "text": "The opposite claim, that antibiotics cut flare-ups from about 15% to about 2%, comes from a 1980s study series in which the patients who got no antibiotic were from an earlier, separate study, not a randomized comparison group.",
+   "text": "The much-quoted drop from about 15% to about 2% with antibiotics comes from comparing separate 1980s studies by one research group, not from a single randomized comparison.",
    "number": "about 15% to about 2%",
    "quote": "A comparative analysis of the data from our first study (no peritreatment antibiotics) and the pooled data from our last two investigations (including the current trial) showed that peritreatment antibiotic coverage significantly reduced flare-ups and serious sequelae after endodontic treatment (p less than 0.001).",
    "where": "Abstract; same abstract: 'Without peritreatment antibiotics, infectious flare-ups (about 15% incidence)' and '(4-day regimen) reduce the flare-up incidence to about 2%'",
    "source": "s6",
    "population": "315 patients with quiescent pulpal necrosis and a periapical lesion, randomized between penicillin V and two erythromycins; no concurrent no-antibiotic arm described",
-   "caveat": "The trial was randomized between antibiotics, so the antibiotic versus no antibiotic contrast is non-randomized and non-concurrent. This is the evidence that DISAGREES with c6 and c7. Present it fairly: an older, weaker design, not misconduct. The 'about 2%' in the quote refers to a 4-day regimen given after treatment; the 1-day prophylactic regimens in this trial gave 2.2%.",
+   "caveat": "This 1987 trial was randomized between antibiotics, so its antibiotic versus no antibiotic contrast is non-randomized and non-concurrent. That weakness applies to the 15% to 2% figure only. The same group had also run a concurrent placebo-controlled trial that favored penicillin (Mata 1985, c13), so do NOT say their case rested only on historical controls. Present it fairly: an older, weaker comparison, not misconduct. The 'about 2%' in the quote refers to a 4-day regimen given after treatment; the 1-day prophylactic regimens in this trial gave 2.2%.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed, but the original wording ('the opposite claim ... comes from' historical controls) was misleading because it left out Mata 1985. Narrowed to the 15% to 2% figure and added c13."
   },
   {
    "id": "c9",
    "text": "In the prospective London Eastman study, pain or swelling between appointments was associated with about half the odds of complete periapical healing at 2 to 4 years, after adjusting for periapical lesion presence and size and other factors.",
    "number": "OR 0.53 (95% CI 0.36 to 0.79)",
    "quote": "The occurrence of interappointment complications (swelling or pain) reduced the odds of success by 47% (OR = 0.53; 95% CI 0.36, 0.79).",
-   "where": "Conclusion, p.606; Table 13 (final multiple logistic regression, P = 0.002)",
+   "where": "Conclusion, p.606; Table 13, p.601 (final multiple logistic regression, P = 0.002)",
    "source": "s7",
-   "population": "1,170 roots (702 teeth) with primary treatment and 1,314 roots (750 teeth) with retreatment, treated by endodontic postgraduate students; between-visit events apply to teeth treated over more than one visit",
-   "caveat": "Observational association; the authors call their explanations speculative. 'Flare-up' here is much looser than in c1: any interappointment pain or swelling, which occurred in 18% of cases. OR is odds, not risk (the paper itself says odds of success are 'not equivalent to chance of success'): do NOT say 'half as likely to heal'. The raw gap is smaller: in primary treatment, healing was 75.4% with between-visit pain vs 83.7% without, and 61.8% (34 roots) with swelling vs 83.3% without (Table 8). In retreatment alone the unadjusted effect was not significant. The unit of analysis was the root.",
+   "population": "1,170 roots (702 teeth) with primary treatment and 1,314 roots (750 teeth) with retreatment, treated by endodontic postgraduate students, followed 2 to 4 years",
+   "caveat": "Observational association; the authors call their explanations speculative. 'Flare-up' here is much looser than in c1: any interappointment pain or swelling, which occurred in 18% of cases. OR is odds, not risk (the paper itself says odds of success are 'not equivalent to chance of success'): do NOT say 'half as likely to heal'. The raw gap is smaller: in primary treatment, healing was 75.4% with between-visit pain vs 83.7% without, and 61.8% (34 roots) with swelling vs 83.3% without (Table 8). In retreatment alone the unadjusted effects were not significant (pain OR 0.84, 95% CI 0.59-1.18; swelling OR 0.62, 95% CI 0.30-1.26). The unit of analysis was the root.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full PDF re-downloaded and read: quote, Table 8 and Table 13 confirmed. Removed the statement that events apply only to teeth treated over more than one visit; the paper does not say it. No newer, larger study of flare-ups and healing found."
   },
   {
    "id": "c10",
-   "text": "Three earlier outcome studies found that a flare-up during treatment had no influence on the outcome; the London authors point out those studies were much smaller and may have lacked statistical power.",
+   "text": "According to the London authors, three earlier outcome studies found that a flare-up during treatment had no influence on the outcome; they point out those studies were much smaller and may have lacked statistical power.",
    "number": null,
    "quote": "The present finding was in contrast to previous reports (Kerekes & Tronstad 1979, Byström et al. 1987, Sjögren et al. 1990) where acute 'flare-ups' during treatment were found to have no influence on treatment outcome. Considering the relatively low occurrence of interappointment pain or swelling, the three previous studies may lack statistical power as their sample sizes (79-635 teeth) were much smaller than the present study.",
-   "where": "Discussion of Ng 2011 part 1 (intraoperative factors)",
+   "where": "Discussion of Ng 2011 part 1, p.604",
    "source": "s7",
-   "population": "Three earlier cohorts of 79 to 635 teeth",
-   "caveat": "Secondary citation: the three original papers were not opened in full. The Sjögren 1990 abstract (PMID 2084204) does not mention flare-ups and Kerekes and Tronstad 1979 (PMID 296248) has no abstract in PubMed. A 2023 review by two of the same authors (Gulabivala and Ng, Int Endod J, doi 10.1111/iej.13897) repeats the contrast for Kerekes and Tronstad 1979 and Sjögren 1990. Attribute the power argument to the Ng group.",
+   "population": "Three earlier cohorts of 79 to 635 teeth, as described by Ng 2011",
+   "caveat": "Secondary citation: the three original papers were not opened. Kerekes and Tronstad 1979 (PMID 296248) and Byström 1987 (PMID 3472880) have no abstract in PubMed, and the Sjögren 1990 abstract (PMID 2084204) does not mention flare-ups. Attribute both the finding and the power argument to the Ng group, and do not describe the original studies in any detail.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "True as a statement of what Ng 2011 reports; quote confirmed on p.604. Added 'According to the London authors'. Removed the reference to a 2023 review by Gulabivala and Ng repeating the contrast: the full text was not accessible and the abstract does not mention flare-ups."
   },
   {
    "id": "c11",
@@ -143,21 +143,73 @@
    "population": "206 teeth in 89 patients, all filled with Thermafil and AH Plus in an endodontic master's program; 186 teeth in the periapical health analysis",
    "caveat": "Very wide CI and few events, so use the direction only and never speak the number. Retrospective; one obturation technique. Also in the same direction: Imura 2007 (J Endod, PMID 17963946, 2,000 teeth, one specialist), whose multivariate analysis of initial treatments listed flare-up among the procedural complications predicting lower success (abstract only). The 2019 correction to Pirani (PMID 30937542) concerns author names only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed, including 206 teeth in 89 patients, 186 in the healing analysis, and the author-name correction. Imura 2007 abstract also confirmed. Direction only; do not speak the number."
   },
   {
    "id": "c12",
    "text": "In the tooth-survival part of the same London study, neither pain nor swelling between appointments was significantly associated with losing the tooth.",
    "number": "HR 1.48 (95% CI 0.80 to 2.75)",
-   "quote": "Inter-appointment pain ... 1.48 (0.80, 2.75); Inter-appointment swelling ... 0.92 (0.22, 3.86)",
-   "where": "Table 5 (Cox regression, hazard ratio for tooth loss adjusted for type of treatment)",
+   "quote": "Inter-appointment pain, Yes: 85 teeth, 9.4% loss (primary); 134 teeth, 4.5% loss (retreatment); 1.48 (0.80, 2.75). Inter-appointment swelling, Yes: 23 teeth, 4.4% loss; 23 teeth, 4.3% loss; 0.92 (0.22, 3.86)",
+   "where": "Table 5, p.617 (Cox regression, hazard ratio adjusted for type of treatment only)",
    "source": "s9",
    "population": "759 teeth with primary treatment and 858 with retreatment, followed 2 to 4 years; 4-year survival was about 95% overall",
-   "caveat": "Quote is condensed from two table rows. Not statistically significant is not the same as no effect: few teeth were lost and the CIs are wide, especially for swelling (23 teeth in each treatment group). In the same study PRE-operative pain was linked to tooth loss (abstract: HR 3.1 within the first 22 months), so do not generalize this to all pain. Say 'was not significantly linked to losing the tooth'.",
+   "caveat": "Quote is transcribed from two table rows with column names added. Not statistically significant is not the same as no effect: few teeth were lost and the CIs are wide, especially for swelling (23 teeth in each treatment group). In primary treatment the raw loss was higher with between-visit pain (9.4% vs 3.9% without), so never say a flare-up has no effect on survival. The adjustment was for treatment type only. The primary-treatment tooth counts printed for pain (724 and 85) exceed the 759 teeth studied, probably a misprint, so do not quote them. In the same study PRE-operative pain was linked to tooth loss (abstract: HR 3.1 within the first 22 months), so do not generalize this to all pain. Say 'was not significantly linked to losing the tooth'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full PDF re-downloaded and Table 5 read. Numbers confirmed. Quote replaced with the fuller table rows, and the raw 9.4% vs 3.9% difference and the count misprint added because the original read too reassuringly."
+  },
+  {
+   "id": "c13",
+   "text": "In a 1985 double-blind trial of 100 patients with asymptomatic necrotic teeth, significantly more flare-ups occurred with placebo than with a course of penicillin started at the first visit.",
+   "number": "15 flare-ups in 100 patients",
+   "quote": "Fifteen patients developed flare-ups, with significantly more flare-ups in the placebo group (p less than 0.05). The findings indicate that, in selected cases, prophylactic penicillin can be used to prevent flare-ups.",
+   "where": "Abstract",
+   "source": "s10",
+   "population": "100 consecutive clinic patients, necrotic pulps with asymptomatic periapical radiolucencies; flare-up = pain and/or swelling needing an unscheduled emergency visit",
+   "caveat": "The strongest evidence AGAINST c6, c7 and c14, and the fair counterweight. 'Alternate patients' got penicillin or placebo, so it was not truly randomized: call it a placebo-controlled trial, not an RCT. The 15 flare-ups are the total across both groups; the split is not in the abstract, so never say 15% flared up on placebo. Multi-day penicillin V course, unlike the single pre-treatment dose in c7.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier. The original file did not mention this trial, and it contradicts the original statement that no benefit appeared against concurrent controls."
+  },
+  {
+   "id": "c14",
+   "text": "A 1993 double-blind trial of 80 patients tested penicillin before treatment of asymptomatic necrotic teeth and found no difference between penicillin, placebo and no medication; only one patient had a flare-up.",
+   "number": "1 flare-up in 80 patients",
+   "quote": "The outcome showed no significant difference (p = 0.68) among the three groups. That is, administration/nonadministration of penicillin prophylactically was unrelated to posttreatment signs and symptoms following canal preparation. Incidence of flare-ups was very low (1 of 80).",
+   "where": "Abstract",
+   "source": "s11",
+   "population": "80 patients with pulp necrosis and chronic apical periodontitis, three groups",
+   "caveat": "With one event it says almost nothing about flare-ups themselves; the null result mainly concerns pain and swelling. Use it as support for c7, not alone.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier: direct test of the 1980s claim, abstract read."
+  },
+  {
+   "id": "c15",
+   "text": "In painful teeth, a 2024 Cochrane review found one placebo-controlled trial of an antibiotic given before root canal treatment, and it showed no difference in pain or swelling.",
+   "number": "RR 0.50 (95% CI 0.10 to 2.56)",
+   "quote": "There were no differences in participant-reported pain or swelling across trial arms at any time point assessed.",
+   "where": "Abstract, Main results; same paragraph: 'The risk ratio of swelling when comparing preoperative antibiotic to placebo was 0.50 (95% confidence interval (CI) 0.10 to 2.56; P = 0.41). The certainty of evidence for all outcomes in this comparison was low.'",
+   "source": "s12",
+   "population": "One trial, 72 adults with symptomatic apical periodontitis, single preoperative dose of clindamycin or placebo (3 trials, 134 participants in the whole review)",
+   "caveat": "Low certainty. The outcomes were pain and swelling, not flare-ups by the c1 definition. It matters because c6, c7, c13 and c14 enrolled only asymptomatic teeth, while c2 says painful teeth carry the strongest association.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier: fills the symptomatic-tooth gap in the original file."
+  },
+  {
+   "id": "c16",
+   "text": "The American Association of Endodontists advises adding antibiotics only when there is evidence of systemic involvement, such as fever, malaise, cellulitis or swollen lymph nodes, after local treatment, with separate consideration for medically compromised patients.",
+   "number": null,
+   "quote": "Thus, antibiotics should only be used as adjuvant therapies in cases with evidence of systemic involvement (fever, malaise, cellulitis and/or lymphadenopathies) following adequate endodontic disinfection and abscess drainage if swelling is present",
+   "where": "AAE Guidance on the Use of Systemic Antibiotics in Endodontics, 2017 (body text)",
+   "source": "s13",
+   "population": "Professional guidance, not a study",
+   "caveat": "The document is about treating endodontic infections and makes no specific flare-up recommendation. The next sentence says patients who are immunocompromised or have conditions such as previous endocarditis should be medicated as a prophylactic measure, so do not say 'never'. The 2024 Cochrane review (s12) describes current guidelines the same way: only for spreading infection or systemic involvement.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: PDF read. Gives the script a supported chairside takeaway."
   }
  ],
  "sources": [
@@ -259,15 +311,60 @@
    "pmid": "21366627",
    "doi": "10.1111/j.1365-2591.2011.01873.x",
    "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf"
+  },
+  {
+   "id": "s10",
+   "short": "Mata 1985, Oral Surg Oral Med Oral Pathol",
+   "full": "Mata E, Koren LZ, Morse DR, Sinai IH. Prophylactic use of penicillin V in teeth with necrotic pulps and asymptomatic periapical radiolucencies. Oral Surg Oral Med Oral Pathol 1985;60:201-7",
+   "design": "Double-blind, placebo-controlled trial with alternate allocation (quasi-randomized)",
+   "n": "100 patients",
+   "followup": "Not stated in the abstract",
+   "pmid": "3929201",
+   "doi": "10.1016/0030-4220(85)90294-4",
+   "url": "https://doi.org/10.1016/0030-4220(85)90294-4"
+  },
+  {
+   "id": "s11",
+   "short": "Walton 1993, J Endod",
+   "full": "Walton RE, Chiappinelli J. Prophylactic penicillin: effect on posttreatment symptoms following root canal treatment of asymptomatic periapical pathosis. J Endod 1993;19:466-70",
+   "design": "Randomized, double-blind trial: penicillin, placebo, no medication",
+   "n": "80 patients",
+   "followup": "Not stated in the abstract",
+   "pmid": "8263455",
+   "doi": "10.1016/S0099-2399(06)80535-2",
+   "url": "https://doi.org/10.1016/S0099-2399(06)80535-2"
+  },
+  {
+   "id": "s12",
+   "short": "Cope 2024, Cochrane",
+   "full": "Cope AL, Francis N, Wood F, Thompson W, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. Cochrane Database Syst Rev 2024;5:CD010136",
+   "design": "Cochrane systematic review of RCTs, GRADE; search to November 2022",
+   "n": "3 trials, 134 participants",
+   "followup": "Up to 7 days",
+   "pmid": "38712714",
+   "doi": "10.1002/14651858.CD010136.pub4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11075121/"
+  },
+  {
+   "id": "s13",
+   "short": "AAE 2017 guidance",
+   "full": "American Association of Endodontists. AAE Guidance on the Use of Systemic Antibiotics in Endodontics. AAE Position Statement 2017",
+   "design": "Professional guidance document",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/06/aae_systemic-antibiotics.pdf"
   }
  ],
  "limits": [
   "Definitions drive the numbers. Flare-up meant an unscheduled visit with treatment in s1, a pain and swelling diary in the amoxicillin trial, and any between-visit pain or swelling in the London study. Do not chain these numbers together as if they measured the same event.",
   "The predictor evidence is almost all observational and largely unadjusted. The largest relative risk (spontaneous pain) has the lowest certainty.",
-  "The antibiotic trials are small and few, enrolled asymptomatic non-vital teeth, and cannot rule out a modest benefit. They do not address spreading infection or systemic involvement, where antibiotics alongside local treatment are standard care (AAE 2017 statement on systemic antibiotics).",
-  "Newer dissent on antibiotics: a 2026 trial of 60 patients (Talekar, Bioinformation, PMID 42662313) reported lower pain in the first 24 hours with 500 mg amoxicillin before single-visit treatment of vital premolars. It measured pain, not flare-ups, and the abstract describes a no-antibiotic group rather than a placebo.",
+  "The antibiotic trials are small and few, almost all enrolled asymptomatic non-vital teeth, used different regimens, and cannot rule out a modest benefit. Most say little about antibiotics given for several days after treatment. They do not address spreading infection or systemic involvement, where antibiotics alongside local treatment are standard care (AAE 2017 guidance, c16).",
+  "Trials that favored antibiotics for PAIN, not flare-ups: Alsomadi 2015 (129 patients, PMID 27018027) reported less pain up to 48 hours with amoxicillin-clavulanic acid added to ibuprofen; Torabinejad 1994 (588 patients, PMID 7996097) found penicillin and erythromycin better than placebo within 48 hours when preoperative pain was moderate or severe; Talekar 2026 (60 patients, Bioinformation, PMID 42662313) reported lower pain in the first 24 hours with 500 mg amoxicillin before single-visit treatment of vital premolars, with no placebo described. The pooled analysis of 8 RCTs (Shamszadeh 2021) found no significant effect on pain. All abstract only.",
   "Number of visits is unresolved. The 2026 review linked multiple visits to more flare-ups (RR 2.34, 95% CI 1.34-4.06, low certainty, likely confounded because a flare-up itself adds a visit and complex teeth get more visits). A 2017 meta-analysis of trials (Schwendicke, PMID 28148534) linked single visits to more flare-ups (RR 2.13, 95% CI 1.16-3.89, very weak evidence). The 2022 Cochrane review (Mergoni, PMID 36512807) found no evidence of a difference in swelling or flare-up (RR 0.56, 95% CI 0.16-1.92, very low certainty).",
-  "The link between flare-ups and poorer healing is an association. It may reflect a more severe infection that causes both. No study shows that preventing a flare-up improves healing."
+  "The link between flare-ups and poorer healing is an association. It may reflect a more severe infection that causes both. We found no study showing that preventing a flare-up improves healing.",
+  "Eight of the 13 sources, including every antibiotic trial and both antibiotic reviews (Milani 2022, Cope 2024), were read only as abstracts; Cope 2024 has open full text in PMC that was not read. Per-group flare-up counts for Mata 1985 and the identity of the two trials pooled in Milani 2022 could not be checked."
  ],
  "do_not_say": [
   "Antibiotics are proven not to work, or antibiotics never have a role in endodontic infection.",
@@ -276,7 +373,10 @@
   "Preoperative pain makes a flare-up six times more likely, stated as settled fact with no mention of certainty or the low absolute risk.",
   "You can predict who will flare up.",
   "One visit prevents flare-ups, or two visits prevent flare-ups.",
-  "In the Akbar 2015 trial 80% of the amoxicillin group flared up. That is a misprint in the abstract; the results table shows 4 of 50 (8%) with amoxicillin vs 6 of 50 (12%) in controls (PMC4413145).",
-  "Anything implying the 1980s authors were dishonest. The problem is the historical comparison group."
+  "Any number from the Akbar 2015 trial (PMID 25954695). Its abstract says 80% of the amoxicillin group and 12% of controls had a flare-up, yet reports no significant difference (p > 0.05). Those statements cannot both be true with 50 patients per group, so 80% is probably a misprint. The full text could not be opened to confirm the real figure.",
+  "Anything implying the 1980s authors were dishonest. The problem is the historical comparison group.",
+  "No trial ever showed that antibiotics prevent flare-ups. Mata 1985 (c13) did.",
+  "15% of patients on placebo flared up in the 1985 trial. The 15 flare-ups were counted across both groups.",
+  "A flare-up has no effect on tooth survival. The result was not significant, with wide intervals."
  ]
 }

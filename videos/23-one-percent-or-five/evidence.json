@@ -1,20 +1,20 @@
 {
  "question": "Does irrigating with full-strength (about 5%) sodium hypochlorite give better healing or a more comfortable recovery than a dilute (about 1%) solution, and what do volume, time and activation add?",
- "bottom_line": "Stronger hypochlorite clearly dissolves more tissue in the lab, but the few clinical trials have not shown that it heals more teeth, either at one year (5% versus 1%) or at about six years (3% versus 0.5%). The trials are small and the certainty is very low, so any concentration from 1% to 5.25% is defensible, and it makes sense to put the effort into fresh solution, enough volume and safe delivery.",
- "tension": "The lab says stronger wins: tissue dissolution climbs almost in a straight line with concentration. The clinic does not follow. A randomized trial of 1% versus 5% found no significant difference in healing at one year, and a quasi-randomized trial of 0.5% versus 3% found similar results at about six years, no fewer positive cultures, and more swelling with the stronger solution. The pain reviews also disagree with each other: a 2024 meta-analysis favors weaker solutions, a 2026 one finds no significant difference. Viewers care because most were taught one number as a rule, and the strength in the syringe is a daily choice.",
+ "bottom_line": "Stronger hypochlorite dissolves more tissue in the lab, but the few small clinical trials have not shown that it heals more teeth, either at one year (5% versus 1%) or at about six years (3% versus 0.5%), and the pain trials point in opposite directions. A real difference has not been ruled out, so any concentration from 1% to 5.25% is defensible, and lab work suggests that fresh solution and enough volume matter alongside strength.",
+ "tension": "The lab says stronger wins: tissue dissolution climbs almost in a straight line with concentration. The clinic does not clearly follow. A randomized trial of 1% versus 5% found no significant difference in healing at one year. A quasi-randomized trial of 0.5% versus 3% found similar results at about six years, no fewer positive cultures, and more reported swelling with the stronger solution. A 1985 clinical study of 0.5% versus 5% found no difference in antibacterial effect. Pain is a direct conflict between randomized trials: 1.3% hurt less than 5.25% in molars with nonvital pulps, while 5.25% hurt less than 2.5% in molars with irreversible pulpitis. The two pain meta-analyses disagree as well (2024 favors weaker, 2026 finds no significant difference). Viewers care because the strength in the syringe is an everyday choice, often made on habit.",
  "claims": [
   {
    "id": "c1",
-   "text": "In the one randomized trial that compared 1% with 5% hypochlorite for healing, 81.4% of teeth healed with 5% and 72.1% with 1% at one year, a difference that was not statistically significant.",
+   "text": "In the only randomized trial we found that compared 1% with 5% hypochlorite for healing, 81.4% of teeth healed with 5% and 72.1% with 1% at one year, a difference that was not statistically significant.",
    "number": "81% vs 72%",
    "quote": "Greater healing was observed in the HC (81.4%) group compared with the LC group (72.1%), but the difference was not statistically significant (P > .05).",
    "where": "Abstract, Results. The same numbers are repeated in the ESE 2023 guideline full text (R3.4, 'Clinical relevance and effect size').",
    "source": "s2",
    "population": "Mandibular molars with necrotic pulps and chronic apical periodontitis; 100 randomized, 86 evaluated at 1 year; 5 mL 17% EDTA then 5 mL of the test solution as final flush in both arms",
-   "caveat": "Small trial. The point estimate leans toward 5%, so this is 'no significant difference', not proof that the two are equal. Radiographic healing at 12 months only. Certainty rated very low by the ESE guideline.",
+   "caveat": "Small trial. The point estimate leans toward 5%, so this is 'no significant difference', not proof that the two are equal. Radiographic healing at 12 months only. Certainty rated very low by the ESE guideline. Both groups were irrigated generously (5 mL after each instrument change, per the trial registry), so the result does not show that 1% works with a small volume. Pain scores did not differ significantly either.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract and the ESE 2023 full text (R3.4): both give 81.4% vs 72.1%, 66/86 overall. Direction, comparator and follow-up are right. Searched for any other randomized healing trial of 1% vs 5% and found none; the 2022 systematic review behind the ESE guideline also found only this one. Certainty 'very low' confirmed in the ESE table. Minor discrepancy: the registry entry (NCT03288467) lists 90 enrolled and was first submitted in September 2017, after the November 2016 start, while the abstract says 100 randomized."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "Patients referred to a Swedish endodontic specialist clinic, all endodontic diagnoses; 271 allocated (139 to 0.5%, 132 to 3%); followed 5 to 7 years",
    "caveat": "Compares 0.5% with 3%, NOT 1% with 5%. Quasi-randomized (allocated by even or odd date). The abstract does not say how many patients returned, so the denominators are unknown to us. The numerically better group here is the weaker solution, but the difference is not significant and must not be read as 'weaker is better'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Numbers, p value, group sizes and direction match the PubMed abstract. Verifier also could not open the full text (publisher site returned an error), so the number examined at follow-up is still unknown. Safe only with '0.5% versus 3%' and 'quasi-randomized' or 'allocated by date'."
   },
   {
    "id": "c3",
@@ -39,8 +39,8 @@
    "population": "As c2",
    "caveat": "As c2.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract. Same access limit as c2."
   },
   {
    "id": "c4",
@@ -52,8 +52,8 @@
    "population": "Specialist clinic patients, all endodontic diagnoses; samples from 134 and 129 teeth",
    "caveat": "0.5% vs 3%, not 1% vs 5%. Paper-point culture misses bacteria in tubules, isthmuses and biofilm. Operators could add iodine potassium iodide, calcium hydroxide and passive ultrasonic activation, which could blur a concentration effect (protocol detail from the open-access SADJ 2020 summary of the trial).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Counts and interval match the PubMed abstract; 134 and 129 samples and the optional iodine, calcium hydroxide and ultrasonic steps confirmed in the open-access SADJ summary."
   },
   {
    "id": "c5",
@@ -63,10 +63,10 @@
    "where": "Abstract, Results. The next sentence gives the mean difference as 12.7 (95% CI: 3.1-22.4), P = 0.0084.",
    "source": "s4",
    "population": "98 and 101 patients who returned the questionnaire",
-   "caveat": "Self-reported by questionnaire, about a quarter of patients missing, quasi-randomized, and the 3% group had somewhat more symptoms before treatment (P = 0.067, SADJ summary). Pain did not differ: 53.8% vs 53.3% reported some pain. This is one trial and has not been replicated.",
+   "caveat": "Self-reported by questionnaire, about a quarter of treated patients missing, quasi-randomized, and the 3% group had somewhat more symptoms before treatment (P = 0.067, SADJ summary). Symptoms before treatment were themselves a predictor of swelling (OR 3.73, SADJ summary), so part of the gap may not be the irrigant. Pain did not differ: 53.8% vs 53.3% reported some pain. This is one trial and we found no replication. Say 'reported swelling', not 'caused'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract; 98 and 101 respondents and the date-based allocation confirmed in the SADJ summary. These are raw percentages; the paper also ran an adjusted model, but its result for concentration is not in the abstract or the summary."
   },
   {
    "id": "c6",
@@ -76,10 +76,10 @@
    "where": "Abstract, Results",
    "source": "s5",
    "population": "5 randomized trials, 674 patients",
-   "caveat": "The authors call this low certainty evidence. An odds ratio is not a risk ratio: do not say 'twice as likely'. The high group includes 8.25% as well as 5% to 5.25%. Contradicted by c7.",
+   "caveat": "Abstract only. The authors call the pain evidence low certainty (they rate the finding of less analgesic use with weaker solutions as moderate certainty). An odds ratio is not a risk ratio: do not say 'twice as likely'. 'High' is anything at 5% or above. Contradicted by c7 and by the trial in c15.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract, including direction (odds are for the high group). Removed a statement about 8.25% being in the high group: the abstract only defines the group as 5% or more."
   },
   {
    "id": "c7",
@@ -89,10 +89,10 @@
    "where": "Abstract, Results. Section 3.4 gives the 24 hour estimate: odds ratio 0.69, 95% CI 0.23-2.09, I2 = 83%.",
    "source": "s6",
    "population": "7 trials reviewed, 4 pooled, 480 patients per time point",
-   "caveat": "Very wide interval and high heterogeneity, so it cannot rule out a real difference. Its reviewers rated 6 of 7 trials at high risk of bias. The trials do not even agree on direction: Farzaneh 2018, in irreversible pulpitis, found less pain with 5.25% than with 2.5% ('Only Farzaneh et al. (2018) observed significantly less pain using 5.25% NaOCl than of 2.5%, 3 days after root canal treatment', Discussion).",
+   "caveat": "Very wide interval and high heterogeneity, so it cannot rule out a real difference. Its reviewers rated 6 of 7 trials at high risk of bias. The pooled analysis left out the largest trial in the review (Mostafa 2020, c14), which clearly favored the weaker solution, because of how its time points were reported. The authors themselves add that concentrations under 5% 'might be associated with less pain incidence'. Do not present this as proof of no difference.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in full in PMC. The 24, 48 and 72 hour estimates, 480 patients, I2 of 83 to 87% and '6/7 high risk of bias' are all as stated. Important weakness added to the caveat: the pooled analysis left out the largest trial."
   },
   {
    "id": "c8",
@@ -104,8 +104,8 @@
    "population": "Asymptomatic apical periodontitis in permanent teeth",
    "caveat": "Quality of the evidence was very low for both pain and radiographic healing. The healing evidence is the single Verma 2019 trial. Published before the six-year follow-up (s3).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the published guideline PDF from the Ghent University repository (R3.4). Both quotes are verbatim, grade Open, very low certainty for pain and healing, healing based on the single Verma trial."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "LAB: pieces of bovine muscle in 10 mL of solution for 5 minutes, 1%, 2%, 4% and 5.8%",
-   "caveat": "Beef muscle in a dish, not pulp inside a canal. Label as lab data. Dentin blunts tissue dissolution in other lab work (de Almeida 2015, Aust Endod J, PMID 24171764, abstract).",
+   "caveat": "Beef muscle in a dish, not pulp inside a canal. Label as lab data. Dentin blunts tissue dissolution in other lab work (de Almeida 2015, Aust Endod J, PMID 24171764, abstract). Not every lab study shows a clean step between strengths: in s10, 2.5% and 5.25% dissolved similar amounts at 25 °C, although 5.25% did better at 37 °C.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract. Correctly labeled as lab data."
   },
   {
    "id": "c10",
@@ -128,10 +128,10 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "LAB: as c9; ultrasonic, sonic and pipetting agitation",
-   "caveat": "The abstract compares agitation with temperature, not agitation with concentration. The '50-fold' figure in its conclusion is for optimizing concentration, temperature, flow and surface tension together, not for agitation alone. Time and fresh solution also add up in the lab: in Dotto 2025 (s10, full text, bovine muscle, solution renewed every 5 minutes, 25 °C) 2.5% took mean sample weight from 0.053 g to 0.009 g in 15 minutes, statistically similar to 5.25%.",
+   "caveat": "The abstract compares agitation with temperature, not agitation with concentration. The '50-fold' figure in its conclusion is for optimizing concentration, temperature, flow and surface tension together, not for agitation alone. Time and fresh solution also add up in the lab: in Dotto 2025 (s10, full text, bovine muscle, solution renewed every 5 minutes, 25 °C) 2.5% took mean sample weight from 0.053 g to 0.009 g in 15 minutes, statistically similar to 5.25%. At 37 °C, 5.25% dissolved significantly more than 2.5% at every time point.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract. The s10 numbers in the caveat were checked against Table 2 of the PMC full text; added that the advantage of 5.25% reappears at body temperature."
   },
   {
    "id": "c11",
@@ -141,23 +141,101 @@
    "where": "Abstract, last sentence. Results: 'There was no significant difference between the three NaOCl solutions tested (p > 0.05).'",
    "source": "s9",
    "population": "LAB: root canals inoculated with Enterococcus faecalis, instrumented and irrigated",
-   "caveat": "The volume and exchange statement is the authors' interpretation; volume was not the variable they tested. One species, in vitro.",
+   "caveat": "The volume and exchange statement is the authors' interpretation; volume was not the variable they tested. One species, in vitro. Other lab work disagrees inside the dentinal tubules: Berber 2006 (s14) found 5.25% the most effective there, with no difference among concentrations in the canal itself.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both quotes match the PubMed abstract. Added conflicting lab evidence (Berber 2006)."
   },
   {
    "id": "c12",
-   "text": "A 2026 meta-analysis of five randomized trials linked ultrasonic or laser activation with better healing of apical periodontitis than syringe irrigation alone (odds ratio 2.25).",
-   "number": "OR 2.25",
+   "text": "DO NOT USE. A 2026 meta-analysis reported better healing of apical periodontitis with ultrasonic or laser activation than with syringe irrigation (odds ratio 2.25), but the pooled figure does not stand up to checking.",
+   "number": null,
    "quote": "Activated irrigation significantly increased periapical healing probability compared with conventional irrigation (OR = 2.25; 95% CI: 1.29–3.93; p = 0.004), with no statistical heterogeneity (I^2^ = 0%).",
    "where": "Abstract, Results (same estimate in section 3.3.1)",
    "source": "s7",
-   "population": "5 randomized trials, 451 teeth with apical periodontitis, 6 to 19 months of follow-up, hypochlorite 2.5% to 5.25% in every arm",
-   "caveat": "Not settled. 'Success' included partial healing in some trials, only one of the five was significant on its own, and none tested activation as a substitute for concentration. The ESE 2023 guideline (s1, R3.6) goes the other way: 'We suggest not to use adjunct therapy in addition to traditionally (syringe-needle-based) delivered irrigants' (weak, low quality), after finding 12% more lesion reduction with ultrasonic activation that was not significant (RD = −0.12; 95% CI: −0.25–0.02). If activation is mentioned, say it may help and that guidance is not yet behind it. The review's own exclusion counts do not add up (23 full texts, 19 excluded, 5 included).",
+   "population": "5 randomized trials, reported as 451 teeth, 6 to 19 months of follow-up",
+   "caveat": "Use c17 and c18 for activation instead.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": false,
+   "verifier_note": "The quote is verbatim, but the estimate fails. (1) Pooling the review's own Table 4 with the control groups of its two three-arm trials entered twice reproduces 2.25 (1.29 to 3.93) exactly, so control patients appear to have been double counted. (2) Its laser trial, Martins 2014 (PMID 24328607), used laser with saline, not hypochlorite, so it was not a test of activated hypochlorite and does not meet the review's own criteria; the earlier statement that every arm used hypochlorite was wrong. (3) The review contradicts itself on that trial: Table 3 says control 100% vs laser 88.9%, Table 4 enters laser 100% vs control 83.3%. (4) Study counts do not add up (23 full texts, 19 excluded, 5 included). Only one of the five trials was significant on its own. Fairness check: when the verifier removed Martins and counted each control group once, the rough result still favored activation (2.72, 1.07 to 6.92, our arithmetic, not for use on screen), so the direction may hold. It is the published size and precision that cannot be relied on."
+  },
+  {
+   "id": "c13",
+   "text": "A 1985 clinical study of infected root canals found no difference in antibacterial effect between 0.5% and 5% hypochlorite.",
+   "number": null,
+   "quote": "The results indicated that there was no difference between the antibacterial effect of these two solutions.",
+   "where": "Abstract. The sentence before it reads: 'In this study the antibacterial effect of irrigating infected root canals with 0.5 and 5 per cent sodium hypochlorite solutions was evaluated clinically.'",
+   "source": "s11",
+   "population": "60 cases of endodontic therapy with infected root canals (from the title and abstract)",
+   "caveat": "Old, small and culture-based; how teeth were allocated is not in the abstract. It measured bacteria, not healing. The same abstract says EDTA combined with 5% hypochlorite worked better than hypochlorite alone. A 2024 clinical study in Ghana (s16, full text, 15 teeth per group) also found no significant difference in bacterial counts after treatment across 0.5%, 1.0%, 2.6% and 5.2% (p = 0.565), although the only two teeth still growing bacteria were one in the 0.5% group and one in the 1.0% group.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier. PubMed carries no abstract for this record; the abstract text was read through the OpenAlex index of the publisher's record. This is the closest clinical comparison of dilute with full strength for bacteria."
+  },
+  {
+   "id": "c14",
+   "text": "In a randomized trial of 308 patients whose molars had nonvital pulps, pain at 24 hours was 42% less frequent with 1.3% hypochlorite than with 5.25%.",
+   "number": "42% lower",
+   "quote": "The incidence and intensity of postoperative pain were significantly lower with 1.3% NaOCl than 5.25% NaOCl at all time-points (P < 0.05).",
+   "where": "Abstract, Results. Size of effect, same section: 'The RRR in pain incidence was [...] 42% (95% CI: 32%, 51%) at 24 h'.",
+   "source": "s12",
+   "population": "Mandibular molars with nonvital pulps, symptomatic or not; 154 per group; two visits, no intracanal medication",
+   "caveat": "This is a relative reduction; the abstract does not give the absolute pain rates. Rated at high risk of bias by the 2026 review (s6). Pain only, not healing. Contradicted by c15 in a different diagnosis.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier. The largest trial found that compares close to 1% with full strength, and it was left out of the pooled analysis in c7."
+  },
+  {
+   "id": "c15",
+   "text": "A randomized trial in molars with irreversible pulpitis found the opposite: less pain with 5.25% than with 2.5% during the first 72 hours.",
+   "number": null,
+   "quote": "The patients who had 5.25% NaOCl reported significantly lower postoperative pain compared to those who had 2.5% NaOCl during the first 72 h following treatment (P = 0.021)",
+   "where": "Abstract, Results",
+   "source": "s13",
+   "population": "Mandibular molars with irreversible pulpitis, single visit; 122 treated, 110 analyzed",
+   "caveat": "Compares 2.5% with 5.25%, not 1% with 5%. No significant difference on days 4 to 7. Rated at high risk of bias by the 2026 review (s6). Pulp status is one possible reason that this trial and c14 disagree, but no trial has tested that directly.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier so the strongest evidence against 'weaker hurts less' is in the file in its own right."
+  },
+  {
+   "id": "c16",
+   "text": "A 2026 randomized trial varied both strength and activation: pain did not differ overall between 2.5% and 5.25%, while the activation method did make a difference.",
+   "number": null,
+   "quote": "In the overall model, the activation technique had a significant effect on postoperative pain (P = .011), whereas the NaOCl concentration did not (P = .529).",
+   "where": "Abstract, Results; same values in Table 3 of the full text",
+   "source": "s15",
+   "population": "120 patients without symptoms, molars with chronic apical periodontitis, single visit, 12 mL of hypochlorite per canal in every group",
+   "caveat": "Pain only, not healing. Compares 2.5% with 5.25%, not 1%. Pain was low in every group, so the authors question how much the difference matters. Strength and activation interacted (P = .037), there were 20 patients per group, ages were unbalanced, and the trial was registered after recruitment began. The clear pairwise gap was at 6 hours, less pain with passive ultrasonic irrigation than with no activation.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier, read in full in PMC. Newer than both pain reviews."
+  },
+  {
+   "id": "c17",
+   "text": "The 2023 European guideline suggests against routinely adding activation or other extras to syringe irrigation: ultrasonic activation showed 12% more lesion reduction at one year, but the difference was not statistically significant.",
+   "number": "12%, not significant",
+   "quote": "The lesion reduction after 12 months in the ultrasonically activated irrigation group was 12% higher than in the control group; this was, however, not statistically significant (RD = −0.12; 95% CI: −0.25–0.02, p = .09).",
+   "where": "Section R3.6, Clinical relevance and effect size. The recommendation reads: 'We suggest not to use adjunct therapy in addition to traditionally (syringe-needle-based) delivered irrigants' (Weak).",
+   "source": "s1",
+   "population": "Permanent teeth with apical periodontitis; two randomized trials pooled for ultrasonic activation",
+   "caveat": "Low certainty. The interval nearly excludes no effect, so this is 'not shown', not 'does not work'. It is a weak recommendation about apical periodontitis.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier as a sound replacement for c12. Read in the guideline PDF."
+  },
+  {
+   "id": "c18",
+   "text": "In a 2024 randomized trial of 140 teeth with apical periodontitis, overall success at one year was 95% with sonic activation and 91% with needle irrigation, not a significant difference.",
+   "number": "95% vs 91%",
+   "quote": "While the success rate was higher in the EA group (62 [95%]) than in the CNI group (60 [91%]), the difference was not significant (p = 0.492).",
+   "where": "Abstract, Results",
+   "source": "s17",
+   "population": "Premolars and molars without symptoms, with periapical lesions; 2.5% hypochlorite in both groups; 131 seen at 12 months",
+   "caveat": "Success counted both healed and healing teeth. Secondary measures did favor activation: smaller lesions, lower periapical scores and less pain on days 1 and 2. One operator, one device.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier. Newer than the 2023 guideline and not included in the 2026 review, which excluded sonic activation."
   }
  ],
  "sources": [
@@ -166,7 +244,7 @@
    "short": "Duncan 2023, ESE S3 guideline, Int Endod J",
    "full": "Duncan HF, Kirkevang LL, Peters OA, El-Karim I, Krastl G, Del Fabbro M, et al. Treatment of pulpal and apical disease: The European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J 2023;56 Suppl 3:238-295",
    "design": "S3-level clinical practice guideline built on systematic reviews with GRADE",
-   "n": "Irrigant concentration: 1 trial (86 patients) for healing, 2 trials (212 patients) for pain",
+   "n": "Irrigant concentration: 1 trial (86 patients) for healing. The 212 patients cited for pain come from 2 trials, only one of which compared concentrations.",
    "followup": "1 year for healing",
    "pmid": "37772327",
    "doi": "10.1111/iej.13974",
@@ -187,7 +265,7 @@
    "id": "s3",
    "short": "Dahlstrand Rudin 2024, Int Endod J",
    "full": "Dahlstrand Rudin A, Dahlstrand Rudin A, Ulin C, Kvist T. The use of 0.5% or 3% NaOCl for irrigation during root canal treatment results in similar clinical outcome: A 6-year follow-up of a quasi-randomized clinical trial. Int Endod J 2024;57(12):1745-1757",
-   "design": "Long-term follow-up of the Ulin 2020 quasi-randomized trial, 0.5% vs 3%",
+   "design": "Long-term follow-up of the Ulin 2020 quasi-randomized trial, 0.5% vs 3%. Abstract only",
    "n": "271 allocated (139 and 132); number examined at follow-up not given in the abstract",
    "followup": "5 to 7 years",
    "pmid": "39133080",
@@ -231,7 +309,7 @@
    "id": "s7",
    "short": "Fernández-Moreno 2026, J Clin Med",
    "full": "Fernández-Moreno P, Areal-Quecuty V, Segura-Raya C, Saúco-Márquez JJ, Sánchez-Domínguez B, Martín-Jiménez M, Segura-Egea JJ, León-López M. Prognosis of Periapical Lesions Treated by Activated Disinfection (PUI, Laser) Without the Use of Systemic Antibiotics: Systematic Review and Meta-Analysis. J Clin Med 2026;15(14):5397",
-   "design": "Systematic review and meta-analysis of randomized trials",
+   "design": "Systematic review and meta-analysis of randomized trials. NOT RELIABLE for the pooled estimate, see c12",
    "n": "5 trials, 451 teeth",
    "followup": "6 to 19 months",
    "pmid": "42513311",
@@ -270,15 +348,94 @@
    "pmid": "41294204",
    "doi": "10.1590/0103-644020246279",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12641582/"
+  },
+  {
+   "id": "s11",
+   "short": "Byström 1985, Int Endod J",
+   "full": "Byström A, Sundqvist G. The antibacterial action of sodium hypochlorite and EDTA in 60 cases of endodontic therapy. Int Endod J 1985;18(1):35-40",
+   "design": "Clinical study of infected root canals, 0.5% vs 5%; allocation not stated in the abstract",
+   "n": "60 cases",
+   "followup": "Bacterial samples during treatment",
+   "pmid": "3922900",
+   "doi": "10.1111/j.1365-2591.1985.tb00416.x",
+   "url": "https://doi.org/10.1111/j.1365-2591.1985.tb00416.x"
+  },
+  {
+   "id": "s12",
+   "short": "Mostafa 2020, Int Endod J",
+   "full": "Mostafa MEHAA, El-Shrief YAI, Anous WIO, Hassan MW, Salamah FTA, El Boghdadi RM, et al. Postoperative pain following endodontic irrigation using 1.3% versus 5.25% sodium hypochlorite in mandibular molars with necrotic pulps: a randomized double-blind clinical trial. Int Endod J 2020;53(2):154-166",
+   "design": "Randomized double-blind trial, 1.3% vs 5.25%",
+   "n": "308 patients (154 per group)",
+   "followup": "7 days after the first visit, and just after root filling",
+   "pmid": "31563148",
+   "doi": "10.1111/iej.13222",
+   "url": "https://doi.org/10.1111/iej.13222"
+  },
+  {
+   "id": "s13",
+   "short": "Farzaneh 2018, Int Endod J",
+   "full": "Farzaneh S, Parirokh M, Nakhaee N, Abbott PV. Effect of two different concentrations of sodium hypochlorite on postoperative pain following single-visit root canal treatment: a triple-blind randomized clinical trial. Int Endod J 2018;51 Suppl 1:e2-e11",
+   "design": "Randomized triple-blind trial, 2.5% vs 5.25%",
+   "n": "122 treated, 110 analyzed",
+   "followup": "7 days",
+   "pmid": "28134983",
+   "doi": "10.1111/iej.12749",
+   "url": "https://doi.org/10.1111/iej.12749"
+  },
+  {
+   "id": "s14",
+   "short": "Berber 2006, Int Endod J",
+   "full": "Berber VB, Gomes BPFA, Sena NT, Vianna ME, Ferraz CCR, Zaia AA, Souza-Filho FJ. Efficacy of various concentrations of NaOCl and instrumentation techniques in reducing Enterococcus faecalis within root canals and dentinal tubules. Int Endod J 2006;39(1):10-17",
+   "design": "LAB study, extracted premolars infected with Enterococcus faecalis. Supporting source for the caveat of c11 only",
+   "n": "180 teeth",
+   "followup": "None",
+   "pmid": "16409323",
+   "doi": "10.1111/j.1365-2591.2005.01038.x",
+   "url": "https://doi.org/10.1111/j.1365-2591.2005.01038.x"
+  },
+  {
+   "id": "s15",
+   "short": "Karakoyunlu 2026, BMC Oral Health",
+   "full": "Karakoyunlu E, Gürler K, Yilmaz K. Effects of sodium hypochlorite concentrations and irrigant activation on postoperative pain after single-visit root canal treatment in asymptomatic molars with chronic apical periodontitis: a randomized clinical trial. BMC Oral Health 2026;26(1)",
+   "design": "Randomized single-blind factorial trial, 2.5% vs 5.25% and no activation vs sonic vs ultrasonic",
+   "n": "120 patients, 20 per group",
+   "followup": "72 hours",
+   "pmid": "43009916",
+   "doi": "10.1186/s12903-026-09567-x",
+   "url": "https://doi.org/10.1186/s12903-026-09567-x"
+  },
+  {
+   "id": "s16",
+   "short": "Konadu 2024, PLoS One",
+   "full": "Konadu AB, Ampofo PC, Akyeh ML, Hewlett SA, Osei-Tutu K, Nyako EA. Comparative evaluation of selected concentrations of sodium hypochlorite on the outcome of endodontic therapy among Ghanaians. PLoS One 2024;19(7):e0306693",
+   "design": "Clinical study with teeth allocated by ballot, 0.5%, 1.0%, 2.6% and 5.2%; bacterial cultures and pain. Supporting source for the caveat of c13 only",
+   "n": "60 teeth in 44 patients",
+   "followup": "Culture after treatment; pain for 7 days",
+   "pmid": "38976717",
+   "doi": "10.1371/journal.pone.0306693",
+   "url": "https://doi.org/10.1371/journal.pone.0306693"
+  },
+  {
+   "id": "s17",
+   "short": "Arikan 2024, Clin Oral Investig",
+   "full": "Arikan NS, Hepsenoglu YE, Ersahan S, Ozcelik F. Periradicular repair after single-visit root canal treatment using sonic irrigant activation of teeth with apical periodontitis. Clin Oral Investig 2024;28(12):656",
+   "design": "Randomized trial, sonic activation vs needle irrigation, 2.5% hypochlorite in both",
+   "n": "140 teeth, 131 at follow-up",
+   "followup": "12 months",
+   "pmid": "39589537",
+   "doi": "10.1007/s00784-024-06059-6",
+   "url": "https://doi.org/10.1007/s00784-024-06059-6"
   }
  ],
  "limits": [
-  "Only one randomized trial has compared 1% with 5% for healing, with 86 molars analyzed. By our own calculation from its percentages (35 of 43 vs 31 of 43), the 95% interval for the difference runs from roughly 8 points in favor of 1% to 27 points in favor of 5%, so a real advantage for 5% has not been ruled out. This is our arithmetic, not a published figure; do not put it on screen.",
+  "Only one randomized trial has compared 1% with 5% for healing, with 86 molars analyzed. By our own calculation from its percentages (35 of 43 vs 31 of 43, rechecked by the verifier), the 95% interval for the difference runs from roughly 8 points in favor of 1% to 27 points in favor of 5%, so a real advantage for 5% has not been ruled out. This is our arithmetic, not a published figure; do not put it on screen.",
   "The long-term data are for 0.5% vs 3%, from one specialist clinic, allocated by calendar date. No long-term trial of 1% vs 5% was found.",
-  "We could read only the abstracts of Verma 2019, Ulin 2020, Dahlstrand Rudin 2024, Prasad 2024, Stojicic 2010 and Siqueira 2000. The number of patients examined at six years is not in the abstract. The six-year paper is open access on the publisher site, which blocked our download, so the verifier should try again.",
-  "No clinical trial was found that tested whether more volume, more time or activation can replace concentration. That idea rests on lab work.",
-  "Whether activation improves healing is disputed: a 2026 meta-analysis says yes, the 2023 ESE guideline suggests against adding it routinely.",
-  "Healing trials here are primary treatment of teeth with apical periodontitis or mixed diagnoses. They say little about vital pulps, retreatment, internal resorption or immature teeth."
+  "We could read only the abstracts of Verma 2019, Ulin 2020, Dahlstrand Rudin 2024, Prasad 2024, Mostafa 2020, Farzaneh 2018, Arikan 2024, Byström 1985, Stojicic 2010, Siqueira 2000 and Berber 2006. The number of patients examined at six years is not in the abstract. The six-year paper is licensed as open access, but the publisher site refused both the researcher and the verifier; a person with a browser can open it.",
+  "No clinical trial was found that tested whether more volume, more time or activation can replace concentration for healing. That idea rests on lab work. One 2026 trial crossed strength with activation, but it measured pain only.",
+  "Whether activation improves healing is unsettled: a 2026 meta-analysis says it does but has data problems (c12), the 2023 ESE guideline suggests against adding it routinely, and a 2024 trial of sonic activation found no significant difference in overall success but better secondary measures.",
+  "Pain results conflict between trials, which also differ in pulp diagnosis, number of visits and strengths compared. Why they disagree is not known.",
+  "The 2012 Cochrane review of irrigants (PMID 22972129) found no trial that reported radiographic healing, so it does not settle the question. We found no Cochrane update.",
+  "Verma 2019 treated necrotic molars with apical periodontitis; the Swedish trial took all endodontic diagnoses at a specialist clinic. Neither abstract gives separate answers for vital pulps, retreatment, internal resorption or immature teeth."
  ],
  "do_not_say": [
   "1% and 5% are equally effective, or concentration does not matter (the trials failed to find a difference; they did not prove equivalence).",
@@ -289,8 +446,11 @@
   "3% causes swelling, stated as fact (one trial, self-reported).",
   "Agitation beats concentration (the abstract compares agitation with temperature).",
   "Activation makes hypochlorite 50 times stronger (the 50-fold figure is for optimizing several factors together, in a dish).",
-  "Activation is proven to improve healing, or guidelines recommend it.",
   "Lab tissue dissolution described as if it happened in a patient's canal.",
-  "Dilute hypochlorite is safe if extruded, or prevents accidents."
+  "Dilute hypochlorite is safe if extruded, or prevents accidents.",
+  "Activation doubles healing, or the odds ratio of 2.25 (the pooled figure is unreliable, see c12), or that guidelines recommend activation.",
+  "Weaker hypochlorite means less pain, stated as settled (a trial in irreversible pulpitis found the opposite).",
+  "42% as an absolute drop in pain (it is a relative reduction).",
+  "The 1985 study showed equal healing (it measured bacteria only)."
  ]
 }

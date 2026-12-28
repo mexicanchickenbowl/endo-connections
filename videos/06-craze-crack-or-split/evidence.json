@@ -1,7 +1,7 @@
 {
  "question": "At the chair, how do you tell a craze line, a cracked tooth and a split tooth apart, and once a cracked tooth needs root canal treatment, how long does it last and how much should a deep probing depth change the plan?",
  "bottom_line": "A craze line is a crack in enamel only and needs no treatment beyond esthetics, a cracked tooth is an incomplete break of unknown depth that can often be kept, and a split tooth has separable segments and an unfavorable prognosis. Root-filled cracked teeth survive at roughly four in five at 4 to 5 years in very low certainty data, but survival keeps falling after that, and a deep narrow probing at the crack marks a higher risk of extraction without proving the tooth is already lost.",
- "tension": "Main tension: in a 2019 survey, 80% of responding US endodontists chose extraction for a distal marginal ridge crack once a 6 mm probing was added, against about 93% choosing treatment without it. Most cohorts find that deep probing is a bad sign (adjusted extraction hazard about 2.5 to 3 times higher over 10 to 15 years), yet many treated teeth with deep probing were still in the mouth at 2 to 5 years, and one small prospective cohort found no significant effect of pockets up to 7 mm. Second tension: residents are taught that a craze line lets the whole tooth light up and a crack blocks the light (AAE 2008), but the 2025 ESE table lists craze lines as blocking light, a 2025 lab study put transillumination specificity near 54%, and a 3-year network study found light-blocking cracks did not predict progression or fracture. Third: the familiar 84% at 5 years is not the end of the curve. Ten-year survival was 66% in one cohort and 54% in another.",
+ "tension": "Main tension: in a survey published in 2019 (395 US endodontists, an 11% response), 80% chose extraction for a distal marginal ridge crack once a 6 mm probing was added, against about 93% choosing treatment without it. Most cohorts find that deep probing is a bad sign (adjusted extraction hazard about 2.5 to 3 times higher over 10 to 15 years), yet many treated teeth with deep probing were still in the mouth at 2 to 5 years, and one small prospective cohort found no significant effect of pockets up to 7 mm. Second tension: residents are taught that a craze line lets the whole tooth light up and a crack blocks the light (AAE 2008), but the 2025 ESE table lists craze lines as blocking light, a 2025 lab study put transillumination specificity near 54%, and a 3-year network study found light-blocking cracks did not predict progression or fracture. Third: the familiar 84% at 5 years is not the end of the curve. Ten-year survival was 66% in one cohort and 54% in another.",
  "claims": [
   {
    "id": "c1",
@@ -13,8 +13,8 @@
    "population": "Definition, not a study",
    "caveat": "The definition says nothing on treatment. The ESE 2025 statement supplies that: 'Treatment of craze lines is not indicated, except for aesthetic reasons, i.e., stained craze lines.' (Cracked teeth, Clinical features). The glossary page still offers the 10th edition (2020) as the current one; no later edition was found.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the 10th edition glossary PDF and read the entry; it appears twice, word for word. 'craze line' reads 'See infraction'. The glossary page says the current edition was updated in March 2020. The treatment statement is now its own claim, c15."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "Definition, not a study",
    "caveat": "This replaces the 2008 AAE newsletter wording ('an incomplete fracture initiated from the crown and extending subgingivally'). 'Unknown depth' is the teaching point: what you see on the surface does not tell you how deep it goes. The ESE 2025 definition is close: 'A crack extending into the dentine, of unknown depth or size, may extend subcrestally into the root.'",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the glossary PDF and again on p.2 of the AAE 2022 newsletter. ESE 2025 Table 1 wording also confirmed."
   },
   {
    "id": "c3",
@@ -37,36 +37,36 @@
    "where": "Split tooth, Clinical features. Same section, Management: 'ST has an unfavourable prognosis, and timely extraction should be considered to minimise the development of acute symptoms and limit bone loss.'",
    "source": "s3",
    "population": "Consensus statement; the ESE itself calls the split-tooth literature sparse",
-   "caveat": "Terminology: the AAE glossary has NO 'split tooth' entry. Its formal term is 'split root' ('completely separated longitudinally'). The AAE still uses 'split tooth' in the 2022 Colleagues issue (Figure 2) and on its patient page, so the term is fine to teach, but do not attribute a split tooth definition to the AAE glossary. The wedge test is AAE 2008: 'No movement with wedging forces implies a cracked tooth.' and 'A split tooth will show mobility with wedging forces'. Contrary data: in a 2026 Swiss single-operator practice series (s12), 20 of 73 split teeth (27%) restored with bonded composite were lost during follow-up of up to 13 years, versus 13 of 110 (12%) cracked teeth; adjusted HR 2.7 (95% CI 1.2 to 6.4). Teeth already scheduled for extraction were excluded, and the authors say this 'does not establish restorative treatment as an alternative to extraction.' So avoid 'always extract' and 'cannot be saved' as absolutes.",
+   "caveat": "Terminology: the AAE glossary has NO 'split tooth' entry. Its formal term is 'split root' ('completely separated longitudinally'). The AAE still uses 'split tooth' in the 2022 Colleagues issue (Figure 2) and on its patient page, so the term is fine to teach, but do not attribute a split tooth definition to the AAE glossary. The wedge test is AAE 2008: 'No movement with wedging forces implies a cracked tooth.' and 'A split tooth will show mobility with wedging forces'. Contrary data: in a 2026 Swiss single-operator practice series (s12), 20 of 73 split teeth (27%) restored with bonded composite were lost during follow-up of up to 13 years, versus 13 of 110 (12%) cracked teeth; adjusted HR 2.7 (95% CI 1.2 to 6.4). Teeth already scheduled for extraction were excluded, and the authors say this 'does not establish restorative treatment as an alternative to extraction.' So avoid 'always extract' and 'cannot be saved' as absolutes. In the Abulhamael survey (s9), 98.48% of responders chose extraction for a split tooth.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "ESE full text read: quote, management sentence and 'sparse' all confirmed. Glossary checked: 'split root' is defined, 'split tooth' is not an entry. The s12 numbers (20 of 73, 13 of 110, HR 2.7, 95% CI 1.2 to 6.4) and its exclusion of teeth already scheduled for extraction confirmed in full text. ESE Table 1 defines split tooth more strictly, as complete, visible separation. The wedge test is now its own claim, c13."
   },
   {
    "id": "c4",
-   "text": "In a 2025 lab study of 30 extracted teeth checked against micro-CT, transillumination was the most accurate visual test but its specificity was only about 54%, so nearly half of the reads on teeth with no dentin crack were false alarms.",
+   "text": "In a 2025 lab study of 30 extracted teeth checked against micro-CT, transillumination had the highest accuracy of the visual tests, but its specificity was only about 54%, so nearly half of the reads on teeth with no dentin crack were false alarms.",
    "number": "54%",
    "quote": "Therefore, out of 100 teeth without cracks, the best‐performing test, transillumination, would falsely identify 47 as exhibiting cracks.",
    "where": "Discussion 4.4; Table 1 gives transilluminator specificity 53.6 (33.9, 72.5), sensitivity 68.8 (58.5, 77.8), accuracy 65.3 (56.3, 73.6)",
    "source": "s4",
    "population": "30 extracted posterior teeth, images read by 4 dentists; ex vivo (lab)",
-   "caveat": "LAB DATA, must be labeled. Only 6 teeth lacked a dentin crack, so the specificity rests on a handful of teeth and the interval is wide (34% to 73%). Another lab study (Hausdorfer 2023, as tabulated in a 2026 systematic review, PMID 42645456) reported transillumination specificity of 89% with sensitivity of 37%, so the estimate is unstable. The authors attribute the false positives to craze lines: 'The decrease in specificity is likely due to transillumination's ability to highlight minute physiological craze lines, which can lead to misdiagnosis.' High-magnification microscope images and macrophotography had specificity of 92.9%. Also usable from the same paper: 'Interestingly, 20% (6 teeth) of the sample did not have crack extension into the DEJ, though they were extracted, suspecting cracked teeth.'",
+   "caveat": "LAB DATA, must be labeled. Only 6 teeth lacked a crack past the enamel, so the specificity rests on a handful of teeth and the interval is wide (34% to 73%). Accuracy intervals of the tests overlap, so do not say transillumination is proven better than the others. Examiners' 'enamel crack' answers were counted as 'no crack', so a false alarm means a dentin crack was called where there was none. The authors attribute the false positives to craze lines: 'The decrease in specificity is likely due to transillumination's ability to highlight minute physiological craze lines, which can lead to misdiagnosis.' High-magnification microscope images and macrophotography had specificity of 92.9%. Another lab study (Hausdorfer 2023, J Clin Med, PMID 36769621, 89 teeth, histology) asked a different question, crack depth per tooth surface: fiber-optic transillumination had sensitivity 0.59 and specificity 0.72 for any enamel crack, 0.18 and 1.00 for dentin cracks, and every method underestimated depth. Do not quote the 37% and 89% listed for that study in a 2026 review (PMID 42645456); they are averages across four cut-offs. Also usable from Kindaro: 'Interestingly, 20% (6 teeth) of the sample did not have crack extension into the DEJ, though they were extracted, suspecting cracked teeth.'",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text and Table 1 read; numbers and quote confirmed. The specificity interval matches 15 correct out of 28 individual reads (my arithmetic, not stated in the paper). The accuracy intervals of the visual tests overlap, so 'most accurate' became 'highest accuracy'. The Hausdorfer comparison in the caveat was wrong and is corrected from the primary paper."
   },
   {
    "id": "c5",
-   "text": "Most visible cracks in vital posterior teeth stay quiet: over 3 years in a US practice network, 3% of 2,601 cracked teeth went on to fracture, and cracks that blocked light did not predict which ones.",
+   "text": "Over 3 years in a US practice network, 3% of 2,601 vital posterior teeth with a visible crack went on to fracture, and cracks that blocked light did not predict which ones.",
    "number": "3%",
    "quote": "78 (3.0%; 95% CI: 2.4% – 3.7%) of the 2,601 teeth with crack(s) at baseline subsequently developed a fracture.",
    "where": "Abstract, Results (PMC version). Discussion: 'It was surprising that cracks that blocked transilluminated light were not predictive of either crack progression or tooth fracture.'",
    "source": "s5",
    "population": "Vital posterior teeth with at least one visible external crack, enrolled by 209 US network dentists (199 practices with a recall visit), convenience sample",
-   "caveat": "Many were treated: 712 of the 2,601 (27%) before the year-1 visit, so this is not the natural history of untreated cracks. Vital teeth only, so it does not apply to teeth needing root canal treatment. Enrollment needed a visible crack, not proven dentin involvement, so some may have been craze lines. Fracture here includes partial (cusp) fractures. Crack progression is reported as 232 of 1,889 (12.3%) in the abstract but the paper's tables sum to 215, so avoid the 12% figure. Follow-up is only 3 years.",
+   "caveat": "Many were treated: 712 of the 2,601 (27%) before the year-1 visit, so this is not the natural history of untreated cracks. Vital teeth only, so it does not apply to teeth needing root canal treatment. Enrollment needed a visible crack, not proven dentin involvement, so some may have been craze lines. Fracture here includes partial (cusp) fractures. Crack progression is reported as 232 of 1,889 (12.3%) in the abstract but the paper's tables sum to 215, so avoid the 12% figure. Follow-up is only 3 years. About 44% of the teeth had pain at baseline, so do not call these cracks 'quiet'. The authors offer a reason for the light finding: 'cracks that block transilluminated light may remain within the enamel'. The same registry reports 37 extractions in 3 years, 98% survival (Ferracane 2023, PMID 36690539).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read. 78 of 2,601 confirmed, 712 treated before year 1 confirmed, transillumination sentence confirmed (fracture 57 of 1,724 with a light-blocking crack, 21 of 877 without, cluster-adjusted P = 0.2). 'Most cracks stay quiet' was removed: 44% had pain at baseline and 27% were treated early. The 232 versus 215 mismatch in the progression figure is real."
   },
   {
    "id": "c6",
@@ -76,10 +76,10 @@
    "where": "Abstract, Results; same section: 'All studies were at serious risk of bias; the certainty was very low.'",
    "source": "s6",
    "population": "Permanent cracked teeth that received root canal treatment, longitudinal cohorts with at least 1 year of follow-up",
-   "caveat": "Abstract only (publisher page refused access). Replaces the earlier video's 84.1% (95% CI 72.3 to 91.5%, 4 studies, Leong 2020, PMID 31797172); the two agree. Survival means tooth present, not healed. Applies only to cracked teeth selected for root canal treatment, not all cracked teeth. Very high heterogeneity, so say 'about four in five', not 82.2%. Online October 2026, issue dated January 2027.",
+   "caveat": "Abstract only (publisher page refused access). Replaces the earlier video's 84.1% (95% CI 72.3 to 91.5%, 4 studies, Leong 2020, PMID 31797172); the two agree. Survival means tooth present, not healed. Applies only to cracked teeth selected for root canal treatment, not all cracked teeth. Very high heterogeneity, so say 'about four in five', not 82.2%. Online October 2026, issue dated January 2027. Single cohorts range widely at 5 years: 68% in Swedish general practice (PMID 33103524), 78.6% in s8, 89.9% in a Nanjing hospital series of 295 teeth (PMID 42565287). A separate systematic review, Mathew 2024 (PMID 38517822), has been retracted; do not cite it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed; estimate, interval, I-squared, number of cohorts and certainty confirmed. No correction or retraction is linked. Leong 2020 (84.1%, 72.3 to 91.5%, 4 studies) also confirmed."
   },
   {
    "id": "c7",
@@ -91,12 +91,12 @@
    "population": "204 endodontically treated cracked teeth in 196 patients, National Dental Centre Singapore, retrospective, reviewed at 10 to 15 years",
    "caveat": "Abstract only. Single specialist center, and only patients who came to review were analyzed, so loss to follow-up is unknown from the abstract. The other 10-year cohort is lower: 68% at 5 years and 54% at 10 years in 200 patients in Swedish general practice (Nguyen Thi and Jansson 2021, PMID 33103524, abstract). Radiographic success was lower than survival: 'Success rates declined from 64% at 10 years to 37% at 15 years.' The authors conclude that cracked teeth with favorable probing have 'long-term survival comparable to noncracked teeth', but the abstract reports no uncracked control group, so do not repeat that as a finding.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed; both rates, intervals, 204 teeth and 196 patients confirmed. The Swedish 68% and 54% also confirmed."
   },
   {
    "id": "c8",
-   "text": "Probing depth before treatment was the main predictor in that cohort: compared with teeth probing under 4 mm, the hazard of extraction was about 2.5 times higher at 4 to 5 mm and about 3 times higher at 6 mm or more.",
+   "text": "Probing depth before treatment was the main predictor of survival in that cohort: compared with teeth probing under 4 mm, the hazard of extraction was about 2.5 times higher at 4 to 5 mm and about 3 times higher at 6 mm or more.",
    "number": "3x",
    "quote": "Multivariable analysis revealed significantly increased risk for teeth with PD of 4-5 mm (adjusted hazard ratio [aHR] = 2.48, 95% CI: 1.41-4.38, P = .002) and ≥6 mm (aHR = 3.19, 95% CI: 1.56-6.54, P = .002) for survival analysis.",
    "where": "Abstract, Results. Preceding sentence: 'Teeth with no preoperative PD (<4 mm) had higher survival rates of 76% at 10 years and 64% at 15 years.'",
@@ -104,21 +104,21 @@
    "population": "Same Singapore cohort, 204 root-filled cracked teeth",
    "caveat": "Association, not causation. A hazard ratio is not '3 times as many teeth lost'; say 'about three times the hazard' or 'risk of extraction at any given time'. The abstract gives no absolute survival for the deep-probing groups, so do not state one. Risk already rises at 4 to 5 mm, below the 6 mm many clinicians use. Consistent with Kang 2016 (PMID 26944835, abstract): 2-year survival 74.1% with probing over 6 mm versus 96.8% below, and a 2026 nomogram study (PMID 42565287, full text): OR 2.99 (1.26 to 7.09) for probing over 5 mm.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; both hazard ratios and intervals confirmed. Older age was also independently associated (aHR 1.03 per year), so probing is the main factor, not the only one. Kang 2016 and the 2026 nomogram figures confirmed."
   },
   {
    "id": "c9",
-   "text": "In a 2019 survey, adding a 6 mm probing to a distal marginal ridge crack moved most responding US endodontists from treating to extracting: 80% chose extraction.",
+   "text": "In a US survey published in 2019, adding a 6 mm probing to a distal marginal ridge crack moved most responding endodontists from treating to extracting: 80% chose extraction, versus about 7% without the probing.",
    "number": "80%",
    "quote": "When the crack extended across the distal marginal ridge and was associated with a probing depth of 6 mm, 80% preferred extraction of the tooth.",
-   "where": "Abstract, Results. Preceding sentence: 'When the crack extended across the distal marginal ridge with no associated probing depths, 92.65% endodontists preferred to continue with endodontic treatment and reenforcing the tooth.'",
+   "where": "Abstract, Results; Table 2. Preceding sentence: 'When the crack extended across the distal marginal ridge with no associated probing depths, 92.65% endodontists preferred to continue with endodontic treatment and reenforcing the tooth.' Response rate, Results p.545: 'Three hundred and ninety-five endodontists responded to the survey, representing an 11.28% response rate.'",
    "source": "s9",
-   "population": "Survey sent to 3,500 US endodontists; hypothetical case with two answer options (treat, or extract and replace)",
-   "caveat": "Abstract only. The number and share who responded are not in the abstract, so say 'of endodontists who responded'. Vignette, not real treatment. Useful contrast with s10: when the crack ran into the mesiolingual canal, 63.54% chose extraction even with no probing depth, and 91.13% with it (the abstract lists these as 'with/without' respectively). Predates the 2020 to 2026 outcome studies, so practice may have shifted.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "population": "395 responders out of 3,500 AAE-listed active US endodontists, April to May 2018. One hypothetical case: mandibular first molar, necrotic pulp, symptomatic apical periodontitis; two answer options (treat, or extract and replace)",
+   "caveat": "Only 11% responded, and the authors say 'interpretation of the results should be done with caution'. Say 'of endodontists who answered a survey', never 'most US endodontists'. Vignette, not real treatment, and the tooth was necrotic with apical periodontitis. Useful contrast with s10: when the crack ran into the mesiolingual canal, 63.54% chose extraction even with no probing depth, and 91.13% with it. Predates the 2020 to 2026 outcome studies, so practice may have shifted.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "The full text is open access and I read it. Percentages confirmed (Table 2 gives 92.66%, the text 92.65%). Added what the abstract hides: 395 of 3,500 responded, 11.28%, and the authors urge caution. The 'n = 79' under Graph 2 is the number who chose treatment, not the denominator: 20% of 395 is 79, and all eight graph captions fit that reading."
   },
   {
    "id": "c10",
@@ -130,21 +130,21 @@
    "population": "263 root canal-treated posterior cracked teeth, retrospective, 1- to 5-year follow-up, mean 40.3 months",
    "caveat": "Abstract only; the number of teeth in the worst group is not given and is probably small. Teeth judged hopeless were presumably extracted rather than treated, so 63% flatters the group. Success and survival are different outcomes; do not mix them. Radicular extension here means 3 mm or more. A co-author (Krell) created the original Iowa index. In the original index (AAE 2022, p.5) any crack with probing over 5 mm had 41% success at 1 year.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; success and survival figures, 263 teeth and mean follow-up confirmed. The 41% for original stage IV is on p.5 of the AAE 2022 newsletter; the 1-year time point comes from the source study title (Krell and Caplan 2018, PMID 29429822)."
   },
   {
    "id": "c11",
-   "text": "Not every study finds probing decisive: a prospective cohort of cracked teeth extending past the canal orifice found no significant difference for pockets up to 7 mm, with 96.6% survival at up to 4 years.",
+   "text": "Not every study finds probing decisive: a small prospective cohort of cracked teeth with cracks to or past the canal orifice found no significant difference for pockets up to 7 mm, with 96.6% survival at up to 4 years.",
    "number": "97%",
    "quote": "No significant differences (P < .05) were found for periodontal pocketing (up to 7 mm) at the site of the crack, marginal ridge involvement, crack depth, or pretreatment diagnoses.",
    "where": "Abstract, Results. Same section: 'There was a 100% survival rate in the first 2 years and 96.6% survival up to the 4-year period; 90.6% were classified as \"success\" in the 2- to 4-year term.'",
    "source": "s10",
-   "population": "59 teeth (survival) and 53 (success), cracks to the orifice level and up to 5 mm beyond, one endodontist, intraorifice barriers, occlusal reduction, prompt crowns",
+   "population": "70 teeth enrolled, 59 analyzed for survival and 53 for success, cracks to the orifice level and up to 5 mm beyond, one endodontist, intraorifice barriers, occlusal reduction, prompt crowns",
    "caveat": "Abstract only. Small, uncontrolled, single operator; very few failures, so it could easily miss a real effect. 'No significant difference' is not 'no difference'. De Toubes 2022 (PMID 34752828, 86 teeth, abstract) also found no significant association between probing depth and tooth loss, but those teeth were restored early and not all had root canal treatment. The weight of evidence still favors probing as a real risk marker.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; all figures confirmed. Text corrected: cracks reached the orifice or went up to 5 mm past it, not all past it. 70 were enrolled and 59 analyzed for survival, now stated."
   },
   {
    "id": "c12",
@@ -154,10 +154,62 @@
    "where": "Abstract, Data",
    "source": "s11",
    "population": "Observational studies of cracked teeth treated with root canal treatment, within a review of 27 studies (26 in the meta-analysis)",
-   "caveat": "Abstract only; no confidence interval is given there. Observational and confounded by indication: teeth with a poor outlook are less likely to get a crown. Prefer 'cover the cusps' to the 11-fold figure in narration. The AAE 2022 issue goes further ('all cracked teeth require a crown!'), while the ESE 2025 statement lets shallow, low-risk cracks in healthy teeth be reviewed periodically and says 'There is no clear evidence on the most suitable restorative treatment approach to manage CT'.",
+   "caveat": "Abstract only; no confidence interval is given there. Observational and confounded by indication: teeth with a poor outlook are less likely to get a crown. Prefer 'cover the cusps' to the 11-fold figure in narration. The AAE 2022 issue goes further ('all cracked teeth require a crown!'), while the ESE 2025 statement lets shallow, low-risk cracks in healthy teeth be reviewed periodically and says 'There is no clear evidence on the most suitable restorative treatment approach to manage CT'. A 2026 umbrella review (PMID 41660023) credits the 11.3 figure to Olivieri 2020 and leans on a retracted review, so do not cite it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; figure and p value confirmed, no interval given. Direction is backed by adjusted data elsewhere: crown OR 0.28 (0.09 to 0.83) for 5-year tooth loss (PMID 42565287), and onlay or composite was a predictor of failure in s8. All observational. Keep the 11-fold figure out of the narration."
+  },
+  {
+   "id": "c13",
+   "text": "The chairside separator is a gentle wedge: segments that do not move point to a cracked tooth, and segments that move apart point to a split tooth.",
+   "number": null,
+   "quote": "No movement with wedging forces implies a cracked tooth. A fractured cusp may break off under slight pressure with no further mobility. A split tooth will show mobility with wedging forces and the mobile segment extends well below the cemento-enamel junction.",
+   "where": "AAE 2008 Colleagues issue, p.4, Cracked Tooth, Diagnostic Clues",
+   "source": "s13",
+   "population": "Expert teaching, not a study",
+   "caveat": "No accuracy study of the wedge test was found. A fractured cusp can also move or break off, so movement alone is not proof of a split tooth. ESE 2025 agrees: 'Gentle probing of the ST occlusally will wedge the fragmented tooth apart'. Say 'gentle', which is the ESE's word.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier so the script can use it. Read in the 2008 PDF and cross-checked against the ESE full text."
+  },
+  {
+   "id": "c14",
+   "text": "The light test is taught two ways: the AAE's 2008 newsletter says a tooth with only a craze line lights up entirely, while the ESE's 2025 statement lists craze lines as blocking the light.",
+   "number": null,
+   "quote": "If the tooth is cracked, the light will be blocked, allowing only a segment of the tooth structure to light up; if the tooth only has a craze line, the entire tooth structure will light up.",
+   "where": "AAE 2008 Colleagues issue, p.4, Craze Lines, Diagnostic Clues. ESE 2025 (s3), Table 3, craze line column: 'Craze line blocking transilluminated light'",
+   "source": "s13",
+   "population": "Two professional documents, not studies",
+   "caveat": "The 2008 newsletter is old. The AAE's 2022 issue no longer repeats the craze line rule and only lists transillumination 'to look for disruptions in light transmission which are common in cracked teeth'. ESE still recommends transillumination. The fair message is that light finds lines but does not prove depth.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier; the contradiction was in the tension field with no claim behind it. Both passages read in full text."
+  },
+  {
+   "id": "c15",
+   "text": "Craze lines need no treatment, except for esthetics.",
+   "number": null,
+   "quote": "Treatment of craze lines is not indicated, except for aesthetic reasons, i.e., stained craze lines.",
+   "where": "Cracked teeth, Clinical features",
+   "source": "s3",
+   "population": "Consensus statement",
+   "caveat": "Applies once the line is judged to be enamel only, which is the hard part.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier; this was only in a caveat. Read in the ESE full text."
+  },
+  {
+   "id": "c16",
+   "text": "In teeth that dentists went on to treat, a visible outside crack usually meant one inside: 389 of 435 teeth, 89%, had at least one internal crack once opened, and whether a crack blocked light was not among the features linked to it.",
+   "number": "89%",
+   "quote": "Of the 435 treated cracked teeth that could be assessed for internal cracks, 389 (89%) had at least one internal crack.",
+   "where": "Results, first paragraph. Predictors in the final model, Independent associations: biting pain (OR 2.6; 95% CI 1.4 to 4.8), crack connecting with a restoration (OR 2.2; 1.2 to 4.0), crack extending to the root (OR 3.1; 0.9 to 10.5)",
+   "source": "s14",
+   "population": "435 vital posterior teeth with a visible external crack that were treated at baseline by 152 US network dentists",
+   "caveat": "Treated teeth only, chosen mostly for pain, caries or a visible problem, so it does not apply to every cracked-looking tooth. The internal crack was not always a continuation of the external one. With so few teeth free of internal cracks (46), the study could miss a real effect of light blocking.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier as clinical (not lab) evidence on crack depth. Full text read. The paper lists the crack features associated with internal cracks; light blocking is not one of them, and its row is only in a supplement I did not open."
   }
  ],
  "sources": [
@@ -253,12 +305,12 @@
    "id": "s9",
    "short": "Abulhamael 2019, J Contemp Dent Pract",
    "full": "Abulhamael AM, Tandon R, Alzamzami ZT, Alsofi L, Roges RA, Rotstein I. Treatment decision-making of cracked teeth: survey of American endodontists. J Contemp Dent Pract 2019;20(5):543-547.",
-   "design": "Questionnaire survey with case vignettes; abstract only",
-   "n": "sent to 3,500; number of responders not in abstract",
+   "design": "Online questionnaire survey with case vignettes; full text read",
+   "n": "395 responders of 3,500 invited (11.28%)",
    "followup": "none",
    "pmid": "31316014",
    "doi": "10.5005/jp-journals-10024-2554",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/31316014/"
+   "url": "https://thejcdp.com/doi/pdf/10.5005/jp-journals-10024-2554"
   },
   {
    "id": "s10",
@@ -292,15 +344,37 @@
    "pmid": "43187814",
    "doi": "10.1007/s00784-026-07293-w",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869991/"
+  },
+  {
+   "id": "s13",
+   "short": "AAE 2008, Colleagues for Excellence",
+   "full": "Rivera EM, Walton RE (authors), American Association of Endodontists. Cracking the Cracked Tooth Code: Detection and Treatment of Various Longitudinal Tooth Fractures. Endodontics: Colleagues for Excellence, Summer 2008.",
+   "design": "Narrative clinical newsletter; full text read. Older wording, use only for the wedge test and the light rule",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ecfesum08.pdf"
+  },
+  {
+   "id": "s14",
+   "short": "Ferracane 2018, J Am Dent Assoc",
+   "full": "Ferracane JL, Funkhouser E, Hilton TJ, Gordan VV, Graves CL, Giese KA, Shea W, Pihlstrom D, Gilbert GH; National Dental PBRN Collaborative Group. Observable characteristics coincident with internal cracks in teeth: findings from the National Dental Practice-Based Research Network. J Am Dent Assoc 2018;149(10):885-892.e6.",
+   "design": "Cross-sectional analysis of baseline data in a practice-based cohort (same registry as s5); full text read",
+   "n": "435 treated teeth",
+   "followup": "none",
+   "pmid": "30121122",
+   "doi": "10.1016/j.adaj.2018.06.013",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6996266/"
   }
  ],
  "limits": [
-  "There are no randomized trials of treating versus extracting a cracked tooth. Every outcome figure comes from teeth a clinician chose to treat, which makes survival look better than it would for all cracked teeth.",
-  "Nobody can measure crack depth reliably at the chair. The AAE definition itself says the depth is unknown.",
-  "Survival means the tooth is still present. Radiographic success is lower, and few studies have an uncracked comparison group. For context, a 2024 meta-analysis pooled 87% survival at 8 to 20 years for root-filled posterior teeth in general (Patel, Int Endod J, PMID 38949036, abstract), so claims that cracked teeth do just as well long term are not settled.",
+  "No randomized trial of treating versus extracting a cracked tooth was found. Every outcome figure comes from teeth a clinician chose to treat, which makes survival look better than it would for all cracked teeth.",
+  "No tool measures crack depth reliably at the chair. The AAE definition itself says the depth is unknown, and in a 2023 lab study every visual method underestimated it (PMID 36769621).",
+  "Survival means the tooth is still present. Radiographic success is lower, and few studies have an uncracked comparison group. For context, a 2024 meta-analysis pooled 91% survival at 4 to 7 years and 87% at 8 to 20 years for root-filled posterior teeth in general (Patel, Int Endod J, PMID 38949036, abstract), so claims that cracked teeth do just as well long term are not settled.",
   "Probing cut-offs differ between studies (over 3, 4, 5 or 6 mm), so no single number separates a tooth to keep from a tooth to extract. Generalized periodontitis has to be ruled out before a deep reading is blamed on the crack.",
   "The AAE has not issued a formal position statement on cracked teeth that could be found. Its wording comes from the 2020 glossary and the 2022 newsletter. The ESE 2025 document is a formal position statement, based on expert consensus.",
-  "Six of the eight outcome and decision sources (s6 to s11) could be read only as abstracts."
+  "Five of the eight outcome and decision sources (s6, s7, s8, s10, s11) could be read only as abstracts."
  ],
  "do_not_say": [
   "A craze line lets the whole tooth light up and a crack blocks the light, as if that settles it. The ESE 2025 table lists craze lines as blocking light and lab specificity was near 54%.",
@@ -312,7 +386,9 @@
   "A cracked tooth needs a root canal. The pulpal and periapical diagnosis decides that, not the crack.",
   "Only 3% of cracked teeth ever break. That is 3 years, vital teeth, and many had been restored.",
   "A split tooth can never be saved, or a split tooth can be bonded back together. The first is too absolute, the second rests on one uncontrolled practice series.",
-  "A crown makes cracked teeth 11 times safer. The comparison is observational and confounded."
+  "A crown makes cracked teeth 11 times safer. The comparison is observational and confounded.",
+  "Most US endodontists extract at 6 mm. The survey had an 11% response and one hypothetical necrotic molar.",
+  "Most cracks stay quiet. In the network study 44% hurt at baseline and 27% were treated within the first year."
  ],
  "lead_sources": [
   "s1",
@@ -326,7 +402,7 @@
  "notes_resolved": [
   {
    "item": "1. 2008 newsletter cited on screen",
-   "resolution": "Do not lead with the 2008 AAE newsletter. Use AAE Glossary 2020 for craze line and cracked tooth, ESE 2025 for split tooth. 2008 is needed only for the wedge test (full text rechecked; the quotes hold)."
+   "resolution": "Do not lead with the 2008 AAE newsletter. Use AAE Glossary 2020 for craze line and cracked tooth, ESE 2025 for split tooth. 2008 is needed only for the wedge test and the light rule (c13, c14; full text rechecked, the quotes hold)."
   },
   {
    "item": "2. Narrow probing for a cracked tooth rested on cautious AAE wording",
@@ -358,7 +434,7 @@
   },
   {
    "item": "New: AAE public page",
-   "resolution": "The AAE patient page (aae.org/patients/dental-symptoms/cracked-teeth/) still says that if the crack extends below the gum line the tooth cannot be saved. This conflicts with the AAE's 2022 issue and with Davis 2019. Read only through a web summarizer, so it is not used as a claim; check the live page by eye before mentioning it."
+   "resolution": "The AAE patient page (aae.org/patients/dental-symptoms/cracked-teeth/, last modified 2025-06-10) still says that if the crack extends below the gum line 'it is no longer treatable' and the tooth will need to be extracted. This conflicts with the AAE's 2022 issue and with Davis 2019. The verifier read it twice, but again only through a web summarizer because the site blocks direct download, so it is not a claim. Check the live page by eye before mentioning it."
   }
  ]
 }

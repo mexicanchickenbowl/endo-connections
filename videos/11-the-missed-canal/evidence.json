@@ -1,7 +1,7 @@
 {
   "question": "In a root-filled tooth, how much does a missed (untreated) canal matter for apical periodontitis, which canals are missed most, and what should that change at the chair?",
-  "bottom_line": "Root-filled teeth with a missed canal show apical periodontitis on CBCT more often than teeth without one (85.1% versus 56.3% in a 2025 meta-analysis), and the canal missed most is the second mesiobuccal canal (MB2) of the maxillary first molar. The evidence is cross-sectional and low certainty, and the link shrinks or loses significance in adjusted analyses, so a missed canal is a strong reason to search harder the first time and to evaluate a tooth that is not healing, but it is not proof of what caused the lesion.",
-  "tension": "Pooled crude data make the missed canal look decisive: odds of a lesion about seven times higher. Three things cut against that. First, more than half of root-filled teeth with NO missed canal also had a lesion in the same meta-analysis. Second, adjusted estimates are smaller (2026 study, adjusted OR 3.70) or not significant (2024 study, OR 2.02, 95% CI 0.88 to 4.65), and in one study a missed MB2 was linked to a lesion only when the first treatment was done without a microscope. Third, more than a third of roots with a missed MB2 had a healthy periapex in a 1,000-root study, and separate canals fared worse than confluent ones. A viewer should care because the same scan finding can be read as 'this is why it failed' or as 'this is one marker of how the whole treatment went', and those two readings lead to different decisions about retreatment.",
+  "bottom_line": "Root-filled teeth with a missed canal show a periapical lesion on CBCT more often than teeth without one; the largest multivariable analysis (54 countries, 15,981 treated teeth) puts the odds at about three times higher, roughly the same as for a short root filling and well below the crude sevenfold figure pooled in a 2025 meta-analysis. The evidence is mostly cross-sectional, so a missed canal is a good reason to search harder the first time, above all for the second mesiobuccal canal (MB2) in maxillary first molars, and to evaluate a tooth that is not healing, but seeing one on a scan does not prove that it caused the lesion or that the tooth needs retreatment.",
+  "tension": "Two numbers disagree. A 2025 meta-analysis of crude data makes the missed canal look decisive: odds of a lesion about seven times higher. A 2026 study larger than that whole meta-analysis, using a multivariable model, puts the odds at about three times higher (OR 2.91), almost identical to a short root filling (OR 2.83). A smaller 2026 study agrees (adjusted OR 3.70), and a 2024 study found no significant link in its regression model (OR 2.02, 95% CI 0.88 to 4.65). Other findings soften it further: more than half of the teeth with NO missed canal also had a lesion in the meta-analysis, and more than a third of roots with an unfilled MB2 looked healthy in a 1,000-root study. What cuts the other way is one small prospective cohort of teeth that were healthy at the start: all 10 roots with a canal that could not be negotiated later developed a CBCT lesion, against 7.6% of the rest. A viewer should care because the same scan finding can be read as 'this is why it failed' or as 'this is one marker of how the whole treatment went', and those two readings lead to different decisions about retreatment.",
   "claims": [
     {
       "id": "c1",
@@ -11,10 +11,10 @@
       "where": "Abstract (full text read, PMC12386526)",
       "source": "s1",
       "population": "9,983 root-filled teeth in 8 cross-sectional CBCT studies; 1,413 (14.2%) had a missed canal",
-      "caveat": "Both halves matter: more than half of teeth with no missed canal also had a lesion. The scans are single snapshots, so a lesion may predate treatment or still be healing. PAP = post-treatment apical periodontitis, RFT = root-filled teeth.",
+      "caveat": "Both halves matter: more than half of teeth with no missed canal also had a lesion. The scans are single snapshots, so a lesion may predate treatment or still be healing. PAP = post-treatment apical periodontitis, RFT = root-filled teeth. The 'pooled' percentages are counts added up across studies. The high background rate is specific to these samples: in the 54-country study (c13) 43.7% of ALL treated teeth had a radiolucency, so do not present 56.3% as the general rate.",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read. Quote is verbatim; 1,202/1,413 = 85.1% and 4,825/8,570 = 56.3%. The paper's 'pooled prevalence' is the summed counts across studies, not a weighted meta-analytic proportion. Caveat extended."
     },
     {
       "id": "c2",
@@ -24,10 +24,23 @@
       "where": "Abstract (full text read, PMC12386526)",
       "source": "s1",
       "population": "8 cross-sectional studies, 9,983 root-filled teeth",
-      "caveat": "This is a ratio of ODDS, not risk. Lesions are common in both groups, so the ratio of prevalences is only about 1.5 (85.1/56.3, researcher arithmetic, not in the paper). I2 was 86% and GRADE certainty was low. One study (Alnowailaty, OR 92.84) is an extreme outlier that raises the pooled figure; the other seven range from 3.66 to 16.92 (Table 2). Most included studies did not adjust for confounders. The paper itself states: 'all of the included studies were cross-sectional, meaning that temporal causality cannot be definitively established.'",
+      "caveat": "This is a ratio of ODDS, not risk. Lesions are common in both groups, so the ratio of prevalences is only about 1.5 (85.1/56.3, researcher arithmetic, not in the paper). I2 was 86% and GRADE certainty was low. One study (Alnowailaty, OR 92.84) is an extreme outlier that raises the pooled figure; the other seven range from 3.66 to 16.92 (Table 2). Only 2 of the 8 studies controlled for treatment quality. The paper itself states: 'all of the included studies were cross-sectional, meaning that temporal causality cannot be definitively established.'",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read: OR, CI, I2 86%, GRADE low, the Alnowailaty outlier and the 3.66 to 16.92 range all confirmed in the text and Table 2. This is a crude estimate and is no longer the best single number: c13 is larger and multivariable. Use it only as the 'sevenfold' figure that is then put in context."
+    },
+    {
+      "id": "c13",
+      "text": "In a 2026 CBCT study across 54 countries, a missed canal was associated with nearly three times higher odds of a periapical radiolucency, about the same as a short root filling.",
+      "number": "OR 2.91 (95% CI 2.60 to 3.26); short filling OR 2.83 (95% CI 2.62 to 3.06)",
+      "quote": "Missed canals were identified in 12.4% of treated teeth and were associated with nearly 3-fold higher odds of post-treatment periapical radiolucency (odds ratio [OR], 2.91; 95% confidence interval [CI], 2.60-3.26). Short root canal fillings showed a similarly strong association (OR, 2.83; 95% CI, 2.62-3.06), followed by overfilled (OR, 1.74; 95% CI, 1.54-1.98).",
+      "where": "Abstract, Results",
+      "source": "s13",
+      "population": "15,981 root canal-treated teeth (24,368 roots) in 6,688 patients, 54 countries, pre-existing CBCT scans; radiolucency in 43.7% of treated teeth",
+      "caveat": "BEST SINGLE ESTIMATE in this file. Abstract only, online ahead of print October 2026. Odds, not risk. From multivariable models that account for clustering within patients; the abstract does not list every variable in the model. Cross-sectional snapshots of existing scans: association, not cause, and some lesions may predate treatment or still be healing. May share data with smaller studies from the same group.",
+      "level": "abstract",
+      "verified": true,
+      "verifier_note": "Added by verifier. Abstract read directly on PubMed; quote is verbatim. The full text was not accessible, so the model's covariates are unchecked. Larger than all eight studies in the 2025 meta-analysis combined, and it changes the headline from about 7 to about 3."
     },
     {
       "id": "c3",
@@ -39,8 +52,8 @@
       "population": "994 root-filled teeth in 390 patients, single retrospective CBCT study, Turkey; outcome was CBCT-PAI 3 or higher",
       "caveat": "Abstract only. Outcome threshold is stricter than in most studies, so do not compare the prevalence directly with c1. The authors state that the cross-sectional design precludes causal or prognostic conclusions.",
       "level": "abstract",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Abstract re-read; full text not read. Numbers, sample and outcome threshold confirmed, as is the authors' statement that the cross-sectional design precludes causal or prognostic conclusions. Independent agreement with c13."
     },
     {
       "id": "c4",
@@ -50,10 +63,23 @@
       "where": "Discussion; OR and CI from Table 3 (full text read, PMC11413595)",
       "source": "s3",
       "population": "610 root-filled teeth on 285 scans, Baghdad, scans taken for orthodontic or surgical needs",
-      "caveat": "The crude comparison in the same paper WAS significant (AP in 92.1% with an unfilled canal vs 79.7% without, p = 0.005, Table 1), and the abstract lists unfilled canals among the significant factors, which conflicts with Table 3. The confidence interval includes a sizeable effect, so this is 'not shown', not 'shown to be absent'. The paper calls Table 3 a binary logistic regression and does not use the word 'adjusted'; the crude counts give an odds ratio near 3.0 (researcher arithmetic), so the model appears to include the other factors listed in the table.",
+      "caveat": "The crude comparison in the same paper WAS significant (AP in 92.1% with an unfilled canal vs 79.7% without, p = 0.005, Table 1). The abstract calls unfilled canals significant on the basis of that crude test, reports the odds of 2.02 without its confidence interval, and leaves unfilled canals out of its conclusion. The confidence interval includes a sizeable effect and only 89 teeth had an unfilled canal, so this is 'not shown', not 'shown to be absent'. The paper calls Table 3 a binary logistic regression and does not use the word 'adjusted'; the crude counts give an odds ratio near 3.0 (arithmetic, not in the paper), so the model appears to include the other factors in the table.",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read: Table 3 OR, CI and p confirmed; crude counts 82/89 vs 415/521 give an odds ratio of 2.99. The earlier caveat said the abstract 'conflicts' with Table 3; that was too strong and is corrected."
+    },
+    {
+      "id": "c14",
+      "text": "In a 2026 prospective cohort of teeth with a healthy pulp and periapex at the start, all 10 roots with a missed canal developed a lesion on CBCT, compared with 30 of 396 roots without one.",
+      "number": "10 of 10 vs 30 of 396 (7.6%)",
+      "quote": "Increasing age, missed canals, inadequate definitive coronal restoration and the presence of an intraradicular post were independently associated with reduced maintenance of periapical health.",
+      "where": "Abstract; counts from Table 2, roots, CBCT columns, row 'Missed canal' (Absent: without PARL 366 (92.4), with PARL 30 (7.6); Present: 0 (0.0), 10 (100)); 10 roots confirmed in Table 1",
+      "source": "s14",
+      "population": "206 teeth (406 roots) in 159 patients, normal pulp and periapex at baseline, treated for restorative reasons under a microscope by endodontic residents; mean follow-up 7.5 years (range 3 to 10)",
+      "caveat": "Only 10 roots had a missed canal, so never present this as '100%'. 'Missed' here means a canal 'visible on CBCT but non-negotiable during treatment', that is calcified or complex, not overlooked. The lesion threshold was very sensitive (CBCTPAI 1 or higher). 70% recall. The teeth were healthy, so this does not apply directly to teeth treated for infection. The authors state 'an association between missed canal anatomy and later PARL development, but not causation'. Do NOT quote the hazard ratios or the periapical-film counts (see verifier note). Two earlier reports from the same university (s16, abstracts) also listed missed canals as a prognostic factor over 5 and 10 years.",
+      "level": "fulltext",
+      "verified": true,
+      "verifier_note": "Added by verifier. Full text and the table images read. Its value is timing: teeth were lesion-free first, then followed. Two problems in the paper: several Table 3 hazard ratios do not sit where they should inside their own confidence intervals (missed canal 10.8, 8.4 to 28.1; restoration 9.9, 3.1 to 10.4), and Table 2 gives lesions on periapical film for 2 of 10 roots but 8 of 10 teeth with a missed canal, which is hard to reconcile. Only the CBCT root counts are safe to use."
     },
     {
       "id": "c5",
@@ -63,10 +89,10 @@
       "where": "Abstract, Results",
       "source": "s4",
       "population": "195 maxillary first molars referred for retreatment (83 initially treated with a microscope, 112 without); irreversible pulpitis and normal periapex before the first treatment",
-      "caveat": "Abstract only. Every tooth had already been referred for retreatment and had at least one lesion, so this is a selected sample. The microscope is tangled up with operator skill. The missing association may be low power; no confidence intervals are given in the abstract. NS RCT = nonsurgical root canal treatment, PAR = periapical radiolucency.",
+      "caveat": "Abstract only. Every tooth had already been referred for retreatment and had at least one lesion, so this is a selected sample. The microscope is tangled up with operator skill. The missing association may be low power; no confidence intervals are given in the abstract. NS RCT = nonsurgical root canal treatment, PAR = periapical radiolucency. Strength: all teeth had a normal periapex before the first treatment, so the lesions developed afterward.",
       "level": "abstract",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Abstract re-read; full text not read. OR 5.1, group sizes and the normal periapex before first treatment confirmed. That baseline matters: these lesions arose after treatment. The selection problem stands, because every tooth was already referred for retreatment."
     },
     {
       "id": "c6",
@@ -76,10 +102,10 @@
       "where": "Abstract; counts 113/172 and 104/132 in Tables 1 and 2 (full text read, PMC10329408)",
       "source": "s5",
       "population": "1,024 root-filled premolars and molars on 561 scans, Hangzhou, China; 172 maxillary first molars",
-      "caveat": "Use the denominators carefully: 65.7% is of maxillary first molars; 78.8% is of the 132 maxillary first molars in which an MB2 was seen. Rates vary by population: in six other studies tabulated by this paper the maxillary first molar led in five (40.6% to 59.6%) and the maxillary second molar led in one. The authors warn that some canals treated with an older resin technique may have been counted as missed. The 2025 meta-analysis (s1, Results 3.2) agrees that maxillary first and second molars led, 'exceeding 50% in most studies'.",
+      "caveat": "Use the denominators carefully: 65.7% is of maxillary first molars; 78.8% is of the 132 maxillary first molars in which an MB2 was seen. Rates vary by population: in six other studies tabulated by this paper the maxillary first molar led in five (40.6% to 59.6%) and the maxillary second molar led in one. The authors warn that some canals treated with an older resin technique may have been counted as missed. The 2025 meta-analysis (s1, Results 3.2) agrees that maxillary first and second molars led, 'exceeding 50% in most studies'. In this study the link between a missed canal and a lesion was strong in the mesiobuccal root of maxillary first molars (OR 13.91, 95% CI 6.59 to 28.50) and not significant in mandibular first molars (OR 1.23, 95% CI 0.59 to 2.70, p = 0.59); crude, single study.",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read: 113/172 = 65.7% and 104/132 = 78.8% confirmed, and the six-study comparison confirmed (first molar led in five). Tooth-specific odds ratios from Tables 3 and 4 added to the caveat."
     },
     {
       "id": "c7",
@@ -91,8 +117,8 @@
       "population": "26 CBCT prevalence studies; 15,285 maxillary first molars and 8,641 second molars",
       "caveat": "Abstract only. This is how often MB2 is seen on CBCT, not how often it is missed.",
       "level": "abstract",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Abstract re-read; full text not read. Both pooled prevalences, intervals and tooth counts confirmed."
     },
     {
       "id": "c8",
@@ -104,8 +130,8 @@
       "population": "164 root-filled maxillary molars with an MB2 on CBCT, one center, Saudi Arabia; MB2 was missed in 150 of the 164",
       "caveat": "Unadjusted, single center. The table title says missed MB2 but the total of 164 includes the 14 teeth whose MB2 was treated, so say 'teeth with an MB2', not 'teeth with a missed MB2'. In the same study the quality of the MB1 filling also tracked lesions strongly (33.3% vs 89.5%).",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read: 35/80 = 43.7% and 68/84 = 80.9% confirmed, including that the 164 teeth include 14 with a treated MB2. AP was present with 101 of 150 missed MB2 canals (67.3%) and 2 of 14 treated ones (14.3%). Weak design: use only as a supporting detail."
     },
     {
       "id": "c9",
@@ -117,8 +143,8 @@
       "population": "1,000 mesiobuccal roots of root-filled maxillary molars (692 first, 308 second), Brazilian study; 549 had an MB2",
       "caveat": "Snapshot only; a healthy periapex today does not predict the future. From Table 3, roots with a filled MB2 had AP in 51 of 100 (researcher count, not stated in the paper), so the crude gap here is much smaller than in the pooled data. Two errors in the paper: the abstract says 83.5% of MB2 canals were unfilled but 449/549 is 81.8%, and the 'OR 3.03 for AP' in the Discussion is, in Table 2, the odds ratio for number of foramina. Do not use either.",
       "level": "fulltext",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Full text re-read: 166/449 = 37.0% and 283/449 = 63.0% confirmed. Both errors flagged in the caveat are real. Roots with no MB2 seen had AP in 200 of 451 (44.3%)."
     },
     {
       "id": "c10",
@@ -128,36 +154,23 @@
       "where": "Abstract",
       "source": "s9",
       "population": "312 clinical cases of maxillary molars treated by participating endodontists",
-      "caveat": "Abstract only, 2002, not randomized: clinicians used whatever they normally used. A smaller 2022 in vivo study with calibrated examiners and CBCT as the reference (s10, n = 84, full text read) found a much smaller gain when tools were added step by step: 'Sensitivity was 79%, 82%, 86% for stage 1, 2 and 3, respectively' (explorer and mirror; microscope; microscope plus ultrasonic tips). Detection is not the same as a better treatment outcome.",
+      "caveat": "Buhrley: abstract only, 2002, not randomized; clinicians used whatever they normally used, and microscope and loupes did not differ significantly. A smaller 2022 in vivo study with calibrated examiners and CBCT as the reference (s10, n = 84, full text read) found a much smaller gain when tools were added step by step: 'Sensitivity was 79%, 82%, 86% for stage 1, 2 and 3, respectively' (explorer and mirror; microscope; microscope plus ultrasonic tips); it excluded 3 teeth where MB2 was found clinically but not on CBCT. In a 2017 prospective study of 50 maxillary molars (s11, abstract only), clinicians using a microscope found MB2 at first access in 70% (35 of 50), and adding CBCT and troughing found it in 8 of the other 15; the authors said the value of CBCT for this 'appears limited'. Detection is not the same as a better treatment outcome.",
       "level": "abstract",
-      "verified": null,
-      "verifier_note": ""
-    },
-    {
-      "id": "c11",
-      "text": "In a prospective clinical study, clinicians found MB2 on initial access in 70% of maxillary molars; adding CBCT and troughing then found it in 8 of the remaining 15 teeth.",
-      "number": "70% (35 of 50), then 8 of 15",
-      "quote": "The clinicians located MB2 upon initial access in 70% (n = 35) of teeth. In the remaining 15 teeth, CBCT and troughing located MB2 53% of the time in that group (8/15 teeth).",
-      "where": "Abstract, Results",
-      "source": "s11",
-      "population": "50 maxillary molars, prospective clinical study",
-      "caveat": "Abstract only, small. The authors concluded that the effectiveness of CBCT for locating additional MB2 canals 'appears limited'. The effect of CBCT cannot be separated from the effect of troughing.",
-      "level": "abstract",
-      "verified": null,
-      "verifier_note": ""
+      "verified": true,
+      "verifier_note": "Abstract re-read (Buhrley full text not read); s10 full text re-read and its sensitivities confirmed. Former claim c11 (Parker 2017, 50 teeth) was folded into this caveat because it makes the same point with a small sample; its abstract was also re-read and confirmed."
     },
     {
       "id": "c12",
-      "text": "The 2025 AAE/AAOMR position statement supports limited field-of-view CBCT when evaluating why previous root canal treatment has not healed, decided case by case and not used routinely.",
+      "text": "The 2026 ADA/AAOMR recommendations say CBCT is indicated when treating teeth with potential extra canals and when assessing new, persistent or recurrent apical periodontitis, after a clinical exam and 2D images and not as a routine first image.",
       "number": null,
-      "quote": "The preferred imaging modality when evaluating the nonhealing of previous endodontic treatment to help determine the need for further treatment, such as nonsurgical, surgical, or extraction.",
-      "where": "Restated in UnitedHealthcare Dental Clinical Policy DCP044.08 (effective June 1, 2026), section on the AAE/AAOMR 2025 update; line breaks removed",
-      "source": "s12",
-      "population": "US specialty organizations' joint position statement",
-      "caveat": "SECONDARY: the statement itself was paywalled and not read. The policy's paraphrase lists what appear to be all 12 recommendations, and none is a stand-alone recommendation for initial treatment of teeth with suspected extra canals, which WAS Recommendation 3 in the 2015/2016 version. A UK vendor article says the 2025 version still supports CBCT for suspected additional canals, so this needs checking against the original before anything is said about CBCT for initial treatment.",
-      "level": "secondary",
-      "verified": null,
-      "verifier_note": ""
+      "quote": "CBCT is indicated for treatment of teeth with potential for extra canals and suspected complex morphology.",
+      "where": "Table 1 (p. 29), Treatment planning, row 'Suspected root canal anomalies' (reference numbers and symbols removed). Same table: 'CBCT is indicated for assessment of possible causes of new, persistent, or recurrent apical periodontitis'; first row: 'Intraoral 2D radiographs should be considered the primary imaging modality of choice'; footnote: 'CBCT imaging should not be used routinely.'",
+      "source": "s15",
+      "population": "US expert-panel recommendations for general and pediatric dental practitioners",
+      "caveat": "These are consensus recommendations, not a formal guideline, 'due to limitations in the available evidence'. The body text (p. 32) words it more narrowly: consider CBCT when 'Planning root canal treatment on teeth with suspected additional canals that are obscured because of overlapping on 2D images'. The extra-canal line cites the older 2015 AAE/AAOMR statement. The AAE/AAOMR 2025 update (s12) is paywalled and was read only as restated by an insurer; that restatement supports CBCT for evaluating nonhealing after previous treatment but shows no separate recommendation for initial treatment of teeth with suspected extra canals. Do not state what the 2025 AAE/AAOMR update says about extra canals until someone reads the original. No recommendation here rests on evidence that CBCT improves healing.",
+      "level": "fulltext",
+      "verified": true,
+      "verifier_note": "Replaced. The earlier claim rested on an insurer's paraphrase of the paywalled AAE/AAOMR 2025 update. The ADA/AAOMR 2026 paper was read in full (publisher PDF hosted by the Rhode Island health department) and it does recommend CBCT for teeth with potential extra canals, so the earlier note that this recommendation had simply been replaced was wrong."
     }
   ],
   "sources": [
@@ -165,7 +178,7 @@
       "id": "s1",
       "short": "León-López 2025, J Clin Med",
       "full": "León-López M, Montero-Miralles P, Cabanillas-Balsera D, Saúco-Márquez JJ, Martín-González J, Segura-Egea JJ. Association Between the Presence of Missed Canals, Detected Using CBCT, and Post-Treatment Apical Periodontitis in Root-Filled Teeth: A Systematic Review and Meta-Analysis. J Clin Med 2025;14(16):5781",
-      "design": "Systematic review and meta-analysis of cross-sectional CBCT studies (core source)",
+      "design": "Systematic review and meta-analysis of cross-sectional CBCT studies (core source, crude estimate)",
       "n": "8 studies, 9,983 root-filled teeth",
       "followup": "None (cross-sectional)",
       "pmid": "40869607",
@@ -275,7 +288,7 @@
       "id": "s11",
       "short": "Parker 2017, Int Endod J",
       "full": "Parker J, Mol A, Rivera EM, Tawil P. CBCT uses in clinical endodontics: the effect of CBCT on the ability to locate MB2 canals in maxillary molars. Int Endod J 2017;50(12):1109-1115",
-      "design": "Prospective clinical study (supporting source)",
+      "design": "Prospective clinical study (supporting source, cited in the caveat of c10)",
       "n": "50 maxillary molars",
       "followup": "None (canal detection only)",
       "pmid": "27977863",
@@ -286,33 +299,82 @@
       "id": "s12",
       "short": "AAE/AAOMR 2025 update, J Endod 2026",
       "full": "Sousa Melo SL, Fayad MI, Gohel A, Johnson BR, Kalathingal S, Mahdian M, Nair M, Setzer FC, Makins SR. AAE and AAOMR Joint Position Statement: Use of Cone-Beam Computed Tomography in Endodontics 2025 Update. J Endod 2026;52(1):4-13. Read only as restated in UnitedHealthcare Dental Clinical Policy DCP044.08: https://www.uhcprovider.com/content/dam/provider/docs/public/policies/dental/imaging-svcs-cone-beam-ct.pdf",
-      "design": "Joint position statement (secondary source only)",
+      "design": "Joint position statement (secondary source only, cited in the caveat of c12; original not read)",
       "n": "Not applicable",
       "followup": "Not applicable",
       "pmid": "41412684",
       "doi": "10.1016/j.joen.2025.09.008",
       "url": "https://doi.org/10.1016/j.joen.2025.09.008"
+    },
+    {
+      "id": "s13",
+      "short": "Martins 2026, J Endod",
+      "full": "Martins JNR, GPHS Research Group, Versiani MA. The Global Periapical Health Study: Treatment-related Factors Associated with Post-treatment Periapical Radiolucencies in Endodontically Treated Teeth. J Endod 2026 (online ahead of print, October 28, 2026)",
+      "design": "Multinational cross-sectional CBCT study with multivariable generalized estimating equations (core source, best estimate)",
+      "n": "15,981 root canal-treated teeth, 6,688 patients, 54 countries",
+      "followup": "None (cross-sectional)",
+      "pmid": "42946043",
+      "doi": "10.1016/j.joen.2026.10.011",
+      "url": "https://doi.org/10.1016/j.joen.2026.10.011"
+    },
+    {
+      "id": "s14",
+      "short": "Fernández-Grisales 2026, Eur Endod J",
+      "full": "Fernández-Grisales R, Gutiérrez-Guzmán JM, Tobón-Calle D, Álvarez LG, Ríos-Osorio N. Long-Term Maintenance of Periapical Health After Root Canal Treatment for Restorative Indications in Healthy Teeth: A Prospective Cohort Study. Eur Endod J 2026;11(9):438-447",
+      "design": "Prospective cohort study (core source, the only prospective follow-up here)",
+      "n": "206 teeth (406 roots), 159 patients; 10 roots with a missed canal",
+      "followup": "Mean 7.5 years (range 3 to 10), 70% recall",
+      "pmid": "42973411",
+      "doi": "10.65717/eej.2026.26097",
+      "url": "https://doi.org/10.65717/eej.2026.26097"
+    },
+    {
+      "id": "s15",
+      "short": "ADA/AAOMR 2026, J Am Dent Assoc",
+      "full": "Benavides E, Krecioch JR, Allareddy T, et al. American Dental Association and American Academy of Oral and Maxillofacial Radiology patient selection for dental radiography and cone-beam computed tomography: Clinical recommendations. J Am Dent Assoc 2026;157(1):20-35.e5",
+      "design": "Expert-panel consensus recommendations informed by a systematic review (core source for imaging)",
+      "n": "Not applicable",
+      "followup": "Not applicable",
+      "pmid": "41500761",
+      "doi": "10.1016/j.adaj.2025.10.013",
+      "url": "https://doi.org/10.1016/j.adaj.2025.10.013"
+    },
+    {
+      "id": "s16",
+      "short": "Fernández 2017, J Endod",
+      "full": "Fernández R, Cardona JA, Cadavid D, Álvarez LG, Restrepo FA. Survival of Endodontically Treated Roots/Teeth Based on Periapical Health and Retention: A 10-year Retrospective Cohort Study. J Endod 2017;43(12):2001-2008. Earlier 5-year report, also 132 teeth (208 roots): Fernández R, et al. J Endod 2013;39(9):1097-103 (PMID 23953279, https://doi.org/10.1016/j.joen.2013.04.002)",
+      "design": "Retrospective longitudinal cohort (supporting source, abstract only, cited in the caveat of c14)",
+      "n": "132 teeth (208 roots) with vital pulps",
+      "followup": "Up to 10 years",
+      "pmid": "29061351",
+      "doi": "10.1016/j.joen.2017.08.003",
+      "url": "https://doi.org/10.1016/j.joen.2017.08.003"
     }
   ],
   "limits": [
-    "All the studies linking missed canals to lesions here look back at one point in time. They cannot show whether the lesion came before treatment, appeared after it, or is healing.",
-    "My search found no trial, and no cohort that included successful teeth, showing that finding and treating MB2 improves healing.",
-    "A missed canal may be a marker of how the whole treatment went. Filling length and density, restoration quality and operator skill may travel with it, and most studies did not adjust for them.",
+    "Most of the evidence is a snapshot: one scan at one point in time cannot show whether the lesion came before treatment, appeared after it, or is healing. Only the Colombian cohorts (c14, s16) followed teeth over time, and the prospective one had just 10 roots with a missed canal.",
+    "My search found no trial, and no cohort, testing whether finding and treating MB2, or going back for a missed canal, improves healing. The cohorts show association only.",
+    "A missed canal may be a marker of how the whole treatment went. Filling length and density, restoration quality and operator skill may travel with it. Many studies did not adjust for them, and where a multivariable model was used the odds were smaller.",
     "Scans were taken in selected patients, often for another reason, and most studies did not know who did the treatment, how long ago, or whether the tooth had symptoms.",
     "CBCT may overcall lesions around root-filled teeth, and some canals are not visible on CBCT, so both the lesion and the missed canal can be misclassified.",
     "The pooled odds ratio has high heterogeneity (I2 = 86%), low certainty and one extreme outlier study.",
-    "None of these studies tests whether an asymptomatic tooth with a missed canal and no lesion should be retreated."
+    "None of these studies tests whether an asymptomatic tooth with a missed canal and no lesion should be retreated.",
+    "The two most useful 2026 estimates (c13 and c3) were read as abstracts only; which variables each model included has not been checked."
   ],
   "do_not_say": [
     "A missed canal causes the lesion, or causes failure.",
-    "Seven times more likely, or seven times the risk. It is an odds ratio from cross-sectional data; the prevalence gap is 85.1% versus 56.3%.",
+    "Seven times more likely, or seven times the risk. It is a crude odds ratio from cross-sectional data; the prevalence gap in the same paper is 85.1% versus 56.3%, and the largest multivariable estimate is about three. 'Three times the risk' is also wrong: say odds.",
     "98% of teeth with a missed canal have a lesion, without adding that 86% of teeth without one did too in the same study (Costa 2019).",
     "Teeth with no missed canal are fine. More than half had a lesion in the pooled data.",
     "Treating MB2 cuts lesions by any percentage. No study here tested that.",
     "Missed canals predict failure within five years. The study usually cited for that (Jang 2024) included only failed teeth.",
-    "Every maxillary molar needs a CBCT, or the guideline says to scan for extra canals. That was Recommendation 3 of the 2015/2016 statement, which has been replaced.",
+    "Every maxillary molar needs a CBCT. The 2026 ADA/AAOMR recommendations do list potential extra canals as an indication, but after an exam and 2D images, case by case, and not as routine imaging.",
     "If the scan shows a missed canal, retreat the tooth. Symptoms, healing over time and restorability still decide.",
     "A microscope makes a missed canal harmless. One selected sample found no association; that is not proof of no effect.",
-    "Laboratory MB2 detection rates presented as if they came from patients."
+    "Laboratory MB2 detection rates presented as if they came from patients.",
+    "The extra-canal CBCT recommendation was dropped, or any statement of what the 2025 AAE/AAOMR update says about extra canals. The original has not been read.",
+    "Every missed canal ends in a lesion, or 100% failed. That was 10 roots, with canals that could not be negotiated.",
+    "Hazard ratios from the 2026 cohort (10.8 or 6.8). The published intervals do not add up.",
+    "A missed canal is the main reason root canals fail. A short filling carried about the same odds in the largest study."
   ]
 }

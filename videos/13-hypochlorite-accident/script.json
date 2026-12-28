@@ -1,0 +1,168 @@
+{
+ "slug": "13-hypochlorite-accident",
+ "title": "Hypochlorite accident: rinse or draw back?",
+ "cover_headline": "Rinse or draw back?",
+ "cover_visual": "A lower incisor in cutaway at left of center, crown up, with a torn gold bloom burst open under its root tip and pushing three pink soft-tissue sheets apart. A cream syringe lies almost flat across the upper right with its needle in the canal and 'NaOCl' printed on the barrel, so the topic reads without sound.",
+ "hero": "The gold spill, controlled by the plunger. SETUP: K.tooth incisor at x 430, y 852, s 0.66, so the incisal edge sits near y 640 and the apex near (432, 1074). K.syringe at s 0.85, rot 86, tip at (440, 725) inside an access opening on the right side of the crown, barrel running right toward x 1000; a thin pale strip continues the needle down the canal and stops at y 930, short of the apex. A bone-colored sheet holds the root and three soft-tissue sheets in gum pinks lie below it. The spill is four stacked torn blobs (gold2, gold, orange-gold, cream-gold; radii 40, 75, 110 and 150) that scale from one pivot at (432, 1090). RULE: plunger left, the spill opens; plunger right, it folds back toward the apex. It bursts, ignores the saline, spreads under pressure, folds back, becomes the swelling that pinches an airway, and ends as one small gold dot with the sun coming up.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Hypochlorite just passed the apex. Rinse, or draw back?",
+   "tts": "Hypochlorite just passed the apex. Rinse, or draw back?",
+   "headline": "Rinse or draw back?",
+   "visual": "Already moving at t=0: the plunger slides left and gold runs down the canal. On 'passed' the four gold blobs snap open one after another under the apex and shove the pink tissue sheets apart. On 'Rinse' the plunger nudges left and the bloom swells a little; on 'draw' it nudges right and the bloom shrinks a little. Then everything freezes on the undecided plunger.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c4",
+    "c6"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "If irrigation suddenly hurts, stop. Of 76 accidents in a 2024 review, 99% caused pain.",
+   "tts": "If irrigation suddenly hurts, stop. Of seventy-six accidents in a twenty twenty-four review, ninety-nine percent caused pain.",
+   "headline": "If it hurts, stop",
+   "visual": "On 'hurts' a cream lightning bolt drops in beside the apex and the tissue sheets around the bloom flush from pink to red, pulsing outward. On 'stop' a navy paper bar slams across the plunger with a thud and all motion quits for a beat. The camera eases back and a large 99% counts up at right of the root, landing on the spoken number.",
+   "number": "99%",
+   "number_label": "had pain within 24 h",
+   "source": "Kartit 2024, Fundam Clin Pharmacol",
+   "claims": [
+    "c1",
+    "c2",
+    "c15"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Rinse, says 2014 guidance in the British Dental Journal. A 2025 systematic review agrees.",
+   "tts": "Rinse, says twenty fourteen guidance in the British Dental Journal. A twenty twenty-five systematic review agrees.",
+   "headline": "Two papers say rinse",
+   "visual": "The barrel's fill flips from gold to pale blue. On 'Rinse' blue wipes down the canal and stops flat at the apex; the gold bloom below keeps its exact size and color. A paper sheet marked 2014 lands at right near (800, 960) on 'guidance' and a second marked 2025 lands overlapping it on '2025', both tilted slightly toward the tooth.",
+   "number": null,
+   "number_label": null,
+   "source": "Farook 2014; Inchingolo 2025",
+   "claims": [
+    "c4",
+    "c16"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A 2026 scoping review sees a catch: saline only reaches the spill if you push, and pushing can drive it deeper.",
+   "tts": "A twenty twenty-six scoping review sees a catch: saline only reaches the spill if you push, and pushing can drive it deeper.",
+   "headline": "Pushing can spread it",
+   "visual": "A third sheet marked 2026 slides in over the other two, then all three drop away on 'saline' as the camera pushes in on the apex. On 'push' the plunger shoves left and a blue tongue breaks through the apex into the middle of the gold. On 'deeper' the gold is driven outward into a wide torn shape about 760 px across and 400 px tall, ripping through the next two tissue sheets, and the light dims slightly.",
+   "number": null,
+   "number_label": null,
+   "source": "Pai 2026, Iran Endod J",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "So draw back first, with an empty syringe. Then rinse gently.",
+   "tts": "So draw back first, with an empty syringe. Then rinse gently.",
+   "headline": "Draw back first",
+   "visual": "The saline syringe slides out to the right and a visibly empty cream one takes its place on 'empty'. Its plunger glides right, the gold folds in petal by petal, and a gold strip climbs the canal into the barrel. A small ragged gold patch stays in the tissue, because not everything comes back. On 'gently' the saline syringe returns and one thin pale-blue ribbon drifts down the canal and stops short of the apex, with the gold patch unmoved.",
+   "number": null,
+   "number_label": null,
+   "source": "Pai 2026; Peters 2026, AAE",
+   "claims": [
+    "c6",
+    "c5"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Let a bleeding canal drain. Use cold, pain relief, and hourly check-ins that first day.",
+   "tts": "Let a bleeding canal drain. Use cold, pain relief, and hourly check-ins that first day.",
+   "headline": "Let it drain",
+   "visual": "The syringe lifts away. On 'bleeding' a muted red ribbon unspools up the open canal and curls out over the crown, and the ragged gold patch shrinks as it goes. On 'cold' a pale-blue ice pack presses in from the lower left and the red tissue sheets cool back toward pink. On 'relief' a paper capsule tips in beside it. On 'hourly' a cream clock rises at right near (800, 930) and its hour hand clicks round, one soft tick per hour.",
+   "number": "24 h",
+   "number_label": "hourly check-ins",
+   "source": "Pai 2026; Peters 2026, AAE",
+   "claims": [
+    "c9",
+    "c15",
+    "c5"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Most reported patients recover. But in one case, swelling blocked the airway within hours.",
+   "tts": "Most reported patients recover. But in one case, swelling blocked the airway within hours.",
+   "headline": "Watch the airway",
+   "visual": "On 'recover' the tissue settles flat and the gold fades to a dot. The camera pulls back and the sheets part to show a navy head and neck in profile facing left, filling the stage, with a pink tongue, a lower incisor and a pale-blue airway strip running down behind the tongue. On 'swelling' the gold grows from below that incisor under the tongue and lifts it back, and the airway strip pinches from 44 px to 6 px by 'blocked' while a small clock spins ahead. A gold breathing tube then slides in and reopens the strip as the 72 h tag lands.",
+   "number": "72 h",
+   "number_label": "intubated, then recovered",
+   "source": "Kartit 2024; Al-Sebaei 2015",
+   "claims": [
+    "c14",
+    "c11"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Marked swelling or ulcers need an oral surgeon. Nerve signs or trouble breathing need a hospital now.",
+   "tts": "Marked swelling or ulcers need an oral surgeon. Nerve signs or trouble breathing need a hospital now.",
+   "headline": "Know who to send",
+   "visual": "The profile folds down like a pop-up page and two paper doors stand up in its place, a gold one at (310, 1000) and a taller blue one with a cream cross at (760, 970). On 'swelling' the gold blob rolls to the gold door, which swings open under the 30% tag. On 'breathing' the pinched airway strip flies to the blue door, which bursts open faster with warm light behind it.",
+   "number": "30%",
+   "number_label": "swelling cut-off, expert opinion",
+   "source": "Farook 2014, Br Dent J",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "No trial has tested this order. It's mostly case reports and expert opinion.",
+   "tts": "No trial has tested this order. It's mostly case reports and expert opinion.",
+   "headline": "Case reports, no trials",
+   "visual": "The doors close and shrink away. On 'trial' a gold picture frame drops in at right and swings on its nail, with only empty navy inside. On 'case' small single sheets flutter down one at a time and build an uneven, leaning pile at left. The frame stays empty.",
+   "number": null,
+   "number_label": null,
+   "source": "Guivarc'h 2017; Pai 2026",
+   "claims": [
+    "c17",
+    "c6"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Stop, draw back, rinse gently, and stay in touch through tomorrow.",
+   "tts": "Stop, draw back, rinse gently, and stay in touch through tomorrow.",
+   "headline": "Stop, then draw back",
+   "visual": "The incisor and the empty syringe return to their opening positions with the spill open. On 'Stop' the plunger locks; on 'draw' it glides right and the gold folds up to one small dot at the apex; on 'rinse' a thin pale-blue ribbon runs down the canal. On 'touch' a cream paper phone rises at lower right and a dotted gold line links it to the tooth. On 'tomorrow' a gold sun comes up behind the tissue sheets and warms the whole frame. Hold still on that picture.",
+   "number": null,
+   "number_label": null,
+   "source": "Pai 2026; Peters 2026, AAE",
+   "claims": [
+    "c6",
+    "c15",
+    "c5"
+   ]
+  }
+ ],
+ "ig_caption": "Hypochlorite has just passed the apex. Rinse, or draw back?\n\nPublished advice disagrees. 2014 British Dental Journal guidance says to irrigate with plenty of water or saline, and a 2025 systematic review also puts saline first. A 2026 scoping review points out that saline in the canal can't dilute what is already in the tissue unless it is forced out too, and that pressure can spread the hypochlorite. It advises aspirating as well, with a separate empty syringe, and drying the canal before any saline goes in.\n\nRecognizing it: sudden pain or burning during irrigation, then swelling and bruising. In a 2024 review of 76 accidents, 99% had pain and 89% had swelling within 24 hours. Anesthesia can mask the pain, so a comfortable patient doesn't rule it out.\n\nReferral: swelling of 30% or more against the other side, diffuse bruising or ulceration goes to oral surgery. Any airway or nerve sign is an urgent hospital referral. These cut-offs are expert opinion.\n\nCourse: in the same 2024 review, 76% recovered fully with medical management and 24% needed surgical management. Published cases lean severe.\n\nLimits: this is mostly case reports and expert opinion. No trial was found comparing these steps. One clinical study had 10 extrusions in 1123 teeth, used both aspiration and rinsing, and reported no serious injuries, so it can't say which step helped.\n\nRefs\nFarook et al., Br Dent J 2014\nAl-Sebaei et al., Clin Cosmet Investig Dent 2015\nGuivarc'h et al., J Endod 2017\nÖzdemir et al., Aust Dent J 2022\nKartit et al., Fundam Clin Pharmacol 2024\nInchingolo et al., Ann Ital Chir 2025\nPai, Iran Endod J 2026\nPeters et al., AAE Communique 2026\n\n#endodontics #rootcanal #dentalresident #endodontist #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Kartit 2024 (76 cases, 99% pain, 89% swelling, 76% and 24% outcomes), Özdemir 2022 and Guivarc'h 2017.",
+  "Kartit 2024: the 99% is pain within 24 hours among reported accidents. It is not the share who felt pain at the moment of irrigation, so the script keeps the 'suddenly hurts' cue and the 99% in separate sentences. 8% of the 76 were injections by error.",
+  "'Draw back first' rests on one single-author 2026 scoping review with no formal risk-of-bias appraisal: 'Before dilution, the canal must be dried with aspiration or paper points.' It still accepts dilution. The script must not suggest saline is wrong or that aspirating is proven better.",
+  "'Saline only reaches the spill if you push' is that review's mechanism-based reasoning. It is not a measured result.",
+  "'Rinse gently' and 'pain relief' also draw on the 2026 AAE Communique article, read through page extracts. It is an expert article and not an AAE position statement, it does not mention aspiration, and its saline advice is about residual hypochlorite.",
+  "Anesthesia can mask the pain. That is in the caption and not the narration.",
+  "Özdemir 2022 (caption only): the abstract reports aspiration. The rinse is second-hand, from a table in Inchingolo 2025 and from Pai 2026.",
+  "Letting the canal drain is expert advice. Leaving the access open for 24 hours is contested, so it was left out of the narration.",
+  "Cold is advised for the first 24 hours, but the 2026 review warns it could be counterproductive once tissue is dying.",
+  "The airway case (Al-Sebaei 2015) is one extreme patient, a lower incisor, who recovered. The paper gives 4 hours in the text and 8 in the abstract, so the script says 'within hours'. She also had irrigation continued through canal bleeding, which was left out because it cannot be shown to be the cause.",
+  "'Marked swelling' stands for the 30% cut-off, which is unvalidated expert opinion from Farook 2014, measured against the other side of the face and read from a third-party hosted copy of the PDF. The guidance also sends diffuse bruising to oral surgery; that is in the caption and not the narration.",
+  "Trouble swallowing is in the evidence file's bottom line but not in a verified claim, so it was left out. Consider adding it if Farook 2014 supports it.",
+  "'No trial has tested this order' means none was found in the evidence search, repeated on PubMed for 2022 onward during the edit.",
+  "'Through tomorrow' covers the review's hourly checks for 24 hours and the AAE article's close follow-up for 24 to 48 hours. Both are expert advice.",
+  "The picture is a schematic lower incisor. Most reported accidents involve upper teeth (74% in Kartit 2024)."
+ ]
+}

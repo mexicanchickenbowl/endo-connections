@@ -1,0 +1,120 @@
+{
+ "slug": "19-ice-cold-saline",
+ "title": "Can ice-cold saline cut post-op pain?",
+ "cover_headline": "Cold rinse, less pain?",
+ "cover_visual": "A large paper molar frozen inside a faceted block of pale blue ice, slightly tilted, filling the stage. Its two root tips glow red through the ice. A big gold paper sun is half risen behind the block's right shoulder, and one drip hangs from the lower edge. No numbers.",
+ "hero": "A molar frozen in a block of ice, with a gold paper sun that keeps coming up behind it. The ice is the benefit and the sun is time. The block starts thick and whole, gets tested beside a tooth with no ice, cracks down the middle when the trials disagree, melts to a puddle as the third sun rises, and returns at the end as a thin frost shell on a painful tooth only. Build: ice = three flat facets (front face an irregular six-sided polygon about 620 wide by 560 tall, a lighter top facet, a darker right facet) in pale and sky at roughly half opacity over the tooth, white edge strips, a few small bubbles, blob-shaped drips. Sun = gold disc about 300 wide with a ring of short cut rays.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Ice-cold saline may buy your patient one easier day.",
+   "tts": "Ice-cold saline may buy your patient one easier day.",
+   "headline": "Cold rinse, less pain?",
+   "visual": "At t=0 the molar is already on stage, large and centered, with red glowing root tips. The three ice facets slide in from left, top and right during 'Ice-cold saline' and lock around it with a soft thud, and the red glow dims behind the ice without going out. On 'day' the gold sun rises from behind the block's right shoulder and the first drip forms on the lower edge.",
+   "number": null,
+   "number_label": null,
+   "source": "Zamparini 2026, J Clin Med",
+   "claims": ["c14", "c2"]
+  },
+  {
+   "id": "b2",
+   "say": "In one randomized trial, painful necrotic molars got a final rinse, either ice-cold or room temperature.",
+   "tts": "In one randomized trial, painful necrotic molars got a final rinse, either ice-cold or room temperature.",
+   "headline": "Cold versus room temperature",
+   "visual": "The sun drops out of view. The frozen molar shrinks and slides to the left half while an identical molar without ice slides in from the right. Both have a dark necrotic pulp and the same red glow at the root tips. On 'final rinse' two syringes lower into the two crowns: the left one frosted pale blue with a snowflake cutout, the right one cream and gold. The plungers press on 'ice-cold' and then on 'room temperature', and each canal fills with its own color.",
+   "number": null,
+   "number_label": null,
+   "source": "Ahmad 2025, Front Dent Med",
+   "claims": ["c5"]
+  },
+  {
+   "id": "b3",
+   "say": "At six hours, pain averaged more than three out of ten at room temperature, and half a point with cold.",
+   "tts": "At six hours, pain averaged more than three out of ten at room temperature, and half a point with cold.",
+   "headline": "Six hours later",
+   "visual": "The syringes lift away and the teeth shrink to sit on top of two tall ten-notch pain scales that share one zero baseline. On 'three' the right column grows in red to 3.33 of 10 notches. On 'half' the left column grows in sky blue to 0.47 of 10 notches, barely above the baseline. Heights are computed on the full 0 to 10 scale, and the empty notches stay visible as pale outlines.",
+   "number": "0.5 vs 3.3",
+   "number_label": "mean pain out of 10",
+   "source": "Ahmad 2025, Front Dent Med",
+   "claims": ["c5"]
+  },
+  {
+   "id": "b4",
+   "say": "Across mixed diagnoses, a 2021 meta-analysis found a smaller gap: about one point the next day, with low certainty.",
+   "tts": "Across mixed diagnoses, a twenty twenty-one meta-analysis found a smaller gap: about one point the next day, with low certainty.",
+   "headline": "Pooled: a smaller gap",
+   "visual": "The two scales slide together and merge into one large ten-notch ruler while nine small study cards tuck in behind it like a fanned deck. On 'one point' a single notch lifts forward and turns gold with a bracket around it. The other notches stay empty, because only the difference is known and no group averages may be drawn. On 'low certainty' the gold notch goes slightly transparent and wobbles.",
+   "number": "1 point",
+   "number_label": "average difference at 24 h",
+   "source": "Almohaimede 2021, Int J Environ Res Public Health",
+   "claims": ["c2"]
+  },
+  {
+   "id": "b5",
+   "say": "Diagnosis may matter. A 2022 review saw a benefit with symptomatic apical periodontitis, and none with normal periapical tissue.",
+   "tts": "Diagnosis may matter. A twenty twenty-two review saw a benefit with symptomatic apical periodontitis, and none with normal periapical tissue.",
+   "headline": "Which teeth benefit?",
+   "visual": "The ruler turns upright and becomes a thin divider. Two molars in bone stand either side, seen low so the root tips are the subject. Left: red inflamed halos around the root tips. Right: clean bone and a thin, even ligament line. On 'benefit' a block of ice closes over the left tooth and its red halos soften without disappearing (no amount implied, the pooled size is too imprecise to draw). On 'none' the same block closes over the right tooth and nothing about the tooth changes.",
+   "number": null,
+   "number_label": null,
+   "source": "Hespanhol 2022, Restor Dent Endod",
+   "claims": ["c3", "c4"]
+  },
+  {
+   "id": "b6",
+   "say": "Even in painful teeth, trials disagree. A small one that also blinded the operator found no clear difference.",
+   "tts": "Even in painful teeth, trials disagree. A small one that also blinded the operator found no clear difference.",
+   "headline": "Painful teeth, mixed results",
+   "visual": "The painful tooth in its ice moves to center and grows as the other one leaves. On 'disagree' a crack runs down the front of the ice and the block opens into two halves. The frosted syringe and the room-temperature syringe rise in front of the halves. On 'blinded' two identical navy paper sleeves drop over them so they look the same. On 'no clear difference' the two sleeved syringes settle at exactly the same height.",
+   "number": "16 vs 16",
+   "number_label": "patients per group",
+   "source": "Ezzat 2025, BMC Oral Health",
+   "claims": ["c8"]
+  },
+  {
+   "id": "b7",
+   "say": "And by day three, any advantage has usually faded.",
+   "tts": "And by day three, any advantage has usually faded.",
+   "headline": "Faded by day three",
+   "visual": "The syringes leave and the ice halves rejoin around the tooth. The gold sun crosses the sky behind it three times in a quick arc, each pass melting the block to a smaller size with heavier drips. On 'faded' the third sun hangs high, the last sliver of ice slides off, and the bare molar stands in a flat blue paper puddle.",
+   "number": "48 to 72 h",
+   "number_label": "difference tends to disappear",
+   "source": "Zamparini 2026, J Clin Med",
+   "claims": ["c14"]
+  },
+  {
+   "id": "b8",
+   "say": "Its effect on periapical healing hasn't been tested.",
+   "tts": "Its effect on periapical healing hasn't been tested.",
+   "headline": "Healing: not tested",
+   "visual": "The camera sinks past the puddle into the bone and pushes in on one root tip, where a dark periapical lesion sits in the marrow. On 'healing' a blank cream film card slides over the lesion with its corners taped down. It stays empty, with a small dashed outline where a result would be.",
+   "number": null,
+   "number_label": null,
+   "source": "Bashir 2025, Aust Endod J",
+   "claims": ["c11"]
+  },
+  {
+   "id": "b9",
+   "say": "So keep your usual pain control, and consider a cold final rinse when the tooth already hurts.",
+   "tts": "So keep your usual pain control, and consider a cold final rinse when the tooth already hurts.",
+   "headline": "For teeth that already hurt",
+   "visual": "The camera pulls back up to the molar in bone with red at its root tips. On 'pain control' a paper pill settles on the left. On 'cold final rinse' the frosted syringe lowers from the upper right and a thin shell of ice, much smaller than the opening block, forms around the tooth. On 'hurts' the red glow softens a little and one low gold sun sits behind. Hold this picture to the end.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": ["c3", "c5", "c8", "c13", "c14"]
+  }
+ ],
+ "ig_caption": "Ice-cold saline as the final rinse may make the first day after a root canal a little easier. The evidence is modest and uneven.\n\nThe most striking trial randomized 302 molars with necrotic pulps, symptomatic apical periodontitis and severe pain. At 6 hours, mean pain was 0.5 out of 10 with cold saline and 3.3 with room-temperature saline. One operator, who was not blinded, treated them all, and the effect is far larger than the pooled average.\n\nAcross mixed diagnoses, a 2021 meta-analysis (9 trials, n = 763 at 24 hours) found a difference of about 1 point out of 10. Certainty was low and the trials varied widely. Some chilled sodium hypochlorite instead of saline.\n\nWhich teeth: a 2022 review found less pain at 24 hours with symptomatic apical periodontitis and no detectable difference with normal periapical tissue. Each result rests on two trials, certainty is very low, and painless teeth leave little pain to reduce.\n\nWhat cuts against it: in painful molars with irreversible pulpitis, a trial that also blinded the treating operator found no significant difference. It had only 16 patients per group, so it could have missed a smaller one.\n\nHow long: an umbrella review reports lower pain at 6 to 24 hours, with the difference tending to disappear by 48 to 72 hours.\n\nNot shown: any effect on periapical healing. Routine pain control still does the main work.\n\nRefs\nAhmad MZ. Front Dent Med 2025\nAlmohaimede A, Al-Madi E. Int J Environ Res Public Health 2021\nHespanhol FG et al. Restor Dent Endod 2022\nEzzat YK et al. BMC Oral Health 2025\nZamparini F et al. J Clin Med 2026\nBashir AF et al. Aust Endod J 2025\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #cryotherapy",
+ "check_before_posting": [
+  "b3 uses the most favorable large trial (one author, one unblinded operator, enrolled only pain scores of 8 to 10). b4 has to stay directly after it so the result is not read as typical.",
+  "b4 pools cold rinses in general; some trials cooled sodium hypochlorite. Its search ended June 2021. A 2026 meta-analysis (Huang, Lasers Med Sci) points the same way at 24 hours but reports a standardized difference, so the 2021 figure is used because it reads on a 0 to 10 scale.",
+  "A 2026 meta-analysis titled for irreversible pulpitis (Mohamed, Sci Rep) found no significant difference at 24 hours. It is not in the narration because most of its pooled trials enrolled teeth that did not hurt beforehand. Expect a comment about it.",
+  "b5 compares different trials with each other, two per diagnosis, very low certainty, search ended July 2019. No trial tested the interaction, which is why the line says 'may matter'.",
+  "b6 is a small trial (16 vs 16) in irreversible pulpitis with pain on percussion, a different diagnosis from the necrotic molars in b3. 'No clear difference' is not proof of no effect.",
+  "b7 simplifies: reviews show the difference fading by 48 to 72 hours, but a few single trials in painful teeth report benefit out to 72 hours or longer.",
+  "b8 rests on a statement by the authors of a 2025 trial plus the evidence search, for root canal treatment only. A pulpotomy trial with cold saline does have 24-month results.",
+  "The closing advice in b9 is a clinical reading of the evidence. No guideline recommending cold saline was located.",
+  "All sources used in the narration were read in full text; none is abstract-only."
+ ]
+}

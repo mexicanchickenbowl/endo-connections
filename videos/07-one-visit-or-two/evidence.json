@@ -66,7 +66,7 @@
    "caveat": "This ratio is for HEALING, so above 1 favors one visit, the reverse of the Cochrane ratio. The pooled estimate used only three of the four trials, while Cochrane pooled ten trials of necrotic teeth and found no difference (c2). The guideline names Paredes-Vieyra 2012 as the only trial significant on its own, yet that trial's authors reported no significant difference (c17). The guideline says the findings do not apply to acute apical periodontitis and that generalizability to general practice is unclear. The underlying review is Rossi-Fedele and Rodig (doi 10.1111/iej.13777), so the two are not independent evidence. A separate 2023 meta-analysis of five trials, including the same large one, found no significant difference (RR for healing 1.03, 0.95 to 1.11; doi 10.5937/bjdm2303140A).",
    "level": "fulltext",
    "verified": true,
-   "verifier_note": "CORE. Read in the guideline PDF; the same wording appears in the 2025 British Dental Journal summary (PMC11991915), and the RR matches the abstract of the underlying review. Caveat extended: the recommendation rests on three pooled trials. The guideline does not name the three pooled trials."
+   "verifier_note": "CORE. Read in the guideline PDF; the same wording appears in the 2025 British Dental Journal summary (PMC11991915), and the RR matches the abstract of the underlying review. Caveat extended: the estimate rests on three pooled trials, which the guideline does not name."
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Results, Pain until 72 hours postobturation, Necrotic teeth (Analysis 2.1.7)",
    "source": "s1",
    "population": "Necrotic teeth, 6 studies",
-   "caveat": "Measured after the canals were filled, so pain between visits in the multiple-visit group is not counted. No GRADE rating for the subgroup; the same outcome across all teeth was low certainty. Counting one week from the first visit instead, only 104 necrotic teeth were studied, again with no difference (RR 0.96, 0.50 to 1.85). Over that week the review did find more pain after one visit across all teeth (RR 1.55, 1.14 to 2.09, 638 teeth, moderate certainty) and in vital teeth (RR 2.16, 1.39 to 3.36, 316 teeth). The 638 include a 218-tooth retreatment trial, so do not say the excess came only from vital teeth.",
+   "caveat": "Measured after the canals were filled, so pain between visits in the multiple-visit group is not counted. No GRADE rating for the subgroup; the same outcome across all teeth was low certainty. Pain a full week after filling was too inconsistent to interpret in necrotic teeth (RR 1.52, 0.24 to 9.41, I2 = 88%). Counting one week from the first visit instead, only 104 necrotic teeth were studied, again with no difference (RR 1.01, 0.55 to 1.84). Over that week the review did find more pain after one visit across all teeth (RR 1.55, 1.14 to 2.09, 638 teeth, moderate certainty) and in vital teeth (RR 2.16, 1.39 to 3.36, 316 teeth). The 638 include a 218-tooth retreatment trial, so do not say the excess came only from vital teeth.",
    "level": "fulltext",
    "verified": true,
-   "verifier_note": "CORE. Added by verifier: over five times as many necrotic teeth as c3, same answer. Confirmed in Results and the analysis table."
+   "verifier_note": "CORE. Added by verifier. It replaces a pain claim that rested on only 104 necrotic teeth and wrongly blamed vital teeth for the whole early-pain excess. Confirmed in Results and the analysis table."
   },
   {
    "id": "c15",
@@ -115,7 +115,7 @@
    "where": "Abstract, Results",
    "source": "s11",
    "population": "Teeth with apical periodontitis, cultured before and after dressing",
-   "caveat": "The estimate leans toward fewer positive cultures, so this is limited or uncertain effectiveness, not no effect. Heterogeneity was considerable, the studies were before-and-after comparisons, and it dates from 2007. Culture is a surrogate for healing. In a later 50-tooth trial (Waltimo 2005, abstract) a third of canals grew bacteria after a week of calcium hydroxide against two thirds of canals left empty, so if a second visit is needed, an empty canal is the poor choice.",
+   "caveat": "The estimate leans toward fewer positive cultures, so this is limited or uncertain effectiveness, not no effect. Heterogeneity was considerable, the studies were before-and-after comparisons, and it dates from 2007. Culture is a surrogate for healing. In a later 50-tooth trial (Waltimo 2005, PMID 16306819, abstract) a third of canals grew bacteria after a week of calcium hydroxide against two thirds of canals left empty, so if a second visit is needed, an empty canal is the poor choice.",
    "level": "abstract",
    "verified": true,
    "verifier_note": "CORE for the calcium hydroxide argument. Added by verifier to replace a single trial of two dressings (Ballal 2026) that did not address visits."
@@ -278,7 +278,7 @@
   "Flare-up in necrotic teeth is poorly settled. Trials define it differently: Cochrane counted only swelling and had 2 events in necrotic teeth, while the 2017 review used a broader definition and reached a different answer.",
   "Lesion size and systemic disease have hardly been tested as reasons to choose two visits, and Cochrane asks for trials on exactly this. For sinus tracts there is one 60-patient randomized trial, in which tracts closed in about 7 days with either approach (Peker 2025, PMID 40708757, doi 10.1155/ijod/4200682, abstract).",
   "Healing was mostly read on two-dimensional radiographs. The CBCT trial (Sabeti 2026) is small and lost about 29% of its patients (17 of 59, our arithmetic).",
-  "Cohorts that compare visits are confounded by case selection, because harder teeth tend to receive more visits, and they disagree. In Oslo 80% of single-visit and 66% of multiple-visit teeth healed (Sunde 2025, doi 10.3390/dj13120593), while a 1,259-tooth single-operator cohort found lower odds of success after one visit and tied this to technically suboptimal root fillings.",
+  "Cohorts that compare visits are confounded by case selection, because harder teeth tend to receive more visits, and they disagree. In Oslo 80% of single-visit and 66% of multiple-visit teeth healed (Sunde 2025, doi 10.3390/dj13120593), while a 1,259-tooth single-operator cohort found lower odds of success after one visit (OR 0.40, 0.21 to 0.75; Jurič 2024, doi 10.1111/iej.14022, abstract) and tied this to technically suboptimal root fillings.",
   "Culture results are a surrogate, depend on sampling method and cannot be compared across studies.",
   "Tooth survival is almost unstudied. Only two trials in the Cochrane review reported extraction, with very low certainty."
  ],

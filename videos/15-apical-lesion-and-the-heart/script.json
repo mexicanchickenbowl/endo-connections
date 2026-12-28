@@ -1,0 +1,149 @@
+{
+ "slug": "15-apical-lesion-and-the-heart",
+ "title": "Can a tooth lesion hurt the heart?",
+ "cover_headline": "Can lesions hurt the heart?",
+ "cover_visual": "A molar in a cut-away block of paper bone at left with a glowing red lesion at one root tip. A single gold thread runs tight from the lesion to a large layered red paper heart at right, which is tilted slightly as if it has just been tugged. Navy depth behind, warm light on the heart.",
+ "hero": "One gold paper thread between a root tip lesion and a paper heart. The thread is the evidence for a link, and its tension is the argument. It starts tight and tugs the heart, becomes the string that pulls teeth in the early 1900s, frays under ten study cards, is caught tight in a 2009 photo, goes slack as that photo runs on into 16 years of film, splits into four threads that disagree, stops short at a missing trial, and ends as a loose coil on the ground between a treated tooth and a heart beating on its own. It is never cut, because the link hasn't been disproved. Build it as a gold strip along a curve and animate the sag of the middle point (tight = 0 px, slack = about 230 px).",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Can an apical lesion hurt the heart?",
+   "tts": "Can an apical lesion hurt the heart?",
+   "headline": "Can lesions hurt the heart?",
+   "visual": "Already on stage at frame 1. Left: a cut-away block of paper bone, x -40 to 520, with one lower molar standing in it (crown top near y 650, root tips near y 1180) and a red lesion at the right-hand root tip, about (400, 1185). Right: a big layered red paper heart, about 380 px wide, centered near (790, 920). One gold paper thread, 10 px wide, runs from the lesion out through the edge of the bone to the bottom tip of the heart. On 'lesion' the red patch swells and plucks the thread; the ripple travels right and on 'heart' the heart jolts once and tilts a few degrees.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In the early 1900s, focal infection theory blamed the mouth for distant disease, and teeth were pulled.",
+   "tts": "In the early nineteen hundreds, focal infection theory blamed the mouth for distant disease, and teeth were pulled.",
+   "headline": "Teeth were pulled",
+   "visual": "The gold thread lets go of the heart, whips back and loops twice around the neck of the molar, like string tied to a loose tooth. The heart slides back into shadow. On 'distant disease' the thread tightens and the tooth rocks in the bone. On 'pulled' it yanks up and to the right: the tooth pops out, leaves a dark two-rooted socket, and swings from the string. Two smaller paper teeth pop up from behind the bone block and hang on the same string beside it.",
+   "number": null,
+   "number_label": null,
+   "source": "Peřina 2024, Int Dent J",
+   "claims": [
+    "c11"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "A 2021 meta-analysis pooled modern studies. A link appeared, with very low certainty.",
+   "tts": "A twenty twenty-one meta-analysis pooled modern studies. A link appeared, with very low certainty.",
+   "headline": "A link, very uncertain",
+   "visual": "The molar drops back into its socket and the red lesion returns. Ten small cream study cards slide in and clip onto the thread like washing on a line, exactly ten. On 'link' the thread reaches across and touches the heart again. On 'very low certainty' it frays: the solid gold strip splits into thin loose fibers with gaps between them, and the cards wobble. It holds, barely.",
+   "number": "38%",
+   "number_label": "higher risk, association only",
+   "source": "Koletsi 2021, Int J Environ Res Public Health",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A 2009 US snapshot tied multiple root canals to 62% higher odds of coronary disease, in people with most of their teeth.",
+   "tts": "A two thousand nine U S snapshot tied multiple root canals to sixty-two percent higher odds of coronary disease, in people with most of their teeth.",
+   "headline": "The 2009 snapshot",
+   "visual": "On 'snapshot' a white flash, and a cream instant-photo frame drops over the whole scene. Everything inside freezes: the heart stops beating and the thread is caught pulled tight. The red lesion is gone, because this study counted root canals. On 'multiple root canals' two teeth in the photo fill with orange gutta-percha and the thread hooks to both. On '62%' the number lands on the photo's wide lower border. On 'most of their teeth' a curved row of 25 mini teeth lights up gold along the bottom of the picture.",
+   "number": "62%",
+   "number_label": "higher odds, 25+ teeth",
+   "source": "Caplan 2009, J Am Dent Assoc",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Then the same cohort was followed for nearly 16 years. New heart disease showed no significant link.",
+   "tts": "Then the same cohort was followed for nearly sixteen years. New heart disease showed no significant link.",
+   "headline": "Same cohort, followed forward",
+   "visual": "The photo stretches sideways and becomes the first frame of a long film strip that runs right to left. The heart starts beating again. A counter on the strip climbs from 0 to 15.8 as the frames pass, and in each new frame the thread between the filled teeth and the heart hangs a little lower. On 'no significant link' it drops into a deep, loose curve and the heart keeps its own steady beat. The thread goes slack and is never cut, because the question isn't closed.",
+   "number": "15.8 years",
+   "number_label": "median follow-up",
+   "source": "Cowan 2020, J Public Health Dent",
+   "claims": [
+    "c4",
+    "c13"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Both papers asked about root canals, though. Cohorts that looked at lesions give mixed answers.",
+   "tts": "Both papers asked about root canals, though. Cohorts that looked at lesions give mixed answers.",
+   "headline": "Lesions: mixed answers",
+   "visual": "The film strip slides away and the camera pushes in on the root tip. A paper magnifier glides over the orange-filled root; in the lens, where a lesion would sit, there is only an empty dashed ring. On 'looked at lesions' the ring fills red. On 'mixed answers' the camera eases back to the heart and four gold threads fan out from it to four small teeth, each with a red root tip. Two threads are tight (Baltimore, and younger men in the VA cohort) and two hang slack (Sweden, Finland). No labels on them.",
+   "number": null,
+   "number_label": null,
+   "source": "Cowan 2020; Gomes 2016; Sebring 2024",
+   "claims": [
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "In a 2026 meta-analysis, C-reactive protein was lower six months after treatment. Other markers didn't clearly change.",
+   "tts": "In a twenty twenty-six meta-analysis, C reactive protein was lower six months after treatment. Other markers didn't clearly change.",
+   "headline": "One marker fell",
+   "visual": "Three of the small teeth leave and one grows into the hero molar. An orange strip fills its canals from the tips up and the red lesion shrinks by about half. Above right, four equal red paper blood drops hang in a row. On 'lower' the first drop shrinks and fades to pale. On 'other markers' the remaining three each give a small shake and stay exactly the same size. The drops are symbols, with no scale and no values.",
+   "number": "1 of 4",
+   "number_label": "pooled markers, low certainty",
+   "source": "Lyra 2026, ScientificWorldJournal",
+   "claims": [
+    "c9",
+    "c8"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "No trial has shown that a root canal prevents a heart attack or stroke.",
+   "tts": "No trial has shown that a root canal prevents a heart attack or stroke.",
+   "headline": "No trial has shown it",
+   "visual": "The drops fall away and the heart returns at right. The thread sets out from the treated tooth toward it as a row of short gold dashes. On 'No trial' the dashes stop at a hole in the paper the size and shape of one study card, near (600, 960), with only night navy behind it. On 'heart attack' the last dash reaches for the heart, falls short by about 120 px and dips. The heart beats on, unchanged in size and pace.",
+   "number": null,
+   "number_label": null,
+   "source": "Liang 2026, Anatol J Cardiol",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "So treat the lesion because it's an infection, and promise nothing about the heart.",
+   "tts": "So treat the lesion because it's an infection, and promise nothing about the heart.",
+   "headline": "Treat the infection",
+   "visual": "Back to the opening composition, now settled. On 'infection' the last of the red at the root tip closes over with bone-colored paper, layer by layer, and the filled tooth stands firm. The gold thread winds itself into a small loose coil that comes to rest on the ground between tooth and heart. On 'heart' the paper heart gives one quiet beat of its own at right. Hold: treated tooth, coiled thread, heart, with nothing joining them and the thread still in view.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c10",
+    "c1"
+   ]
+  }
+ ],
+ "ig_caption": "Can an apical lesion hurt the heart?\n\nThere is an association. A 2021 meta-analysis of 10 observational studies found a 38% higher risk of a cardiovascular diagnosis with chronic endodontic infection, graded very low certainty. In its two cohort studies alone, the link wasn't significant.\n\nOne US cohort (ARIC) shows the problem. In a 2009 snapshot, adults with 25 or more teeth who reported two or more root canals had 62% higher odds of existing coronary disease. Followed for a median of 15.8 years, the cohort showed no significant link with new coronary disease, stroke or heart failure. Both papers used self-reported root canals, so they don't clear untreated lesions.\n\nCohorts that looked at lesions are mixed. Swedish and Finnish follow-ups found no added risk. Baltimore saw more events with three or more affected teeth (lesions and root canals combined), and a VA cohort saw a link only in men 40 or younger.\n\nTreatment: a 2026 meta-analysis found lower CRP at six months (low certainty) and no significant change in three other markers. A blood marker isn't a heart attack, and no trial has shown that root canal treatment prevents one.\n\nFocal infection theory had teeth pulled for distant disease in the early 1900s, then faded for lack of evidence.\n\nAt the chair, treat the lesion because it's an infection. Smoking, diabetes, age and access to care may explain some of the link. Endocarditis is a separate question.\n\nRefs\nCaplan et al., J Dent Res 2006\nCaplan et al., J Am Dent Assoc 2009\nGomes et al., Int Endod J 2016\nKumar, J Physiol 2017\nCowan et al., J Public Health Dent 2020\nKoletsi et al., IJERPH 2021\nLiljestrand et al., Int Endod J 2021\nPeřina et al., Int Dent J 2024\nSebring et al., J Endod 2024\nLiang et al., Anatol J Cardiol 2026\nLyra et al., ScientificWorldJournal 2026\n\n#endodontics #apicalperiodontitis #rootcanal #dentalresident #dentistry",
+ "check_before_posting": [
+  "The 2009 and 2020 ARIC papers measured self-reported root canal treatment, not lesions on a radiograph. Beat 6 says so; keep it if the script is cut.",
+  "The 62% is an odds ratio (1.62, 95% CI 1.04 to 2.53) in one subgroup, people with 25 or more teeth. One root canal in that group and any number in people with fewer teeth were not significant. 'Most of their teeth' stands in for 25 or more.",
+  "2009 counted existing coronary disease and 2020 counted new disease, so both can be right. The closest like-for-like result is HR 0.95 (0.64 to 1.42) for two or more root canals with more than 24 teeth. The interval is wide, so say 'no significant link', never 'no link' or 'disproved'.",
+  "The overall coronary interval printed in Cowan 2020 (0.87 to 1.44 around 1.16) looks like a typo in the paper. It is not used on screen or in the caption.",
+  "The 38% appears on screen in beat 3 without being spoken. Its label must keep 'association only' and the headline must keep the uncertainty. Heterogeneity was very high (I2 92.2%) and the prediction interval includes no effect.",
+  "Read as abstracts only: Sebring 2024 (Sweden), Caplan 2006 (VA cohort), Jakovljevic 2025 and Kumar 2017.",
+  "Mixed cohorts, beat 6: Baltimore combined lesions with root canal treated teeth, and lesions alone were not significant there. The VA link was only in men 40 or younger. The Swedish abstract actually reports fewer events with untreated lesions, which should not be told as protection.",
+  "C-reactive protein, beat 7: before and after data from small studies with no randomized untreated group at six months, only 3 studies for that time point. A December 2026 study of 33 patients found no change at six months, and Jakovljevic 2025 reported a fall in IL-1 beta at 12 months, which partly disagrees with 'other markers didn't clearly change'.",
+  "'1 of 4' is a count of the pooled markers in Lyra 2026 (hs-CRP, IL-6, TNF-alpha, IL-1 beta), not a phrase from the paper.",
+  "'No trial has shown' rests on a 2026 narrative review plus PubMed and ClinicalTrials.gov searches on December 28, 2026. A registered trial (NCT07343804) measures blood markers, not heart attacks.",
+  "Focal infection history comes from review articles, not the original papers. Peřina 2024 has a 2026 correction that could not be opened. The script does not say the theory was about the heart specifically.",
+  "'Treat the lesion because it's an infection' is the evidence file's bottom line and standard clinical reasoning, not a finding from one of the cited studies.",
+  "This covers atherosclerotic heart disease only. Endocarditis prophylaxis is not covered."
+ ]
+}

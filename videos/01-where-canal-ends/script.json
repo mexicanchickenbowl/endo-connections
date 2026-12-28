@@ -1,0 +1,130 @@
+{
+ "slug": "01-where-canal-ends",
+ "title": "Where does the canal end?",
+ "cover_headline": "Looks short. Already through.",
+ "cover_visual": "One big premolar root tip fills the stage, apex pointing down, cut open so the red canal is visible bending to the right and leaving the root wall about 1 mm above the tip. A steel file runs down the canal and its bright red tip sticks out through that side opening, ringed in gold. A dark navy radiograph card is half peeled off the left side of the root, and on it the same file stops neatly short of the pale root tip. The two file tips sit at the same height. No other art.",
+ "hero": "One root tip behind one radiograph. The hero is a giant paper premolar root tip (apex at the bottom of the stage) with a radiograph card lying over it like a lid. The card says the file is short; when it peels away and the root turns a quarter turn, the file is out through a side opening. The same root then keeps changing: a light casts it flat onto the card, its canal becomes a lift-out paper strip that pinches into an hourglass, the strip splits into four canals of different shapes, the pinch slides up and down a ruler, and at the end the file backs up to just inside the foramen while the card beside it still shows a file that looks short.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "This file looks short. It's already through the foramen.",
+   "tts": "This file looks short. It's already through the foramen.",
+   "headline": "Looks short. Already through.",
+   "visual": "At t=0 a navy radiograph card (about 620 x 640) already covers the root, tilted 3 degrees and swaying. On it: a pale root silhouette pointing down, a thin white file line ending about 90 px above the root tip, with a clear gap below it. On 'already' the card peels off to the left (fold plus slide) and the root underneath, now in full colour (dentin, red canal, dark pdl line), flips a quarter turn to its side view: the canal bends right and opens on the side wall above the tip, and the file tip pokes out through it. On 'foramen' the tip flashes red and a gold ring closes around the opening. The file tip stays at exactly the same height in both views.",
+   "number": null,
+   "number_label": null,
+   "source": "ElAyouti 2001, J Endod",
+   "claims": ["c8", "c15"]
+  },
+  {
+   "id": "b2",
+   "say": "In a 2001 lab study, that happened in half the premolar canals.",
+   "tts": "In a two thousand one lab study, that happened in half the premolar canals.",
+   "headline": "Past the foramen",
+   "visual": "The big root shrinks and drops into the first slot of a 10 by 10 field of small paper premolar roots in steel blue. On 'half' exactly 51 of the 100 turn gold in a sweep, each growing a tiny red file tip out of its side. The big 51% lands beside or above the field as the sweep finishes.",
+   "number": "51%",
+   "number_label": "premolar canals, lab",
+   "source": "ElAyouti 2001, J Endod (lab)",
+   "claims": ["c8"]
+  },
+  {
+   "id": "b3",
+   "say": "The canal often opens beside the root tip, and a flat film can hide that.",
+   "tts": "The canal often opens beside the root tip, and a flat film can hide that.",
+   "headline": "The side exit",
+   "visual": "Camera pushes into one gold root until it is the big side-view root again, standing at the right of the stage. The gold ring slides down the canal and out to the side opening on 'opens beside'. Then a warm beam crosses the root from right to left and throws its flat shadow onto an upright navy film card at the left: on the card the side bend disappears, the root is a plain cone and the file is a straight line that ends short. A thin gold level line joins the two file tips, showing they are the same point.",
+   "number": null,
+   "number_label": "foramen",
+   "source": "Chang 2022, Restor Dent Endod",
+   "claims": ["c1", "c2"]
+  },
+  {
+   "id": "b4",
+   "say": "Textbooks draw the constriction, the usual stopping point, as one neat pinch.",
+   "tts": "Textbooks draw the constriction, the usual stopping point, as one neat pinch.",
+   "headline": "The textbook pinch",
+   "visual": "The film card swings away and the camera closes in on the last few millimeters of the root. The red canal is a separate paper strip; on 'pinch' its two sides squeeze in like fingers on paper and make one hourglass waist just inside the opening. The file slides back and stops at the waist. A short gold bracket spans waist to foramen with the number beside it.",
+   "number": "0.5 mm",
+   "number_label": "average, ages 18 to 25",
+   "source": "Kuttler 1955, cited in Mousavi 2018",
+   "claims": ["c4"]
+  },
+  {
+   "id": "b5",
+   "say": "A 2026 micro-CT study found that single pinch in just one molar canal in four.",
+   "tts": "A twenty twenty-six micro C T study found that single pinch in just one molar canal in four.",
+   "headline": "The 2026 count",
+   "visual": "The hourglass strip lifts out of the root and deals itself into a row of four tall canal strips on small dentin cards. As they land, three change shape: two become an even narrow channel (parallel) and one widens toward the bottom (flaring). On 'one' the single hourglass card lights gold and rises; the other three stay steel blue. The 1, 2, 1 split matches the study (24.6% single, 48.6% parallel, the rest other shapes).",
+   "number": "24.6%",
+   "number_label": "single constriction, molars",
+   "source": "Hu 2026, BMC Oral Health (lab)",
+   "claims": ["c5"]
+  },
+  {
+   "id": "b6",
+   "say": "A 2022 study found a constriction in every upper molar canal, but it counted parallel shapes too.",
+   "tts": "A twenty twenty-two study found a constriction in every upper molar canal, but it counted parallel shapes too.",
+   "headline": "The 2022 count",
+   "visual": "The 2026 row slides up and shrinks, keeping its one gold card. A second row of four canal cards comes in below it: two hourglasses, one parallel, one tapering (52% single, 29% parallel, the rest other shapes). On 'every' all four light gold together. On 'parallel' a gold outline traces the even channel of the parallel card in the lower row, and the parallel cards in the upper row stay blue: same shape, two verdicts.",
+   "number": "100%",
+   "number_label": "any constriction, upper molars",
+   "source": "Chang 2022, Restor Dent Endod (lab)",
+   "claims": ["c6"]
+  },
+  {
+   "id": "b7",
+   "say": "It can sit almost at the tip or over two millimeters away, so no fixed subtraction fits every root.",
+   "tts": "It can sit almost at the tip or over two millimeters away, so no fixed subtraction fits every root.",
+   "headline": "No fixed number",
+   "visual": "The cards fold back into one tall root tip beside a cream paper ruler marked 0 to 3 mm, with 0 at the root tip. A gold pinch marker sits at 0.08 on 'almost at the tip', then slides up to 2.63 on 'two millimeters', the canal waist travelling with it. On 'fixed' a small navy tab marked 1 mm clamps to the ruler and stays put while the gold marker keeps drifting above and below it.",
+   "number": "0.08 to 2.63 mm",
+   "number_label": "constriction to root apex, molars",
+   "source": "Wolf 2017, Int J Oral Sci (lab)",
+   "claims": ["c3"]
+  },
+  {
+   "id": "b8",
+   "say": "In lab studies, apex locators find the foramen more reliably than the constriction.",
+   "tts": "In lab studies, apex locators find the foramen more reliably than the constriction.",
+   "headline": "Find the foramen",
+   "visual": "The ruler turns over and becomes a paper apex locator at the left with a half-circle dial and a needle, joined to the file by a curling wire. The file glides down the canal of the big side-view root; the needle sweeps with it. On 'foramen' the needle locks and the side opening glows with a solid gold ring. On 'constriction' the ring drawn around the waist is a loose dashed outline that wavers and never settles.",
+   "number": null,
+   "number_label": "apex locator",
+   "source": "Tung 2026, J Endod (lab)",
+   "claims": ["c13"]
+  },
+  {
+   "id": "b9",
+   "say": "They can still overshoot, so keep a radiograph as the cross-check.",
+   "tts": "They can still overshoot, so keep a radiograph as the cross check.",
+   "headline": "Keep the check film",
+   "visual": "On 'overshoot' the file slips a little past the gold ring, its tip turns red and the needle flicks over. On 'radiograph' the navy film card from the opening slides back in from the left and stands beside the root with the file showing on it. A gold level line joins the two tips and the file pauses there.",
+   "number": null,
+   "number_label": "cross-check",
+   "source": "Martins 2014, J Endod",
+   "claims": ["c11", "c9", "c13"]
+  },
+  {
+   "id": "b10",
+   "say": "Find the foramen and stop just inside it. Looking short on film isn't enough.",
+   "tts": "Find the foramen and stop just inside it. Looking short on film isn't enough.",
+   "headline": "Stop just inside",
+   "visual": "The file draws back until its tip rests just inside the gold ring and its red tip cools to steel. On the film card beside it the file line draws back by the same amount. Everything settles: root on the right with the ringed side opening, film on the left, one gold level line between the tips. Hold still with a slow sway for the take-home frame.",
+   "number": null,
+   "number_label": null,
+   "source": "Ng 2011, Int Endod J",
+   "claims": ["c12", "c8", "c15"]
+  }
+ ],
+ "ig_caption": "A file that looks short on a radiograph can already be through the foramen.\n\nIn a 2001 lab study, files set 0 to 2 mm short of the radiographic apex had passed the foramen in 51% of premolar canals, 22% of molar canals and no front teeth.\n\nAnatomy is a likely reason. In upper molars, more than a third of foramina sat over 0.5 mm from the anatomic apex.\n\nThe constriction moves too. Kuttler's 1955 averages, as reported in later papers, put it about 0.5 mm from the foramen in young adults and 0.66 mm after 55. On micro-CT, a 2026 study found the classic single form in 24.6% of molar canals. A 2022 study found a constriction in all 313 upper molar canals, single in 52%. Much of that gap is definition: only the 2022 study counted parallel canals. In molars, the distance to the root apex ran from 0.08 to 2.63 mm.\n\nAt the chair: use an apex locator to find the foramen, stop just inside it, and take at least one radiograph to catch errors. In a 2011 cohort, long fillings and uninstrumented apical canal were each associated with lower odds of healing.\n\nLimits: nearly all the anatomy comes from extracted teeth, mostly molars. Trials comparing locators with radiographs measured length and short-term pain, with very low certainty.\n\nRefs: ElAyouti, J Endod 2001. Williams, J Endod 2006. Marceliano-Alves, J Endod 2016. Chang, Restor Dent Endod 2022. Kuttler, J Am Dent Assoc 1955 (via Mousavi, Eur J Dent 2018). Hu, BMC Oral Health 2026. Wolf, Int J Oral Sci 2017. Tung, J Endod 2026. Martins, J Endod 2014. Ng, Int Endod J 2011. Kaur, BMC Oral Health 2024.\n\n#endodontics #workinglength #rootcanal #dentalresident #dentistry",
+ "check_before_posting": [
+  "ElAyouti 2001 (51%) was read as an abstract only. It is one lab study of extracted teeth from 2001. The figure is for premolar canals; molars were 22% and front teeth none, which is in the caption but not spoken. 'Half' is 51% with a 95% CI of 36% to 66%.",
+  "Kuttler's 0.5 mm is secondary: 0.524 mm for ages 18 to 25, read in Mousavi 2018 and two other full texts, not in the 1955 paper. Later papers disagree on its sample size and on which end points were measured.",
+  "The 2026 and 2022 micro-CT studies define a constriction differently. Even on the single form alone they differ (24.6% vs 52%), so definition explains much of the gap, not all of it. One used upper and lower molars, the other upper molars only.",
+  "The 0.08 to 2.63 mm range is molars only. The paper's text says the distance is to the root apex, but one figure legend says foramen. 'No fixed subtraction fits every root' is an inference from the range.",
+  "'A flat film can hide that' is a reasoned explanation for the 2001 result, not something these studies tested. The art is schematic: the side opening is drawn larger and farther out than average.",
+  "The locator claim rests on Tung 2026 (abstract, C-shaped lower molars) and Jo 2026 (full text, lower premolars). Lab studies disagree widely on how often locators overshoot.",
+  "The radiograph cross-check is an expert conclusion in Martins 2014 (abstract only), not a measured benefit.",
+  "'Stop just inside it' is supported by Ng 2011, an observational cohort. No trial found shows that this improves healing."
+ ]
+}

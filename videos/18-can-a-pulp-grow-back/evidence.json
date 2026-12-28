@@ -1,7 +1,7 @@
 {
- "question": "In an immature permanent tooth with a necrotic pulp, does a regenerative endodontic procedure (revitalization) actually grow the pulp back, and does it do better than MTA apexification or an apical plug?",
- "bottom_line": "Blood-clot revitalization usually settles the infection and can thicken, and sometimes lengthen, an immature root, but the few human teeth examined under the microscope mostly show repair tissue (fibrous, cementum-like and bone-like), and predictable regrowth of a true pulp has not been shown. It is a reasonable option alongside an MTA apical plug with no proven survival advantage, so success is first a symptom-free tooth with bony healing, and extra root is desirable but not essential.",
- "tension": "The name says regeneration and the radiograph can show a growing root, yet most human histology describes cementum-like and bone-like repair tissue. The clinical evidence splits the same way: the 12-month randomized trial found 100% survival with both treatments and more root with regeneration, while a trauma cohort followed for a median of 7.3 years found lower odds of tooth loss with apexification, and a third multicenter cohort found near-identical survival. A viewer cares because the choice is usually sold on root growth, and root growth is the least predictable part and is not the primary measure of success.",
+ "question": "In an immature permanent tooth with a necrotic pulp, does a regenerative endodontic procedure (revitalization) actually grow the pulp back, and does it do better than apexification with calcium hydroxide or an MTA apical plug?",
+ "bottom_line": "Blood-clot revitalization usually settles the infection and can thicken, and sometimes lengthen, an immature root, but the few human teeth examined under the microscope mostly show repair tissue (fibrous, cementum-like and bone-like), and predictable regrowth of a true pulp has not been shown. It is a reasonable option alongside apexification or an apical plug, with no proven survival advantage either way, so success is first a symptom-free tooth with bony healing, and extra root is desirable but not essential.",
+ "tension": "The name says regeneration and the radiograph can show a growing root, yet most human histology describes cementum-like and bone-like repair tissue, even in a premolar that responded to pulp testing again. The clinical comparisons do not agree either. The largest randomized trial found 100% survival at 12 months with both treatments and more root with regeneration. A trauma cohort followed for a median of 7.3 years found lower odds of tooth loss with apexification, a multicenter cohort found near-identical survival, and a 2026 matched cohort favored regeneration at 12 months. A viewer cares because the choice is often made for the sake of root growth, and root growth is unpredictable and is not the primary measure of success.",
  "claims": [
   {
    "id": "c1",
@@ -11,10 +11,10 @@
    "where": "Section 'What are the outcomes of regenerative endodontic procedures?', PDF p.5; the sentence is split on the page by the Figure 6 and 7 captions (the sentences just before it read: 'There is limited information on the exact histological nature of the tissue in the root canal following REPs in humans. However, recent reports describe the presence of pulp-like tissue in human teeth extracted following REPs (75-77).')",
    "source": "s1",
    "population": "Human teeth extracted after regenerative procedures (case reports)",
-   "caveat": "Narrative AAE newsletter, not a systematic review. Counter-evidence is real and should not be hidden: Kwon 2023 (J Endod, PMID 37268290, abstract) found 'Distinct dentinal tubules and interglobular dentin' in one premolar 16 years after REP, although apical periodontitis had recurred and needed surgery; Yang 2026 (J Endod, PMID 41967634, abstract) found 'structurally disorganized pulp-dentin-like tissue' in a premolar whose starting diagnosis was irreversible pulpitis, not necrosis.",
+   "caveat": "Narrative AAE newsletter, not a systematic review, and its summary is more optimistic than its histology paragraph (it speaks of 'progress in regenerating a functional pulp-dentin complex'). Counter-evidence is real and should not be hidden: Kwon 2023 (J Endod, PMID 37268290, abstract) found 'Distinct dentinal tubules and interglobular dentin' in root-end fragments of one premolar 16 years after REP, although apical periodontitis had recurred and needed surgery; Yang 2026 (J Endod, PMID 41967634, abstract) found 'structurally disorganized pulp-dentin-like tissue' in a premolar whose starting diagnosis was irreversible pulpitis, not necrosis.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Read the PDF text and the page image (p.5). Quote is verbatim, rejoined across the Figure 6 and 7 captions. One citation problem inside the newsletter: reference 79, cited for 'not true pulpal tissue', is Kwon 2023, whose authors actually concluded the regenerated root was 'similar to the native root structure'. Quote the AAE for the disagreement, not as proof that pulp never forms."
   },
   {
    "id": "c2",
@@ -24,10 +24,10 @@
    "where": "Abstract",
    "source": "s2",
    "population": "Extracted human immature permanent teeth previously treated with REP for necrotic pulp or apical periodontitis",
-   "caveat": "Abstract only. The abstract gives no count of teeth, so it cannot supply a percentage. Because pulp remnants favored regeneration, some of the pulp-like tissue may be surviving pulp rather than new pulp (our inference). A 2026 review (Pei, Stem Cell Rev Rep, PMID 42611418, abstract) agrees: 'available human histology most often demonstrates repair rather than recreation of a native pulp-dentin complex.'",
+   "caveat": "Abstract only. The abstract gives no count of teeth, so it cannot supply a percentage. Because pulp remnants favored regeneration, some of the pulp-like tissue may be surviving pulp rather than new pulp (our inference). A 2026 narrative review (Pei, Stem Cell Rev Rep, PMID 42611418, abstract) agrees: 'available human histology most often demonstrates repair rather than recreation of a native pulp-dentin complex.' A 2026 trauma case with full text (Wikström, Eur Arch Paediatr Dent, PMID 41801538) found new tissue with 'limited similarity to intact odontogenic tissues'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, quote exact. Searched for a newer systematic review of human histology and found none that replaces it: Vatankhah 2024 (PMID 36056831, 32 clinical studies) states 'None of the studies reported any histologic findings', and Minic 2022 (PMC9504778) took its histology from animal studies. Human case reports published since Digka (Kaur 2023, Sako 2025, Wikström 2026) fit the same picture."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results. Fracture detail in Methods: 'Twenty-six months after revitalization, the tooth had a horizontal crown fracture at the cervical level and could not be restored.'",
    "source": "s3",
    "population": "One tooth (#9) in a 9-year-old boy, chronic apical abscess after a complicated crown fracture",
-   "caveat": "Single case report, abstract only. An illustration, not a rate, and it does not show that the tissue type caused the fracture. Similar single-tooth findings: Martin 2013 (PMID 23228274), Becerra 2014 (PMID 24332005), Lei 2015 (PMID 25931029), Kaur 2023 (PMID 38025601, open full text: 'granulation tissue had formed in the root canal, indicating repair and not regeneration' at 4 years).",
+   "caveat": "Single case report, abstract only. An illustration, not a rate, and it does not show that the tissue type caused the fracture. Similar single-tooth findings: Martin 2013 (PMID 23228274, a molar that also fractured, at about 2 years), Becerra 2014 (PMID 24332005), Lei 2015 (see c13), Kaur 2023 (PMID 38025601: 'granulation tissue had formed in the root canal, indicating repair and not regeneration' at 4 years).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, quote and fracture detail exact. Healing, wall thickening and continued root development are all stated for this tooth in the abstract. The Martin, Becerra, Lei and Kaur abstracts were each opened and agree."
   },
   {
    "id": "c4",
@@ -52,21 +52,21 @@
    "population": "Necrotic immature permanent teeth treated with regenerative therapy; 11 studies (3 RCTs, 6 prospective and 2 retrospective cohorts)",
    "caveat": "Abstract only; no CIs in the abstract. Pooled single-arm rates with no comparison group. The abstract also gives pooled survival of 97.3% and healing of 93.0%. 20% is a chosen cutoff, not a proven threshold for fracture protection. Consistent newer data: Mahidol Study 2 (2024, PMID 39216625, abstract), 120 teeth, mean 41.7 months, mean root length change 8.3%, functional retention 97.5%.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, all figures exact. The Marquette repository copy of the full text refused access, so confidence intervals and tooth counts were not seen. These are pooled rates across studies, so say 'about 77%' and 'about 16%'. Root thickening is the more reliable gain: 90.6% any, 39.8% at the 20% mark. The Mahidol figures were confirmed in that abstract."
   },
   {
    "id": "c5",
-   "text": "In a randomized trial of 118 patients, every tooth survived 12 months with either treatment and apical healing was comparable, while the regenerative group gained significantly more root length and thickness.",
+   "text": "In the largest randomized trial we found (118 patients), all 103 teeth followed to 12 months survived with either treatment and apical healing was comparable, while the regenerative group gained significantly more root length and thickness.",
    "number": "100% survival in both groups at 12 months",
    "quote": "One hundred three of 118 cases were completed at the 12-month follow-up. The survival rate was 100% for both treatment groups. All cases were asymptomatic with apical healing. The RET group showed a significant increase in root length and root thickness compared with the apexification group (P < .05).",
    "where": "Abstract, Results",
    "source": "s5",
-   "population": "118 immature permanent teeth with pulp necrosis and apical periodontitis, dens evaginatus or trauma, randomized to regenerative treatment or apexification; measured on limited-field CBCT",
-   "caveat": "Abstract only. 12-month follow-up in the 103 completers. The ESE guideline rated this trial 'highly biased'. Within the regenerative group, dens evaginatus teeth gained more root than trauma teeth, so the root-growth result should not be assumed for traumatized incisors. The abstract gives no millimeter values; do not invent any.",
+   "population": "118 immature permanent teeth with pulp necrosis and apical periodontitis, dens evaginatus or trauma, randomized to regenerative treatment or apexification; 103 completed (69 regenerative, 34 apexification according to two later reviews); measured on limited-field CBCT",
+   "caveat": "Abstract only. The apexification arm was calcium hydroxide, not an MTA plug: the abstract does not name the material, but two reviews that tabulate the trial do (PMC9267570: 'Vitapex paste'; Stefanidou 2024, PMC11178123: 'apexification: CH + GP'). One 2026 review (PMC13279176) lists it as MTA, against the other two and the ESE wording. The ESE guideline rated this trial 'highly biased'. Within the regenerative group, dens evaginatus teeth gained more root than trauma teeth, so the root-growth result should not be assumed for traumatized incisors. In 49 avulsed teeth, a 2026 retrospective study found 'minimal and comparable changes in root development between groups' (Zhou, PMID 41931354, abstract). For millimeter values see c16.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, quote exact. Corrected: the original text said every tooth in a trial of 118 survived, but only the 103 followed to 12 months were assessed. Also corrected: the comparison group was calcium hydroxide apexification, not an MTA apical plug."
   },
   {
    "id": "c6",
@@ -76,10 +76,10 @@
    "where": "Abstract, Results. Follow-up: 'After a median follow-up of 7.3 years (interquartile range, 6.1-9.2), 159 teeth (86.9%) were still functional.'",
    "source": "s6",
    "population": "183 traumatized immature upper incisors treated with pulpotomy, apexification or REP, follow-up 4 to 15 years, one Belgian university hospital group",
-   "caveat": "Abstract only. Observational: association, not causation. The regression included root development stage, trauma type and complexity, and orthodontic history, but treatment was not randomized, so confounding by indication remains possible. Only 24 teeth were lost, so the estimate is imprecise. Group sizes per treatment and the apexification material (calcium hydroxide or MTA) are not in the abstract. Useful context: average time to loss was 3.2 years, well past the 12-month trial window in c5.",
+   "caveat": "Abstract only. Observational: association, not causation. The regression included root development stage, trauma type and complexity, and orthodontic history, but treatment was not randomized, so confounding by indication remains possible. Only 24 teeth were lost across all three treatments, so the estimate is imprecise. Group sizes per treatment and the apexification material are not in the abstract. Average time to loss was 3.2 years, well past the 12-month trial window in c5. Evidence pointing the other way: a 2026 propensity-matched cohort (Sun and Zhu, PMID 42110319, open full text, 51 teeth per arm, MTA plug) reported 12-month success in 45 of 51 teeth with revascularization versus 39 of 51 with apexification. The paper prints 45 of 51 as 88.5%; it is 88.2%, so use the counts.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, quote, odds ratio, interval and follow-up exact. Direction checked: 0.30 favors apexification. The 24 lost teeth and the 13.1% are out of all 183 teeth, including those treated by pulpotomy, so do not present 13.1% as the loss rate for regeneration. Still the longest comparative follow-up found."
   },
   {
    "id": "c7",
@@ -88,11 +88,11 @@
    "quote": "Most cases were successful (81% REPs and 92% APEX) and survived the observation period (96% REPs and 97% APEX). The success rate of REPs was lower than APEX and decreased more rapidly over time. Cox regression analysis demonstrated that when controlling for other variables, the association between treatment type and outcome is not significant.",
    "where": "Abstract, Results",
    "source": "s7",
-   "population": "211 immature permanent teeth (93 REP, 118 apexification) in 187 patients, mixed causes",
-   "caveat": "Abstract only. Never quote 81% versus 92% without the adjusted result. Success here meant an asymptomatic, functional tooth needing no further endodontic or surgical treatment. Conclusion adds that REP teeth 'required clinical intervention earlier'. Preoperative abscess and more immature roots also affected outcome.",
+   "population": "211 immature permanent teeth (93 REP, 118 apexification) in 187 patients, treated 2005 to 2014, minimum 3-month recall",
+   "caveat": "Abstract only; no confidence intervals given there. Never quote 81% versus 92% without the adjusted result. Success here meant an asymptomatic, functional tooth needing no further endodontic or surgical treatment. The conclusion adds that REP teeth 'required clinical intervention earlier'. Preoperative abscess and more immature roots also affected outcome.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, figures exact. Removed 'mixed causes' from the population because the abstract does not state causes. The abstract also lists 'REP treatment' among 'potentially important predictors', so the non-significant adjusted result is not proof of no difference."
   },
   {
    "id": "c8",
@@ -104,8 +104,8 @@
    "population": "75 traumatized necrotic immature incisors, 71 patients aged 6 to 22, two Swedish specialist clinics, followed at least 24 months",
    "caveat": "Full text read. No control group. The authors linked the lack of bleeding partly to calcium hydroxide left in place for a mean of 4.6 months, and 14 of the 19 already had an apical hard tissue barrier. Overall success was 45 of 75 (60%), but the study's definition counted no bleeding and no continued root development as failure, so 60% is not comparable with survival figures. Two of the 19 plug teeth were later extracted for orthodontic space closure because of uncertain long-term prognosis.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Full text re-read (PMC9325385). 19 of 75, 25.3%, 100% periapical healing in the plug group, 4.6 months of calcium hydroxide and 14 apical barriers all confirmed. The heading is 'Failed PR' in Results."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Recommendation R3.1, printed p.35 of the publisher PDF (Birmingham repository copy, PDF p.36). Quality of evidence line: 'Survival: Low' based on 1 RCT (Lin 2017, n = 103) and 1 non-randomized study (Silujjai & Linsuwanont 2017, n = 43)",
    "source": "s9",
    "population": "Immature permanent teeth with pulp necrosis, with or without apical periodontitis",
-   "caveat": "Full text read. The recommendation rests on only two studies, both rated highly biased. The guideline also notes on printed p.36 that revitalization 'still preserves options for future treatment due to retrievability' and may be 'a last resort for retention of very immature teeth (stages of root formation CVEK 1-2)'. The ESE has signaled an update to its revitalization position statement (Widbiller 2026, PMID 42888941), not yet found as published.",
+   "caveat": "Full text read. The recommendation rests on only two studies, both rated highly biased. The systematic review behind it (Meschi 2022, PMID 35579093, abstract) pooled survival at a relative risk of 1.00 (95% CI 0.96 to 1.04), mature teeth included. The guideline also notes on printed p.36 that revitalization 'still preserves options for future treatment due to retrievability' and may be 'a last resort for retention of very immature teeth (stages of root formation CVEK 1-2)'. An update of the 2016 ESE revitalization position statement is announced as upcoming (Widbiller 2026, PMID 42888941, abstract).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Opened the publisher PDF from the Birmingham repository. Wording, 'Open' grade, 'Survival: Low', both supporting studies and the 'highly biased' rating confirmed on printed pp.35-36. The two studies used different comparators: Lin 2017 calcium hydroxide apexification, Silujjai 2017 an MTA plug. So the apical plug comparison rests on one retrospective study of 43 teeth. No updated ESE revitalization statement was found."
   },
   {
    "id": "c10",
@@ -130,8 +130,8 @@
    "population": "Children with immature permanent teeth and necrotic pulps; search to October 2025",
    "caveat": "Abstract and plain language summary only; the full review could not be opened. It did include regenerative versus apexification trials, but its main GRADE comparison was scaffold additions versus a plain blood clot (8 studies, very low certainty), and pooling was not possible. It did not formally grade regenerative versus apexification, noting only 'similarly small studies with high or unclear risks of bias'. The authors also call increases in root length or wall thickness 'less clinically informative', and no trial reported pain or quality of life. Unable to conclude is not the same as proven equal.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract and plain language summary re-read in PubMed and PMC; counts and quote exact. PMC releases no full text for this review and the page refused access, so the results for regenerative treatment versus apexification were not seen. Published 19 November 2026, so it is current."
   },
   {
    "id": "c11",
@@ -143,21 +143,73 @@
    "population": "Teeth with a necrotic pulp and an immature apex",
    "caveat": "Full text read; expert guidance, not graded evidence. This is the 5/18/2021 revision; a later file (November 2022) is cited by the AAE but could not be opened. The AAE Winter 2026 newsletter (s1, p.5) still uses the same three goals and says periapical healing and apical closure 'but minimal increase in root length' is 'an outcome that should be considered acceptable'. A positive pulp test is not proof of a regenerated pulp.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Opened the PDF; the three goals are verbatim, and the revision date is 5/18/2021. Page image of the AAE Winter 2026 newsletter confirms the same three goals reprinted as Figure 7. The November 2022 file could not be located."
   },
   {
    "id": "c12",
-   "text": "The strongest claim of whole-pulp regeneration in people comes from transplanted baby-tooth stem cells, not from the blood-clot procedure used in clinics: one randomized trial reported pulp tissue with vessels and sensory nerves at 12 months.",
+   "text": "One small randomized trial does claim whole-pulp regeneration in people, but with transplanted baby-tooth stem cells, not with the blood-clot procedure used in clinics: it reported pulp tissue with vessels and sensory nerves at 12 months.",
    "number": "26 teeth vs 10 apexification",
    "quote": "hDPSC implantation, but not apexification treatment, led to regeneration of three-dimensional pulp tissue equipped with blood vessels and sensory nerves at 12 months after treatment.",
    "where": "Abstract",
    "source": "s12",
    "population": "40 patients with pulp necrosis after dental trauma, 30 randomized to stem cell implantation and 10 to apexification; 26 and 10 analyzed",
-   "caveat": "Abstract only. Small trial of an experimental cell therapy that is not routine care; pulp tissue in most patients was inferred without histology. The ESE guideline (R3.2) says of tissue engineering: 'We do not know whether endodontic tissue engineering represents a valid treatment option.' A 2026 review (PMID 42941676, abstract) notes human histology for this approach comes from a single patient.",
+   "caveat": "Abstract only. Small trial of an experimental cell therapy that is not routine care, and the abstract does not say how pulp tissue was confirmed in patients. The ESE guideline (R3.2) says of tissue engineering: 'We do not know whether endodontic tissue engineering represents a valid treatment option.' A 2026 review (PMID 42941676, abstract) notes that for this cell source, human histological evidence 'has been reported in a single patient'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Checked 2026-12-28. Abstract re-read, quote and numbers exact. Reworded: 'the strongest claim' was a judgment the source does not support. The abstract does not say how pulp tissue was identified in patients. PMID 42941676 confirms that human histology comes from 'a single patient'."
+  },
+  {
+   "id": "c13",
+   "text": "One lower premolar responded to pulp testing again after regenerative treatment, yet under the microscope its canal held fibrous, cementum-like and bone-like tissue with nerve fibers, and the added root was cementum-like tissue without dentin.",
+   "number": "1 tooth, 10 months",
+   "quote": "The canal space was filled with newly formed cementumlike tissue, bonelike tissue, and fibrous connective tissue. The apical closure, thickness, and length increment of the root were caused by the deposition of cementumlike tissue without dentin.",
+   "where": "Abstract. Same abstract: 'Notably, the tooth regained pulp sensibility.' and 'neurons and nerve fibers were observed in the canal space'",
+   "source": "s13",
+   "population": "One immature lower second premolar (#29) with apical periodontitis, extracted for orthodontic reasons",
+   "caveat": "Single case report, abstract only. An open full-text case shows the same mismatch: Sako 2025 (Cureus, PMC12664745), a premolar that responded to the electric pulp tester before extraction at 42 months, where healing 'did not represent full regeneration of the pulp-dentin complex' (those authors do also describe some pulp-like tissue). Return of response is itself inconsistent: 41.7% of 120 teeth in the Mahidol study (PMID 39216625, abstract), but in the Swedish trauma cohort (s8, full text) 'No response to pulp sensibility tests (cold and electric pulp tests) were observed in any of the PR cases'.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier 2026-12-28. Abstract read, quotes exact. Directly answers the video question: a positive test shows nerve supply, not a rebuilt pulp. One tooth, so say 'one'."
+  },
+  {
+   "id": "c14",
+   "text": "An umbrella review of 12 systematic reviews found comparable success and survival for regenerative treatment and apexification, with neither superior, while regenerative treatment did better on root thickness and length, all on weak evidence.",
+   "number": "12 systematic reviews",
+   "quote": "Comparable success and survival rates for RET and apexification, with no superiority of any treatment, were reported. RET was superior in stimulating root thickness and lengthening.",
+   "where": "Abstract, Results. Conclusion: 'the quality of evidence was weak (class IV) for both outcomes, and the majority of systematic reviews exhibited low or critically low quality and high risk of bias.'",
+   "source": "s14",
+   "population": "Systematic reviews of necrotic immature permanent teeth treated with regenerative treatment or apexification",
+   "caveat": "Abstract only. The 12 reviews share many of the same primary studies, so this is not 12 independent confirmations. The abstract also notes 'Weak evidence' for 'a higher clinical and radiographic success rate of the apical plug technique'.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier 2026-12-28. Abstract read, quotes exact. Broadest summary found of the head-to-head question; stronger support for 'no proven advantage' than any single cohort."
+  },
+  {
+   "id": "c15",
+   "text": "A November 2026 review of traumatized immature teeth concluded that bone healing around the root tip is the most consistent result, root growth is less predictable, and regrowth of a working pulp-dentin complex has not been demonstrated clinically.",
+   "number": null,
+   "quote": "Periapical healing is the most consistently achieved outcome, whereas continued root maturation is less predictable, and regeneration of a functional pulp-dentin complex has not been demonstrated clinically. Whether RET provides a long-term survival advantage over apexification remains uncertain.",
+   "where": "Abstract",
+   "source": "s15",
+   "population": "Traumatized immature permanent teeth with pulp necrosis",
+   "caveat": "Narrative mini-review, abstract only, so expert synthesis rather than graded evidence. The first author also led the cohort in c8. Refers to standard regenerative treatment; see c12 for the stem cell trial that claims otherwise.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by verifier 2026-12-28. Abstract read, quote exact. Newest source found that answers the video question directly. Publisher full text refused access."
+  },
+  {
+   "id": "c16",
+   "text": "In that randomized trial, roots lengthened by an average of 1.64 mm with regenerative treatment and 0.60 mm with apexification at 12 months, so the extra gain was about 1 mm.",
+   "number": "1.64 mm vs 0.60 mm",
+   "quote": "Lin et al. (2017, China) [19] 1.64 ± 1.43 mm 0.60 ± 1.06 mm 0.24 ± 0.25 mm 0.08 ± 0.21 mm",
+   "where": "Table 5 (columns: root length REP, root length apexification, root dentin wall thickness REP, root dentin wall thickness apexification)",
+   "source": "s16",
+   "population": "The 103 completers of the Lin 2017 trial (s5), measured on CBCT",
+   "caveat": "Secondary source: these are the trial's figures as tabulated by a later systematic review, and the original full text was not open to check. The standard deviations are nearly as large as or larger than the means, so results varied widely from tooth to tooth. Dentin wall gain was 0.24 mm versus 0.08 mm. The comparison group was calcium hydroxide apexification.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "Added by verifier 2026-12-28. Table 5 read in the open full text (PMC11178123); 'about 1 mm' is our subtraction (1.04). If used, credit Lin 2017 with the figures via Stefanidou 2024."
   }
  ],
  "sources": [
@@ -209,7 +261,7 @@
    "id": "s5",
    "short": "Lin 2017, J Endod",
    "full": "Lin J, Zeng Q, Wei X, Zhao W, Cui M, Gu J, Lu J, Yang M, Ling J. Regenerative Endodontics Versus Apexification in Immature Permanent Teeth with Apical Periodontitis: A Prospective Randomized Controlled Study. J Endod 2017;43(11):1821-1827.",
-   "design": "Randomized controlled trial",
+   "design": "Randomized controlled trial, comparator calcium hydroxide apexification (material taken from later reviews)",
    "n": "118 randomized, 103 completed",
    "followup": "12 months",
    "pmid": "28864219",
@@ -220,7 +272,7 @@
    "id": "s6",
    "short": "Van Gorp 2023, J Endod",
    "full": "Van Gorp G, Declerck D. Long-term Outcome of Endodontically Treated Traumatized Immature Upper Incisors. J Endod 2023;49(9):1106-1119.",
-   "design": "Long-term observational cohort with logistic regression",
+   "design": "Long-term observational cohort with logistic regression, not randomized",
    "n": "183 teeth",
    "followup": "Median 7.3 years (range 4 to 15)",
    "pmid": "37385539",
@@ -292,19 +344,64 @@
    "pmid": "30135248",
    "doi": "10.1126/scitranslmed.aaf3227",
    "url": "https://doi.org/10.1126/scitranslmed.aaf3227"
+  },
+  {
+   "id": "s13",
+   "short": "Lei 2015, J Endod",
+   "full": "Lei L, Chen Y, Zhou R, Huang X, Cai Z. Histologic and Immunohistochemical Findings of a Human Immature Permanent Tooth with Apical Periodontitis after Regenerative Endodontic Treatment. J Endod 2015;41(7):1172-1179.",
+   "design": "Case report with histology and immunohistochemistry",
+   "n": "1 tooth",
+   "followup": "10 months",
+   "pmid": "25931029",
+   "doi": "10.1016/j.joen.2015.03.012",
+   "url": "https://doi.org/10.1016/j.joen.2015.03.012"
+  },
+  {
+   "id": "s14",
+   "short": "Tewari 2025, Dent Traumatol",
+   "full": "Tewari N, Devi P, Sampath S, Mathur VP, Tsilingaridis G, Wikström A, Rahul M, Bansal K. Comparative Effectiveness of Regenerative Endodontic Treatment Versus Apexification for Necrotic Immature Permanent Teeth With or Without Apical Periodontitis: An Umbrella Review. Dent Traumatol 2025;41(3):263-282.",
+   "design": "Umbrella review of systematic reviews",
+   "n": "12 systematic reviews, 9 with meta-analysis",
+   "followup": "Not stated in abstract",
+   "pmid": "39692071",
+   "doi": "10.1111/edt.13028",
+   "url": "https://doi.org/10.1111/edt.13028"
+  },
+  {
+   "id": "s15",
+   "short": "Wikström 2026, Dent Traumatol",
+   "full": "Wikström A, Sobczak M, Tewari N. Regenerative Endodontic Treatment in Traumatized Immature Permanent Teeth: How Predictable Is the Outcome? Dent Traumatol 2026 (published online November 26, 2026).",
+   "design": "Narrative mini-review",
+   "n": "",
+   "followup": "",
+   "pmid": "43098586",
+   "doi": "10.1111/edt.70160",
+   "url": "https://doi.org/10.1111/edt.70160"
+  },
+  {
+   "id": "s16",
+   "short": "Stefanidou 2024, Cureus",
+   "full": "Stefanidou M, Kostenkova A, Siudikienė J, Lodienė G. Evaluation of Outcomes in Immature Teeth After Revitalization or Apexification Procedures: A Systematic Review and Meta-Analysis. Cureus 2024;16(5):e60357.",
+   "design": "Systematic review and meta-analysis",
+   "n": "6 studies",
+   "followup": "At least 6 months",
+   "pmid": "38883120",
+   "doi": "10.7759/cureus.60357",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178123/"
   }
  ],
  "limits": [
   "Human histology is a small set of teeth that happened to be extracted or operated on, so nobody can say what share of treated canals contain pulp-like tissue.",
-  "The only sizable randomized comparison with apexification stops at 12 months. In the long-term trauma cohort the average lost tooth was lost at 3.2 years.",
+  "The largest randomized comparison with apexification we found stops at 12 months. In the long-term trauma cohort the average lost tooth was lost at 3.2 years.",
   "The long-term comparisons are observational, and the teeth given regenerative treatment may have been more immature or more severely injured.",
-  "No trial shows that a longer or thicker root on a radiograph prevents fracture. Fracture was the main cause of failure in MTA plug teeth in one small retrospective study (Silujjai 2017, PMID 28132710), while failed revascularized teeth failed from persistent infection.",
+  "We found no trial showing that a longer or thicker root on a radiograph prevents fracture. In one small retrospective study fracture was the main cause of failure in MTA plug teeth, while failed revascularized teeth failed from persistent infection (Silujjai 2017, PMID 28132710).",
   "Periapical radiographs are weak at measuring root change. In a CBCT study the correlation between film and CBCT was weak for lengthening and very weak for thickening (Meschi 2021, PMID 34400199).",
   "Cause matters: dens evaginatus teeth gained more root than traumatized teeth, so results from premolars should not be read across to avulsed or luxated incisors.",
-  "No trial in the 2026 Cochrane review reported pain or patient-reported quality of life."
+  "No trial in the 2026 Cochrane review reported pain or patient-reported quality of life.",
+  "The largest trial compared regenerative treatment with calcium hydroxide apexification, not with an MTA apical plug, so head-to-head evidence against the plug is thinner still: small or retrospective studies that do not agree."
  ],
  "do_not_say": [
-  "That regenerative treatment brings the pulp back to life, or that it never can. Say it has not been shown to do so predictably.",
+  "That regenerative treatment brings the pulp back to life, or that it never can. Say predictable regrowth has not been shown.",
   "That regeneration makes the tooth stronger or prevents fracture. This has not been shown.",
   "That apexification saves more teeth, or that regeneration causes tooth loss. The 0.30 odds ratio is an association in traumatized incisors only.",
   "That regeneration triples the risk of losing the tooth. An odds ratio is not a risk ratio, and the study was not randomized.",
@@ -312,9 +409,11 @@
   "81% versus 92% success without saying the difference was not significant after adjustment.",
   "That regeneration succeeds in only 60% of teeth without explaining that failure to bleed and lack of root growth were both counted as failures.",
   "That 77% of roots keep growing without adding that only about 16% passed the 20% mark.",
-  "That a positive cold or electric test proves a new pulp.",
+  "That a positive cold or electric test proves a new pulp. In c13 the test was positive, yet the root had grown by cementum-like tissue without dentin.",
   "That histology always shows bone and cementum. A few human specimens contained dentin-like or pulp-like tissue.",
   "Any percentage of treated teeth that contain cementum, bone or pulp. No such figure exists.",
-  "That stem cell pulp regeneration is available as routine care."
+  "That stem cell pulp regeneration is available as routine care.",
+  "That the Lin 2017 trial compared regeneration with an MTA apical plug. Its control was calcium hydroxide apexification. Say 'apexification'.",
+  "That 13.1% of regenerated teeth were lost in the Belgian cohort. That figure covers all 183 teeth, including pulpotomy and apexification."
  ]
 }
