@@ -10,7 +10,8 @@
     "reel": "node build-timings.mjs --cut=reel && node render.mjs --theme whiteboard --mode full --format portrait --cut reel --out out/reel-silent.mp4 --workers 4",
     "reel:jack": "node build-timings.mjs --cut=reel --voice=jack && node render.mjs --theme whiteboard --mode full --format portrait --cut reel --voice jack --out out/reel-jack-silent.mp4 --workers 4",
     "short:jack": "node build-timings.mjs --cut=reel --voice=jack && node render.mjs --theme whiteboard --mode full --cut reel --voice jack --out out/short-jack-silent.mp4 --workers 4",
-    "music:bed": "ffmpeg -y -loglevel error -i audio/music/warm-curious-original.mp3 -filter_complex \"[0:a]atrim=2.40:139.995,asetpts=PTS-STARTPTS[a];[0:a]atrim=129.955:170.04,asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=0.04:c1=qsin:c2=qsin[out]\" -map \"[out]\" -c:a libmp3lame -b:a 192k audio/music/warm-curious-bed.mp3"
+    "music:bed": "ffmpeg -y -loglevel error -i audio/music/warm-curious-original.mp3 -filter_complex \"[0:a]atrim=2.40:139.995,asetpts=PTS-STARTPTS[a];[0:a]atrim=129.955:170.04,asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=0.04:c1=qsin:c2=qsin[out]\" -map \"[out]\" -c:a libmp3lame -b:a 192k audio/music/warm-curious-bed.mp3",
+    "music:bed:full": "ffmpeg -y -loglevel error -i audio/music/warm-curious-original.mp3 -filter_complex \"[0:a]atrim=2.40:99.995,asetpts=PTS-STARTPTS[a];[0:a]atrim=49.955:170.04,asetpts=PTS-STARTPTS[b];[a][b]acrossfade=d=0.04:c1=qsin:c2=qsin[out]\" -map \"[out]\" -c:a libmp3lame -b:a 192k audio/music/warm-curious-bed-full.mp3"
   },
   "keywords": [],
   "author": "",

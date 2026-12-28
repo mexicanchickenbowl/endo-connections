@@ -26,6 +26,8 @@
   "duration_seconds": 170,
   "prompt": "Instrumental background underscore for a narrated science explainer. Warm, curious and gently optimistic. Soft felt piano motif, light pizzicato strings, gentle marimba and a subtle shaker, around 96 BPM. Sparse and unobtrusive, with no lead melody that would compete with a voice-over. Steady low energy from the first second with no long intro, holding an even level for the first two minutes. From about 2:00 to 2:30 it thins out and turns more reflective, with piano and soft sustained strings only. From 2:30 it lifts gently and hopefully, the pizzicato and marimba return, and it resolves on a clean, warm final chord at the very end. Crisp modern production. No vocals, no drum fills.",
   "bed": "audio/music/warm-curious-bed.mp3",
-  "bed_edit": "npm run music:bed. The generated track is exactly 96 BPM in four-bar (10 s) loops and puts its final chord at 2:40. The bed starts 2.4 s in and plays the four bars at 2:10-2:20 twice, which moves the final chord to 2:47.6, just after the last word of the Jack short cut, and keeps the quieter section under the 'honest part'."
+  "bed_edit": "npm run music:bed. The generated track is exactly 96 BPM in four-bar (10 s) loops and puts its final chord at 2:40. The bed starts 2.4 s in and plays the four bars at 2:10-2:20 twice, which moves the final chord to 2:47.6, just after the last word of the Jack short cut, and keeps the quieter section under the 'honest part'.",
+  "bed_full": "audio/music/warm-curious-bed-full.mp3",
+  "bed_full_edit": "npm run music:bed:full. Starts 2.4 s in and plays 0:50-1:40 of the generated track twice, joined on a bar line with a 40 ms crossfade. That moves the final chord to 3:27.6, 1.7 s after the last word of the Jack full-length cut and half a second before the sources card, and keeps the quieter section under the 'honest part'."
  }
 }

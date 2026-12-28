@@ -281,7 +281,7 @@ function s6(b, S) {
   const T = b.T, c = cuer(S);
   const title = b.text(100, 128, 'Metabolism shifts over two years', { kind: 'head', size: 84 });
   b.write(title, 0.15, 1.1);
-  const who = b.text(102, 200, '65 patients, followed for 2 years after successful treatment', { size: 42, fill: T.ink2 });
+  const who = b.text(102, 200, '65 patients, followed for up to 2 years after retreatment or apical surgery', { size: 42, fill: T.ink2 });
   b.write(who, c('researchers') + 0.6, 1.6);
   // 44-dot waffle
   const dots = [];
@@ -333,13 +333,13 @@ function s6(b, S) {
   const ga = miniArrow(b, xm(24) - 22 - gt.getBBox().width - 26, 598, 44, { stroke: T.blue });
   b.draw(ga, c('glucose') - 0.5, 0.22);
   b.say(gt, c('glucose') - 0.25, { cps: 28 });
-  // related cohort
-  const tR = c('in a related');
-  const rc = b.text(1000, 928, 'related cohort:', { size: 40, fill: T.ink2 });
+  // two-year recall of the same cohort (the first recording of this scene said "in a related cohort")
+  const tR = c(S.words.some((w) => /^among$/i.test(w.text)) ? 'among the' : 'in a related');
+  const rc = b.text(1000, 928, 'same patients:', { size: 40, fill: T.ink2 });
   b.write(rc, tR, 0.5);
   ev(1250, 928, 'HbA1c', c('hemoglobin'), { size: 50 });
   ev(1440, 928, 'LDL cholesterol', c('ldl'), { size: 50 });
-  note(b, 1002, 972, 'Al-Abdulla et al. 2023, Int Endod J · n = 37 at 2 years (HDL fell as well)', c('ldl') + 0.6);
+  note(b, 1002, 972, 'Al-Abdulla et al. 2023, Int Endod J · 37 of the 65 at 2 years (HDL fell as well)', c('ldl') + 0.6);
 }
 
 // ---------------------------------------------------------------- S7 caveats

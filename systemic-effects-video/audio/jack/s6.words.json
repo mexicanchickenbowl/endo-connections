@@ -1,0 +1,430 @@
+{
+ "scene": "s6",
+ "voice": "Jack - Warm, Grounded Conversational Host",
+ "voice_id": "8AePZ99p9Tvj3x5NxgSg",
+ "model_id": "eleven_v4",
+ "duration_secs": 31.92,
+ "prompt": "Then, metabolism. Researchers at King's College London followed sixty-five patients for up to two years after retreatment or apical surgery. Twenty-four of the forty-four blood metabolites they measured changed significantly. Branched-chain amino acids dropped by three months. Cholesterol and fatty acids dipped in the short term. And by two years, blood glucose was lower. Among the thirty-seven who returned at two years, hemoglobin A1c and LDL cholesterol were also lower.",
+ "words": [
+  {
+   "text": "Then,",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "text": "metabolism.",
+   "type": "word",
+   "start": 0.8,
+   "end": 1.6
+  },
+  {
+   "text": "Researchers",
+   "type": "word",
+   "start": 2.16,
+   "end": 2.72
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "King's",
+   "type": "word",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "text": "College",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.6
+  },
+  {
+   "text": "London",
+   "type": "word",
+   "start": 3.68,
+   "end": 4.16
+  },
+  {
+   "text": "followed",
+   "type": "word",
+   "start": 4.24,
+   "end": 4.64
+  },
+  {
+   "text": "sixty-five",
+   "type": "word",
+   "start": 4.72,
+   "end": 5.28
+  },
+  {
+   "text": "patients",
+   "type": "word",
+   "start": 5.44,
+   "end": 5.92
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 6.0,
+   "end": 6.08
+  },
+  {
+   "text": "up",
+   "type": "word",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 6.36,
+   "end": 6.48
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 6.6,
+   "end": 6.72
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 6.88,
+   "end": 7.28
+  },
+  {
+   "text": "after",
+   "type": "word",
+   "start": 7.36,
+   "end": 7.6
+  },
+  {
+   "text": "retreatment",
+   "type": "word",
+   "start": 7.68,
+   "end": 8.32
+  },
+  {
+   "text": "or",
+   "type": "word",
+   "start": 8.4,
+   "end": 8.48
+  },
+  {
+   "text": "apical",
+   "type": "word",
+   "start": 8.56,
+   "end": 8.88
+  },
+  {
+   "text": "surgery.",
+   "type": "word",
+   "start": 9.04,
+   "end": 10.0
+  },
+  {
+   "text": "Twenty-four",
+   "type": "word",
+   "start": 10.12,
+   "end": 10.64
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 10.72,
+   "end": 10.8
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 10.88,
+   "end": 11.04
+  },
+  {
+   "text": "forty-four",
+   "type": "word",
+   "start": 11.16,
+   "end": 11.6
+  },
+  {
+   "text": "blood",
+   "type": "word",
+   "start": 11.68,
+   "end": 11.84
+  },
+  {
+   "text": "metabolites",
+   "type": "word",
+   "start": 11.92,
+   "end": 12.56
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "text": "measured",
+   "type": "word",
+   "start": 12.76,
+   "end": 13.2
+  },
+  {
+   "text": "changed",
+   "type": "word",
+   "start": 13.44,
+   "end": 13.68
+  },
+  {
+   "text": "significantly.",
+   "type": "word",
+   "start": 13.76,
+   "end": 15.12
+  },
+  {
+   "text": "Branched-chain",
+   "type": "word",
+   "start": 15.16,
+   "end": 15.68
+  },
+  {
+   "text": "amino",
+   "type": "word",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "text": "acids",
+   "type": "word",
+   "start": 16.08,
+   "end": 16.56
+  },
+  {
+   "text": "dropped",
+   "type": "word",
+   "start": 16.64,
+   "end": 16.96
+  },
+  {
+   "text": "by",
+   "type": "word",
+   "start": 17.08,
+   "end": 17.2
+  },
+  {
+   "text": "three",
+   "type": "word",
+   "start": 17.28,
+   "end": 17.52
+  },
+  {
+   "text": "months.",
+   "type": "word",
+   "start": 17.68,
+   "end": 18.48
+  },
+  {
+   "text": "Cholesterol",
+   "type": "word",
+   "start": 18.52,
+   "end": 19.12
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 19.2,
+   "end": 19.28
+  },
+  {
+   "text": "fatty",
+   "type": "word",
+   "start": 19.36,
+   "end": 19.6
+  },
+  {
+   "text": "acids",
+   "type": "word",
+   "start": 19.68,
+   "end": 20.16
+  },
+  {
+   "text": "dipped",
+   "type": "word",
+   "start": 20.24,
+   "end": 20.48
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 20.52,
+   "end": 20.56
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 20.6,
+   "end": 20.64
+  },
+  {
+   "text": "short",
+   "type": "word",
+   "start": 20.72,
+   "end": 20.88
+  },
+  {
+   "text": "term.",
+   "type": "word",
+   "start": 20.96,
+   "end": 21.6
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 21.64,
+   "end": 21.68
+  },
+  {
+   "text": "by",
+   "type": "word",
+   "start": 21.76,
+   "end": 21.92
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 22.0,
+   "end": 22.16
+  },
+  {
+   "text": "years,",
+   "type": "word",
+   "start": 22.24,
+   "end": 22.88
+  },
+  {
+   "text": "blood",
+   "type": "word",
+   "start": 22.96,
+   "end": 23.2
+  },
+  {
+   "text": "glucose",
+   "type": "word",
+   "start": 23.28,
+   "end": 23.76
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "text": "lower.",
+   "type": "word",
+   "start": 24.0,
+   "end": 24.8
+  },
+  {
+   "text": "Among",
+   "type": "word",
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 25.12,
+   "end": 25.2
+  },
+  {
+   "text": "thirty-seven",
+   "type": "word",
+   "start": 25.28,
+   "end": 25.84
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 25.92,
+   "end": 26.0
+  },
+  {
+   "text": "returned",
+   "type": "word",
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 26.56,
+   "end": 26.64
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "text": "years,",
+   "type": "word",
+   "start": 26.88,
+   "end": 27.52
+  },
+  {
+   "text": "hemoglobin",
+   "type": "word",
+   "start": 27.6,
+   "end": 28.16
+  },
+  {
+   "text": "A1c",
+   "type": "word",
+   "start": 28.24,
+   "end": 29.04
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 29.12,
+   "end": 29.36
+  },
+  {
+   "text": "LDL",
+   "type": "word",
+   "start": 29.52,
+   "end": 29.92
+  },
+  {
+   "text": "cholesterol",
+   "type": "word",
+   "start": 30.0,
+   "end": 30.72
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 30.8,
+   "end": 31.04
+  },
+  {
+   "text": "also",
+   "type": "word",
+   "start": 31.12,
+   "end": 31.36
+  },
+  {
+   "text": "lower.",
+   "type": "word",
+   "start": 31.52,
+   "end": 32.0
+  }
+ ]
+}

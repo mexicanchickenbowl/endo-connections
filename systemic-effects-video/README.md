@@ -16,6 +16,12 @@ blood markers after endodontic treatment.
     (also `renders/captions-short-jack.srt`).
   - The same two with a music bed: `renders/endo-systemic-effects-reel-9x16-jack-music.mp4` and
     `renders/endo-systemic-effects-short-16x9-jack-music.mp4`.
+- Full-length cut with the same narrator and music bed, 3 min 36 s, every scene plus the sources
+  card, with the corrected metabolism scene. These replace the two full-length files above, which
+  predate that correction:
+  - `renders/endo-systemic-effects-full-16x9-jack-music.mp4`: landscape 1920×1080, captions embedded
+    (also `renders/captions-full-jack.srt`).
+  - `renders/endo-systemic-effects-full-9x16-jack-music.mp4`: vertical 1080×1920, captions burned in.
 - Style comparison (whiteboard / editorial / dark, same chart): `renders/style-comparison.mp4`
 - Literature note on persistent lesions and CRP: `RESEARCH-NOTE-persistent-lesions.md`
 
@@ -49,15 +55,24 @@ node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack.mp4 
 npm run music:bed                                # audio/music/warm-curious-original.mp3 -> warm-curious-bed.mp3
 node build-audio.mjs --video out/reel-jack-silent.mp4 --out out/reel-jack-music.mp4 --timings src/timings-reel-jack.json --name reel-jack-music --burned --music audio/music/warm-curious-bed.mp3 --music-fade 0.5
 node build-audio.mjs --video out/short-jack-silent.mp4 --out out/short-jack-music.mp4 --timings src/timings-reel-jack.json --name short-jack-music --music audio/music/warm-curious-bed.mp3 --music-fade 0.5
+
+# full length, second narrator, with the music bed (landscape then vertical); drop --music for none
+node build-timings.mjs --voice=jack              # -> src/timings-jack.json
+npm run music:bed:full                           # -> audio/music/warm-curious-bed-full.mp3
+node render.mjs --theme whiteboard --mode full --voice jack --out out/full-jack-silent.mp4 --workers 4
+node build-audio.mjs --video out/full-jack-silent.mp4 --out out/full-jack-music.mp4 --timings src/timings-jack.json --name full-jack-music --music audio/music/warm-curious-bed-full.mp3
+node render.mjs --theme whiteboard --mode full --format portrait --voice jack --out out/vertical-jack-silent.mp4 --workers 4
+node build-audio.mjs --video out/vertical-jack-silent.mp4 --out out/vertical-jack-music.mp4 --timings src/timings-jack.json --name vertical-jack-music --burned --music audio/music/warm-curious-bed-full.mp3
 ```
 
 Music bed: add `--music <file>` to any `build-audio.mjs` line. The track is levelled to
 `--music-lufs` (default -27), dips while the narrator speaks so it sits about 17 dB under the voice,
 and fades out over the last `--music-fade` seconds (default 2). The music is an ElevenLabs Music
-instrumental ("warm and curious": felt piano, pizzicato strings, marimba, 96 BPM). It was timed to
-the Jack short cut, so its final chord lands just after the last word; another cut needs its own
-edit of the track. The prompt, the other two styles that were tried and the edit are in
-`audio/music/options.json`.
+instrumental ("warm and curious": felt piano, pizzicato strings, marimba, 96 BPM). Each cut has its
+own edit of the track, so the final chord lands just after the last word: `warm-curious-bed.mp3`
+for the Jack short cut and `warm-curious-bed-full.mp3` for the Jack full-length cut (50 seconds of
+the track are played twice, joined on a bar line). Another cut needs its own edit. The prompt, the
+other two styles that were tried and both edits are in `audio/music/options.json`.
 
 The vertical layouts are in `src/full-portrait.js`. They keep the top 250 px and the bottom 430 px
 clear for the Reels header, caption and buttons; add `--captions 0` to render without burned-in captions.
@@ -71,8 +86,8 @@ that the renderer seeks frame by frame. Drawings are cued to the narration's wor
 re-recording a clip and re-running the three commands re-syncs the picture.
 
 Narrators: `audio/` is "Emily - American Documentary Narrator"; `audio/jack/` is "Jack - Warm,
-Grounded Conversational Host" (short-cut scenes only). Both are ElevenLabs library voices on
-`eleven_v4`, same script. A new voice is a folder of clips plus `--voice=<folder>`.
+Grounded Conversational Host". Both are ElevenLabs library voices on `eleven_v4`. The script is
+the same except scene 6: Jack's take has the corrected wording, `audio/s6.mp3` is the earlier one. A new voice is a folder of clips plus `--voice=<folder>`.
 
 Each clip's script is in `audio/sN.words.json` (`prompt`). Terms the voice misreads are sent as IPA
 between slashes: endothelin is `/ˌɛndoʊˈθiːlɪn/` (en-doh-THEE-lin). Captions show the written form
@@ -127,8 +142,11 @@ Risk bands are the AHA/CDC hs-CRP categories (below 1, 1 to 3, above 3 mg/L). On
 (Wang 2023, *Heliyon*) was found in the search and left out.
 
 Fact check, December 2026: every figure was re-read against PubMed and, where open access, the full
-text. On-screen sample sizes for 4 and 5 and the label for 12 were corrected. Known and not yet
-fixed: scene 6 (full-length cuts only) says "a related cohort" and "followed sixty-five patients for
-two years"; 9 and 10 are the same cohort, and 37 of the 65 were seen at two years. A second 2026
+text. On-screen sample sizes for 4 and 5 and the label for 12 were corrected. Scene 6 said
+"a related cohort" and "followed sixty-five patients for two years"; 9 and 10 are the same cohort,
+and 37 of the 65 were seen at two years. That is corrected on screen and in the narration of the
+Jack full-length cut. The two Emily full-length files still carry the earlier scene 6; rebuilding
+them from source gives the corrected screen text with the earlier narration until `audio/s6.mp3` is
+re-recorded from the script in `audio/jack/s6.words.json`. A second 2026
 meta-analysis (Lyra CVV et al. *ScientificWorldJournal* 2026, https://doi.org/10.1155/tswj/5896031)
 also found lower hs-CRP at 6 months, no change in IL-6, TNF-α or IL-1β, and rated certainty low.

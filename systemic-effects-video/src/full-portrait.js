@@ -322,7 +322,7 @@ function s6(b, S) {
   const T = b.T, c = cuer(S);
   const title = b.text(L, 318, 'Metabolism shifts over two years', { kind: 'head', size: 80 });
   b.write(title, 0.15, 1.1);
-  const who = b.text(L + 2, 374, '65 patients, 2 years after successful treatment', { size: 40, fill: T.ink2 });
+  const who = b.text(L + 2, 374, '65 patients after retreatment or apical surgery', { size: 40, fill: T.ink2 });
   b.write(who, c('researchers') + 0.6, 1.5);
   const dots = [];
   for (let r = 0; r < 4; r++) for (let k = 0; k < 11; k++) dots.push([130 + k * 82, 446 + r * 76]);
@@ -373,12 +373,12 @@ function s6(b, S) {
   b.draw(ga, c('glucose') - 0.5, 0.22);
   b.say(gt, c('glucose') - 0.25, { cps: 28 });
   // related cohort, on its own line under the axis
-  const tR = c('in a related');
-  const rc = b.text(L + 2, 1334, 'related cohort:', { size: 38, fill: T.ink2 });
+  const tR = c(S.words.some((w) => /^among$/i.test(w.text)) ? 'among the' : 'in a related');
+  const rc = b.text(L + 2, 1334, 'same patients:', { size: 38, fill: T.ink2 });
   b.write(rc, tR, 0.5);
   ev(330, 1334, 'HbA1c', c('hemoglobin'), { size: 48 });
   ev(540, 1334, 'LDL cholesterol', c('ldl'), { size: 48 });
-  note(b, L + 2, 1372, 'Al-Abdulla 2023, Int Endod J · n = 37 at 2 years (HDL fell as well)', c('ldl') + 0.6);
+  note(b, L + 2, 1372, 'Al-Abdulla 2023, Int Endod J · 37 of the 65 at 2 years (HDL fell as well)', c('ldl') + 0.6);
 }
 
 // ---------------------------------------------------------------- S7 caveats
