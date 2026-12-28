@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Where does the canal end?</title>
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+@keyframes file-in{from{translate:0 -760px}to{translate:0 0}}
+.file{animation:file-in 2.6s cubic-bezier(.3,.1,.2,1) 23.2s both}
+@keyframes pulse{0%,100%{scale:1}50%{scale:1.5}}
+.hit{transform-box:fill-box;transform-origin:center;animation:pulse .9s ease-in-out 25.8s 3}
+</style></head><body>
+<div class="frame" data-duration="37">
+
+<svg class="layer stage" viewBox="0 0 1080 1920">
+ <g class="sheet a rise" style="--at:.2s;--dur:.9s"><path fill="#3f73c4" d="M-40,840 C200,760 380,860 560,810 S900,750 1120,820 V2000 H-40Z"/></g>
+ <g class="sheet a rise" style="--at:.5s;--dur:.9s"><path fill="#2a54a0" d="M-40,970 C160,910 330,1000 540,950 S880,890 1120,960 V2000 H-40Z"/></g>
+ <g class="a fall" style="--at:.9s;--dur:1.1s"><g transform="translate(250,470) scale(1.3)">
+  <path fill="#0b1530" stroke="#0b1530" stroke-width="26" stroke-linejoin="round" d="M120,0 Q140,400 220,555 Q255,640 300,646 Q322,642 332,616 L364,590 Q378,575 388,548 Q455,400 480,0Z"/>
+  <g class="sheet"><path fill="#f6efdd" d="M120,-60 L120,0 Q140,400 220,555 Q255,640 300,646 Q322,642 332,616 L364,590 Q378,575 388,548 Q455,400 480,0 L480,-60Z"/></g>
+  <path fill="#14213f" d="M258,-60 L258,0 Q272,380 310,545 Q317,585 332,616 L364,590 Q336,570 322,545 Q334,380 342,0 L342,-60Z"/>
+  <path fill="none" stroke="#000" stroke-opacity=".35" stroke-width="5" d="M258,0 Q272,380 310,545 Q317,585 332,616"/>
+  <g class="file"><g class="sheet-s"><path fill="#cfdff5" d="M291,-120 L309,-120 L319,538 L313,545 Z"/></g></g>
+ </g></g>
+</svg>
+
+<svg class="layer over" viewBox="0 0 1080 1920">
+ <path class="lead a draw" pathLength="1" style="--at:6.6s" d="M640,1312 Q560,1345 470,1330"/>
+ <circle class="dot a pop" style="--at:6.4s" cx="640" cy="1310" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:8.8s" d="M702,1254 H770"/>
+ <circle class="dot a pop" style="--at:8.6s" cx="702" cy="1254" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:11s" d="M661,1178 H740"/>
+ <g class="a pop" style="--at:10.8s"><circle class="dot hit" cx="661" cy="1178" r="15"/></g>
+ <path class="lead a draw" pathLength="1" style="--at:15s;--out:22.5s" d="M430,1178 H520 M430,1254 H520 M462,1178 V1254"/>
+</svg>
+
+<h1 class="txt a rise" style="--at:.1s;--out:13.3s">Where does the canal end?</h1>
+<h1 class="txt a rise" style="--at:13.6s;--out:22.3s">Constriction to foramen</h1>
+<h1 class="txt a rise" style="--at:22.6s">Stop at the constriction</h1>
+
+<div class="txt tag a drop" style="left:340px;top:1296px;--r:-3deg;--at:6.9s">Apex</div>
+<div class="txt tag a drop" style="left:768px;top:1220px;--r:1.5deg;--at:9.1s">Foramen</div>
+<div class="txt tag a drop" style="left:738px;top:1140px;--r:-2deg;--at:11.3s">Constriction</div>
+<div class="txt tag gold a drop" style="left:60px;top:1150px;--r:2deg;--at:15.6s;--out:22.5s">0.5 to 0.67 mm<small>young adults to over 55</small></div>
+
+<p class="txt cap a fade" style="--at:.4s;--out:5.4s">A radiograph shows the apex. The canal usually ends short of it.</p>
+<p class="txt cap a fade" style="--at:5.7s;--out:13.3s">Three landmarks sit at the root tip: the apex, the apical foramen and the apical constriction.</p>
+<p class="txt cap a fade" style="--at:13.6s;--out:22.3s">Kuttler measured the gap from constriction to foramen: about 0.5 mm in young adults, 0.67 mm after 55.</p>
+<p class="txt cap a fade" style="--at:22.6s;--out:29.8s">The constriction is the narrowest point, so it is the usual place to stop the file.</p>
+<p class="txt cap a fade" style="--at:30.1s">Find it with an apex locator, then confirm on a radiograph.</p>
+<p class="txt src a fade" style="--at:13.6s">Kuttler, JADA 1955. Schematic, not to scale.</p>
+
+<script src="../kit/kit.js"></script>
+</div></body></html>

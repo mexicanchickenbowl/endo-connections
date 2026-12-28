@@ -1,0 +1,40 @@
+/* Night cut-paper kit for 1080x1920 explainer reels. See kit/README.md. */
+@font-face{font-family:Bricolage;font-weight:500;src:url(../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-400-normal.woff2)}
+@font-face{font-family:Bricolage;font-weight:800;src:url(../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2)}
+:root{--navy:#14213f;--navy2:#1b3266;--blue:#2a54a0;--blue2:#3f73c4;--sky:#8fb3e6;--pale:#cfdff5;--gold:#f2bf47;--gold2:#d99a1f;--amber:#e08a2c;--cream:#f6efdd;--white:#fffdf6;--ink:#14213f;--shadow:#040a1e}
+*{box-sizing:border-box;margin:0}
+html,body{background:#333}
+.frame{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:Bricolage,sans-serif;color:var(--white)}
+.frame>svg.layer{position:absolute;inset:0;width:1080px;height:1920px}
+.frame>svg.bg{z-index:0}.frame>svg.stage{z-index:1}.frame>svg.plates{z-index:2}.frame>svg.over{z-index:3}
+.frame>.txt{position:absolute;z-index:4}.frame>svg.grain{z-index:9;pointer-events:none}
+.sheet{filter:url(#cut)}                 /* a cut paper sheet: rough edge + drop shadow */
+.sheet-s{filter:url(#cut-s)}             /* small pieces: finer edge, tighter shadow */
+
+/* text */
+h1{left:76px;top:250px;width:930px;font-weight:800;font-size:104px;line-height:.98;letter-spacing:-2.5px;color:var(--white)}
+h1.sm{font-size:84px;letter-spacing:-2px}
+.cap{left:76px;top:1418px;width:928px;font-weight:800;font-size:48px;line-height:1.1;letter-spacing:-.8px;color:var(--ink)}
+.src{left:76px;top:1596px;width:928px;font-weight:500;font-size:26px;line-height:1.2;color:var(--ink);opacity:.85}
+.tag{font-weight:800;font-size:40px;line-height:1;padding:15px 22px 17px;color:var(--ink);background:var(--cream);white-space:nowrap;
+  box-shadow:0 3px 0 rgba(0,0,0,.12),5px 12px 18px rgba(4,10,30,.45);rotate:var(--r,0deg)}
+.tag.gold{background:var(--gold)}.tag.navy{background:var(--navy);color:var(--white)}.tag.blue{background:var(--sky)}
+.tag small{display:block;font-weight:500;font-size:26px;margin-top:8px}
+.big{font-weight:800;font-size:150px;line-height:.9;letter-spacing:-4px}
+.lead{stroke:var(--white);stroke-width:5;stroke-linecap:round;fill:none}
+.dot{fill:var(--gold);stroke:var(--navy);stroke-width:5}
+
+/* timeline: every animated element gets class "a", an enter preset, --at (enter time) and optional --out (exit time) */
+.a{animation:var(--enter,k-fade) var(--dur,.6s) cubic-bezier(.2,.8,.2,1) var(--at,0s) both,k-out .35s ease-in var(--out,99999s) forwards}
+.fade{--enter:k-fade}.rise{--enter:k-rise}.fall{--enter:k-fall}.from-l{--enter:k-l}.from-r{--enter:k-r}.pop{--enter:k-pop}.drop{--enter:k-drop;--dur:.55s}
+.draw{stroke-dasharray:1;--enter:k-draw;--dur:.8s}   /* needs pathLength="1" */
+@keyframes k-fade{from{opacity:0}}
+@keyframes k-out{to{opacity:0;visibility:hidden}}
+@keyframes k-rise{from{opacity:0;translate:0 90px}}
+@keyframes k-fall{from{opacity:0;translate:0 -140px}}
+@keyframes k-l{from{opacity:0;translate:-160px 0}}
+@keyframes k-r{from{opacity:0;translate:160px 0}}
+@keyframes k-pop{from{opacity:0;scale:.6}}
+@keyframes k-drop{0%{opacity:0;translate:0 -70px;scale:1.15}70%{opacity:1;translate:0 6px;scale:.98}100%{translate:0 0;scale:1}}
+@keyframes k-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+svg .a{transform-box:fill-box;transform-origin:center}
