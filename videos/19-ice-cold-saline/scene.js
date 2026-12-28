@@ -151,7 +151,7 @@ const blockFront=c=>{
  for(const[x,w,a]of[[-176,44,.2],[-112,13,.26],[116,24,.12]])clipTo(c,R3,q=>{trace(q,[[x,-380],[x+w,-380],[x+w-250,400],[x-250,400]]);q.fillStyle=lin(q,0,-340,0,340,[[0,`rgba(255,255,255,${a*1.5})`],[.6,`rgba(255,255,255,${a*.35})`],[1,`rgba(255,255,255,${a*.8})`]]);q.fill()});
  bubbles(c,40,77,r=>inWin(r,.02),[3,11],.95);
  // rime grows in from the rim, longest in two corners
- const ring=[...R3,R3[0]],pk=(u,m,s)=>Math.exp(-Math.pow((u-m)/s,2));rime(c,ring,1,u=>8+72*pk(u,.285,.05)+76*pk(u,.80,.042),17,{gap:3.6,w:4.4,spread:.62});
+ const ring=[...R3,R3[0]],pk=(u,m,s)=>Math.exp(-Math.pow((u-m)/s,2));crust(c,ring,1,u=>10+34*pk(u,.285,.05)+36*pk(u,.80,.042),17,{gap:34});
  grit(c,520,91,r=>{const i=Math.floor(r()*N0),u=r(),j=(i+1)%N0,k=Math.pow(r(),2.2)*.3,a=[lerp(R3[i][0],R3[j][0],u),lerp(R3[i][1],R3[j][1],u)];return[a[0]*(1-k),a[1]*(1-k)]},.85)};
 const CRACK=[[262,-236],[188,-168],[160,-70],[96,-14],[80,92],[18,152],[10,250]];
 const blockCrack=c=>{const br=[[[188,-168],[224,-92],[230,-14]],[[160,-70],[98,-96],[38,-78]],[[96,-14],[146,60],[156,136]],[[80,92],[30,88],[-30,112]],[[18,152],[60,196],[66,250]]];
@@ -462,7 +462,7 @@ const skin=rampOf(['#fbe3c8','#efc79f','#dfa878','#c78655','#a4683f','#7f4a2c','
  const shell=()=>FREE([-330,-290,330,320],c=>{const n=SH.length,q=rng(4);c.save();trace(c,SH);c.fillStyle=lin(c,-200,-260,200,280,[[0,'rgba(190,232,255,.30)'],[.45,'rgba(120,200,250,.10)'],[1,'rgba(40,130,210,.24)']]);c.fill();c.restore();
    for(let i=0;i<n;i++){const j=(i+1)%n;for(const[P,o]of[[[SH[i],SH[j],SI[i]],0],[[SI[i],SH[j],SI[j]],.12]]){const m=mid(P);c.save();c.globalAlpha=.78+q()*.16;facet(c,P,clamp(.24-facing(m)*.22+o+(q()-.5)*.14),{lift:2,jag:.4});c.restore()}}
    for(const[x,w,a]of[[-150,64,.20],[-58,16,.26],[130,34,.14]])clipTo(c,SI,z=>{trace(z,[[x,-290],[x+w,-290],[x+w-200,300],[x-200,300]]);z.fillStyle=`rgba(255,255,255,${a})`;z.fill()});
-   ridge(c,[[...SH,SH[0]]],3,.95);ridge(c,[[...SI,SI[0]]],1.8,.7);bubbles(c,30,9,r=>[(r()-.5)*470,(r()-.5)*470],[2.5,9],.85);rime(c,[...SI,SI[0]],1,u=>6+58*Math.exp(-Math.pow((u-.085)/.05,2))+54*Math.exp(-Math.pow((u-.56)/.05,2))+34*Math.exp(-Math.pow((u-.33)/.03,2)),21,{gap:3.2,w:4.4,spread:.6});grit(c,520,6,r=>{const i=Math.floor(r()*n),j=(i+1)%n,u=r(),k=1-Math.pow(r(),2)*.2;return[lerp(SH[i][0],SH[j][0],u)*k,lerp(SH[i][1],SH[j][1],u)*k]},.9)},{x:0,y:0,lift:22,res:1.2,tex:.3});
+   ridge(c,[[...SH,SH[0]]],3,.95);ridge(c,[[...SI,SI[0]]],1.8,.7);bubbles(c,30,9,r=>[(r()-.5)*470,(r()-.5)*470],[2.5,9],.85);crust(c,[...SI,SI[0]],1,u=>8+26*Math.exp(-Math.pow((u-.085)/.05,2))+25*Math.exp(-Math.pow((u-.56)/.05,2))+15*Math.exp(-Math.pow((u-.33)/.03,2)),21,{gap:28});grit(c,520,6,r=>{const i=Math.floor(r()*n),j=(i+1)%n,u=r(),k=1-Math.pow(r(),2)*.2;return[lerp(SH[i][0],SH[j][0],u)*k,lerp(SH[i][1],SH[j][1],u)*k]},.9)},{x:0,y:0,lift:22,res:1.2,tex:.3});
  const sL=shell(),sR=shell(),CYL=1064;sL.o.z=24;sR.o.z=24;sL.k.x=undefined;
  sL.set(0,{x:-420,y:CYL-40,rot:-10}).show(less-.42).to(less-.42,{x:JX+9,y:CYL,rot:0},.5,'in').to(less+.08,{s:1.03},.07,'out').to(less+.15,{s:1},.4,'spring');sR.set(0,{x:1500,y:CYL-40,rot:10}).show(not-.42).to(not-.42,{x:RX+9,y:CYL,rot:0},.5,'in').to(not+.08,{s:1.03},.07,'out').to(not+.15,{s:1},.4,'spring');sfx(less-.4,'slide',.5);sfx(less+.08,'thud',1);sfx(not-.4,'slide',.5);sfx(not+.08,'thud',1);
  // name plates, then what happened

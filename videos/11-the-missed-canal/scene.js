@@ -482,8 +482,8 @@ const city=set(W0-.02,CUT,{order:2});
  wash(q0,q1,x=>{x.fillStyle='#808080';x.fillRect(0,0,1080,1920);x.filter='blur(4px)';x.fillStyle='rgb(222,196,150)';slats(x,2);x.filter='none';pool(x,540,900,0,560,[[0,'rgba(255,232,190,.3)'],[1,'rgba(255,232,190,0)']])},{mode:'overlay',order:43.6});
  // right pan: the tooth, and the question cut into the brass
  const L=bal.parts.left,Rr=bal.parts.right;
- const tt=caseTooth({x:0,y:200-202*.45,s:.45,z:2,res:1.4});Rr.add(tt);
- Rr.add(S.text('Retreat?',{size:46,weight:800,color:'#2a1006',y:247,lift:1.5,thick:1,res:2.4}));
+ const tt=K.tooth(S,{kind:'upperMolar',x:0,y:200-298*.42,s:.42,z:2,pulp:'orange'});Rr.add(tt);
+ Rr.add(free(S,[-118,-34,118,40],c=>cut(c,G.rrect(-108,-29,216,58,14),{color:'#24407c',to:'#13234a',lift:6,th:3,rough:.3}),{y:236,lift:6,res:2}));Rr.add(S.text('Retreat?',{size:42,weight:800,color:'#fff3d6',y:236,lift:1.5,thick:1,res:2.4}));
  bal.tilt(q0-.01,8.5,.01);
  // left pan: three weights
  const weight=(w,c0_,c1)=>free(S,[-122,-74,122,8],c=>{cut(c,G.rrect(-34,-72,68,18,8),{color:c0_,to:c1,lift:0,rough:.1,th:3});cut(c,'M-104 -60 L104 -60 L114 0 L-114 0Z',{color:c0_,to:c1,lift:4,rough:.2,th:4,paint:q=>{const f=q.createLinearGradient(-110,0,110,0);f.addColorStop(0,'rgba(40,16,0,.4)');f.addColorStop(.26,'rgba(255,252,230,.66)');f.addColorStop(.4,'rgba(255,252,230,.08)');f.addColorStop(.8,'rgba(40,16,0,.1)');f.addColorStop(1,'rgba(40,16,0,.46)');q.fillStyle=f;q.fillRect(-120,-70,240,80)}});line(c,[[-104,-52],[104,-52]],{color:'#fff2c4',w:1.4,a:.7});txt(c,w,0,-16,w.length>10?33.5:38,{color:'#241006',w:800})},{res:2.2,lift:10,z:3});

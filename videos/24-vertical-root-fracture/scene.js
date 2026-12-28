@@ -463,7 +463,8 @@ const probe6=()=>S.paper([[[-6.6,-9],[-9,-60],[-12,-560],[-13,-1000],[13,-1000],
  V6.add(light(420,860,330,'#ffd9c0',.16,5));for(const x of[170,830])V6.add(light(x,690,230,'#fff4dc',.34,-20,150));
  for(const[x,f]of[[-60,1],[1140,-1]])W6.add(free([x-170,560,x+170,2440],c=>fillS(c,[sm([[x-160*f,560],[x+44*f,600],[x+70*f,800],[x+40*f,1010],[x+86*f,1230],[x+110*f,1500],[x+110*f,2440],[x-160*f,2440]],true)],'#2c0711'),{z:95,blur:18,shadow:0,res:.5}));
  W6.add(vign(480,980,700,560,.6,'30,4,12'));
- shot(V6,-1,{fx:300,fy:909,s:1.30,sx:540,sy:965});shot(V6,dp-.3,{fx:290,fy:922,s:1.36,sx:540,sy:965},Math.max(.4,mo-dp),'sine');shot(V6,mo-.2,{fx:545,fy:960,s:.985,sx:540,sy:965},.95,'io');
+ shot(V6,-1,{fx:545,fy:960,s:.95,sx:540,sy:965});shot(V6,dp-.3,{fx:545,fy:960,s:.985,sx:540,sy:965},Math.max(.6,mo-dp),'sine'); // both crowns stay in view: closer than this it stops reading as a tooth
+
  S.sfx(b.t0+.15,'tick',.5).sfx(b.t0+.85,'tick',.5).sfx(dp+.42,'thud',.6).sfx(nw+.05,'tick',.5).sfx(su+.4,'pop',.5).sfx(wd+.1,'tap',.6);
  // the gum rolls down over the bone like a curtain
  W6.set(-1,{y:-900}).to(b.t0-CUT,{y:0},.64,'io');S.sfx(b.t0-CUT,'slide',.8);
