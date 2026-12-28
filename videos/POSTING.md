@@ -6,50 +6,51 @@ One section per video: the caption to paste, then what to check first. Music is 
 
 Based on which of your November reels did best (deep caries, obturation). It is a judgement, not a forecast.
 
-1. Rinse or draw back? (`13-hypochlorite-accident`): an emergency every dentist fears, with the first steps
-2. Pulpotomy or root canal? (`02-pulpotomy-or-root-canal`): guideline against trial, like the deep caries reel
-3. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal
-4. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day
-5. Bioceramic or resin? (`21-bioceramic-or-resin`): bioceramic against resin, another obturation debate
-6. Missed canal. Guilty? (`11-the-missed-canal`): MB2 and what missing it really costs
-7. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media
-8. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers
-9. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument
-10. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans
-11. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis
-12. Retreat or implant? (`05-retreat-or-implant`): retreat or implant
-13. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture
-14. One visit or two? (`07-one-visit-or-two`): one visit or two
-15. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant
-16. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction
-17. Tiny access, stronger tooth? (`12-small-access-stronger-tooth`): ninja access tested
-18. Cold or EPT? (`09-cold-or-ept`): cold or EPT
-19. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal
-20. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus
-21. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite
-22. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context
-23. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up
-24. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy
-25. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait
-26. Looks short. Already through. (`01-where-canal-ends`): where the canal ends
-27. Patency: help or harm? (`32-patency-or-not`): patency
-28. Bigger apex, better healing? (`35-how-big-should-the-apex-be`): apical size
-29. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows
-30. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation
-31. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing
-32. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline
-33. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle
-34. Cyst or granuloma? (`29-cyst-or-granuloma`): cyst or granuloma
-35. Yellow. Closed. Probably alive. (`31-yellow-tooth-closed-canal`): calcified yellow tooth
-36. Can a crown save it? (`25-good-crown-or-good-root-canal`): crown against root filling
-37. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength
-38. Villain or bystander? (`28-faecalis-villain-or-bystander`): E. faecalis
-39. Filled lateral canal? Look inside. (`30-do-lateral-canals-matter`): lateral canals
-40. Can lesions hurt the heart? (`15-apical-lesion-and-the-heart`): apical lesions and the heart
+1. How dry is dry? (`41-how-dry-before-obturation`): sequel to the obturation reel, your best performer. Ready to post.
+2. Rinse or draw back? (`13-hypochlorite-accident`): an emergency every dentist fears, with the first steps. Not ready: pictures still need fixes.
+3. Pulpotomy or root canal? (`02-pulpotomy-or-root-canal`): guideline against trial, like the deep caries reel. Being finished: do not post an older copy.
+4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Ready to post.
+5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Being finished: do not post an older copy.
+6. Bioceramic or resin? (`21-bioceramic-or-resin`): bioceramic against resin, another obturation debate. Not ready: pictures still need fixes.
+7. Missed canal. Guilty? (`11-the-missed-canal`): MB2 and what missing it really costs. Being finished: do not post an older copy.
+8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Being finished: do not post an older copy.
+9. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers. Not ready: pictures still need fixes.
+10. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument. Not ready: pictures still need fixes.
+11. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans. Not ready: pictures still need fixes.
+12. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis. Being finished: do not post an older copy.
+13. Retreat or implant? (`05-retreat-or-implant`): retreat or implant. Not ready: pictures still need fixes.
+14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Being finished: do not post an older copy.
+15. One visit or two? (`07-one-visit-or-two`): one visit or two. Ready to post.
+16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Ready to post.
+17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Being finished: do not post an older copy.
+18. Tiny access, stronger tooth? (`12-small-access-stronger-tooth`): ninja access tested. Not ready: pictures still need fixes.
+19. Cold or EPT? (`09-cold-or-ept`): cold or EPT. Being finished: do not post an older copy.
+20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
+21. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus. Not ready: pictures still need fixes.
+22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Being finished: do not post an older copy.
+23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Being finished: do not post an older copy.
+24. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up. Being finished: do not post an older copy.
+25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Ready to post.
+26. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait. Not ready: pictures still need fixes.
+27. Looks short. Already through. (`01-where-canal-ends`): where the canal ends. Not ready: pictures still need fixes.
+28. Patency: help or harm? (`32-patency-or-not`): patency. Not ready: pictures still need fixes.
+29. Bigger apex, better healing? (`35-how-big-should-the-apex-be`): apical size. Being finished: do not post an older copy.
+30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Being finished: do not post an older copy.
+31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
+32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
+33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Being finished: do not post an older copy.
+34. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle. Being finished: do not post an older copy.
+35. Cyst or granuloma? (`29-cyst-or-granuloma`): cyst or granuloma. Not ready: pictures still need fixes.
+36. Yellow. Closed. Probably alive. (`31-yellow-tooth-closed-canal`): calcified yellow tooth. Not ready: pictures still need fixes.
+37. Can a crown save it? (`25-good-crown-or-good-root-canal`): crown against root filling. Not ready: pictures still need fixes.
+38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Being finished: do not post an older copy.
+39. Villain or bystander? (`28-faecalis-villain-or-bystander`): E. faecalis. Not ready: pictures still need fixes.
+40. Filled lateral canal? Look inside. (`30-do-lateral-canals-matter`): lateral canals. Not ready: pictures still need fixes.
+41. Can lesions hurt the heart? (`15-apical-lesion-and-the-heart`): apical lesions and the heart. Not ready: pictures still need fixes.
 
 ## 01-where-canal-ends: Looks short. Already through.
 
-53 seconds. Caption 1709 of 2,200 characters.
+**Not ready: pictures still need fixes.** 52 seconds. Caption 1709 of 2,200 characters.
 
 ### Caption
 
@@ -110,7 +111,7 @@ Refs: ElAyouti, J Endod 2001. Williams, J Endod 2006. Chang, Restor Dent Endod 2
 
 ## 02-pulpotomy-or-root-canal: Pulpotomy or root canal?
 
-Caption 1810 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1810 of 2,200 characters.
 
 ### Caption
 
@@ -174,7 +175,7 @@ El Karim et al. (PROVE), Int Endod J 2026
 
 ## 03-antibiotics-or-not: One abscess, two answers
 
-Caption 1704 of 2,200 characters.
+**Not ready: pictures still need fixes.** 63 seconds. Caption 1704 of 2,200 characters.
 
 ### Caption
 
@@ -235,7 +236,7 @@ ADA Antibiotic Stewardship Decision Aid, 2026
 
 ## 04-how-long-can-the-crown-wait: Can the crown wait?
 
-Caption 1722 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1722 of 2,200 characters.
 
 ### Caption
 
@@ -297,7 +298,7 @@ AAE White Paper, Treatment Standards 2020
 
 ## 05-retreat-or-implant: Retreat or implant?
 
-58 seconds. Caption 1686 of 2,200 characters.
+**Not ready: pictures still need fixes.** 58 seconds. Caption 1686 of 2,200 characters.
 
 ### Caption
 
@@ -362,7 +363,7 @@ Mota de Almeida et al., J Dent 2027 (online 2026)
 
 ## 06-craze-crack-or-split: Craze, crack or split?
 
-57 seconds. Caption 1651 of 2,200 characters.
+**Not ready: pictures still need fixes.** 57 seconds. Caption 1651 of 2,200 characters.
 
 ### Caption
 
@@ -430,7 +431,7 @@ Davis, Shariff, J Endod 2019
 
 ## 07-one-visit-or-two: One visit or two?
 
-57 seconds. Caption 1758 of 2,200 characters.
+**Ready to post.** 57 seconds. Caption 1758 of 2,200 characters.
 
 ### Caption
 
@@ -491,7 +492,7 @@ Tsai and Kim, J Endod 2026
 
 ## 08-do-root-canals-make-teeth-brittle: Brittle after a root canal?
 
-62 seconds. Caption 1669 of 2,200 characters.
+**Being finished: do not post an older copy.** 62 seconds. Caption 1669 of 2,200 characters.
 
 ### Caption
 
@@ -547,7 +548,7 @@ Abu-Awwad et al. J Dent 2025
 
 ## 09-cold-or-ept: Cold or EPT?
 
-Caption 1712 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1712 of 2,200 characters.
 
 ### Caption
 
@@ -618,7 +619,7 @@ Afkhami, J Dent 2026
 
 ## 10-ibuprofen-or-opioid: Ibuprofen or opioid?
 
-63 seconds. Caption 1711 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1711 of 2,200 characters.
 
 ### Caption
 
@@ -681,7 +682,7 @@ Mungia et al. JADA 2026
 
 ## 11-the-missed-canal: Missed canal. Guilty?
 
-54 seconds. Caption 1638 of 2,200 characters.
+**Being finished: do not post an older copy.** 54 seconds. Caption 1638 of 2,200 characters.
 
 ### Caption
 
@@ -741,7 +742,7 @@ Refs: León-López, J Clin Med 2025. Martins, J Endod 2026. Fadhil, Eur Endod J 
 
 ## 12-small-access-stronger-tooth: Tiny access, stronger tooth?
 
-Caption 1737 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1737 of 2,200 characters.
 
 ### Caption
 
@@ -804,7 +805,7 @@ AAE Treatment Standards 2019
 
 ## 13-hypochlorite-accident: Rinse or draw back?
 
-59 seconds. Caption 1702 of 2,200 characters.
+**Not ready: pictures still need fixes.** 59 seconds. Caption 1702 of 2,200 characters.
 
 ### Caption
 
@@ -867,7 +868,7 @@ Peters et al., AAE Communique 2026
 
 ## 14-tooth-or-sinus: Sinus or tooth?
 
-Caption 1822 of 2,200 characters.
+**Not ready: pictures still need fixes.** 63 seconds. Caption 1822 of 2,200 characters.
 
 ### Caption
 
@@ -938,7 +939,7 @@ Szczurowski, J Clin Med 2025
 
 ## 15-apical-lesion-and-the-heart: Can lesions hurt the heart?
 
-59 seconds. Caption 1862 of 2,200 characters.
+**Not ready: pictures still need fixes.** 59 seconds. Caption 1862 of 2,200 characters.
 
 ### Caption
 
@@ -1018,7 +1019,7 @@ Lyra et al., ScientificWorldJournal 2026
 
 ## 16-lesion-still-there: Still there. Retreat?
 
-52 seconds. Caption 1743 of 2,200 characters.
+**Not ready: pictures still need fixes.** 52 seconds. Caption 1743 of 2,200 characters.
 
 ### Caption
 
@@ -1084,7 +1085,7 @@ Cardinali et al., Clin Oral Investig 2026
 
 ## 17-pull-it-fix-it-put-it-back: Pull it, put it back?
 
-56 seconds. Caption 1581 of 2,200 characters.
+**Not ready: pictures still need fixes.** 56 seconds. Caption 1581 of 2,200 characters.
 
 ### Caption
 
@@ -1138,7 +1139,7 @@ Refs: Zhang B et al. BMC Oral Health 2025. Torabinejad M et al. J Endod 2015. Du
 
 ## 18-can-a-pulp-grow-back: Can a pulp grow back?
 
-Caption 1752 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1752 of 2,200 characters.
 
 ### Caption
 
@@ -1193,7 +1194,7 @@ Refs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence
 
 ## 19-ice-cold-saline: Ice-cold rinse, less pain?
 
-55 seconds. Caption 1641 of 2,200 characters.
+**Being finished: do not post an older copy.** 55 seconds. Caption 1641 of 2,200 characters.
 
 ### Caption
 
@@ -1254,7 +1255,7 @@ Bashir AF et al. Aust Endod J 2025
 
 ## 20-who-gets-a-flare-up: Who gets a flare-up?
 
-Caption 1892 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1892 of 2,200 characters.
 
 ### Caption
 
@@ -1315,7 +1316,7 @@ AAE antibiotic guidance 2017
 
 ## 21-bioceramic-or-resin: Bioceramic or resin?
 
-61 seconds. Caption 1658 of 2,200 characters.
+**Not ready: pictures still need fixes.** 61 seconds. Caption 1658 of 2,200 characters.
 
 ### Caption
 
@@ -1390,7 +1391,7 @@ Spinelli et al., Odontology 2026
 
 ## 22-root-canal-while-pregnant: Root canal while pregnant?
 
-Caption 1819 of 2,200 characters.
+**Ready to post.** 57 seconds. Caption 1819 of 2,200 characters.
 
 ### Caption
 
@@ -1456,7 +1457,7 @@ ACOG Practice Advisory, 2025
 
 ## 23-one-percent-or-five: 1% or 5%?
 
-Caption 1540 of 2,200 characters.
+**Being finished: do not post an older copy.** 57 seconds. Caption 1540 of 2,200 characters.
 
 ### Caption
 
@@ -1522,7 +1523,7 @@ Dahlstrand Rudin et al., Int Endod J 2024
 
 ## 24-vertical-root-fracture: Fracture line. Intact root.
 
-Caption 1574 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1574 of 2,200 characters.
 
 ### Caption
 
@@ -1591,7 +1592,7 @@ Patel et al., Int Endod J 2022
 
 ## 25-good-crown-or-good-root-canal: Can a crown save it?
 
-Caption 1697 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1697 of 2,200 characters.
 
 ### Caption
 
@@ -1660,7 +1661,7 @@ Patel et al., J Dent 2026
 
 ## 26-sealer-puff: Sealer puff: badge of honor?
 
-Caption 1799 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1799 of 2,200 characters.
 
 ### Caption
 
@@ -1735,7 +1736,7 @@ Sinsareekul et al., J Dent 2026
 
 ## 27-perfect-root-canal-still-hurts: Perfect. Still hurts.
 
-Caption 1737 of 2,200 characters.
+**Not ready: pictures still need fixes.** 54 seconds. Caption 1737 of 2,200 characters.
 
 ### Caption
 
@@ -1798,7 +1799,7 @@ Sjögren et al., J Oral Rehabil 2026
 
 ## 28-faecalis-villain-or-bystander: Villain or bystander?
 
-Caption 1878 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1878 of 2,200 characters.
 
 ### Caption
 
@@ -1872,7 +1873,7 @@ Liu et al., Int Endod J 2025
 
 ## 29-cyst-or-granuloma: Cyst or granuloma?
 
-Caption 1852 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1852 of 2,200 characters.
 
 ### Caption
 
@@ -1942,7 +1943,7 @@ Barbosa et al., Clin Oral Investig 2026
 
 ## 30-do-lateral-canals-matter: Filled lateral canal? Look inside.
 
-Caption 1715 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1715 of 2,200 characters.
 
 ### Caption
 
@@ -1996,7 +1997,7 @@ Refs: Ricucci & Siqueira, J Endod 2010. Xu, J Endod 2019. Carpena, Int Endod J 2
 
 ## 31-yellow-tooth-closed-canal: Yellow. Closed. Probably alive.
 
-Caption 1764 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1764 of 2,200 characters.
 
 ### Caption
 
@@ -2059,7 +2060,7 @@ Krastl, Int Endod J 2026
 
 ## 32-patency-or-not: Patency: help or harm?
 
-Caption 1881 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1881 of 2,200 characters.
 
 ### Caption
 
@@ -2128,7 +2129,7 @@ Sabeti, Restor Dent Endod 2026
 
 ## 33-old-surgery-or-microsurgery: 59% vs 94%. Fair fight?
 
-Caption 1862 of 2,200 characters.
+**Being finished: do not post an older copy.** 65 seconds. Caption 1862 of 2,200 characters.
 
 ### Caption
 
@@ -2190,7 +2191,7 @@ Ko et al., Restor Dent Endod 2025
 
 ## 34-does-calcium-hydroxide-weaken-roots: Does calcium hydroxide weaken roots?
 
-Caption 1635 of 2,200 characters.
+**Being finished: do not post an older copy.** 55 seconds. Caption 1635 of 2,200 characters.
 
 ### Caption
 
@@ -2253,7 +2254,7 @@ Duggal et al. Eur Arch Paediatr Dent 2017
 
 ## 35-how-big-should-the-apex-be: Bigger apex, better healing?
 
-Caption 1744 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1744 of 2,200 characters.
 
 ### Caption
 
@@ -2315,7 +2316,7 @@ AAE Treatment Standards
 
 ## 36-move-a-wisdom-tooth: Move a wisdom tooth?
 
-58 seconds. Caption 1611 of 2,200 characters.
+**Ready to post.** 58 seconds. Caption 1611 of 2,200 characters.
 
 ### Caption
 
@@ -2364,7 +2365,7 @@ Refs: Lin PY et al. Int Endod J 2020. Wong J et al. Restor Dent Endod 2026. Luca
 
 ## 37-root-canal-or-extraction-which-hurts: Which hurts more?
 
-53 seconds. Caption 1669 of 2,200 characters.
+**Ready to post.** 53 seconds. Caption 1669 of 2,200 characters.
 
 ### Caption
 
@@ -2421,7 +2422,7 @@ Wigsten E et al. Acta Odontol Scand 2024
 
 ## 38-antibiotic-before-the-root-canal: Who needs the antibiotic?
 
-Caption 1893 of 2,200 characters.
+**Being finished: do not post an older copy.** 65 seconds. Caption 1893 of 2,200 characters.
 
 ### Caption
 
@@ -2490,7 +2491,7 @@ Fosbøl et al., Am Heart J 2026
 
 ## 39-hole-in-the-floor: Through the floor. Tooth lost?
 
-54 seconds. Caption 1675 of 2,200 characters.
+**Being finished: do not post an older copy.** Caption 1675 of 2,200 characters.
 
 ### Caption
 
@@ -2553,7 +2554,7 @@ Ang et al., J Endod 2026
 
 ## 40-do-root-canals-cause-cancer: Do root canals cause cancer?
 
-56 seconds. Caption 1895 of 2,200 characters.
+**Being finished: do not post an older copy.** 56 seconds. Caption 1895 of 2,200 characters.
 
 ### Caption
 
@@ -2615,3 +2616,64 @@ Ruan et al., BMC Med 2025
 - Ruan Z, Xie J, Yu J, Yin L, Nesheli DN, Ye W. The association between poor dental health and gastric cancer risk: a nationwide cohort and sibling-controlled study. BMC Med 2025;23(1):434. https://doi.org/10.1186/s12916-025-04273-x
 - Tandvårds- och läkemedelsförmånsverket (Dental and Pharmaceutical Benefits Agency, Sweden). TLVFS 2012:2, Bilaga 1, condition code 3051. https://husk.tlv.se/pdfs/2012_2.pdf
 - Curet M. No medical evidence that root canals cause cancer. PolitiFact, 5 August 2022. https://www.politifact.com/factchecks/2022/aug/05/instagram-posts/no-medical-evidence-root-canals-cause-cancer
+
+## 41-how-dry-before-obturation: How dry is dry?
+
+**Ready to post.** 52 seconds. Caption 1887 of 2,200 characters.
+
+### Caption
+
+```text
+How dry should a canal be before you fill it? Dry enough that a paper point comes out dry from working length. Then stop.
+
+Bioceramic sealers set with water, and a 2012 lab study found the strongest bond in slightly moist canals and the weakest in flooded ones. So should you leave a canal damp on purpose?
+
+A 2024 randomized trial tested that in upper premolars that were going to be extracted for orthodontics. With a bioceramic sealer and a single cone, canals dried with one paper point for 5 seconds had 13.1% voids a month later. Canals dried until a point came out dry had 2.3%, and the third point was always the last. The sealer reacted either way. Its instructions say the water it needs arrives through the dentinal tubules, so none has to be added.
+
+Drying harder isn't clearly better. In one lab study, ethanol gave an epoxy resin sealer a stronger bond than paper points did, and gave a bioceramic sealer a weaker one. Two other sealers showed no difference.
+
+If points keep coming out wet, wait. AAE treatment standards say canals should generally be filled only when they can be dried, and two published cases of persistently wet canals had infection inside and outside the root tip.
+
+Limits: 6 teeth per group in the void comparison, curves up to 20°, one month. A 2025 lab study found a much smaller difference. Voids aren't healing, and no trial was found that tests whether dryness changes healing. Other lab studies favored a slightly moist canal for some bioceramic sealers, so check the instructions for yours.
+
+Refs
+Nagas et al., J Endod 2012
+Ricucci et al., J Endod 2016
+AAE Treatment Standards, 2020
+Pelozo et al., J Endod 2023
+Sarrafan et al., Clin Exp Dent Res 2023
+EndoSequence BC Sealer instructions, Brasseler USA 2023
+Nawar et al., Clin Oral Investig 2024
+Yang et al., Front Dent Med 2025
+
+#endodontics #endoresident #rootcanal #obturation #dentalresident
+```
+
+### Check before posting
+
+- b5 rests on 6 teeth per group (Nawar 2024): EndoSequence BC, single cone, upper premolar canals with curvature of 20 degrees or less, one month in the mouth. 13.14% and 2.26% are shares of the canal volume.
+- b7: 'the third' describes that trial only. Don't turn it into 'three points are enough'.
+- b2: the 2012 lab study recommends leaving canals slightly moist, which is the opposite of the trial's advice. The video says so. Read as an abstract.
+- b9: no trial linking dryness to healing was found in PubMed or ClinicalTrials.gov on 28 Dec 2026. That is a search result, not proof that none exists.
+- Some makers warn against over-drying (BioRoot: 'dry without totally dehydrating the root canal'; Bio-C: 'without over-drying'). Check the instructions for the sealer you use.
+- Nawar 2024 was registered in March 2023, after the study ended in December 2022 (NCT05808062), and its one operator wasn't blinded. The registry gives 3 seconds for the damp protocol; the paper gives 5.
+- Expect two objections in the comments. A 2014 lab study found that iRoot SP, the same sealer as EndoSequence BC, bonded better after one paper point than after three to five (Taşdemir). A 1990 lab study advised two to three more points and alcohol after the canal seems dry (Petschelt). Neither measured filling quality or healing.
+- A 2025 lab micro-CT study found a much smaller gap: 7.3% voids dry, 8.6% after two points, 10.1% flooded (Yang). Don't say that damp canals fail: a 2025 single-arm study left canals slightly moist and reported 97% clinical success at 12 months, without a comparison group (Zhekov).
+- Read as abstracts only: Nagas 2012, Ricucci 2016, Pelozo 2023, Petschelt 1990. The AAE link refused an automated check: open it once by hand.
+
+### Sources
+
+- Nagas E, Uyanik MO, Eymirli A, Cehreli ZC, Vallittu PK, Lassila LV, Durmaz V. Dentin moisture conditions affect the adhesion of root canal sealers. J Endod 2012;38(2):240-4. https://doi.org/10.1016/j.joen.2011.09.027
+- Brasseler USA. EndoSequence BC Sealer and BC Sealer HiFlow, Instructions for Use. IFU 4608 Rev 11.0, 15 May 2023. https://media.brasselerusa.com/userfiles/IFU%2CManuals%2CBrochures/IFU%204608%20BC%20SEALER-HIFLOW%20REV%2011%20EN.pdf
+- Nawar NN, Elashiry MM, El Banna A, Saber SM, Schäfer E. Ex-vivo evaluation of clinically-set hydraulic sealers used with different canal dryness protocols and obturation techniques: a randomized clinical trial. Clin Oral Investig 2024;28(11):612. https://doi.org/10.1007/s00784-024-06006-5
+- Sarrafan A, Soleymani A, Bagheri Chenari T, Seyedmajidi S. Comparison of push-out bond strength of endodontic sealers after root canal drying with different techniques. Clin Exp Dent Res 2023;9(2):314-21. https://doi.org/10.1002/cre2.720
+- American Association of Endodontists. AAE White Paper: Treatment Standards. Copyright 2020. https://www.aae.org/specialty/wp-content/uploads/sites/2/2018/04/TreatmentStandards_WhitePaper_v1.pdf
+- Ricucci D, Candeiro GT, Bugea C, Siqueira JF. Complex Apical Intraradicular Infection and Extraradicular Mineralized Biofilms as the Cause of Wet Canals and Treatment Failure: Report of 2 Cases. J Endod 2016;42(3):509-15. https://doi.org/10.1016/j.joen.2015.12.014
+- Pelozo LL, Souza-Gabriel AE, Alves Dos Santos GN, Camargo RV, Lopes-Olhê FC, Sousa-Neto MD, Mazzi-Chaves JF. Canal Drying Protocols to Use with Calcium Silicate-based Sealer: Effect on Bond Strength and Adhesive Interface. J Endod 2023;49(9):1154-60. https://doi.org/10.1016/j.joen.2023.07.015
+- Yang J, Xu X, Zhang J, Que K. The effect of moisture conditions and canal morphologies on the filling quality of iRoot SP with single-cone technique in root canals: an ex-vivo study. Front Dent Med 2025;6:1523297. https://doi.org/10.3389/fdmed.2025.1523297
+- Serefoglu B, Miçooğulları Kurt S, Kandemir Demirci G, Kaval ME, Çalışkan MK. A prospective cohort study evaluating the outcome of root canal retreatment in symptomatic mandibular first molars with periapical lesions. Int Endod J 2021;54(12):2173-83. https://doi.org/10.1111/iej.13631
+- Szczurowski P, Gronkiewicz K, Czopik B. Factors Influencing the Healing of Maxillary Sinusitis of Endodontic Origin After Non-Surgical Endodontic Treatment. J Clin Med 2025;14(19):6778. https://doi.org/10.3390/jcm14196778
+- Zhekov K, Stefanova V. Clinical and Radiographic Outcomes of Root Canal Obturation with Hydraulic Condensation and Tricalcium Silicate Bioceramic Sealer: A 12-Month Observational Study on Periapical Healing. J Funct Biomater 2025;16(11):412. https://doi.org/10.3390/jfb16110412
+- Taşdemir T, Er K, Çelik D, Tahan E, Serper A, Ceyhanli KT, Yeşilyurt C. Bond strength of calcium silicate-based sealers to dentine dried with different techniques. Med Princ Pract 2014;23(4):373-6. https://doi.org/10.1159/000362619
+- Petschelt A. Drying of root canals [in German]. Dtsch Zahnarztl Z 1990;45(4):222-6. https://pubmed.ncbi.nlm.nih.gov/2257832/
+- Wang JS, Bai W, Wang Y, Liang YH. Effect of different dentin moisture on the push-out strength of bioceramic root canal sealer. J Dent Sci 2023;18(1):129-34. https://doi.org/10.1016/j.jds.2022.06.025
