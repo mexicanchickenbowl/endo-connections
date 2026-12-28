@@ -10,10 +10,10 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 2. Rinse or draw back? (`13-hypochlorite-accident`): an emergency every dentist fears, with the first steps. Not ready: pictures still need fixes.
 3. Pulpotomy or root canal? (`02-pulpotomy-or-root-canal`): guideline against trial, like the deep caries reel. Being finished: do not post an older copy.
 4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Ready to post.
-5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Being finished: do not post an older copy.
+5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Ready to post.
 6. Bioceramic or resin? (`21-bioceramic-or-resin`): bioceramic against resin, another obturation debate. Not ready: pictures still need fixes.
 7. Missed canal. Guilty? (`11-the-missed-canal`): MB2 and what missing it really costs. Being finished: do not post an older copy.
-8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Being finished: do not post an older copy.
+8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Ready to post.
 9. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers. Not ready: pictures still need fixes.
 10. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument. Not ready: pictures still need fixes.
 11. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans. Not ready: pictures still need fixes.
@@ -28,7 +28,7 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
 21. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus. Not ready: pictures still need fixes.
 22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Being finished: do not post an older copy.
-23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Being finished: do not post an older copy.
+23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Ready to post.
 24. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up. Being finished: do not post an older copy.
 25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Ready to post.
 26. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait. Not ready: pictures still need fixes.
@@ -363,7 +363,7 @@ Mota de Almeida et al., J Dent 2027 (online 2026)
 
 ## 06-craze-crack-or-split: Craze, crack or split?
 
-**Not ready: pictures still need fixes.** 57 seconds. Caption 1651 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1651 of 2,200 characters.
 
 ### Caption
 
@@ -619,7 +619,7 @@ Afkhami, J Dent 2026
 
 ## 10-ibuprofen-or-opioid: Ibuprofen or opioid?
 
-**Being finished: do not post an older copy.** Caption 1711 of 2,200 characters.
+**Ready to post.** 63 seconds. Caption 1711 of 2,200 characters.
 
 ### Caption
 
@@ -868,7 +868,7 @@ Peters et al., AAE Communique 2026
 
 ## 14-tooth-or-sinus: Sinus or tooth?
 
-**Not ready: pictures still need fixes.** 63 seconds. Caption 1822 of 2,200 characters.
+**Not ready: pictures still need fixes.** Caption 1822 of 2,200 characters.
 
 ### Caption
 
@@ -1139,7 +1139,7 @@ Refs: Zhang B et al. BMC Oral Health 2025. Torabinejad M et al. J Endod 2015. Du
 
 ## 18-can-a-pulp-grow-back: Can a pulp grow back?
 
-**Being finished: do not post an older copy.** Caption 1752 of 2,200 characters.
+**Being finished: do not post an older copy.** 63 seconds. Caption 1752 of 2,200 characters.
 
 ### Caption
 
@@ -2129,7 +2129,7 @@ Sabeti, Restor Dent Endod 2026
 
 ## 33-old-surgery-or-microsurgery: 59% vs 94%. Fair fight?
 
-**Being finished: do not post an older copy.** 65 seconds. Caption 1862 of 2,200 characters.
+**Ready to post.** 65 seconds. Caption 1862 of 2,200 characters.
 
 ### Caption
 
@@ -2191,7 +2191,7 @@ Ko et al., Restor Dent Endod 2025
 
 ## 34-does-calcium-hydroxide-weaken-roots: Does calcium hydroxide weaken roots?
 
-**Being finished: do not post an older copy.** 55 seconds. Caption 1635 of 2,200 characters.
+**Being finished: do not post an older copy.** 56 seconds. Caption 1635 of 2,200 characters.
 
 ### Caption
 
@@ -2491,7 +2491,7 @@ Fosbøl et al., Am Heart J 2026
 
 ## 39-hole-in-the-floor: Through the floor. Tooth lost?
 
-**Being finished: do not post an older copy.** Caption 1675 of 2,200 characters.
+**Being finished: do not post an older copy.** 56 seconds. Caption 1675 of 2,200 characters.
 
 ### Caption
 
@@ -2554,7 +2554,7 @@ Ang et al., J Endod 2026
 
 ## 40-do-root-canals-cause-cancer: Do root canals cause cancer?
 
-**Being finished: do not post an older copy.** 56 seconds. Caption 1895 of 2,200 characters.
+**Ready to post.** 56 seconds. Caption 1895 of 2,200 characters.
 
 ### Caption
 
