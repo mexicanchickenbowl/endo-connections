@@ -20,7 +20,7 @@ function load(cover){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f)));co
  if(fs.existsSync(tf))timing=J('timing.json');else{ // estimate until the narration exists
   let t=.35;timing={estimated:true,beats:script.beats.map(b=>{const w=b.say.split(/\s+/),d=w.length/2.55+.25,t0=t,L=w.map(q=>q.length+3),S=L.reduce((a,c)=>a+c,0);let u=t0;const words=w.map((q,i)=>{const e=u+d*L[i]/S,r={w:q,t0:u,t1:e-.03};u=e;return r});t+=d+.28;return{id:b.id,t0,t1:t0+d,words}})};timing.duration=t+1.5}
  const S=new T.Scene({script,timing,dir});S.seed=+(slug.match(/\d+/)||[1])[0];require(path.join(dir,'scene.js'))(S,T);
- if(cover){const b0=script.beats[0].id;script.beats.forEach((b,i)=>{b.headline=i?null:(script.cover_headline||b.headline)});const o=S.hl[b0]||{};S.hl={...S.hl,[b0]:{...o,text:undefined,gold:undefined,sub:script.cover_sub||o.sub,off:false}}}
+ if(cover){const b0=script.beats[0].id;script.beats.forEach((b,i)=>{b.headline=i?null:(script.cover_headline||b.headline)});const o=S.hl[b0]||{};S.hl={...S.hl,[b0]:{...o,text:undefined,gold:undefined,sub:script.cover_sub||o.sub,off:false,y:(o.y??404)+32}};S._cover=true}
  S.furniture();return S}
 function cover(){const S=load(true),c=createCanvas(1080,1920);S.render(c.getContext('2d'),S.coverAt??Math.max(1.4,S.T.beats[0].t1-.2),{cover:true});jpg(c,path.join(out,'cover.jpg'),93);console.log(path.join(out,'cover.jpg'))}
 const jpg=(c,f,q=88)=>fs.writeFileSync(f,c.toBuffer('image/jpeg',q));
