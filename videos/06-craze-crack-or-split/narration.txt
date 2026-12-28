@@ -1,0 +1,10 @@
+00.4  A line crosses a molar. Craze line, cracked tooth or split tooth?
+05.5  The AAE describes five longitudinal fractures. Fractured cusp and vertical root fracture are the other two.
+12.2  A craze line stays in enamel. Under transillumination the whole crown lights up.
+17.7  It causes no pain and needs no treatment.
+21.2  A cracked tooth is an incomplete fracture, from the crown toward the root.
+26.7  The crack blocks transmitted light. Bite tests, staining and a narrow probing depth help find it.
+33.4  Under wedging, the segments do not move.
+36.5  Cover the cusps. Add root canal treatment only if the pulpal diagnosis calls for it.
+42.8  A split tooth is a complete fracture. Under wedging, the segments separate.
+47.9  It cannot be saved intact. A deep split means extraction.

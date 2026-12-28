@@ -1,0 +1,9 @@
+00.4  A patient presents with tooth pain or swelling. Does this patient need an antibiotic?
+06.3  The ADA guideline for immunocompetent adults starts with the diagnosis.
+10.6  Symptomatic irreversible pulpitis is inflammation, not infection. Antibiotics are not recommended.
+16.1  The same holds for symptomatic apical periodontitis: treat the tooth, no antibiotic.
+21.2  A localized apical abscess, with treatment available: drain and treat the tooth. No antibiotic.
+27.5  Fever, malaise, lymph node involvement or spreading swelling change the answer.
+32.6  Then prescribe an antibiotic alongside urgent treatment, never in place of it.
+37.7  Trial evidence is low to very low certainty. Benefit looks negligible; potential harms are large.
+44.0  Diagnose first and treat the tooth. Add an antibiotic only for systemic or spreading infection.

@@ -1,0 +1,77 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Does this patient need antibiotics?</title>
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+@keyframes pill-in{from{opacity:0;translate:420px 0}to{opacity:1;translate:0 0}}
+@keyframes pill-away{to{translate:520px 0}}
+@keyframes pill-back{from{translate:520px 0}to{translate:0 0}}
+.pill{animation:pill-in .8s cubic-bezier(.2,.8,.2,1) 2.4s both,pill-away .6s ease-in 11.4s forwards,pill-back .8s cubic-bezier(.2,.8,.2,1) 32.8s forwards,pill-away .6s ease-in 43.7s forwards}
+</style></head><body>
+<div class="frame" data-duration="51">
+
+<svg class="layer stage" viewBox="0 0 1080 1920">
+ <g class="sheet a rise" style="--at:.2s;--dur:.9s"><path fill="#3f73c4" d="M-40,930 C200,860 380,950 560,905 S900,850 1120,915 V2000 H-40Z"/></g>
+ <g class="sheet a rise" style="--at:.5s;--dur:.9s"><path fill="#2a54a0" d="M-40,1050 C160,990 330,1080 540,1030 S880,970 1120,1040 V2000 H-40Z"/></g>
+
+ <!-- swelling: localized abscess, then spreading -->
+ <g class="sheet a pop" style="--at:28.1s;--dur:1.2s;--out:37.4s"><ellipse fill="#d99a1f" cx="590" cy="1235" rx="235" ry="108"/></g>
+ <g class="sheet a pop" style="--at:27.7s;--dur:.9s;--out:37.4s"><circle fill="#e08a2c" cx="465" cy="1252" r="104"/></g>
+ <g class="sheet-s a pop" style="--at:21.8s;--out:37.4s"><circle fill="#f2bf47" cx="458" cy="1262" r="56"/></g>
+
+ <!-- tooth -->
+ <g class="a fall" style="--at:.9s;--dur:1.1s"><g transform="translate(-50,0)">
+  <g class="sheet"><path fill="#f6efdd" d="M250,700 Q250,640 310,640 Q360,640 420,670 Q480,640 530,640 Q590,640 590,700 Q595,800 565,880 Q560,1050 520,1240 Q505,1270 490,1240 Q470,1100 450,980 Q420,940 390,980 Q370,1100 350,1240 Q335,1270 320,1240 Q280,1050 275,880 Q245,800 250,700Z"/></g>
+  <g class="sheet-s"><path fill="#fffdf6" d="M250,700 Q250,640 310,640 Q360,640 420,670 Q480,640 530,640 Q590,640 590,700 Q593,760 585,800 Q420,735 255,800 Q247,760 250,700Z"/></g>
+  <path fill="#8fb3e6" d="M335,815 Q420,790 505,815 Q518,870 503,905 Q499,1050 508,1222 L496,1226 Q478,1050 470,935 Q420,905 370,935 Q362,1050 344,1226 L332,1222 Q341,1050 337,905 Q322,870 335,815Z"/>
+  <path class="a fade" style="--at:10.8s;--dur:.9s" fill="#e08a2c" d="M335,815 Q420,790 505,815 Q518,870 503,905 Q499,1050 508,1222 L496,1226 Q478,1050 470,935 Q420,905 370,935 Q362,1050 344,1226 L332,1222 Q341,1050 337,905 Q322,870 335,815Z"/>
+  <path class="a fade" style="--at:21.4s;--dur:.9s" fill="#14213f" d="M335,815 Q420,790 505,815 Q518,870 503,905 Q499,1050 508,1222 L496,1226 Q478,1050 470,935 Q420,905 370,935 Q362,1050 344,1226 L332,1222 Q341,1050 337,905 Q322,870 335,815Z"/>
+  <g class="sheet-s a fall" style="--at:44.3s;--dur:.9s"><path fill="#f2bf47" d="M335,815 Q420,790 505,815 Q518,870 503,905 Q499,1050 508,1222 L496,1226 Q478,1050 470,935 Q420,905 370,935 Q362,1050 344,1226 L332,1222 Q341,1050 337,905 Q322,870 335,815Z"/></g>
+ </g></g>
+
+ <!-- capsule -->
+ <g class="pill"><g transform="translate(800,745) rotate(-18)"><g class="sheet-s">
+  <path fill="#fffdf6" d="M-125,0 a50,50 0 0 1 50,-50 H0 V50 H-75 a50,50 0 0 1 -50,-50Z"/>
+  <path fill="#f2bf47" d="M0,-50 H75 a50,50 0 0 1 0,100 H0Z"/>
+ </g></g></g>
+</svg>
+
+<svg class="layer over" viewBox="0 0 1080 1920">
+ <path class="lead a draw" pathLength="1" style="--at:11.4s;--out:20.9s" d="M372,858 Q470,960 560,1030"/>
+ <circle class="dot a pop" style="--at:11.2s;--out:20.9s" cx="370" cy="856" r="15"/>
+ <circle class="dot a pop" style="--at:16.3s;--out:20.9s" cx="452" cy="1240" r="15"/>
+</svg>
+
+<h1 class="txt a rise" style="--at:.1s;--out:10.3s">Does this patient need antibiotics?</h1>
+<h1 class="txt a rise" style="--at:10.6s;--out:20.9s">Pulpitis: no antibiotics</h1>
+<h1 class="txt a rise" style="--at:21.2s;--out:27.2s">Localized abscess: treat the tooth</h1>
+<h1 class="txt a rise" style="--at:27.5s;--out:37.4s">Systemic signs: add antibiotics</h1>
+<h1 class="txt a rise" style="--at:37.7s">Treat the tooth first</h1>
+
+<div class="txt tag gold a drop" style="left:690px;top:850px;--r:2deg;--at:3.1s;--out:10.3s">Antibiotic?</div>
+<div class="txt tag a drop" style="left:556px;top:1000px;--r:-2deg;--at:11.7s;--out:20.9s">Inflamed pulp</div>
+<div class="txt tag navy a drop" style="left:640px;top:720px;--r:2deg;--at:13.4s;--out:20.9s">No antibiotic</div>
+<div class="txt tag a drop" style="left:500px;top:1212px;--r:1.5deg;--at:16.6s;--out:20.9s">Apical periodontitis</div>
+
+<div class="txt tag gold a drop" style="left:540px;top:1222px;--r:-2deg;--at:22.3s;--out:27.2s">Localized abscess</div>
+<div class="txt tag navy a drop" style="left:620px;top:720px;--r:2deg;--at:24.2s;--out:27.2s">Drain and treat<small>no antibiotic added</small></div>
+
+<div class="txt tag a drop" style="left:600px;top:638px;--r:-3deg;--at:28.2s;--out:32.3s">Fever</div>
+<div class="txt tag a drop" style="left:770px;top:724px;--r:2deg;--at:28.8s;--out:32.3s">Malaise</div>
+<div class="txt tag a drop" style="left:600px;top:814px;--r:-1.5deg;--at:29.5s;--out:32.3s">Lymph nodes</div>
+<div class="txt tag a drop" style="left:550px;top:912px;--r:1.5deg;--at:30.3s;--out:32.3s">Spreading swelling</div>
+<div class="txt tag gold a drop" style="left:528px;top:858px;--r:2deg;--at:33.6s;--out:37.4s">Plus urgent treatment</div>
+<div class="txt tag a drop" style="left:590px;top:850px;--r:-2deg;--at:38.3s;--out:43.7s">Low to very low<small>certainty of evidence</small></div>
+
+<p class="txt cap a fade" style="--at:.4s;--out:6s">A patient presents with tooth pain or swelling. Does this patient need an antibiotic?</p>
+<p class="txt cap a fade" style="--at:6.3s;--out:10.3s">The ADA guideline for immunocompetent adults starts with the diagnosis.</p>
+<p class="txt cap a fade" style="--at:10.6s;--out:15.8s">Symptomatic irreversible pulpitis is inflammation, not infection. Antibiotics are not recommended.</p>
+<p class="txt cap a fade" style="--at:16.1s;--out:20.9s">The same holds for symptomatic apical periodontitis: treat the tooth, no antibiotic.</p>
+<p class="txt cap a fade" style="--at:21.2s;--out:27.2s">A localized apical abscess, with treatment available: drain and treat the tooth. No antibiotic.</p>
+<p class="txt cap a fade" style="--at:27.5s;--out:32.3s">Fever, malaise, lymph node involvement or spreading swelling change the answer.</p>
+<p class="txt cap a fade" style="--at:32.6s;--out:37.4s">Then prescribe an antibiotic alongside urgent treatment, never in place of it.</p>
+<p class="txt cap a fade" style="--at:37.7s;--out:43.7s">Trial evidence is low to very low certainty. Benefit looks negligible; potential harms are large.</p>
+<p class="txt cap a fade" style="--at:44s">Diagnose first and treat the tooth. Add an antibiotic only for systemic or spreading infection.</p>
+<p class="txt src a fade" style="--at:6.3s;--out:27.2s">Lockhart et al., JADA 2019. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:27.5s">Lockhart, JADA 2019. Segura-Egea, Int Endod J 2018. Schematic, not to scale.</p>
+
+<script src="../kit/kit.js"></script>
+</div></body></html>

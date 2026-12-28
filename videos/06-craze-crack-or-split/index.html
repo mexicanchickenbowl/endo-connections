@@ -1,0 +1,113 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Craze line, cracked tooth or split tooth?</title>
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+/* split: the smaller segment hinges away from the rest of the tooth */
+@keyframes seg-open{to{translate:36px 4px;rotate:6deg}}
+.segR{transform-box:view-box;transform-origin:508px 1105px;animation:seg-open 1.3s cubic-bezier(.3,.1,.2,1) 45s both}
+@keyframes wedge-push{to{translate:0 22px}}
+.push{animation:wedge-push 1.1s cubic-bezier(.3,.1,.2,1) 45s both}
+@keyframes nudge{0%,100%{translate:0 0}50%{translate:0 9px}}
+.nudge{animation:nudge .8s ease-in-out 34.3s 2}
+</style></head><body>
+<div class="frame" data-duration="53.5">
+
+<svg class="layer stage" viewBox="0 0 1080 1920">
+ <defs>
+  <g id="tooth">
+   <path fill="#0b1530" stroke="#0b1530" stroke-width="22" stroke-linejoin="round" d="M270,930 C225,880 225,790 262,728 Q290,690 325,712 L400,750 L475,712 Q510,690 538,728 C575,790 575,880 530,930 C520,1080 470,1260 425,1320 Q400,1345 375,1320 C330,1260 280,1080 270,930Z"/>
+   <path fill="#f6efdd" d="M270,930 C225,880 225,790 262,728 Q290,690 325,712 L400,750 L475,712 Q510,690 538,728 C575,790 575,880 530,930 C520,1080 470,1260 425,1320 Q400,1345 375,1320 C330,1260 280,1080 270,930Z"/>
+   <path fill="#8fb3e6" d="M270,930 C225,880 225,790 262,728 Q290,690 325,712 L400,750 L475,712 Q510,690 538,728 C575,790 575,880 530,930 L510,902 C532,868 528,802 503,768 Q493,754 475,764 L400,802 L325,764 Q307,754 297,768 C272,802 268,868 290,902Z"/>
+   <path fill="#14213f" d="M348,905 Q350,858 368,852 L392,866 L414,852 Q428,858 430,905 C426,1050 412,1220 404,1290 Q400,1300 396,1290 C386,1220 352,1050 348,905Z"/>
+  </g>
+  <path id="crown" d="M270,930 C225,880 225,790 262,728 Q290,690 325,712 L400,750 L475,712 Q510,690 538,728 C575,790 575,880 530,930Z"/>
+  <clipPath id="cL"><path d="M100,600 H400 V750 L412,810 L432,870 L452,940 L470,1010 L488,1070 L508,1105 H700 V1400 H100Z"/></clipPath>
+  <clipPath id="cR"><path d="M400,600 V750 L412,810 L432,870 L452,940 L470,1010 L488,1070 L508,1105 H700 V600Z"/></clipPath>
+ </defs>
+
+ <!-- bone -->
+ <g class="sheet a rise" style="--at:.2s;--dur:.9s"><path fill="#3f73c4" d="M-40,1030 C200,960 380,1050 560,1000 S900,950 1120,1010 V2000 H-40Z"/></g>
+ <g class="sheet a rise" style="--at:.5s;--dur:.9s"><path fill="#2a54a0" d="M-40,1160 C160,1100 330,1190 540,1140 S880,1080 1120,1150 V2000 H-40Z"/></g>
+
+ <!-- transillumination light -->
+ <g class="sheet-s a from-l" style="--at:14.4s;--out:33.1s"><rect x="28" y="800" width="150" height="58" rx="10" fill="#cfdff5"/><path fill="#f2bf47" d="M178,790 L220,808 V850 L178,868Z"/></g>
+
+ <!-- tooth, proximal view -->
+ <g class="a fall" style="--at:.9s;--dur:1.1s"><g class="sheet">
+  <g class="a fade" style="--at:0s;--dur:.01s;--out:45s"><use href="#tooth"/></g>
+  <g class="a fade" style="--at:44.95s;--dur:.05s">
+   <use href="#tooth" clip-path="url(#cL)"/>
+   <g class="segR"><use href="#tooth" clip-path="url(#cR)"/></g>
+  </g>
+  <!-- light: whole crown, then blocked at the crack -->
+  <use href="#crown" class="a fade" style="--at:15.2s;--out:20.9s" fill="#f2bf47" fill-opacity=".62"/>
+  <use href="#crown" class="a fade" style="--at:27s;--out:33.1s" fill="#f2bf47" fill-opacity=".62" clip-path="url(#cL)"/>
+  <use href="#crown" class="a fade" style="--at:27s;--out:33.1s" fill="#14213f" fill-opacity=".3" clip-path="url(#cR)"/>
+  <!-- craze line, crack, split -->
+  <path class="a draw" pathLength="1" style="--at:1.9s;--out:45s" fill="none" stroke="#14213f" stroke-width="9" stroke-linecap="round" d="M400,752 L401,798"/>
+  <path class="a draw" pathLength="1" style="--at:21.6s;--dur:1.6s;--out:45s" fill="none" stroke="#14213f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M400,752 L412,810 L432,870 L452,940 L462,980"/>
+  <path class="a draw" pathLength="1" style="--at:43.1s;--dur:1s;--out:45s" fill="none" stroke="#14213f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M462,980 L470,1010 L488,1070 L508,1105"/>
+ </g></g>
+
+ <!-- cuspal coverage -->
+ <g class="sheet a fall" style="--at:36.9s;--dur:.9s;--out:42.5s"><path fill="#fffdf6" d="M256,944 C203,886 206,778 250,712 Q288,664 332,694 L400,728 L468,694 Q512,664 550,712 C594,778 597,886 544,944Z"/></g>
+</svg>
+
+<svg class="layer over" viewBox="0 0 1080 1920">
+ <path class="lead a draw" pathLength="1" style="--at:2.5s;--out:5.2s" d="M636,790 Q520,800 420,778"/>
+ <path class="lead a draw" pathLength="1" style="--at:13.1s;--out:20.9s" d="M636,740 Q520,735 420,772"/>
+ <path class="lead a draw" pathLength="1" style="--at:23.3s;--out:26.4s" d="M466,984 Q540,1000 630,980"/>
+ <circle class="dot a pop" style="--at:23.1s;--out:26.4s" cx="464" cy="982" r="14"/>
+ <!-- wedge -->
+ <g class="a fall" style="--at:33.5s;--out:36.2s"><g class="nudge"><g class="sheet-s"><path fill="#f2bf47" d="M366,628 H434 L400,746Z"/></g></g></g>
+ <g class="a fall" style="--at:44.1s"><g class="push"><g class="sheet-s"><path fill="#f2bf47" d="M366,628 H434 L400,746Z"/></g></g></g>
+</svg>
+
+<h1 class="txt a rise" style="--at:.1s;--out:11.9s">Craze, crack or split?</h1>
+<h1 class="txt a rise" style="--at:12.2s;--out:20.9s">Craze line: enamel only</h1>
+<h1 class="txt a rise" style="--at:21.2s;--out:42.5s">Cracked tooth: incomplete</h1>
+<h1 class="txt a rise" style="--at:42.8s">Split tooth: complete</h1>
+
+<!-- intro -->
+<div class="txt tag gold a drop" style="left:640px;top:752px;--r:-2deg;--at:2.8s;--out:5.2s">How deep?</div>
+<div class="txt tag gold a drop" style="left:620px;top:650px;--r:-2deg;--at:5.9s;--out:11.9s">Craze line</div>
+<div class="txt tag a drop" style="left:632px;top:750px;--r:1.5deg;--at:6.5s;--out:11.9s">Fractured cusp</div>
+<div class="txt tag gold a drop" style="left:616px;top:850px;--r:-1deg;--at:7.1s;--out:11.9s">Cracked tooth</div>
+<div class="txt tag gold a drop" style="left:634px;top:950px;--r:2deg;--at:7.7s;--out:11.9s">Split tooth</div>
+<div class="txt tag a drop" style="left:620px;top:1050px;--r:-1.5deg;--at:8.3s;--out:11.9s">Vertical root<br>fracture</div>
+
+<!-- craze line -->
+<div class="txt tag a drop" style="left:634px;top:700px;--r:-2deg;--at:13.4s;--out:20.9s">Enamel only</div>
+<div class="txt tag a drop" style="left:620px;top:850px;--r:1.5deg;--at:15.6s;--out:20.9s">Whole crown<small>lights up</small></div>
+<div class="txt tag gold a drop" style="left:640px;top:1030px;--r:-1.5deg;--at:18.1s;--out:20.9s">No treatment</div>
+
+<!-- cracked tooth -->
+<div class="txt tag a drop" style="left:626px;top:944px;--r:-2deg;--at:23.6s;--out:26.4s">Toward the root</div>
+<div class="txt tag a drop" style="left:620px;top:690px;--r:-2deg;--at:27.4s;--out:33.1s">Light is blocked</div>
+<div class="txt tag blue a drop" style="left:640px;top:810px;--r:1.5deg;--at:29.2s;--out:33.1s">Bite test</div>
+<div class="txt tag blue a drop" style="left:624px;top:910px;--r:-1deg;--at:30s;--out:33.1s">Staining</div>
+<div class="txt tag blue a drop" style="left:616px;top:1010px;--r:2deg;--at:30.8s;--out:33.1s">Narrow probing</div>
+<div class="txt tag a drop" style="left:640px;top:760px;--r:-2deg;--at:34.4s;--out:36.2s">No movement</div>
+<div class="txt tag a drop" style="left:622px;top:720px;--r:-2deg;--at:37.6s;--out:42.5s">Cuspal coverage</div>
+<div class="txt tag gold a drop" style="left:616px;top:850px;--r:1.5deg;--at:39.5s;--out:42.5s">84% at 5 years<small>root-filled cracked teeth,<br>pooled from 4 studies</small></div>
+
+<!-- split tooth -->
+<div class="txt tag a drop" style="left:676px;top:756px;--r:-2deg;--at:45.8s">Segments move</div>
+<div class="txt tag gold a drop" style="left:668px;top:900px;--r:1.5deg;--at:48.5s">Extraction<small>when the split runs deep</small></div>
+
+<p class="txt cap a fade" style="--at:.4s;--out:5.2s">A line crosses a molar. Craze line, cracked tooth or split tooth?</p>
+<p class="txt cap a fade" style="--at:5.5s;--out:11.9s">The AAE describes five longitudinal fractures. Fractured cusp and vertical root fracture are the other two.</p>
+<p class="txt cap a fade" style="--at:12.2s;--out:17.4s">A craze line stays in enamel. Under transillumination the whole crown lights up.</p>
+<p class="txt cap a fade" style="--at:17.7s;--out:20.9s">It causes no pain and needs no treatment.</p>
+<p class="txt cap a fade" style="--at:21.2s;--out:26.4s">A cracked tooth is an incomplete fracture, from the crown toward the root.</p>
+<p class="txt cap a fade" style="--at:26.7s;--out:33.1s">The crack blocks transmitted light. Bite tests, staining and a narrow probing depth help find it.</p>
+<p class="txt cap a fade" style="--at:33.4s;--out:36.2s">Under wedging, the segments do not move.</p>
+<p class="txt cap a fade" style="--at:36.5s;--out:42.5s">Cover the cusps. Add root canal treatment only if the pulpal diagnosis calls for it.</p>
+<p class="txt cap a fade" style="--at:42.8s;--out:47.6s">A split tooth is a complete fracture. Under wedging, the segments separate.</p>
+<p class="txt cap a fade" style="--at:47.9s">It cannot be saved intact. A deep split means extraction.</p>
+
+<p class="txt src a fade" style="--at:5.5s;--out:39.2s">Rivera &amp; Walton, AAE Colleagues 2008. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:39.5s;--out:42.5s">Leong et al., Clin Oral Investig 2020. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:42.8s">Rivera &amp; Walton, AAE Colleagues 2008. Schematic, not to scale.</p>
+
+<script src="../kit/kit.js"></script>
+</div></body></html>

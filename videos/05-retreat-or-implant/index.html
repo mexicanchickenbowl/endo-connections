@@ -1,0 +1,102 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Retreat or implant?</title>
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+/* implant slides in and away several times: nested groups, one translate each */
+@keyframes in-r{from{translate:560px 0}to{translate:0 0}}
+@keyframes out-r{from{translate:0 0}to{translate:560px 0}}
+@keyframes back-l{from{translate:0 0}to{translate:-560px 0}}
+.i1{animation:in-r .9s cubic-bezier(.2,.8,.2,1) 4.1s both}
+.i2{animation:out-r .7s ease-in 6.9s both}
+.i3{animation:back-l .9s cubic-bezier(.2,.8,.2,1) 20.7s both}
+.i4{animation:out-r .7s ease-in 39.2s both}
+/* lesion shrinks for the microsurgery beat, then returns */
+@keyframes shrink{to{scale:.45}}
+@keyframes regrow{to{scale:2.222}}
+.l1,.l2{transform-box:fill-box;transform-origin:center}
+.l1{animation:shrink 1.6s ease-in-out 16s both}
+.l2{animation:regrow .5s ease-in-out 20.5s both}
+/* crown lifts off to show what is left underneath */
+@keyframes lift{to{translate:0 -150px}}
+.crown{animation:lift 1.1s cubic-bezier(.3,.1,.2,1) 40.2s both}
+.tag .big{display:block;font-size:130px}
+</style></head><body>
+<div class="frame" data-duration="55">
+
+<svg class="layer stage" viewBox="0 0 1080 1920">
+ <!-- bone -->
+ <g class="sheet a rise" style="--at:.2s;--dur:.9s"><path fill="#3f73c4" d="M-40,930 C200,880 380,960 560,915 S900,880 1120,930 V2000 H-40Z"/></g>
+ <g class="sheet a rise" style="--at:.5s;--dur:.9s"><path fill="#2a54a0" d="M-40,1060 C160,1010 330,1090 540,1045 S880,1000 1120,1055 V2000 H-40Z"/></g>
+
+ <!-- root-filled tooth with apical lesion -->
+ <g class="a fall" style="--at:.9s;--dur:1.1s">
+  <g class="l2"><g class="l1"><g class="sheet-s"><path fill="#14213f" d="M300,1168 C352,1160 384,1204 372,1248 C360,1296 306,1322 262,1300 C220,1280 212,1226 240,1192 C256,1174 278,1170 300,1168Z"/></g></g></g>
+  <path fill="#0b1530" stroke="#0b1530" stroke-width="22" stroke-linejoin="round" d="M215,840 L385,840 Q378,1050 332,1196 Q300,1246 268,1196 Q222,1050 215,840Z"/>
+  <g class="sheet"><path fill="#f6efdd" d="M215,840 L385,840 Q378,1050 332,1196 Q300,1246 268,1196 Q222,1050 215,840Z"/></g>
+  <g class="sheet-s"><path fill="#f6efdd" d="M232,850 L368,850 L346,690 L254,690Z"/></g>
+  <path fill="#e08a2c" d="M286,700 L314,700 Q312,1040 304,1188 L296,1188 Q288,1040 286,700Z"/>
+  <path class="a draw" pathLength="1" style="--at:8.2s;--dur:2.2s;--out:14.4s" fill="none" stroke="#f2bf47" stroke-width="20" stroke-linecap="round" d="M300,860 V1184"/>
+  <g class="a fade" style="--at:15.2s;--out:20.5s"><g class="sheet-s"><path fill="#2a54a0" d="M236,1172 L364,1150 L372,1262 L230,1262Z"/></g><g class="sheet-s"><rect x="284" y="1136" width="32" height="30" fill="#f2bf47"/></g></g>
+  <g class="crown">
+   <path fill="#0b1530" stroke="#0b1530" stroke-width="22" stroke-linejoin="round" d="M172,650 Q170,596 232,592 Q300,622 368,592 Q430,596 428,650 Q438,770 396,852 L204,852 Q162,770 172,650Z"/>
+   <g class="sheet"><path fill="#cfdff5" d="M172,650 Q170,596 232,592 Q300,622 368,592 Q430,596 428,650 Q438,770 396,852 L204,852 Q162,770 172,650Z"/></g>
+  </g>
+ </g>
+
+ <!-- single-tooth implant -->
+ <g class="i4"><g class="i3"><g class="i2"><g class="i1">
+  <g class="sheet"><path fill="#8fb3e6" d="M704,905 L836,905 Q834,1080 808,1180 Q770,1214 732,1180 Q706,1080 704,905Z"/></g>
+  <path fill="none" stroke="#2a54a0" stroke-width="12" stroke-linecap="round" d="M700,965 H840 M702,1020 H838 M708,1075 H832 M716,1130 H824"/>
+  <g class="sheet-s"><path fill="#8fb3e6" d="M728,845 L812,845 L826,912 L714,912Z"/></g>
+  <path fill="#0b1530" stroke="#0b1530" stroke-width="22" stroke-linejoin="round" d="M642,650 Q640,596 702,592 Q770,622 838,592 Q900,596 898,650 Q908,770 866,852 L674,852 Q632,770 642,650Z"/>
+  <g class="sheet"><path fill="#cfdff5" d="M642,650 Q640,596 702,592 Q770,622 838,592 Q900,596 898,650 Q908,770 866,852 L674,852 Q632,770 642,650Z"/></g>
+ </g></g></g></g>
+</svg>
+
+<svg class="layer over" viewBox="0 0 1080 1920">
+ <path class="lead a draw" pathLength="1" style="--at:44.1s" d="M322,745 H500"/>
+ <circle class="dot a pop" style="--at:43.9s" cx="322" cy="745" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:45.5s" d="M366,872 H500"/>
+ <circle class="dot a pop" style="--at:45.3s" cx="366" cy="872" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:46.9s" d="M392,1000 H480"/>
+ <circle class="dot a pop" style="--at:46.7s" cx="392" cy="1000" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:48.3s" d="M350,1128 H480"/>
+ <circle class="dot a pop" style="--at:48.1s" cx="350" cy="1128" r="15"/>
+</svg>
+
+<h1 class="txt a rise" style="--at:.1s;--out:20.4s">Retreat or implant?</h1>
+<h1 class="txt a rise" style="--at:20.7s;--out:39.3s">Success is not survival</h1>
+<h1 class="txt a rise" style="--at:39.6s">Restorability decides</h1>
+
+<div class="txt tag a drop" style="left:286px;top:1296px;--r:-2deg;--at:2.4s;--out:6.9s">Apical lesion</div>
+
+<div class="txt tag gold a drop" style="left:500px;top:900px;--r:2deg;--at:9.2s;--out:14.3s"><span class="big">77%</span><small>pooled success, retreatment</small></div>
+<div class="txt tag gold a drop" style="left:500px;top:900px;--r:-2deg;--at:16.2s;--out:20.4s"><span class="big">94%</span><small>pooled success, microsurgery</small></div>
+
+<div class="txt tag a drop" style="left:150px;top:660px;--r:-3deg;--at:21.8s;--out:39.2s">Success<small>the lesion heals</small></div>
+<div class="txt tag blue a drop" style="left:640px;top:660px;--r:2deg;--at:24.6s;--out:39.2s">Survival<small>still in place</small></div>
+<div class="txt tag gold a drop" style="left:262px;top:985px;--r:-1.5deg;--at:29.6s;--out:34s">No significant difference<small>in survival</small></div>
+<div class="txt tag navy a drop" style="left:218px;top:985px;--r:1.5deg;--at:34.9s;--out:39.2s">Direct comparisons are rare</div>
+
+<div class="txt tag a drop" style="left:498px;top:708px;--r:-2deg;--at:44.4s">Tooth structure</div>
+<div class="txt tag gold a drop" style="left:498px;top:836px;--r:1.5deg;--at:45.8s">Ferrule</div>
+<div class="txt tag a drop" style="left:478px;top:964px;--r:-1.5deg;--at:47.2s">Periodontal support</div>
+<div class="txt tag a drop" style="left:478px;top:1092px;--r:2deg;--at:48.6s">No root fracture</div>
+
+<p class="txt cap a fade" style="--at:.4s;--out:7s">A root-filled tooth with a persistent apical lesion. Retreat it, or replace it with an implant?</p>
+<p class="txt cap a fade" style="--at:7.3s;--out:14.3s">Nonsurgical retreatment: pooled success of about 77 percent across 17 studies, judged by healing.</p>
+<p class="txt cap a fade" style="--at:14.6s;--out:20.4s">Endodontic microsurgery: pooled success of 94 percent in a meta-analysis of nine studies.</p>
+<p class="txt cap a fade" style="--at:20.7s;--out:28.3s">Tooth studies usually report success: the lesion heals. Implant studies usually report survival: still in place.</p>
+<p class="txt cap a fade" style="--at:28.6s;--out:34s">Compared on survival, restored root-filled teeth and single implants showed no significant difference.</p>
+<p class="txt cap a fade" style="--at:34.3s;--out:39.3s">Direct comparisons are rare, and the tooth data come mainly from initial treatment.</p>
+<p class="txt cap a fade" style="--at:39.6s;--out:43.4s">So outcome figures rarely settle it. Restorability usually does.</p>
+<p class="txt cap a fade" style="--at:43.7s;--out:49.9s">Check for sound tooth structure, a ferrule, periodontal support, and no vertical root fracture.</p>
+<p class="txt cap a fade" style="--at:50.2s">Restorable: retreatment or microsurgery is reasonable. Not restorable: plan the replacement.</p>
+
+<p class="txt src a fade" style="--at:7.3s;--out:14.3s">Ng et al., Int Endod J 2008. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:14.6s;--out:20.4s">Setzer et al., J Endod 2010. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:20.7s;--out:28.3s">Torabinejad et al., J Prosthet Dent 2007. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:28.6s;--out:39.3s">Iqbal &amp; Kim, IJOMI 2007. Torabinejad et al., J Prosthet Dent 2007.</p>
+<p class="txt src a fade" style="--at:39.6s">Iqbal &amp; Kim 2007. Juloski et al., J Endod 2012. Schematic, not to scale.</p>
+
+<script src="../kit/kit.js"></script>
+</div></body></html>

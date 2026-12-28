@@ -1,0 +1,119 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Pulpotomy or root canal?</title>
+<link rel="stylesheet" href="../kit/kit.css">
+<style>
+/* tooth sinks behind the gold sheet for the evidence scenes, then rises again */
+@keyframes tooth-move{0%,36.79%{translate:0 0;animation-timing-function:cubic-bezier(.4,0,.2,1)}38.68%,73.96%{translate:0 470px;animation-timing-function:cubic-bezier(.4,0,.2,1)}75.85%,100%{translate:0 0}}
+.tooth{animation:tooth-move 53s linear 0s both}
+@keyframes lift{0%{translate:0 0;opacity:1}80%{opacity:1}100%{translate:0 -600px;opacity:0}}
+.caries{animation:lift 1.1s cubic-bezier(.5,0,.6,1) 7.5s both}
+.cpulp{animation:lift 1.5s cubic-bezier(.5,0,.6,1) 9.2s both}
+.tag.s{font-size:34px}
+.tag.card{padding:18px 26px 20px}
+.tag.card small{font-weight:800;font-size:36px;margin-top:4px}
+</style></head><body>
+<div class="frame" data-duration="53">
+
+<svg class="layer stage" viewBox="0 0 1080 1920">
+ <g class="sheet a rise" style="--at:.2s;--dur:.9s"><path fill="#3f73c4" d="M-40,1030 C200,970 380,1060 560,1010 S900,960 1120,1020 V2000 H-40Z"/></g>
+ <g class="sheet a rise" style="--at:.5s;--dur:.9s"><path fill="#2a54a0" d="M-40,1150 C160,1090 330,1180 540,1130 S880,1080 1120,1140 V2000 H-40Z"/></g>
+ <g class="a fall" style="--at:.9s;--dur:1.1s"><g class="tooth">
+  <!-- dentin and roots -->
+  <g class="sheet"><path fill="#f6efdd" d="M330,960 C290,880 290,740 340,670 Q380,630 440,660 Q540,700 640,660 Q700,630 740,670 C790,740 790,880 750,960 C760,1100 740,1240 700,1330 Q680,1350 660,1325 C640,1250 620,1130 590,1060 Q540,1020 490,1060 C460,1130 440,1250 420,1325 Q400,1350 380,1330 C340,1240 320,1100 330,960Z"/></g>
+  <!-- enamel -->
+  <g class="sheet-s"><path fill="#fffdf6" d="M318,900 C285,840 295,735 340,670 Q380,630 440,660 Q540,700 640,660 Q700,630 740,670 C785,735 795,840 762,900 L722,890 C745,830 740,760 710,715 Q690,690 650,705 Q540,745 430,705 Q390,690 370,715 C340,760 335,830 358,890Z"/></g>
+  <!-- access cavity and empty chamber -->
+  <path class="a fade" style="--at:7.5s;--dur:.4s" fill="#0b1530" d="M440,660 Q540,700 640,660 L654,850 L650,975 Q540,955 430,975 L426,850Z"/>
+  <!-- radicular pulp (kept) -->
+  <g class="sheet-s"><path fill="#e08a2c" d="M425,972 L478,972 C455,1080 425,1200 408,1300 L394,1300 C395,1200 410,1080 425,972Z M655,972 L602,972 C625,1080 655,1200 672,1300 L686,1300 C685,1200 670,1080 655,972Z"/></g>
+  <!-- coronal pulp (removed) -->
+  <g class="cpulp"><g class="sheet-s"><path fill="#e08a2c" d="M430,975 L425,850 Q430,800 455,790 Q480,830 540,835 Q600,830 625,790 Q650,800 655,850 L650,975 Q540,955 430,975Z"/></g></g>
+  <!-- calcium silicate cement -->
+  <g class="a fall" style="--at:14.2s;--dur:.8s"><g class="sheet-s"><path fill="#2a54a0" d="M427,905 Q540,888 653,905 L650,975 Q540,955 430,975Z"/></g></g>
+  <!-- restoration -->
+  <g class="a fall" style="--at:16s;--dur:.8s"><g class="sheet-s"><path fill="#8fb3e6" d="M440,660 Q540,700 640,660 L654,850 L653,905 Q540,888 427,905 L426,850Z"/></g></g>
+  <!-- caries -->
+  <g class="caries"><g class="sheet-s"><path fill="#1b3266" d="M440,655 Q540,700 615,668 Q625,760 580,835 Q520,862 480,832 Q425,760 440,655Z"/></g></g>
+ </g></g>
+</svg>
+
+<svg class="layer over" viewBox="0 0 1080 1920">
+ <!-- scene 1 -->
+ <path class="lead a draw" pathLength="1" style="--at:2.4s;--out:7s" d="M600,735 H790"/>
+ <circle class="dot a pop" style="--at:2.2s;--out:7s" cx="600" cy="735" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:3.8s;--out:7s" d="M445,905 H300"/>
+ <circle class="dot a pop" style="--at:3.6s;--out:7s" cx="445" cy="905" r="15"/>
+ <!-- scene 2 -->
+ <path class="lead a draw" pathLength="1" style="--at:8.6s;--out:13.5s" d="M620,880 H790"/>
+ <circle class="dot a pop" style="--at:8.4s;--out:13.5s" cx="620" cy="880" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:11s;--out:13.5s" d="M412,1170 H330"/>
+ <circle class="dot a pop" style="--at:10.8s;--out:13.5s" cx="412" cy="1170" r="15"/>
+ <!-- scene 3 -->
+ <path class="lead a draw" pathLength="1" style="--at:14.8s;--out:19.2s" d="M450,940 H340"/>
+ <circle class="dot a pop" style="--at:14.6s;--out:19.2s" cx="450" cy="940" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:16.6s;--out:19.2s" d="M610,770 H790"/>
+ <circle class="dot a pop" style="--at:16.4s;--out:19.2s" cx="610" cy="770" r="15"/>
+ <!-- scene 6: chairside checklist -->
+ <path class="lead a draw" pathLength="1" style="--at:40.8s" d="M452,975 H278"/>
+ <circle class="dot a pop" style="--at:40.6s" cx="452" cy="975" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:45.5s" d="M745,830 H800"/>
+ <circle class="dot a pop" style="--at:45.3s" cx="745" cy="830" r="15"/>
+ <path class="lead a draw" pathLength="1" style="--at:47.7s" d="M500,700 H330"/>
+ <circle class="dot a pop" style="--at:47.5s" cx="500" cy="700" r="15"/>
+</svg>
+
+<h1 class="txt a rise" style="--at:.1s;--out:7s">Pulpotomy or root canal?</h1>
+<h1 class="txt a rise" style="--at:7.3s;--out:19.2s">Full pulpotomy</h1>
+<h1 class="txt a rise" style="--at:19.5s;--out:39.1s">What the evidence says</h1>
+<h1 class="txt a rise" style="--at:39.4s">Decided at the chair</h1>
+
+<!-- scene 1 -->
+<div class="txt tag s a drop" style="left:786px;top:700px;--r:2deg;--at:2.6s;--out:7s">Deep caries</div>
+<div class="txt tag s a drop" style="left:22px;top:858px;--r:-2deg;--at:4s;--out:7s">Symptomatic<small>irreversible pulpitis</small></div>
+<!-- scene 2 -->
+<div class="txt tag s a drop" style="left:786px;top:832px;--r:-2deg;--at:8.8s;--out:13.5s">Coronal pulp<small>removed</small></div>
+<div class="txt tag s gold a drop" style="left:22px;top:1122px;--r:2deg;--at:11.2s;--out:13.5s">Radicular pulp<small>kept vital</small></div>
+<!-- scene 3 -->
+<div class="txt tag s a drop" style="left:14px;top:892px;--r:-2deg;--at:15s;--out:19.2s">Calcium silicate<small>cement on the stumps</small></div>
+<div class="txt tag s a drop" style="left:786px;top:722px;--r:2deg;--at:16.8s;--out:19.2s">Restoration<small>immediate, sealed</small></div>
+
+<!-- scene 4: two trials at one year -->
+<div class="txt tag navy a drop" style="left:80px;top:604px;--r:-1.5deg;--at:19.9s;--out:25.7s">Success at one year, 60 molars</div>
+<div class="txt tag card a drop" style="left:80px;top:700px;--r:-2deg;--at:20.3s;--out:25.7s"><span class="big">93%</span><small>Pulpotomy</small></div>
+<div class="txt tag card a drop" style="left:540px;top:706px;--r:1.5deg;--at:20.6s;--out:25.7s"><span class="big">93%</span><small>Root canal</small></div>
+<div class="txt tag gold a drop" style="left:80px;top:952px;--r:1deg;--at:22.6s;--out:25.7s">160 molars: 93% vs 95%<small>radiographic success, also at one year</small></div>
+
+<!-- scene 5: longer follow-up -->
+<div class="txt tag navy a drop" style="left:80px;top:604px;--r:1.5deg;--at:26.1s;--out:32.2s">Pulpotomy beyond two years</div>
+<div class="txt tag card a drop" style="left:80px;top:700px;--r:1.5deg;--at:26.4s;--out:32.2s"><span class="big">93%</span><small>Clinical</small></div>
+<div class="txt tag card gold a drop" style="left:540px;top:706px;--r:-2deg;--at:26.7s;--out:32.2s"><span class="big">79%</span><small>Radiographic</small></div>
+<div class="txt tag a drop" style="left:80px;top:952px;--r:-1deg;--at:28.6s;--out:32.2s">Pooled estimates<small>some trials at high risk of bias</small></div>
+
+<!-- scene 6: positions -->
+<div class="txt tag gold a drop" style="left:80px;top:604px;--r:-2deg;--at:32.6s;--out:39.1s">ESE 2023</div>
+<div class="txt tag a drop" style="left:80px;top:690px;--r:1deg;--at:32.9s;--out:39.1s">Root canal or full pulpotomy<small>weak recommendation, low-certainty evidence</small></div>
+<div class="txt tag gold a drop" style="left:80px;top:846px;--r:1.5deg;--at:35.6s;--out:39.1s">AAE 2021</div>
+<div class="txt tag a drop" style="left:80px;top:932px;--r:-1deg;--at:35.9s;--out:39.1s">Not necessarily pulpectomy<small>for a diagnosis of irreversible pulpitis</small></div>
+
+<!-- scene 7: chairside checklist -->
+<div class="txt tag s gold a drop" style="left:14px;top:926px;--r:-2deg;--at:41s">Hemostasis<small>NaOCl, 5 to 10 min</small></div>
+<div class="txt tag s a drop" style="left:796px;top:796px;--r:2deg;--at:45.7s">Restorable</div>
+<div class="txt tag s a drop" style="left:60px;top:664px;--r:-1.5deg;--at:47.9s">Coronal seal</div>
+
+<p class="txt cap a fade" style="--at:.4s;--out:7s">A mature molar, deep caries, symptoms of irreversible pulpitis. Does the whole pulp need to go?</p>
+<p class="txt cap a fade" style="--at:7.3s;--out:13.5s">Full pulpotomy removes the coronal pulp to the canal orifices and keeps the radicular pulp.</p>
+<p class="txt cap a fade" style="--at:13.8s;--out:19.2s">A calcium silicate cement covers the pulp stumps, under an immediate sealed restoration.</p>
+<p class="txt cap a fade" style="--at:19.5s;--out:25.7s">In two randomized trials, pulpotomy and root canal treatment had similar success at one year.</p>
+<p class="txt cap a fade" style="--at:26s;--out:32.2s">Follow-up is mostly short. Beyond two years, pooled radiographic success was about 79 percent.</p>
+<p class="txt cap a fade" style="--at:32.5s;--out:39.1s">ESE suggests either treatment, on low-certainty evidence. AAE: the diagnosis alone need not mean pulpectomy.</p>
+<p class="txt cap a fade" style="--at:39.4s;--out:44.8s">Bleeding must be controlled, typically with sodium hypochlorite for 5 to 10 minutes.</p>
+<p class="txt cap a fade" style="--at:45.1s">If bleeding cannot be controlled, or the tooth cannot be restored and sealed, root canal treatment remains.</p>
+
+<p class="txt src a fade" style="--at:1.5s;--out:13.5s">Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:13.8s;--out:19.2s">AAE Position Statement, J Endod 2021. Schematic, not to scale.</p>
+<p class="txt src a fade" style="--at:19.5s;--out:25.7s">Taha, J Endod 2023. Zhu, BMC Oral Health 2024.</p>
+<p class="txt src a fade" style="--at:26s;--out:32.2s">Li, J Dent 2024 (systematic review and meta-analysis).</p>
+<p class="txt src a fade" style="--at:32.5s;--out:39.1s">Duncan (ESE S3 guideline), Int Endod J 2023. AAE, J Endod 2021.</p>
+<p class="txt src a fade" style="--at:39.4s">AAE Position Statement, J Endod 2021. Schematic, not to scale.</p>
+
+<script src="../kit/kit.js"></script>
+</div></body></html>
