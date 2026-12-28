@@ -1,7 +1,7 @@
 {
  "question": "Does calcium hydroxide in the root canal weaken the root, how long does that take, and should a two-week dressing worry anyone?",
- "bottom_line": "Pooled laboratory data link calcium hydroxide to lower fracture resistance in mature human teeth from about four weeks, not from a short dressing, and no human study found here shows that a two-week dressing causes root fracture. In children's teeth the fractures track how immature the root is, but a contribution from many months of calcium hydroxide has not been ruled out, so it is reasonable to dress for weeks, not months, most of all in thin immature roots.",
- "tension": "A 2002 sheep-tooth study said calcium hydroxide would halve root strength in about a year, and guidelines capped its use partly on that basis. Some later experiments with saline or untreated comparison teeth did not reproduce a calcium hydroxide effect, others did, and in Cvek's 1992 patients everyone had calcium hydroxide yet the fractures piled up in the least developed roots. Viewers care because they place this material routinely and were taught that it makes roots brittle.",
+ "bottom_line": "In the laboratory, longer calcium hydroxide dressings are linked to lower fracture resistance in human roots: a 2024 meta-analysis puts the effect in mature teeth at about four weeks and beyond, while small single studies disagree about one to two weeks. No human study found here shows that a two-week dressing causes root fracture, and in children's incisors the fractures track immature roots, with many months of calcium hydroxide as a possible contributor that has not been ruled out, so dressing for weeks and not months is reasonable, most of all in thin immature roots.",
+ "tension": "A 2002 sheep-tooth study said calcium hydroxide would halve root strength in about a year, and it is among the papers guidelines cite when they limit how long to dress. Its long-dressed teeth had no control stored equally long. Later experiments with saline or untreated comparison teeth split: lamb teeth out to 9 months and human teeth at 1 and 12 months showed no calcium hydroxide effect, while sheep teeth at 100 days and human premolars at 1, 3 and 6 months did get weaker. In Cvek's 1992 patients everyone had calcium hydroxide, yet the fractures piled up in the least developed roots. Viewers care because they place this material routinely and were taught that it makes roots brittle.",
  "claims": [
   {
    "id": "c1",
@@ -11,10 +11,10 @@
    "where": "Abstract",
    "source": "s1",
    "population": "Extracted immature mandibular incisors from sheep, stored in saline at room temperature for 0.5 to 12 months",
-   "caveat": "LAB, animal teeth. Key design weakness visible in the abstract: the saline-filled teeth were stored for only 2 months and the intact control teeth 'were tested immediately after extraction', so the 6, 9 and 12 month calcium hydroxide teeth had no control stored for the same time. That reading is ours, from the abstract; see c5 for why storage matters. Group sizes and MPa values are not in the abstract. The same lab later found that 30 days of calcium hydroxide followed by MTA gave 'no significant decrease in strength of the root within an observation period of 100 days' (Andreasen 2006, Dent Traumatol 22:154-6, PMID 16643291, sheep, 30 teeth, abstract).",
+   "caveat": "LAB, animal teeth. Key design weakness visible in the abstract: the saline-filled teeth were stored for only 2 months and the intact control teeth 'were tested immediately after extraction', so the 6, 9 and 12 month calcium hydroxide teeth had no control stored for the same time. That reading is ours, from the abstract; see c5 for why storage matters. It weakens the one-year 'halved' figure, not necessarily the direction: the same lab's 2006 study compared sheep teeth all stored for the same 100 days and still found lower fracture resistance with calcium hydroxide left in for 100 days than with saline. In that study 30 days of calcium hydroxide followed by MTA gave 'no significant decrease in strength of the root within an observation period of 100 days' (Andreasen 2006, Dent Traumatol 22:154-6, PMID 16643291, 30 sheep teeth in four groups, abstract). Group sizes and MPa values for 2002 are not in the abstract.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote read verbatim in the PubMed abstract. Tried to refute: the saline teeth (2 months) and intact teeth (immediate) are indeed not same-time controls for 6 to 12 months. Corrected an omission: the draft cited Andreasen 2006 only for '30 days is fine' and left out that 100 days of calcium hydroxide was weaker than saline stored for the same 100 days. Full text closed."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "Luxated, non-vital maxillary incisors; assessed after calcium hydroxide treatment and 4 years after gutta-percha filling",
    "caveat": "Retrospective, no group treated without calcium hydroxide, so it shows that fracture follows root stage; it cannot show that calcium hydroxide is harmless. 885 is the whole series, mature and immature; the immature denominators per stage are not in the abstract, so do not say '77% of 885'. The abstract also ties fractures to cervical defects left after healed inflammatory resorption. It prints 'P greater than 0.0001' for immature versus mature, evidently a typographical error for 'less than'. Another cohort: 32% of apexified teeth fractured, 'mainly subsequent to another minor trauma episode (in 85%)' (Al-Jundi 2004, Dent Traumatol 20:1-5, PMID 14998408, abstract).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote read verbatim in the PubMed abstract; 885 is the whole series and the 'P greater than 0.0001' misprint is there. Al-Jundi 32% and 85% confirmed in its abstract. 1992 full text not opened. Association with root stage only."
   },
   {
    "id": "c3",
@@ -39,8 +39,8 @@
    "population": "Mature versus immature teeth in Cvek 1992, as reported by a 2025 review",
    "caveat": "SECONDARY: the 2% is not in the Cvek abstract, and the 1992 full text could not be opened. Hashim 2026 (s6, full text) repeats it: 'mature teeth had only 2% incidence of cervical fractures compared to 77% when root development was < 50% complete [17]'. The two papers label the 77% group differently (Class 3 versus under 50% complete), and Cvek's own abstract says 'the least' developed, so say 'the least developed roots' and give no stage number. How long mature and immature teeth were dressed is not known from what we could read; immature teeth may have been dressed for longer.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Verified as a SECOND-HAND figure only. Quote read verbatim in the Kahler and Swain abstract and repeated in the Hashim full text; the 2% was not seen in Cvek 1992 itself. In a script, attribute it to later reviews."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "Extracted lamb incisors; three commercial calcium hydroxide products, a pure calcium hydroxide slurry, and saline",
-   "caveat": "LAB, animal teeth. Stops at 9 months, so it does not test the 12-month claim directly. 'No statistical difference' is not proof of no effect. The authors concluded that 'Thin and fragile roots could be the cause of fracture rather than the calcium hydroxide dressing.' Co-author Frances M. Andreasen is not Jens Ove Andreasen, first author of the 2002 study; do not say the same author reversed himself. Other laboratory work on human teeth DID find weakening with long exposure: Rosenberg 2007 reported a 43.9% fall in dentin strength between 7 and 84 days (Dent Traumatol 23:26-9, PMID 17227377, abstract), and Batur 2013 significant loss from 180 days (Dent Traumatol 29:461-4, PMID 23441643, abstract), although Batur's control teeth were tested immediately.",
+   "caveat": "LAB, animal teeth. Stops at 9 months, so it does not test the 12-month claim directly. 'No statistical difference' is not proof of no effect. The authors concluded that 'Thin and fragile roots could be the cause of fracture rather than the calcium hydroxide dressing.' Co-author Frances M. Andreasen is not Jens Ove Andreasen, first author of the 2002 study; do not say the same author reversed himself. Laboratory work on human teeth DID find weakening: see c14 for controls stored for the same time. Rosenberg 2007 also reported a 43.9% fall in dentin strength between 7 and 84 days, already significant from 7 to 28 days, but its only comparison group was filled with gutta-percha (Dent Traumatol 23:26-9, PMID 17227377, abstract). Batur 2013 found significant loss from 180 days, but its control teeth were tested immediately (Dent Traumatol 29:461-4, PMID 23441643, abstract).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote, 330 teeth, time points and conclusion read in the PubMed abstract. Rosenberg 2007 and Batur 2013 re-read in abstract; added Rosenberg's gutta-percha comparison group and the 7 to 28 day drop. Full text closed."
   },
   {
    "id": "c5",
@@ -65,8 +65,8 @@
    "population": "Extracted immature sheep incisors: untreated, calcium hydroxide, or MTA; stored in saline with antibiotics at 4 C for 2 weeks, 2 months or 1 year",
    "caveat": "LAB, animal teeth. This is why the missing 12-month control in c1 matters: storage alone can weaken an extracted tooth. J. O. Andreasen is a co-author. MTA-filled teeth were stronger than both other groups at 1 year. The abstract does not directly compare calcium hydroxide with untreated teeth at 1 year, and group sizes are not given.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote read verbatim in the PubMed abstract. The untreated teeth weakening in storage is confirmed. No direct 1-year comparison of calcium hydroxide with untreated teeth is given, so it does not clear calcium hydroxide."
   },
   {
    "id": "c6",
@@ -76,10 +76,10 @@
    "where": "Abstract; Table 1 and Table 2 (immature control vs 1 month p = 0.35, vs 12 months p = 0.57)",
    "source": "s6",
    "population": "Extracted human maxillary central incisors, 60 hollowed out to simulate immature roots and 40 mature; 10 per group",
-   "caveat": "LAB, only 10 teeth per group, so a real effect could be missed. Adult teeth hollowed with burs are not true immature teeth. One comparison did reach significance: immature teeth with an access cavity plus 1 month of calcium hydroxide were weaker than intact immature controls (p = 0.03), but access alone was already weaker than control (1.10 vs 1.90 kJ/m2, p < 0.001). The paper contradicts itself on access cavities: its Conclusions say they had no effect, its abstract and Table 2 say they did in immature teeth. When the untreated controls were tested is not stated.",
+   "caveat": "LAB, only 10 teeth per group, so a real effect could be missed; no correction for multiple comparisons is described. Adult teeth hollowed with burs are not true immature teeth. One comparison did reach significance: immature teeth with an access cavity plus 1 month of calcium hydroxide were weaker than intact immature controls (p = 0.03), but access alone was already weaker than control (1.10 vs 1.90 kJ/m2, p < 0.001), and access plus calcium hydroxide averaged 1.41 at 1 month and 1.51 at 12 months, no lower than access alone (our reading of the means; the authors do not report that test). In the 12-month groups the paste was replaced every 3 months. The paper contradicts itself on access cavities: its Conclusions say they had no effect, its abstract and Table 2 say they did in immature teeth. When the untreated controls were tested is not stated.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC13854083); quote matches; p = 0.35, 0.57, 0.03 and < 0.001 confirmed. The contradiction on access cavities is real. Ten teeth per group cannot exclude an effect."
   },
   {
    "id": "c7",
@@ -89,23 +89,23 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s7",
    "population": "27 laboratory studies, 3,879 human permanent teeth or roots; immature teeth were mostly simulated",
-   "caveat": "BEST POOLED EVIDENCE ON DURATION, but it pools LAB studies, not patients. The phrase 'no specific time limitation for immature teeth' is ambiguous: it may mean that no threshold was found or that an effect appeared at any duration. The full text was blocked, so do not use this review to call any duration safe in immature teeth. No effect sizes are in the abstract. The 2013 systematic review agrees in direction: most in vitro studies showed weaker dentin at 5 weeks or longer, data at 1 month or less were 'inconclusive', and 'No clinical studies that directly supported the correlation between Ca(OH)(2) intracanal dressing and root fracture were found' (Yassen and Platt, Int Endod J 46:112-8, PMID 22970899, abstract).",
+   "caveat": "BEST POOLED EVIDENCE ON DURATION, but it pools LAB studies, not patients. Read both halves: the abstract also says the overall results 'indicated that CH affected the fracture resistance of human dentine'. The phrase 'no specific time limitation for immature teeth' is ambiguous: it may mean that no threshold was found or that an effect appeared at any duration. The full text was blocked, so do not use this review to call any duration safe in immature teeth. No effect sizes are in the abstract. The search closed on 29 February 2024; laboratory studies on human teeth published since then are less reassuring about short dressings (c15, and Ghosh 2024 in c8). The 2013 systematic review agrees in direction: most in vitro studies showed weaker dentin at 5 weeks or longer, data at 1 month or less were 'inconclusive', and 'No clinical studies that directly supported the correlation between Ca(OH)(2) intracanal dressing and root fracture were found' (Yassen and Platt, Int Endod J 46:112-8, PMID 22970899, 12 in vitro studies, abstract).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote read verbatim in the PubMed abstract; 27 studies, 3,879 teeth or roots and the search date confirmed. Full text blocked, so pooled effect sizes and the immature-tooth result are unchecked. Added the overall-effect sentence and the later conflicting studies."
   },
   {
    "id": "c8",
-   "text": "At two weeks, a laboratory study of 180 bovine teeth with simulated immature roots found no significant difference in fracture resistance between calcium hydroxide and undressed controls.",
+   "text": "In a laboratory study of 180 bovine teeth with simulated immature roots, calcium hydroxide teeth were not significantly weaker than undressed controls at 7, 14 or 21 days, although their own strength fell significantly between day 7 and day 21.",
    "number": "no significant difference at 14 days",
    "quote": "There was no statistical difference between the CH group and the control group after 7, 14 and 21 days (P>0.05).",
    "where": "Results; Table 1 (14 days, median: calcium hydroxide 1056.75 N, control 1097.77 N)",
    "source": "s8",
    "population": "Bovine incisors thinned to simulate immature roots; 20 teeth per group at each time point",
-   "caveat": "LAB, animal teeth. Within the calcium hydroxide group, strength at 21 days was lower than at 7 days (870.86 vs 1097.19 N, P = 0.006), so a downward trend by three weeks is possible. A SMALL STUDY DISAGREES: Ghosh 2024 (J Conserv Dent Endod 27:1289-1293, PMID 39959015, full text) reported significantly lower fracture resistance with calcium hydroxide at 14 days in mature human premolars (4.1 vs 5.11 kN in controls), but with only 5 teeth per subgroup, and its abstract and Results disagree about day 7. Do not say that every study is clear at two weeks.",
+   "caveat": "LAB, animal teeth. THE AUTHORS DRAW THE OPPOSITE EMPHASIS: they rejected the hypothesis of no effect and wrote that triple antibiotic paste and calcium hydroxide 'could reduce the fracture resistance of dentin in a short-time interval', because strength at 21 days was lower than at 7 days (870.86 vs 1097.19 N, P = 0.006). The 21-day 'no difference' from control is fragile (870.86 vs 1049.14 N). Use this only for 'no significant difference from controls at two weeks', never as proof of safety. OTHER SMALL LAB STUDIES CONFLICT AT ONE TO TWO WEEKS. Weaker: Ghosh 2024, mature human premolars, 4.1 vs 5.11 kN at 14 days, only 5 teeth per subgroup, abstract and Results disagree about day 7 (J Conserv Dent Endod 27:1289-1293, PMID 39959015, full text); Sogukpinar and Arikan 2020, weaker than intact teeth at 2 weeks, but the roots had been thinned to look immature, so thinning is mixed in (Eur J Paediatr Dent 21:23-28, PMID 32183524, abstract). Not weaker: Zuk-Grajewska 2021, human roots prepared to look immature, no negative effect up to 12 weeks (Int Endod J 54:439-453, PMID 33025614, abstract); Rahimi 2022, human premolars, stronger than controls at 1 week and no different at 1 month, with very large scatter (Dent Res J 19:9, PMID 35308444, full text).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC9968382); quote and medians match. Claim text rewritten to include the significant 7 to 21 day fall, and the caveat now reports that the authors concluded the opposite emphasis. Added short-term studies on both sides."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Abstract, Results; Table 4 (P < 0.05 for root development)",
    "source": "s9",
    "population": "46 children, 51 non-vital permanent incisors with open apices; mean follow-up 3.3 years",
-   "caveat": "Clinical but retrospective, only five events. Every tooth had also had calcium hydroxide dressing before the plug (mean 8.2 months), so this is not a calcium hydroxide-free comparison. Denominators are inconsistent in the paper: five teeth were excluded from the fracture analysis, yet Table 4 shows 48 of 51; the authors describe the rate among very immature teeth as '5/24'.",
+   "caveat": "Clinical but retrospective, only five events, no control group without calcium hydroxide. Every tooth had also had calcium hydroxide dressing before the plug (mean 8.2 months), so this is not a calcium hydroxide-free comparison. Denominators are inconsistent in the paper: five teeth were excluded from the fracture analysis, yet Table 4 shows 48 of 51; the authors describe the rate among very immature teeth as '5/24'. Always pair with c10.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC11442509); quote, 9.8%, Table 4 and 5/24 confirmed. Five events only."
   },
   {
    "id": "c10",
@@ -128,10 +128,10 @@
    "where": "Results",
    "source": "s9",
    "population": "Same cohort; 5 fractured and 43 non-fractured teeth",
-   "caveat": "CUTS AGAINST the 'it is only root stage' reading and should not be hidden. Association only, five events, borderline p value, unadjusted. The least developed roots may simply have been dressed longest, so root stage and duration cannot be separated here. In a 2015 randomized trial, 'four out of 15 teeth' in the calcium hydroxide apexification group had coronal or radicular fractures after 12 months (Bonte 2015, Clin Oral Investig 19:1381-8, PMID 25467231, abstract; fractures in the MTA group are not stated there).",
+   "caveat": "CUTS AGAINST the 'it is only root stage' reading and should not be hidden. The authors add that 'four out of five teeth with spontaneous root fracture had calcium hydroxide dressing for ≥ 10 months' and that the extended time 'may have increased the risk of fracture in addition to weak dentinal walls'. Association only, five events, borderline p value, unadjusted. The least developed roots may simply have been dressed longest, so root stage and duration cannot be separated here. In a 2015 randomized trial, 'four out of 15 teeth' in the calcium hydroxide apexification group had coronal or radicular fractures after 12 months (Bonte 2015, Clin Oral Investig 19:1381-8, PMID 25467231, abstract; fractures in the MTA group are not stated there).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC11442509); quote matches. Added the authors' own statement that dressing time may have contributed. Unadjusted association."
   },
   {
    "id": "c11",
@@ -143,8 +143,8 @@
    "population": "Teeth with pulp necrosis and apical periodontitis; 242 treated, 219 completed treatment with annual follow-up",
    "caveat": "Clinical, but a retrospective cohort case series with no group free of calcium hydroxide. The abstract gives no fracture count, no length of follow-up, no patient ages and no root maturity, so do not call these 'mature teeth' or 'adults' on this source alone. Anjum 2024 (s9) describes the same paper as '59 incisors in adults', which does not match the 219 in the abstract and may refer to a subgroup; full text needed.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both quote fragments read verbatim in the PubMed abstract; 242 treated and 219 followed confirmed. Full text closed, so fracture count, follow-up and ages remain unknown. No calcium hydroxide-free group, so 'no association' refers to duration within treated teeth."
   },
   {
    "id": "c12",
@@ -154,10 +154,10 @@
    "where": "Section 'Endodontic considerations for luxated and fractured teeth', Fully developed teeth, PDF p.12 of the accepted manuscript",
    "source": "s11",
    "population": "Traumatized mature teeth with closed apices",
-   "caveat": "Expert consensus, read in the accepted manuscript, not the typeset article. Applies to injured mature teeth, not to every root canal treatment. The companion avulsion guideline gives the same 'up to 1 month' limit for closed-apex teeth and cites Andreasen 2002 and Rosenberg 2007, both laboratory studies, in support (Fouad 2020, Dent Traumatol 36:331-342, PMID 32460393, accepted manuscript PDF p.18). For immature necrotic teeth having a regenerative procedure, the AAE Clinical Considerations (revised November 2022) say to place calcium hydroxide or low-concentration triple antibiotic paste and 'Dismiss patient for 1-4 week', so a two-week dressing falls inside both.",
+   "caveat": "Expert consensus, read in the accepted manuscript, not the typeset article. Applies to injured mature teeth, not to every root canal treatment. The citation given for this sentence is Cvek 1992 (reference 44), not the sheep study. The companion avulsion guideline gives the same 'up to 1 month' limit for closed-apex teeth and does cite Andreasen 2002 and Rosenberg 2007, both laboratory studies (Fouad 2020, Dent Traumatol 36:331-342, PMID 32460393, accepted manuscript PDF p.18 and references 82 and 83). Neither guideline explains the limit as a fracture threshold. For immature necrotic teeth having a regenerative procedure, the AAE Clinical Considerations (revised November 2022) say to place calcium hydroxide or low-concentration triple antibiotic paste and 'Dismiss patient for 1-4 week', so a two-week dressing falls inside both. No IADT revision newer than 2020 was found as of December 2026.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the accepted manuscript PDF, p.12, under fully developed teeth with closed apex. Avulsion guideline p.18 (closed apex) and its references 82 and 83 read. AAE November 2022 PDF text read: 'Dismiss patient for 1-4 week' is exact. Added that this sentence cites Cvek 1992."
   },
   {
    "id": "c13",
@@ -167,10 +167,36 @@
    "where": "Recommendations of best practice, item 2 (item 1: 'the prolonged use of Ca(OH)2 in root canals of non-vital immature teeth should be avoided')",
    "source": "s12",
    "population": "Non-vital immature permanent anterior teeth in children and adolescents",
-   "caveat": "Presented as Good Clinical Practice Points because the evidence was judged weak. Its case against prolonged use rests on Andreasen 2002, other laboratory work and the Cvek and Al-Jundi cohorts, and it predates Kahler 2018 and Hashim 2026. A 2025 review (s3) argues this evidence is weaker than the guideline implies and notes that calcium hydroxide apexification remains one of the recommended treatments in the trauma guidelines. A 2017 correction exists (Eur Arch Paediatr Dent 18(3):153, PMID 28593580); its content could not be read in PMC.",
+   "caveat": "Presented as Good Clinical Practice Points because the evidence was judged weak. What it calls short: its MTA protocol says to dress 'for at least 1 week' and its regenerative protocol suggests 2 to 3 weeks. Its case against prolonged use rests on Andreasen 2002, other laboratory work and the Cvek and Al-Jundi cohorts, and it predates Kahler 2018 and Hashim 2026. A 2025 review (s3) argues this evidence is weaker than the guideline implies and notes that calcium hydroxide apexification remains one of the recommended treatments in the trauma guidelines. NEWER, NOT THE SAME BODY: a 2026 Chinese expert consensus on immature permanent teeth sets intracanal dressing at 2 to 4 weeks and still lists calcium hydroxide apexification lasting 6 to 24 months as an option (Sichuan Da Xue Xue Bao Yi Xue Ban 57:1235-1243, PMID 43041671, PMC13771325, full text in Chinese, our translation). A 2017 correction to the EAPD paper exists (Eur Arch Paediatr Dent 18(3):153, PMID 28593580); its content could not be read in PMC or at the publisher.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC5488080); items 1 and 2 match. Added what the guideline means by short, and the 2026 Chinese consensus, read in full in Chinese. The 2017 correction is still unread."
+  },
+  {
+   "id": "c14",
+   "text": "In a 2013 laboratory study of 100 extracted human premolars, roots dressed with calcium hydroxide broke at lower loads than undressed roots incubated for the same time, at 1, 3 and 6 months.",
+   "number": "weaker at 1, 3 and 6 months",
+   "quote": "The results demonstrated that the mean force needed to cause fracture differed significantly between the two groups during the first, third and sixth months of incubation (P = 0.001, P < 0.001 and P = 0.035, respectively), and the amount of force necessary for fracture was greater in the control group.",
+   "where": "Abstract",
+   "source": "s13",
+   "population": "100 single-rooted human premolars, half dressed and half not, tested after 1 week or 1, 3, 6 or 12 months at 37 C and 100% humidity",
+   "caveat": "LAB. Added by the verifier because it answers the main criticism of the 2002 sheep study: here the control teeth were incubated for the same periods and calcium hydroxide teeth were still weaker. The abstract reports no significant difference at 1 week or at 12 months, so do not describe a steady decline. No force values are in the abstract. It very likely sits inside the 2024 meta-analysis (c7), so do not present the two as independent proof. Doyon 2005 fits partly: against saline teeth stored for the same time, no difference at 30 days, weaker at 180 days with pure calcium hydroxide, but not with a commercial paste (J Endod 31:895-7, PMID 16306826, 102 human teeth, abstract). Hashim 2026 (c6) and Zuk-Grajewska 2021 (c8) point the other way.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "New claim. Quote read verbatim in the PubMed abstract (PMID 22788719). Same-time controls confirmed: 'The second group of teeth was also divided into 5 subgroups and incubated under the same conditions without placement of calcium hydroxide paste.' Full text not opened."
+  },
+  {
+   "id": "c15",
+   "text": "A 2026 laboratory study of 153 human premolars found lower root fracture resistance with calcium hydroxide than in undressed controls across 1 week, 1 month and 3 months overall, but the paper contradicts itself on whether 1 week alone was enough.",
+   "number": null,
+   "quote": "Regardless of the time interval, the control group exhibited significantly higher fracture resistance than both the CH and NaDCC groups (p < 0.001), while no significant difference was found between the two medicament groups (p = 0.278).",
+   "where": "Results, fracture resistance section and Table 2",
+   "source": "s14",
+   "population": "153 extracted human mandibular premolars; 17 per group at each time point; controls undressed and stored for the same time",
+   "caveat": "LAB. Added by the verifier because it postdates the 2024 meta-analysis and cuts against a flat 'short dressings are harmless'. INTERNAL CONFLICT: the abstract says 'no significant differences in microhardness and fracture resistance after 1 week (p > 0.05)', with a reduction for calcium hydroxide at 1 and 3 months, while the Results and Conclusion say reduced regardless of application time. Do not quote a 1-week effect without saying so. Mean loads, control vs calcium hydroxide: 647.64 vs 428.35 N at 1 week, 459.41 vs 369.52 N at 1 month, 564.29 vs 419.52 N at 3 months; the controls themselves swing with time. Load was applied to 5 mm root sections, not whole teeth. A second 2026 study points the same way with a different comparison: 180 human premolars, roots medicated for 1 week or 1 month and then filled were weaker than roots filled in one visit (P < .001), with no difference between 1 week and 1 month; the authors blame paste residue on the canal wall (Akkaya and Kosar, J Endod 2026;52:783-796, PMID 41571086, abstract).",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "New claim. Results quote, Table 2 means, group sizes and storage read in the full text (PMC12867461); the conflicting sentence was read in the abstract. Usable only with the conflict stated."
   }
  ],
  "sources": [
@@ -222,7 +248,7 @@
    "id": "s5",
    "short": "Hatibovic-Kofman 2008, Dent Traumatol",
    "full": "Hatibović-Kofman S, Raimundo L, Zheng L, Chong L, Friedman M, Andreasen JO. Fracture resistance and histological findings of immature teeth treated with mineral trioxide aggregate. Dent Traumatol 2008;24(3):272-6",
-   "design": "Laboratory study, extracted sheep teeth, untreated controls stored for the same periods",
+   "design": "Laboratory study, extracted sheep teeth, untreated teeth stored for the same periods",
    "n": "not in abstract",
    "followup": "2 weeks, 2 months, 1 year",
    "pmid": "18410392",
@@ -305,20 +331,45 @@
    "pmid": "28508244",
    "doi": "10.1007/s40368-017-0289-5",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5488080/"
+  },
+  {
+   "id": "s13",
+   "short": "Zarei 2013, Dent Traumatol",
+   "full": "Zarei M, Afkhami F, Malek Poor Z. Fracture resistance of human root dentin exposed to calcium hydroxide intervisit medication at various time periods: an in vitro study. Dent Traumatol 2013;29(2):156-60",
+   "design": "Laboratory study, extracted human teeth, undressed controls incubated for the same periods",
+   "n": "100 teeth",
+   "followup": "1 week, 1, 3, 6 and 12 months",
+   "pmid": "22788719",
+   "doi": "10.1111/j.1600-9657.2012.01158.x",
+   "url": "https://doi.org/10.1111/j.1600-9657.2012.01158.x"
+  },
+  {
+   "id": "s14",
+   "short": "Sobhnamayan 2026, Clin Exp Dent Res",
+   "full": "Sobhnamayan F, Adl A, Firouzi N, Moravej S, Gavahianjahromi S. The Effects of Sodium Dichloroisocyanurate and Calcium Hydroxide as Intracanal Medicaments on Microhardness and Fracture Resistance of Dentin: An In Vitro Study. Clin Exp Dent Res 2026;12(1):e70294",
+   "design": "Laboratory study, extracted human teeth, undressed controls stored for the same periods",
+   "n": "153 teeth, 17 per group per time point",
+   "followup": "1 week, 1 month, 3 months",
+   "pmid": "41632914",
+   "doi": "10.1002/cre2.70294",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12867461/"
   }
  ],
  "limits": [
   "Almost all the strength data come from extracted teeth, many of them sheep, lamb or bovine, and strength in a testing machine is not the same as fracture in a patient.",
-  "No trial or cohort found here compares root fracture in patients dressed with calcium hydroxide for two weeks against patients never dressed with it, so 'two weeks is safe' is an inference from laboratory data and guideline practice.",
+  "No trial or cohort found here compares root fracture in patients dressed with calcium hydroxide for two weeks against patients never dressed with it, so 'two weeks is safe' is an inference from laboratory data and guideline practice, and the laboratory data at one to two weeks conflict.",
   "In the clinical cohorts, root immaturity and long dressing time travel together, and there was no calcium hydroxide-free comparison, so their separate effects cannot be untangled.",
   "The 2024 meta-analysis is unclear about immature teeth and rates its evidence at moderate to high risk of bias.",
-  "Full text could not be opened for Andreasen 2002, Cvek 1992, Hatibovic-Kofman 2008, Kahler 2018, Sunlakawit 2024, Best 2021 and Kahler and Swain 2025; those claims rest on abstracts, and the 2% figure for mature teeth is second-hand.",
+  "Full text could not be opened for Andreasen 2002, Cvek 1992, Hatibovic-Kofman 2008, Zarei 2013, Kahler 2018, Sunlakawit 2024, Best 2021 and Kahler and Swain 2025; those claims rest on abstracts, and the 2% figure for mature teeth is second-hand.",
+  "The laboratory studies differ in tooth type, paste, storage and how the load was applied, and several contradict themselves: Hashim 2026 on access cavities, Ghosh 2024 at day 7, Sobhnamayan 2026 at one week.",
   "This evidence is about fracture. It does not address whether a calcium hydroxide visit improves healing or disinfection."
  ],
  "do_not_say": [
   "Calcium hydroxide halves the strength of your patient's tooth. The finding is from extracted sheep incisors.",
-  "Calcium hydroxide does not weaken roots, or the sheep study was wrong or debunked. Pooled lab data still show an effect from about four weeks in mature teeth.",
+  "Calcium hydroxide does not weaken roots, or the sheep study was wrong or debunked. Pooled lab data still show an effect from about four weeks in mature teeth, and studies with controls stored for the same time found weakening in sheep teeth at 100 days and in human premolars at 1, 3 and 6 months.",
   "Two weeks of calcium hydroxide is proven safe, or proven safe in immature teeth.",
+  "Lab studies agree that one or two weeks is harmless. They conflict, and some recent human-tooth studies report early loss.",
+  "The one-month guideline limit comes from the sheep study. The luxation guideline cites Cvek 1992 for it; only the avulsion guideline cites the sheep study, together with Rosenberg 2007.",
   "Four weeks is a safe limit. It is where the pooled lab effect appears in mature teeth, not a clinical cut-off.",
   "77% of teeth treated with calcium hydroxide fractured. That is only the least developed roots in one series.",
   "Cvek proved that calcium hydroxide was not the cause. There was no comparison group, and later papers describe his view in opposite ways: Andreasen 2002 cites him for weakening by calcium hydroxide and gutta-percha, Hashim 2026 cites him for the opposite.",

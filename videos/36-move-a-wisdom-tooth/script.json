@@ -1,0 +1,143 @@
+{
+ "slug": "36-move-a-wisdom-tooth",
+ "title": "Can you move a wisdom tooth into the gap?",
+ "cover_headline": "Move a wisdom tooth?",
+ "cover_sub": "How long a transplanted third molar lasts",
+ "cover_visual": "Paper lower jaw, edge to edge, with an empty two-root socket left of center. The wisdom tooth hangs just above it, roots wrapped in a fringed gold sleeve like a seedling's root ball. The second molar stands to its right, and the open back socket shows where the tooth came from.",
+ "hero": "A wisdom tooth transplanted like a seedling. The jawbone is the garden bed and the periodontal ligament is the root ball: a thin gold sleeve of short paper fringes around the roots (the root outline offset about 14 px, edge cut into fringe). The sleeve travels with the tooth in every scene. It drops whole into the gap in beat 1, is joined by other donor teeth in beat 2, frays on the lost tooth in beat 3, lets blood supply in at the open root ends in beat 5, stays shut in beat 6, tears and exposes the root in beat 7, stands beside an implant that has no sleeve in beat 8, and settles whole into the gap again in beat 9. Second prop: one cream paper plant marker on a stake, blank in beat 1 when the question is asked, carrying the number in beats 2 and 3.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "A wisdom tooth can replace a lost molar. For how long?",
+   "tts": "A wisdom tooth can replace a lost molar. For how long?",
+   "headline": "Move a wisdom tooth?",
+   "visual": "First frame: lower jaw from the facial side, edge to edge, teeth at about 0.6 scale, bone crest near y 1090. The first molar's place at x 400 is an empty two-root socket, the second molar stands at x 690, and the wisdom tooth is already out of its back socket (x 930) and moving left in front of the second molar, gold sleeve on its roots. On 'replace' it drops into the gap, overshoots and settles; the back socket stays open. On 'long' the blank plant marker pushes into the bone beside it. Headline subline: Autotransplantation.",
+   "number": null,
+   "number_label": null,
+   "source": "Lin 2020; Xia 2025",
+   "claims": [
+    "c2",
+    "c14"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2026 meta-analysis put early survival near 96%, but that includes premolars.",
+   "tts": "A twenty twenty-six meta-analysis put early survival near ninety-six percent, but that includes premolars.",
+   "headline": "Every donor tooth mixed",
+   "visual": "Camera pulls back from the jaw to one long planting row of wisdom teeth in a strip of bone, each in its gold sleeve. On '96%' the marker's blank tag flips over to 96%, standing in the soil in front of the whole row so it belongs to no single tooth. On 'includes' the wisdom teeth shuffle apart, and on 'premolars' two slim single-root premolars in their own gold sleeves slot in between them, so the bed is plainly mixed.",
+   "number": "96%",
+   "number_label": "at 1 to 4 years, any donor tooth",
+   "source": "Wong 2026, Restor Dent Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Taiwan's records followed transplanted, root-filled wisdom teeth. Over an average of eight years, about one in four was extracted.",
+   "tts": "Taiwan's records followed transplanted, root filled wisdom teeth. Over an average of eight years, about one in four was extracted.",
+   "headline": "One in four extracted",
+   "visual": "On 'transplanted' the premolars sink out of the row and exactly four identical wisdom teeth remain at x 170, 415, 660 and 905. On 'root-filled' orange runs up the canals of all four. During 'eight years' a small paper sun crosses once from left to right and the shadows swing with it. On 'one in four' the third tooth loosens, leans and lifts out whole with a frayed sleeve; its socket stays open and dark, the other three stand still, and the marker flips to 1 in 4.",
+   "number": "1 in 4",
+   "number_label": "462 of 1,811, mean 8.3 years",
+   "source": "Lin 2020, Int Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In a 2022 review, open-apex wisdom teeth survived more often, but open-apex patients were younger.",
+   "tts": "In a twenty twenty-two review, open apex wisdom teeth survived more often, but open apex patients were younger.",
+   "headline": "Open apex, younger patient",
+   "visual": "The row sinks away and two wisdom teeth remain, large, cut open to show the pulp. Left: open apex, root ends short and flared like two small trumpets. Right: closed apex, root ends long and tapered to a point. On 'survived' the left one lifts slightly and its sleeve brightens. On 'younger' a paper sprout with two leaves pops up beside the left tooth and a full round tree beside the right one, so age now differs along with the apex. Print no percentages or ages.",
+   "number": null,
+   "number_label": "age differs too",
+   "source": "Lucas-Taulé 2022, Materials",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "With an open apex, the pulp may revascularize. In one cohort, about a third still needed a root canal.",
+   "tts": "With an open apex, the pulp may revascularize. In one cohort, about a third still needed a root canal.",
+   "headline": "Open apex: watch first",
+   "visual": "Push in on the left tooth. On 'revascularize' thin red paper threads grow up from the bone through the two wide root ends into the pulp, which warms from gray to red. On 'third' the camera eases back to three identical open-apex teeth: two keep red pulps, the third turns dark navy, then fills with orange on 'root canal'.",
+   "number": "1 in 3",
+   "number_label": "40 of 116, treated for disease",
+   "source": "Kim 2026, Int Dent J",
+   "claims": [
+    "c6",
+    "c13"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "With a closed apex, plan the root canal, commonly within weeks of surgery.",
+   "tts": "With a closed apex, plan the root canal, commonly within weeks of surgery.",
+   "headline": "Closed apex: plan it",
+   "visual": "The closed-apex tooth slides to center. The same red threads climb to its pointed root tips, find no way in and curl back. On 'plan' a file drops in through the crown and withdraws, and orange fills both canals from the tips up. On 'weeks' a small wall calendar beside the crown sheds two pages, which flutter down past the roots.",
+   "number": null,
+   "number_label": "timing not settled",
+   "source": "Lucas-Taulé 2022, Materials",
+   "claims": [
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Either way, protect the ligament. Root resorption was the leading reason transplants were lost.",
+   "tts": "Either way, protect the ligament. Root resorption was the leading reason transplants were lost.",
+   "headline": "Protect the ligament",
+   "visual": "Camera moves down the side of the root until the gold sleeve is the picture: a tall band of short gold fringes between the dentin on the left and the bone on the right. On 'ligament' the fringes ripple. On 'resorption' a patch in the middle tears off and scalloped bites appear in the bare root edge. On 'leading' the camera eases back and two paper stacks rise on one zero baseline at 3 px per tooth: resorption 384 px (128 teeth) with the bitten root on top, periodontal 252 px (84 teeth) with a smooth root on top.",
+   "number": "128 of 259",
+   "number_label": "losses, any donor tooth",
+   "source": "Wong 2026, Restor Dent Endod",
+   "claims": [
+    "c5",
+    "c12"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Against immediate implants, three-year success wasn't significantly different. But small, separate studies can't prove a tie.",
+   "tts": "Against immediate implants, three-year success wasn't significantly different. But small, separate studies can't prove a tie.",
+   "headline": "Not proven equal",
+   "visual": "Two planter boxes rise together on 'success' from one zero baseline at 4 px per 1%: left, 388 px tall with a paper implant and crown planted in it (97%); right, 361 px tall with the gold-sleeved wisdom tooth (90%). On 'separate' a paper garden fence slides up between them, and small study cards deal out, 7 on the implant side and 6 on the transplant side. On 'tie' a gold paper equals sign lowers toward the fence, is snipped in two and drops away. No winner mark.",
+   "number": "97% vs 90%",
+   "number_label": "3-year success, implant vs mature transplant",
+   "source": "Elmsmari 2026, J Endod",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Before an implant, check the wisdom teeth. A sound one that fits can last years, though not always a lifetime.",
+   "tts": "Before an implant, check the wisdom teeth. A sound one that fits can last years, though not always a lifetime.",
+   "headline": "Check the wisdom teeth",
+   "visual": "Back to the opening jaw with the empty socket at x 400. An implant is already coming down over it and stops in midair on 'Before'. On 'check' a round magnifier slides to the back of the jaw and rests on the wisdom tooth, showing its sound roots. On 'fits' the wisdom tooth, whole gold sleeve on, moves over and drops into the gap, and the bone closes snugly around it. On 'always' the implant steps back and waits at the left edge, half behind the gum. Hold still.",
+   "number": null,
+   "number_label": null,
+   "source": "Lin 2020; Xia 2025",
+   "claims": [
+    "c2",
+    "c14"
+   ]
+  }
+ ],
+ "ig_caption": "Can a wisdom tooth replace a lost molar, and for how long? In selected patients, yes, often for years. The procedure is autotransplantation.\n\nHow long: a 2026 meta-analysis of 46 studies estimated 96% survival at 1 to 4 years and 85% beyond 8, but it pools every donor tooth, premolars included. In Taiwanese insurance records, 462 of 1,811 root-filled third molars were extracted over a mean of 8.3 years.\n\nApex: in a 2022 review, third molars with an open apex survived more often. Across all donor teeth the difference wasn't significant, and open-apex patients were younger.\n\nRoot canal treatment: an immature pulp may revascularize, so treatment can wait for signs of disease. In a 2026 cohort, 40 of 116 were treated. For a fully formed donor, plan it. The 2022 review advises the first 4 weeks after surgery, but the best timing isn't settled.\n\nResorption: it accounted for 128 of 259 recorded losses, any donor tooth.\n\nImplants: pooled 3-year success was 97% for immediate implants and 90% for mature transplants, not a significant difference. But the transplant interval reached down to 77%, and the groups came from separate studies. No randomized comparison was found.\n\nNearly all of this is observational, in selected cases with a sound donor tooth that fits the site.\n\nRefs: Lin PY et al. Int Endod J 2020. Wong J et al. Restor Dent Endod 2026. Lucas-Taulé E et al. Materials 2022. Kim D et al. Int Dent J 2026. Li S et al. BMC Oral Health 2026. Elmsmari F et al. J Endod 2026. Xia J et al. J Am Dent Assoc 2025.\n\n#endodontics #autotransplantation #wisdomteeth #endoresident #evidencebaseddentistry",
+ "check_before_posting": [
+  "Beats 2 and 3 set 96% (1 to 4 years, all donor teeth, a pooled estimate) beside a crude 1 in 4 lost (third molars, mean 8.3 years). They differ in time as well as in donor tooth, and the same meta-analysis gives 85% beyond 8 years (95% CI 77 to 93%), which is in the caption only. Don't present the gap as an effect of donor type.",
+  "'About one in four' is our arithmetic: 462 of 1,811 is 25.5% (Lin 2020, abstract-only). It is a crude proportion at a mean of 8.33 years, not an 8-year survival estimate. All of these teeth were root-filled, so it doesn't describe open-apex transplants left vital.",
+  "Beat 4: the open-apex advantage is a third molar subgroup of case series, compared indirectly. The same review found no significant difference across all donor teeth, and Wong 2026 found none either; the first is in the caption only. The ages (mean 15.7 vs 36.9 years) are for the whole review, not the third molar subgroup, so don't print them beside the third molars.",
+  "Beat 5: 40 of 116 (34.5%) got root canal treatment in one Korean center that waited for disease. The narration doesn't say to monitor; the headline does.",
+  "Beat 6: the 2022 review recommends treatment within 4 weeks after surgery, citing an older study. Protocols vary, and a 2026 meta-analysis (Li) found no significant difference by timing, which isn't proof that timing doesn't matter. The European Society of Endodontology statement couldn't be read in full, so no guideline is cited.",
+  "Beat 7: 128 of 259 covers any type of resorption, any donor tooth, and only teeth that were lost. That the ligament must survive is expert background, not a measured result.",
+  "Beat 8 is abstract-only and indirect: 97.0% vs 90.3% at 36 months, P = .217, transplant CI 77.2 to 100%, 153 implants and 189 transplants. A real disadvantage for transplants isn't excluded. It covers mature transplanted teeth, not third molars specifically.",
+  "The last line is a clinical reading. No study here tested transplant first and implant later, and an ankylosed transplant could complicate a later implant. 'Can last years' rests on Lin 2020 and Xia 2025 (91% in place at a mean of 5.2 years), both abstract-only. Another cohort estimated 72% at 5 years (Lee 2025)."
+ ]
+}

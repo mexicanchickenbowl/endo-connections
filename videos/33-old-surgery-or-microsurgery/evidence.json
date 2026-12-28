@@ -1,7 +1,7 @@
 {
  "question": "How much better is modern endodontic microsurgery than traditional root-end surgery, and how solid is the famous 59% versus 94% comparison?",
- "bottom_line": "Modern root-end surgery very likely heals more teeth than the old bur, steep bevel and amalgam approach, but the famous 59% versus 94% sets different studies from different eras side by side, and we found no randomized trial of the whole old package against the whole new one. The 94% is also an early figure in selected cases: cohorts followed for 5 to 10 years or more report healing or success of about 63% to 82%, and teeth are also lost to root fracture.",
- "tension": "59% versus 94% (c1) is a widely quoted comparison, yet no study in that analysis appears in both groups (c2). Smaller, closer comparisons point the same way but disagree on size. One clinic saw 44.2% versus 91.1% with the same filling in both groups (c4), while the randomized trial that changed only the tip found about 10 points, 70.9% versus 80.5%, P = .056 (c5). The old way was not always near 59% either: 57% in a large molar series (c10) but 85% at 5 years in a small Swedish trial (c9). And the 94% is lower in longer cohorts (c11, c12). A viewer cares because a patient told '94%' may hear a lifetime promise, and because either number can be used to oversell or dismiss surgery. Strongest set for a short script: c1, then c2, then c4 and c5 as the closer look, then c11 or c12 for time, with c3 as the visual of what changed. Use c6 or c7 only if the microscope is discussed, and c8 for the filling. Say 'different studies' out loud whenever c1 is on screen.",
+ "bottom_line": "Modern root-end surgery very likely heals more teeth than the old bur, steep bevel and amalgam approach, but the famous 59% versus 94% sets different studies from different eras side by side, and we found no randomized trial of the whole old package against the whole new one. The 94% is also an early figure in selected cases: in a 2025 meta-analysis, pooled microsurgery success was 90% in studies with under 5 years of follow-up and 80% in studies with 5 years or more.",
+ "tension": "59% versus 94% (c1) is a widely quoted comparison, yet no study in that analysis appears in both groups (c2). Smaller, closer comparisons point the same way but disagree on size. One clinic saw 44.2% versus 91.1% with the same filling in both groups (c4), while the larger of two randomized trials that changed only the tip found about 10 points, 70.9% versus 80.5%, P = .056 (c5). The old way was not always reported near 59% either: 57% in a large molar series (c10), but its authors reported 85% at 5 years in a small Swedish trial (c9, disputed count). And the 94% is lower with time: 90% pooled under 5 years, 80% at 5 years or more (c13), with single cohorts at 67.2% and 63.4% (c11, c12). A viewer cares because a patient told '94%' may hear a lifetime promise, and because either number can be used to oversell or dismiss surgery. Strongest set for a short script: c1, then c2, then c4 and c5 as the closer look, then c13 for time, with c3 as the visual of what changed. Use c11 or c12 only as a second time point, c6 or c7 only if the microscope is discussed, and c8 for the filling. Avoid c9 in narration because its count is disputed. Say 'different studies' out loud whenever c1 is on screen.",
  "claims": [
   {
    "id": "c1",
@@ -13,8 +13,8 @@
    "population": "12 studies of traditional surgery (925 teeth, published 1977-2003) and 9 of microsurgery (699 teeth, published 1999-2009). Excluded from both groups: lesions over 10 mm, apicomarginal or periodontal defects, guided tissue regeneration, repeat surgery, root fractures and perforations.",
    "caveat": "Indirect comparison (c2). Success was complete or incomplete healing on radiographs plus no clinical signs; uncertain healing was counted as failure. Minimum follow-up was 6 months for the old way and 12 months for microsurgery; the authors themselves say this 'might lead to unfair bias in the results'. Selected cases, so 94% is not a quote for every patient. One author declared a potential conflict of interest from developing microsurgical ultrasonic tips. The review gave no GRADE rating. Plain reading: a large, consistent gap, with low certainty about how much of it is technique.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read. 59.04% and 93.52%, both CIs, RR 1.58, 12 studies/925 teeth and 9 studies/699 teeth all match, and Table 1 adds up to 925 and 699. Exclusions, uncertain healing counted as failure, the 6 versus 12 month minimum, the 'unfair bias' wording and the conflict statement are all in the paper. The gap is an association across study pools, not a tested effect of technique."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "Same 21 studies as c1. In Table 1 all 12 traditional rows are no magnification, bur and amalgam; all 9 microsurgery rows are microscope or endoscope, ultrasonic tips, and SuperEBA, MTA or IRM.",
    "caveat": "So decade, surgeon, case selection and follow-up differ along with technique. The authors note the two approaches were 'never presented as a direct comparison' (Discussion, p.1761), and thought it 'unlikely that a prospective randomized clinical trial comparing these techniques would receive approval' (p.1762). Our PubMed searches to December 2026 found no randomized trial of the whole old package against the whole microsurgical package; say 'we found no trial', not 'there is no trial'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 1 (p.1758) re-read: no study is listed in both groups, and technique is uniform within each group as described. Both Discussion quotes confirmed. My own PubMed, web and trial registry searches to December 2026 also found no randomized trial of package against package."
   },
   {
    "id": "c3",
@@ -39,8 +39,8 @@
    "population": "The authors' description of the two techniques, not measured data",
    "caveat": "Because all of it changed at once, c1 cannot say which step did the work. The microsurgery studies were filled with SuperEBA, IRM or MTA. The newer premixed bioceramic putties are not in that 94%.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed word for word in the Discussion, p.1761. It is the authors' description, not data."
   },
   {
    "id": "c4",
@@ -50,23 +50,23 @@
    "where": "Abstract",
    "source": "s2",
    "population": "88 teeth in 71 patients, treated 2000-2002, Tel Aviv. Old: 45 degree bevel and carbide round bur. Modern: little or no bevel, ultrasonic tips and an operating microscope. IRM filling in both groups.",
-   "caveat": "The closest thing to a head-to-head that we found, but retrospective, small and not randomized: 71 of 110 charted patients met the criteria. The abstract does not say how technique was chosen, who operated, or the follow-up time. No 95% CI in the abstract. Since both groups had IRM, amalgam cannot explain this gap. Full text not opened.",
+   "caveat": "The closest thing to a head-to-head that we found, but retrospective, small and not randomized: 71 of 110 charted patients met the criteria. The abstract does not say how technique was chosen, who operated, or the follow-up time. A 2010 AAE newsletter table lists 43 teeth in the old group, 45 in the modern group and 1 to 4 years of follow-up (secondary source; the counts fit the percentages, 19 of 43 and 41 of 45). Tsesis 2006 does not appear in Setzer's included or excluded lists, so it is separate support for c1. Tooth type affected results in the old group (p = 0.032). No 95% CI in the abstract. Since both groups had IRM, amalgam cannot explain this gap. Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read: 44.2% versus 91.1%, p < 0.0001, 88 teeth in 71 patients out of 110, IRM in both groups, both technique descriptions confirmed. Association only. Full text not seen. I added group sizes and follow-up from a secondary source."
   },
   {
    "id": "c5",
-   "text": "When a randomized trial changed only one step, ultrasonic tip instead of bur, one-year success was 80.5% versus 70.9%, just short of statistical significance.",
+   "text": "In the larger of two randomized trials that changed only one step, ultrasonic tip instead of bur, one-year success was 80.5% versus 70.9%, just short of statistical significance.",
    "number": "80.5% vs 70.9% (P = .056)",
    "quote": "The overall success rate in the ultrasonic group was 80.5% and in the group treated with a bur 70.9% (P = .056). In molars, the difference in success rate was significant (P = .02).",
    "where": "Abstract, Results",
    "source": "s3",
    "population": "399 patients randomized in the Netherlands, 290 followed to 1 year (149 ultrasonic, 141 bur); 58 anterior teeth, 97 premolars, 135 molars; previous endodontic surgery excluded",
-   "caveat": "Cochrane 2016 (s4) puts this at RR 1.14 (95% CI 1.00 to 1.30), low quality evidence, and calls it 'inconclusive'. High risk of bias: 24.4% and 30.2% were lost to follow-up, and seven operators took part. Cochrane reports that neither group used magnification, so this isolates the tip, not the microscope. The device maker supplied the equipment. The molar result is a subgroup.",
+   "caveat": "Cochrane 2016 (s4) puts this at RR 1.14 (95% CI 1.00 to 1.30), low quality evidence, and calls it 'inconclusive'. High risk of bias: 24.4% and 30.2% were lost to follow-up, and seven operators took part. Cochrane reports that neither group used magnification, so this isolates the tip, not the microscope. The device maker supplied the equipment. The molar result is a subgroup. A smaller UK trial of the same step (Shearer and McManners 2009, PMID 18996631) had 26 of 26 successes with the ultrasonic tip and 19 of 21 with a microhead bur, but only at 6 months; Cochrane left it out because follow-up was too short.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract and the Cochrane 2016 full text re-read. Percentages, P values, 149 versus 141 patients, tooth counts, losses, no magnification and RR 1.14 (1.00 to 1.30) all match. Corrected: the file implied this was the only randomized trial of the tip. There is a second, small one, so the claim now says 'the larger of two'."
   },
   {
    "id": "c6",
@@ -78,8 +78,8 @@
    "population": "7 studies with modern instruments but loupes or no magnification (610 teeth) and 9 microsurgery studies (699 teeth); 2 studies supplied data to both groups; at least 12 months of follow-up",
    "caveat": "Mostly indirect again, and the 94% is the same pool as in c1, not a second confirmation. The difference was significant for molars (P = .011) but not premolars or anterior teeth, and the authors say power for the tooth subgroups was low. Reading 59, 88 and 94 as steps on one ladder is our inference across separate study pools. Same declared conflict of interest as s1.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read. 88.09% (610 teeth, 7 studies) versus 93.52% (699 teeth, 9 studies), RR 1.07; two studies fed both groups; molars P = .011, premolars P = .404, anteriors P = .715, with power 0.497, 0.08 and 0.06. Confirmed that the 94% is the same pool as c1."
   },
   {
    "id": "c7",
@@ -88,37 +88,37 @@
    "quote": "For the surgical management of apical periodontitis, we recommend the use of a meticulous aseptic technique and optimal surgical field, including the use of good light and magnifying devices",
    "where": "Expert consensus-based recommendation 5; the same box lists 'Quality of evidence Expert based' and 'Grade of recommendation Strong'",
    "source": "s6",
-   "population": "European Society of Endodontology S3-level guideline, consensus conference 2023",
-   "caveat": "The guideline cites Setzer 2010 and 2012 among its support, so it is not independent evidence. It does not name a microscope specifically. Cochrane 2016 (s4) found no evidence that one device beats another (loupes versus endoscope at one year RR 1.05, 95% CI 0.92 to 1.20; low quality), but those trials compared devices with each other, not magnification with none. A separate Cochrane review of magnification (Del Fabbro 2015, CD005969) reported 'No trials met the inclusion criteria for this review.'",
+   "population": "European Society of Endodontology S3-level guideline, consensus conference January to February 2023",
+   "caveat": "The guideline cites Setzer 2010 and 2012 among its support, so it is not independent evidence. It does not name a microscope specifically. Cochrane 2016 (s4) found no evidence that one device beats another (loupes versus endoscope at one year RR 1.05, 95% CI 0.92 to 1.20; low quality), but those trials compared devices with each other, not magnification with none. On the other side, a 2013 meta-analysis (Tsesis, PMID 23402503) linked microscopes and endoscopes with significantly better outcomes than loupes, which is an association across studies. A separate Cochrane review of magnification (Del Fabbro 2015, CD005969, PMID 26650099) reported 'No trials met the inclusion criteria for this review.'",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Guideline PDF opened (repository copy). Recommendation 5 matches word for word, with 'Quality of evidence Expert based', 'Grade of recommendation Strong' and 'Strong consensus'. The box cites Setzer 2010 and 2012 and a 2022 review by the same first author. No microscope is named in that recommendation. The Cochrane 'No trials met the inclusion criteria' quote is confirmed. Fixed the citation, which lacked authors, volume and pages."
   },
   {
    "id": "c8",
-   "text": "For the root-end filling, newer bioceramics and MTA had the same success in a 2025 meta-analysis.",
+   "text": "For the root-end filling, a 2025 meta-analysis found no significant difference in success between newer bioceramics and MTA.",
    "number": "RR 1.00 (95% CI 0.94-1.07)",
    "quote": "A meta-analysis demonstrated no significant differences between new bioceramics versus MTA when assessing the number of teeth classified as success (RR 1.00, 95% CI [0.94, 1.07]) or failure (RR 0.93, 95% CI [0.51, 1.71]) according to von Arx criteria.",
    "where": "Abstract",
    "source": "s7",
    "population": "5 studies of endodontic microsurgery (3 randomized trials, 2 retrospective cohorts); four tested EndoSequence RRM and one BioMA",
-   "caveat": "The authors rate the evidence as moderate overall and say new bioceramics 'may be preferred due to improved handling'. MTA is itself a calcium silicate cement, so this is newer versus older bioceramic, not bioceramic versus amalgam. We found no randomized trial of bioceramic against amalgam. Number of teeth and follow-up are not in the abstract. Full text not opened.",
+   "caveat": "Certainty is disputed. These authors call the evidence moderate overall and say new bioceramics 'may be preferred due to improved handling', but the 2021 Cochrane review (s13) got the same RR 1.00 (95% CI 0.94 to 1.07; 2 trials, 278 teeth) and rated it 'very low-certainty evidence', concluding 'there is insufficient evidence to draw any conclusion as to the benefits of any one material over another'. No difference found is not proof that they are equal. MTA is itself a calcium silicate cement, so this is newer versus older bioceramic, not bioceramic versus amalgam. Cochrane 2021 included no trial of MTA or bioceramic against amalgam. An older review (Tang 2010, PMID 20614042) favored MTA over amalgam, but Cochrane reported that at least two studies it cited could not be found in the journals named, so do not rely on it. Number of teeth and follow-up are not in the abstract. Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read: RR 1.00 (0.94 to 1.07), failure RR 0.93 (0.51 to 1.71), 5 studies, all match. Corrected three things: 'had the same success' overstated a non-significant result; the certainty is very low according to Cochrane 2021, which was missing; and the line saying no trial compared bioceramic with amalgam needed the Tang 2010 context."
   },
   {
    "id": "c9",
-   "text": "Old-style surgery did not always do badly: in a small randomized trial of amalgam against glass ionomer, success was 85% at 5 years in both groups.",
+   "text": "Old-style surgery was not always reported to do badly: in a small randomized trial of amalgam against glass ionomer, the authors reported 85% success at 5 years in both groups.",
    "number": "85% at 5 years (90% at 1 year)",
    "quote": "Overall success rates in both groups were registered as 90% at 1 year and 85% at 5 years.",
    "where": "Abstract",
    "source": "s8",
    "population": "67 teeth in 64 patients, Karolinska Institute, Sweden; 5-year follow-up of a trial that began with 105 teeth",
-   "caveat": "Cochrane 2016 (s4) describes this trial's method as 'a traditional technique, without magnification devices and with an inverted cone bur', rates it at high risk of bias and notes more than 20% dropout at 5 years. UNRESOLVED CONFLICT: Setzer's Table 1 lists the amalgam group of this same paper as 20 successes and 21 failures (48.8%), and the 1-year report (Zetterqvist 1991, PMID 2052335) as 28 and 24 (53.9%), although that abstract gives 91% for amalgam. Setzer counted uncertain healing as failure, which may be part of it, but we could not confirm the reason. Do not explain it on camera. No 95% CI in the abstract. Full text not opened.",
+   "caveat": "Cochrane 2016 (s4) describes this trial's method as 'a traditional technique, without magnification devices and with an inverted cone bur', rates it at high risk of bias and notes more than 20% dropout at 5 years. The authors used their own healing criteria, not the usual ones. The count is also unclear: the abstract says 67 teeth, but Cochrane's 5-year analysis and Setzer's table both work out to 82. UNRESOLVED CONFLICT: Setzer's Table 1 lists the amalgam group of this same paper as 20 successes and 21 failures (48.8%), and the 1-year report (Zetterqvist 1991, PMID 2052335) as 28 and 24 (53.9%), although that abstract gives 91% for amalgam. Setzer counted uncertain healing as failure, which may be part of it, but we could not confirm the reason. Do not explain it on camera. No 95% CI in the abstract. Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "True only as what the authors reported, so the claim now says so. Abstract re-read: 90% and 85%, 67 teeth, 64 patients. Setzer's Table 1 counts (20/21 and 28/24) and the Cochrane risk of bias comments are confirmed. The conflict between them is real and I could not resolve it. Best kept out of the narration."
   },
   {
    "id": "c10",
@@ -128,10 +128,10 @@
    "where": "Abstract, Results",
    "source": "s9",
    "population": "1,007 molar procedures in two UK district general hospitals, done 1974-1995; 790 reviewed at 5 years or later",
-   "caveat": "Molars only, in oral surgery departments, over two decades. Prospective but with no comparison group. This study was excluded from Setzer 2010, so it is separate support for a figure near 59% in molars. The abstract does not describe bevel, bur or magnification. It also reports permanent lower lip numbness in 8 patients (1%). Full text not opened.",
+   "caveat": "Molars only, in oral surgery departments, over two decades. Prospective but with no comparison group. This study was excluded from Setzer 2010, so it is separate support for a figure near 59% in molars. The abstract does not describe bevel, bur or magnification, so 'old-style' rests on the amalgam filling and the dates; a 2010 AAE newsletter table lists it as bur and no magnification (secondary). It also reports permanent lower lip numbness in 8 patients (1%). Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read: 451 of 790 is 57.1%, 39 uncertain, 300 failed, 1,007 procedures, permanent lip deficit in 8 patients. Setzer's exclusion of this study is confirmed in Table 2. The publisher site was unavailable, so the full text was not seen."
   },
   {
    "id": "c11",
@@ -143,8 +143,8 @@
    "population": "332 teeth in 332 patients, University of Valencia, Spain; 198 seen at 1-4 years and 134 at 5-9 years",
    "caveat": "Retrospective, and two different groups of patients, not the same teeth followed over time. Leaving out vertical root fractures, the rates were 92.5% and 82.6%, so part of the drop is fracture, not failure of the surgery itself. The title says 295 cases and the abstract 332 teeth; 295 may be the count without root fractures, which we did not confirm. No 95% CI in the abstract. Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read: 86.9% of 198 teeth and 67.2% of 134 teeth, and 92.5% versus 82.6% without root fractures. Different patients, so this is not a measured decline. For the time point, c13 is stronger because it pools many studies."
   },
   {
    "id": "c12",
@@ -154,10 +154,23 @@
    "where": "Abstract, Results",
    "source": "s11",
    "population": "309 of 721 treated teeth (42.9%), Seoul National University Dental Hospital, treated 2006-2013, mean follow-up about 12.7 years (152 months)",
-   "caveat": "Retrospective, and fewer than half of the treated teeth were included, which could push the figure either way. A Swiss MTA cohort did better: 81.5% healed at 10 years, 119 of 195 teeth seen (von Arx 2019, PMID 30827766). Success and survival are different outcomes; do not mix them. Never set this 63.4% beside the old way's 59%: follow-up and criteria differ. No 95% CI in the abstract. Full text not opened.",
+   "caveat": "Retrospective, and fewer than half of the treated teeth were included, which could push the figure either way. Other cohorts did better: 81.5% healed at 10 years in a Swiss MTA cohort, 119 of 195 teeth seen (von Arx 2019, PMID 30827766), 84.5% at 5 years in 271 teeth (von Arx 2014, PMID 25069911), and 75.8% at 10 to 13 years in a cohort of teeth with posts that had been 97.6% at 1.5 to 5 years (Truschnegg 2020, PMID 31862177). Success and survival are different outcomes; do not mix them. Never set this 63.4% beside the old way's 59%: follow-up and criteria differ. No 95% CI in the abstract. Full text not opened.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read: 80.5% 10-year survival, 63.4% success, 309 of 721 teeth, mean 152 months, range 120 to 211 months. This is the lowest long-term figure I found, so do not present it as typical. I added the higher cohorts to the caveat."
+  },
+  {
+   "id": "c13",
+   "text": "In a 2025 meta-analysis, pooled microsurgery success was 90% in studies with under 5 years of follow-up and 80% in studies with 5 years or more.",
+   "number": "90% (95% CI 88-92%) vs 80% (95% CI 71-86%)",
+   "quote": "Teeth treated using EMS had a pooled success rate of 90% (95% CI, 88%-92%; I2 = 58%) at <5 years of follow-up, and 80% (95% CI, 71%-86%; I2 = 0%) at ≥5 years of follow-up; the difference between the two groups was statistically significant (p < 0.01)",
+   "where": "Results, Success rates",
+   "source": "s12",
+   "population": "22 studies of microscope-based endodontic microsurgery published 2010 to early 2022; 18 with under 5 years of follow-up and 4 longer ones (5, 6, 10 and 13 years). Success was complete or incomplete healing.",
+   "caveat": "Different studies sit in each time group, so this is not the same teeth followed over time. Only 4 long studies. A second test in the same paper, a regression on years of follow-up, was not significant (p = 0.29). Single-arm rates with no old-technique group, so it says nothing about old versus new. Search ended February 2022.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier after reading the open-access full text. It replaces the '63% to 82%' range that was in the bottom line, which was wrong: a 5-year cohort of 271 teeth reported 84.5% (von Arx 2014)."
   }
  ],
  "sources": [
@@ -178,7 +191,7 @@
    "full": "Tsesis I, Rosen E, Schwartz-Arad D, Fuss Z. Retrospective evaluation of surgical endodontic treatment: traditional versus modern technique. J Endod 2006;32(5):412-6",
    "design": "Retrospective comparative chart study, one clinic",
    "n": "88 teeth, 71 patients",
-   "followup": "Not stated in abstract",
+   "followup": "Not stated in abstract; 1 to 4 years according to a 2010 AAE newsletter table (secondary)",
    "pmid": "16631838",
    "doi": "10.1016/j.joen.2005.10.051",
    "url": "https://doi.org/10.1016/j.joen.2005.10.051"
@@ -218,8 +231,8 @@
   },
   {
    "id": "s6",
-   "short": "ESE 2023 S3 guideline, Int Endod J",
-   "full": "ESE Workshop Participants and Methodological Consultant. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J 2023",
+   "short": "Duncan 2023 (ESE S3 guideline), Int Endod J",
+   "full": "Duncan HF, Kirkevang LL, Peters OA, El-Karim I, Krastl G, Del Fabbro M, Chong BS, Galler KM, Segura-Egea JJ, Kebschull M; ESE Workshop Participants and Methodological Consultant. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J 2023;56(Suppl 3):238-295",
    "design": "Clinical practice guideline (S3 level)",
    "n": "14 commissioned systematic reviews",
    "followup": "Not applicable",
@@ -281,17 +294,39 @@
    "pmid": "38642732",
    "doi": "10.1016/j.joen.2024.04.009",
    "url": "https://doi.org/10.1016/j.joen.2024.04.009"
+  },
+  {
+   "id": "s12",
+   "short": "Ko 2025, Restor Dent Endod",
+   "full": "Ko MJ, Park JH, Lee NR, Yoon JH, Kim YT, Cho SY. Success rates comparison of endodontic microsurgery and single implants with comprehensive and explicit criteria: a systematic review and meta-analysis. Restor Dent Endod 2025;50(1):e8",
+   "design": "Systematic review and meta-analysis of single-arm pooled rates",
+   "n": "22 microsurgery studies",
+   "followup": "1 to 13 years",
+   "pmid": "39979225",
+   "doi": "10.5395/rde.2025.50.e8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11921458/"
+  },
+  {
+   "id": "s13",
+   "short": "Li 2021, Cochrane",
+   "full": "Li H, Guo Z, Li C, Ma X, Wang Y, Zhou X, Johnson TM, Huang D. Materials for retrograde filling in root canal therapy. Cochrane Database Syst Rev 2021;10:CD005517",
+   "design": "Cochrane systematic review of randomized trials, GRADE",
+   "n": "8 randomized trials, 1,399 participants, 1,471 teeth, all at high risk of bias",
+   "followup": "At least 12 months",
+   "pmid": "34647617",
+   "doi": "10.1002/14651858.CD005517.pub3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515509/"
   }
  ],
  "limits": [
   "The headline comparison is indirect. Technique is tangled up with decade, surgeon, case selection, follow-up time and definitions of success.",
   "We found no randomized trial of the full traditional package against the full microsurgical package in PubMed searches to December 2026. Only single steps have been randomized: tip versus bur, one filling against another, one magnifying device against another.",
-  "Seven of the 11 sources were read as abstracts only: Tsesis 2006, de Lange 2007, Ibáñez-Aravena 2025, Jesslén 1995, Wesson 2003, Pallarés-Serrano 2022 and Yoo 2024. For de Lange and the Swedish trial, method details come from the Cochrane review. The guideline was searched for its surgery and magnification sections, not read cover to cover.",
-  "Setzer's Table 1 and the original Swedish abstracts give very different success rates for the same amalgam patients (48.8% versus 85% at 5 years; 53.9% versus 91% at 1 year). The reason is not confirmed.",
+  "Seven of the 13 sources were read as abstracts only: Tsesis 2006, de Lange 2007, Ibáñez-Aravena 2025, Jesslén 1995, Wesson 2003, Pallarés-Serrano 2022 and Yoo 2024. For de Lange and the Swedish trial, method details come from the Cochrane review. The guideline and the 2021 Cochrane review were read for their relevant sections, not cover to cover.",
+  "Setzer's Table 1 and the original Swedish abstracts give very different success rates for the same amalgam patients (48.8% versus 85% at 5 years; 53.9% versus 91% at 1 year). The number of teeth at 5 years also differs between reports (67 or 82). The reason is not confirmed.",
   "Follow-up is incomplete in the long cohorts. Yoo 2024 included 42.9% of treated teeth.",
-  "Most results come from university or hospital clinics and selected cases. They may not match general practice, or teeth with periodontal defects, large lesions or earlier surgery.",
+  "Most results come from university or hospital clinics and selected cases. They may not match general practice, or teeth with periodontal defects, large lesions or earlier surgery. Setting matters: in one London teaching hospital, complete healing was 37.4% in the endodontic unit and 19.4% in the oral surgery unit (Rahbaran 2001, PMID 11402286).",
   "Nearly all healing here was judged on two-dimensional radiographs. A 2022 review reported lower success when the same kind of surgery was judged on CBCT (Rosen 2022, PMID 36255349), largely because more cases were called uncertain. A 2023 correction to that paper only added missing references.",
-  "A 2020 meta-analysis at 2 to 13 years shows how much design matters: 91.3% success in randomized trials versus 78.4% in prospective cohorts (Pinto 2020, PMID 32899437). Those trials compared versions of microsurgery with each other, not old with new.",
+  "A 2020 meta-analysis at 2 to 13 years shows how much design matters: 91.3% success in randomized trials versus 78.4% in prospective cohorts (Pinto 2020, PMID 32899437). Neither figure is clean. The trial pool includes a study that only followed teeth already judged successful, and the cohort pool includes roots with dentinal defects. None of it compares old with new.",
   "The two pooled analyses come from one research group, and one author declared a potential conflict of interest over ultrasonic tips."
  ],
  "do_not_say": [
@@ -304,6 +339,8 @@
   "Microsurgery at 10 years is no better than old surgery because 63% is close to 59%. (Different follow-up, criteria and patients.)",
   "Traditional surgery only works 59% of the time, stated as a fixed fact.",
   "Ultrasonic tips significantly improve healing. (Overall P = .056; only the molar subgroup reached significance.)",
-  "Anyone who still uses the old technique is negligent."
+  "Anyone who still uses the old technique is negligent.",
+  "Microsurgery success falls from 90% to 80% in the same teeth. (Those are different studies, grouped by length of follow-up.)",
+  "Newer bioceramics are proven equal to MTA. (No difference was found, but Cochrane rates that evidence very low certainty.)"
  ]
 }

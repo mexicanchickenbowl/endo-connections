@@ -1,7 +1,7 @@
 {
  "question": "When a molar is lost, can a wisdom tooth be transplanted into the gap, how long does it last, when does it need root canal treatment, and how does it compare with an implant?",
- "bottom_line": "Yes, in selected patients: a sound third molar can be transplanted into a molar site with high short-term survival, but losses build up over the years, and some analyses favor younger patients and donor teeth whose roots are still forming. A fully formed donor tooth should be planned with root canal treatment, usually started within the first few weeks, and no trial has shown whether a transplant is better than, equal to or worse than an implant.",
- "tension": "Pooled reviews report about 96% survival in the first 4 years, which sounds like an implant. Yet in a national database of 1,811 third molars about 1 in 4 was extracted over a mean of 8 years and 17-year survival was 58%, and one series in middle-aged adults fell to 72% by 5 years. Reviews also split on the open apex: a clear advantage for third molars in one, no significant difference across all donor teeth in another. A viewer cares because the headline number depends on who was treated, where, and for how long they were followed, and because many residents never see the option offered.",
+ "bottom_line": "Yes, in selected patients: a sound third molar can be transplanted into a molar site with high early survival, but losses build up over the years, and results look better in younger patients with a still-forming donor root, although an open apex is not a guarantee. A fully formed donor tooth should be planned with root canal treatment, commonly started within the first few weeks after surgery, and no randomized trial comparing a transplanted third molar with an implant was found.",
+ "tension": "Pooled reviews report about 96% survival in the first 4 years, which sounds like an implant, but that figure mixes all donor teeth. In a national database of 1,811 root-filled third molars about 1 in 4 was extracted over a mean of 8 years, and estimated 17-year survival was 58%. Series of fully formed third molars run from 72% estimated 5-year survival in one Korean hospital to 91% still in place at a mean of 5 years in another cohort. An open apex looks favorable (99.7% pooled for third molars in one review), yet a 2026 cohort of 116 open-apex third molars estimated 88% at 5 years, and across all donor teeth neither review found a significant difference by root development. A viewer cares because the headline number depends on which tooth, in whom, by what protocol, and for how long it was followed.",
  "claims": [
   {
    "id": "c1",
@@ -13,34 +13,34 @@
    "population": "46 studies of any donor tooth type, including premolars and anterior teeth in adolescents as well as third molars, all ages",
    "caveat": "Not a third molar figure. Survival means the tooth is still in the mouth, not that it is healthy. The three periods come from different sets of studies, so they are not one group followed over time. Mostly retrospective; most studies at moderate or serious risk of bias; high heterogeneity. Plain reading of certainty: low.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read in full text (PMC13268752). Quote and all three intervals exact; 46 studies; risk of bias moderate in 21 and serious in 20; I2 above 50%. Newer reviews found do not overturn it."
   },
   {
    "id": "c2",
-   "text": "In a national insurance database of 1,811 transplanted third molars, 462 were extracted over a mean follow-up of about 8 years (roughly 1 in 4), and the estimated 17-year survival was 58%.",
+   "text": "In a national insurance database of 1,811 transplanted third molars, all root-filled, 462 were extracted over a mean follow-up of about 8 years (roughly 1 in 4), and the estimated 17-year survival was 58%.",
    "number": "58%",
-   "quote": "Of the 1811 autotransplanted third molars, 462 were extracted, yielding a 17-year survival probability of 0.578.",
-   "where": "Abstract, Results (mean follow-up of 8.33 years is in the Abstract, Conclusions)",
+   "quote": "The teeth were classified into three groups on the basis of timing between root canal treatment and the autotransplantation: preoperative, extraoral and postoperative treatment groups. [...] Of the 1811 autotransplanted third molars, 462 were extracted, yielding a 17-year survival probability of 0.578.",
+   "where": "Abstract, Methodology and Results (mean follow-up of 8.33 years is in the Abstract, Conclusions)",
    "source": "s3",
-   "population": "Third molars transplanted in Taiwan 2000 to 2013, followed to the end of 2016",
-   "caveat": "'Roughly 1 in 4' is calculated here (462/1811 = 25.5%); it is not printed in the abstract. The 58% is a survival-curve estimate at the longest follow-up, when few teeth remain under observation. No confidence interval, apex status or reason for extraction is given in the abstract. Covers a national insurance system rather than selected specialist centers, which is why it matters. Abstract only.",
+   "population": "Root-filled third molars transplanted in Taiwan 2000 to 2013, followed to the end of 2016",
+   "caveat": "'Roughly 1 in 4' is calculated here (462/1811 = 25.5%); it is not printed in the abstract. The 58% is a survival-curve estimate at the longest follow-up, when few teeth remain under observation. No confidence interval, apex status or reason for extraction is given in the abstract. It does not describe immature transplants that kept a vital pulp. Covers a national insurance system rather than selected specialist centers, which is why it matters. Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed. 1,811, 462, 0.578 and 8.33 years are exact and 25.5% is calculated correctly. Added 'root-filled' because the abstract sorts every tooth into a preoperative, extraoral or postoperative root filling group, so this is not a cohort of immature teeth left vital."
   },
   {
    "id": "c3",
-   "text": "For third molars specifically, pooled survival was 99.7% with an open apex and 88.4% with a closed apex, a significant difference.",
-   "number": "99.7% vs 88.4%",
-   "quote": "In contrast, significant differences were observed in the third-molar group, with the closed-apex group showing a significantly lower survival rate than that of the open-apex group (p < 0.001) (Table 4). [...] 99.7 ± 0.8 [...] 88.4 ± 2.6",
-   "where": "Results 3.4 Survival Rate; values from Table 4, Third molars rows",
+   "text": "In a 2022 review, pooled third molar survival was 88.4% with a closed apex and 99.7% with an open apex, a significant difference. Across all donor teeth in the same review, the open versus closed difference was not significant.",
+   "number": "88.4% vs 99.7%",
+   "quote": "The closed-apex group had a survival rate 3.9% lower than that of the open-apex group, but the difference was not significant (p = 0.052) [...] In the open-apex group, the premolars and third molars showed a survival rate of 95.5 ± 1.2% and 99.7 ± 0.8%, respectively [...] 91.6 ± 3.3%, 90.2 ± 9.8%, and 88.4 ± 2.6% mean survival rates, respectively [...] In contrast, significant differences were observed in the third-molar group",
+   "where": "Results 3.4 Survival Rate (canines, premolars and third molars in that order for the closed apex); also Table 4",
    "source": "s2",
    "population": "Third molar subgroups of 24 prospective case series (1978 to March 2021)",
-   "caveat": "Indirect comparison across case series, not head to head. In the whole review the closed-apex patients were older (mean 36.9 vs 15.7 years) and followed longer (5.67 vs 3.46 years), so apex status is tangled with age and time. The paper is internally inconsistent: Table 4 prints p = 0.001, and the Discussion attaches the overall 3.9-point gap to third molars although the table values are 11.3 points apart. Association only.",
+   "caveat": "Indirect comparison across case series, not head to head. In the whole review the closed-apex patients were older (mean 36.9 vs 15.7 years) and followed longer (5.67 vs 3.46 years), so apex status is tangled with age and time. The paper is internally inconsistent: the text gives p < 0.001 and Table 4 prints p = 0.001, and the Discussion attaches the overall 3.9-point gap to third molars although the table values are 11.3 points apart. The 99.7% is likely optimistic: a later cohort of 116 open-apex third molars estimated 87.6% at 5 years (c13). Do not use 99.7% alone. Association only.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC9103755). Third molar values exact, but the original claim left out that the same review found no significant open versus closed difference across all donor teeth, and the 99.7% is not matched by the 2026 cohort in c13. Claim, quote and caveat rewritten to carry both results."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Results, subgroup analysis by root development (Table 5)",
    "source": "s1",
    "population": "46 studies, all donor tooth types mixed",
-   "caveat": "No significant difference is not proof of equivalence: short-term survival was 91.38% for mature teeth and 99.50% for immature teeth, with wide intervals. Third molars were not analyzed separately. Two older or broader reviews not used as claim sources here (Almpani 2015, Cremona 2024) did link a closed apex to more tooth loss.",
+   "caveat": "No significant difference is not proof of equivalence: short-term survival was 91.38% (95% CI 85.29 to 97.47) for mature teeth and 99.50% (98.31 to 100.70) for immature teeth, and the between-group interval was wide (difference -5.25 points, 95% CI -13.23 to 2.73). Third molars were not analyzed separately. Two older or broader reviews not used as claim sources here (Almpani 2015, Cremona 2024) did link a closed apex to more tooth loss.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC13268752). Quote exact and Table 5 checked. Added the interval. Almpani 2015 (doi 10.1007/s00784-015-1473-9) and Cremona 2024 (doi 10.1093/ejo/cjad067) confirmed from their abstracts. This agrees with, and does not contradict, the all-teeth result in c3."
   },
   {
    "id": "c5",
@@ -63,36 +63,36 @@
    "where": "Results, reasons for extraction (Figure 6)",
    "source": "s1",
    "population": "259 extracted transplants from the included studies, all donor tooth types",
-   "caveat": "Percentages are of teeth that were lost, not of all transplanted teeth. The resorption type was unspecified in 52 of the 128. Infection-related resorption (n = 36) has a pulpal cause, so the low periapical infection count does not mean endodontics is unimportant.",
+   "caveat": "Percentages are of teeth that were lost, not of all transplanted teeth. The resorption type was unspecified in 52 of the 128. Infection-related resorption (n = 36) has a pulpal cause, so the low periapical infection count does not mean endodontics is unimportant. A tooth with more than one stated reason could be counted more than once.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC13268752). Counts exact: 259 extracted, 128 resorption, 84 periodontal, 2 periapical, 8 fracture, 5 crown, 13 surgical."
   },
   {
    "id": "c6",
-   "text": "Root canal treatment is not routine for an immature donor tooth, because the pulp may revascularize. For a fully formed donor tooth it is indicated, within about the first 4 weeks after surgery, because pulp healing is not expected.",
+   "text": "Root canal treatment is not routine for an immature donor tooth, because the pulp may revascularize. For a fully formed donor tooth it is indicated, and this review places it within the first 4 weeks after surgery, because pulp healing is not expected.",
    "number": "4 weeks",
    "quote": "Hence, root canal treatment (RCT) is not indicated after immature tooth transplantation, in contrast to fully developed transplanted teeth, in which RCT is indicated within the first 4 weeks after transplantation, as pulp regeneration is not expected [29].",
    "where": "Discussion",
    "source": "s2",
    "population": "Clinical recommendation in a systematic review of 24 prospective case series",
-   "caveat": "This is the authors' recommendation citing an older study, not a pooled result or a trial. Immature transplants still need monitoring and are treated if the pulp becomes necrotic. Other sources give slightly different windows (most commonly starting at about 2 weeks). The European Society of Endodontology position statement was not read in full.",
+   "caveat": "This is the authors' recommendation citing an older study, not a pooled result or a trial. Immature transplants still need monitoring: in a 2026 cohort that treated only when disease appeared, 40 of 116 (34.5%) ended up with root canal treatment (c13). Protocols differ for the fully formed tooth: most start at about 2 weeks after surgery, and some complete treatment weeks before it (table of protocols in J Clin Med 2025, doi 10.3390/jcm14010017). The European Society of Endodontology position statement was not read in full.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC9103755, Discussion); quote exact. It is the authors' recommendation citing an older study, so level stays secondary. Added that immature transplants are not exempt (Kim 2026, full text) and that some protocols treat before surgery. The ESE 2021 position statement still could not be opened."
   },
   {
    "id": "c7",
-   "text": "In fully formed transplants, survival and success did not differ significantly whether root canal treatment was done during surgery, planned afterward, or held until signs of disease. Planned postoperative treatment had the lowest root resorption rate, but that difference was not significant either.",
+   "text": "In fully formed transplants, a 2026 meta-analysis found no significant difference in survival or success whether root canal treatment was done during surgery, planned afterward, or held until signs of disease. Planned postoperative treatment had the lowest root resorption rate, but that difference was not significant either.",
    "number": "11%",
    "quote": "No statistically significant differences were observed in the survival rate and success rate among the postoperative prophylactic RCT group, intraoperative immediate RCT group, and clinical observation-based RCT group (all P > 0.05). However, the postoperative prophylactic RCT group exhibited the lowest root resorption rate (11%, 95% CI: 6%–18%).",
    "where": "Abstract, Results; between-group resorption P values (0.09 and 0.19) in Results, Root resorption",
    "source": "s4",
    "population": "24 studies, 1,473 transplanted teeth with complete roots, mixed tooth types",
-   "caveat": "No included study compared timings head to head. The other two groups were each 40% but with intervals of 9% to 83% (3 studies, 119 teeth) and 5% to 89% (2 studies, 43 teeth), so do not present 11% versus 40% as an established effect. In all three groups root canal treatment was part of the protocol or was triggered by disease; this does not show it can be skipped.",
+   "caveat": "Mostly indirect: the authors say most included studies did not compare timings within the same cohort. The other two groups were each 40% but with intervals of 9% to 83% (3 studies, 119 teeth) and 5% to 89% (2 studies, 43 teeth), so do not present 11% versus 40% as an established effect. No significant difference is not proof that timing does not matter: c8 and c14 (third molars only) both found an association with timing. In all three groups root canal treatment was part of the protocol or was triggered by disease; this does not show it can be skipped.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC13281487). Numbers and P values exact. Corrected the caveat, which said no included study compared timings head to head; the paper says most did not. Added conflicting third molar evidence."
   },
   {
    "id": "c8",
@@ -102,23 +102,23 @@
    "where": "Abstract, Results",
    "source": "s3",
    "population": "1,811 transplanted third molars, Taiwan",
-   "caveat": "Association in insurance records, not a trial. The hazard ratios are for the extraoral and preoperative groups relative to postoperative treatment. Case selection and operator skill could explain part of it. Abstract only.",
+   "caveat": "Association in insurance records, not a trial. The hazard ratios are for the preoperative (2.13) and extraoral (1.43) groups relative to postoperative treatment. In absolute terms 17-year survival was 0.583 postoperative, 0.566 extraoral and 0.434 preoperative, so the gap between the first two is under 2 points. A tooth had to survive long enough to receive a postoperative root filling, which can flatter that group (verifier's reading). Case selection and operator skill could explain part of it. Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed. Hazard ratios, intervals and direction exact. Added the absolute 17-year figures, which show that the postoperative versus extraoral gap is small, and a survivorship concern (the verifier's own reading, not stated in the abstract)."
   },
   {
    "id": "c9",
-   "text": "In a Korean series of 227 fully formed third molars in adults with a mean age of 45, estimated 5-year survival was 72%. It was about 91% in patients aged 30 or younger and 63% in those over 45.",
+   "text": "In a Korean series of 227 fully formed third molars, nearly all root-filled during surgery, in patients with a mean age of 45, estimated 5-year survival was 72%. It was about 91% in patients aged 30 or younger and 63% in those over 45.",
    "number": "72%",
    "quote": "The 1-, 2-, 3-, 4-, and 5-year survival rates were 95.7%, 85.8%, 79.3%, 74.6%, and 72.0%, respectively. [...] The 5-year cumulative survival rates for these age groups were 90.7%, 68.8%, and 63.2%, respectively (P=0.002).",
    "where": "Results",
    "source": "s6",
    "population": "227 third molars with complete roots, single hospital, 2008 to 2024, mean age 45.4 years",
-   "caveat": "One center, retrospective, mean follow-up only 26.8 months, so 5-year values are survival-curve estimates. Nearly all teeth were root-filled at surgery with root-end resection, which is not the usual protocol. Treatment counts in the paper do not add up (219 + 7 + 6 exceeds 227). Age, eruption status and periodontal condition are confounded.",
+   "caveat": "Low compared with other fully formed third molar data (91.1% survival at a mean of 5.2 years in c14), so do not present 72% as typical. One center, retrospective, mean follow-up only 26.8 months, so 5-year values are survival-curve estimates. In Table 1, 216 of 227 teeth were root-filled at surgery, with root-end resection, which is not the usual protocol; c14 linked root-end resection and retrofilling to worse survival. The treatment counts in the text do not match Table 1. Age, eruption status and periodontal condition are confounded.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC12405767). All survival values and P = 0.002 exact. Reworded the treatment-count caveat: the text counts do not add up but Table 1 does (216 + 6 + 5 = 227). Marked as a low outlier now that Xia 2025 (c14) is included."
   },
   {
    "id": "c10",
@@ -128,36 +128,62 @@
    "where": "Abstract, Results",
    "source": "s5",
    "population": "13 cohort studies of posterior tooth replacement: 7 of immediate implants (n = 153) and 6 of autotransplanted mature teeth (n = 189)",
-   "caveat": "Not like for like: the implant data and the transplant data come from separate studies with different patients, and success is judged by different signs in a tooth and an implant. Small samples and 3 years at most. The interval at 3 years reaches down to 77%, so a real disadvantage for transplants is not excluded. No randomized trial of transplant versus implant was found. Abstract only.",
+   "caveat": "Not like for like: the implant data and the transplant data come from separate studies with different patients. Success is also likely to be judged by different signs in a tooth and an implant (inference; the abstract does not give the criteria). Small samples and 3 years at most. The interval at 3 years reaches down to 77%, so a real disadvantage for transplants is not excluded. No randomized trial of transplant versus implant was found. Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed. All values and P values exact. A ClinicalTrials.gov search found no randomized transplant versus implant trial, only a comparative case series (NCT05669118, 29 patients). Labeled the success-definition point as inference."
   },
   {
    "id": "c11",
-   "text": "In growing patients, implants can end up out of position as the jaw develops, so a systematic review advised them only under special circumstances. This is a group where a transplant and an implant are not interchangeable.",
+   "text": "In growing patients, implants can end up out of position as the jaw develops, so a systematic review advised using them only under special circumstances.",
    "number": "147 patients",
    "quote": "The main complications reported were the infraocclusion positioning of dental implants in the maxillary arch and the rotation of dental implants in the mandibular arch. [...] In growing jaws, dental implants require positional modifications, and they should be considered only under special circumstances.",
    "where": "Abstract",
    "source": "s7",
    "population": "28 studies, 493 implants in 147 patients aged 3 to 18 years, follow-up 1 to 20 years",
-   "caveat": "Many patients had ectodermal dysplasia or trauma, not a single missing molar. The review did not compare implants with transplants; the second sentence of this claim is an inference. Abstract only.",
+   "caveat": "Many patients had ectodermal dysplasia or trauma, not a single missing molar. The review did not compare implants with transplants, so it cannot be used to say a transplant is better in this group. Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed; quotes, 493 implants, 147 patients and ages exact. Removed the second sentence of the original claim (transplant and implant not interchangeable) because it was inference, not a finding of this review."
   },
   {
    "id": "c12",
-   "text": "A transplant brings its own periodontal ligament, and the result depends on that ligament surviving. Replacement resorption (ankylosis) was reported in about 4% of transplanted teeth over a mean of about 4 years.",
+   "text": "A transplant brings its own periodontal ligament, and most authors agree that the result depends on those ligament cells surviving surgery. One review reported replacement resorption (ankylosis) in about 4% of transplanted teeth.",
    "number": "4.3%",
-   "quote": "The overall replacement root resorption rate was reported in 21 articles involving 1359 teeth, with a weighted average of 4.3 ± 0.7%. [...] Given the osteogenic potential of the periodontal ligament (PDL) cells attached in the donor tooth, bone formation can be expected at the recipient site, as long as PDL cells remain preserved during tooth transplantation [8,9].",
-   "where": "Results 3.7 Replacement Root Resorption; Introduction",
+   "quote": "The overall replacement root resorption rate was reported in 21 articles involving 1359 teeth, with a weighted average of 4.3 ± 0.7%. [...] Most authors agree that the predictability of this therapy depends on the survival of PDL cells during the surgical procedure [46].",
+   "where": "Results 3.7 Replacement Root Resorption; Discussion",
    "source": "s2",
    "population": "21 prospective case series, 1,359 transplanted teeth, all donor types",
-   "caveat": "The ligament statement is background from the Introduction, not a measured result. For third molars alone the rates were 2.7% (open apex) and 3.8% (closed apex), not significantly different. Ankylosis appears late, so short follow-up undercounts it. Wong 2026 notes such teeth can function for many years in adults, while in growing children the process can stunt alveolar growth.",
+   "caveat": "The ligament statement is expert background from the Discussion, not a measured result. The 4.3% is at the low end: a 2024 review of 25 articles gave a mean ankylosis rate of 14.0% (doi 10.61872/sdj-2024-04-05, abstract), and a 2023 review of fully formed third molars gave 6.49% without 3D planning (doi 10.1016/j.jebdp.2023.101842, abstract). For third molars in this review the rates were 2.7% (open apex) and 3.8% (closed apex), not significantly different. Ankylosis appears late, so short follow-up undercounts it. Wong 2026 notes such teeth can function for many years in adults, while in growing children the process can stunt alveolar growth.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC9103755). 21 articles, 1,359 teeth and 4.3% exact. Replaced the ligament quote, which was about bone formation, with the Discussion sentence that supports the statement. Dropped 'over about 4 years' because that mean belongs to the whole review, not these 21 articles. Added higher rates from other reviews."
+  },
+  {
+   "id": "c13",
+   "text": "In a 2026 cohort of 116 open-apex third molars, estimated survival was about 88% at both 5 and 10 years and 81% at 15 years. Root canal treatment was held until disease appeared, and about 1 in 3 teeth received it.",
+   "number": "88%",
+   "quote": "Among 116 transplants, 13 (11.2%) were lost during follow-up. Estimated survival was 87.6% at both 5 and 10 years and 81.3% at 15 years [...] For immature donor teeth, prophylactic root canal treatment was not performed. [...] Treated (nonvital) 40 (34.5%)",
+   "where": "Abstract, Results; Methods (root canal treatment protocol); Table 1, Root canal treatment row",
+   "source": "s8",
+   "population": "116 immature, open-apex third molars in 108 patients, one center in Korea, 2002 to 2018, mean age 18.4 years",
+   "caveat": "One center, retrospective, only 13 losses, mean follow-up 4.9 years (0.5 to 15.5), so the 10- and 15-year values are survival-curve estimates resting on few teeth. No closed-apex comparison group. In the adjusted model, removal was more likely in an already healed, toothless site than in a fresh socket after extraction for caries or fracture (HR 5.34, 95% CI 1.33 to 21.50) and with older age (HR 1.69 per year, 95% CI 1.17 to 2.43); both are associations with wide intervals. Donors with an open apex but full root length did better than shorter roots.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: newer and third molar specific, and it tempers the 99.7% open-apex figure in c3. Read in full text (PMC13356762); survival, Table 1 and hazard ratios seen directly."
+  },
+  {
+   "id": "c14",
+   "text": "In another cohort of 168 fully formed third molars, 91% were still in place and 75% met the success criteria at a mean follow-up of about 5 years.",
+   "number": "91%",
+   "quote": "The average (SD) follow-up was 5.21 (1.99) years. The success, survival, and IRR rates were 75.0%, 91.1%, and 17.3%, respectively. [...] root canal treatment timing and patient age significantly affected success and survival, respectively (P = .006 and P = .036).",
+   "where": "Abstract, Results",
+   "source": "s9",
+   "population": "168 third molars with completely formed roots in 160 patients",
+   "caveat": "Crude proportions at a mean of 5.2 years, not a 5-year survival-curve estimate, so do not line them up exactly with c9. Retrospective. Inflammatory root resorption was 17.3%. Root-end resection with retrofilling was associated with worse results and a donor tooth replica with better results; both are associations. The abstract does not say which timing of root canal treatment did better. Success criteria are not given in the abstract. Abstract only.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier to balance the 72% in c9. Abstract read on PubMed; all numbers seen directly. Full text not available."
   }
  ],
  "sources": [
@@ -237,30 +263,57 @@
    "pmid": "31076220",
    "doi": "10.1016/j.bjoms.2019.04.011",
    "url": "https://doi.org/10.1016/j.bjoms.2019.04.011"
+  },
+  {
+   "id": "s8",
+   "short": "Kim 2026, Int Dent J",
+   "full": "Kim D, Jang YE, Kim U, Li J, Song J, Seong-Yeon R, Kim SJ, Park JH, Kim JW. Outcomes and prognostic factors of auto-transplanted immature third molars: a 15-year retrospective cohort study. Int Dent J 2026;76(5):109737",
+   "design": "Single-center retrospective cohort",
+   "n": "116 immature third molars, 108 patients",
+   "followup": "Mean 4.9 years (0.5 to 15.5)",
+   "pmid": "42413238",
+   "doi": "10.1016/j.identj.2026.109737",
+   "url": "https://doi.org/10.1016/j.identj.2026.109737"
+  },
+  {
+   "id": "s9",
+   "short": "Xia 2025, J Am Dent Assoc",
+   "full": "Xia J, Ge Z, Zhang Y, Shi J, Xie Z. Prognostic factors for autotransplanted third molars with completely formed roots: a retrospective cohort study. J Am Dent Assoc 2025;156(1):46-56",
+   "design": "Retrospective cohort",
+   "n": "168 third molars, 160 patients",
+   "followup": "Mean 5.21 years (SD 1.99)",
+   "pmid": "39580736",
+   "doi": "10.1016/j.adaj.2024.10.004",
+   "url": "https://doi.org/10.1016/j.adaj.2024.10.004"
   }
  ],
  "limits": [
   "Almost all of the evidence is observational: case series, retrospective cohorts and insurance records. Reviews rate much of it at moderate to serious risk of bias with high heterogeneity. Plain reading of certainty: low.",
-  "No randomized or large direct comparison of a transplanted third molar with an implant was found. One small comparative case series (Esteve-Pardo 2025, 31 procedures, measured at 6 months or later) exists and cannot settle survival.",
+  "No randomized or large direct comparison of a transplanted third molar with an implant was found in PubMed or ClinicalTrials.gov. One small comparative case series (Esteve-Pardo 2025, doi 10.11607/prd.5078, 31 procedures, measured at 6 months or later) exists and cannot settle survival.",
   "Pooled figures mix donor teeth. Many transplants are premolars in adolescents, which should not be read as third molar results.",
   "Success is defined differently across studies, so success percentages from different papers should not be lined up. Survival only means the tooth is still there.",
   "Apex status, patient age and follow-up time move together, so the effect of the open apex cannot be isolated.",
-  "The best timing of root canal treatment has not been tested in an adequate head-to-head trial.",
+  "The best timing of root canal treatment is not settled. The one randomized trial found (Sleman 2026, doi 10.1097/MS9.0000000000004877, 40 teeth) compared waiting with pulp removal outside the mouth at surgery, not planned treatment a few weeks later, and 19 of 20 versus 18 of 20 teeth survived 5 years (P = 0.55), far too few to detect a difference. A larger three-arm trial in fully formed third molars (NCT07291531, 360 planned) was registered but not yet recruiting when checked.",
   "Results come largely from experienced teams and selected cases. A suitable donor tooth with a favorable root shape and a recipient site that fits it are required.",
-  "Lin 2020, Elmsmari 2026 and Bohner 2019 were read as PubMed abstracts only. The European Society of Endodontology 2021 position statement (doi 10.1111/iej.13456) could not be read in full, so no guideline wording is quoted.",
-  "Rowland 2025 (doi 10.1186/s12938-025-01450-0) also found no significant open versus closed apex difference in success, resorption or ankylosis, but its study and tooth counts differ between abstract and text, so no claim rests on it."
+  "Lin 2020, Elmsmari 2026, Bohner 2019 and Xia 2025 were read as PubMed abstracts only. The European Society of Endodontology 2021 position statement (doi 10.1111/iej.13456) could not be read in full, so no guideline wording is quoted.",
+  "Rowland 2025 (doi 10.1186/s12938-025-01450-0) also found no significant open versus closed apex difference in success, resorption or ankylosis, but its study and tooth counts differ between abstract and text, so no claim rests on it.",
+  "Survival of fully formed third molars at about 5 years runs from 72% to about 91% across single cohorts with different ages, protocols and calculations, so no single figure should be presented as the expected result."
  ],
  "do_not_say": [
   "A transplant is as good as an implant, or better than an implant.",
   "The 96% figure is the survival of transplanted wisdom teeth, or it lasts for life.",
   "Lining up transplant survival from one review against implant survival from another as if it were a head-to-head result.",
-  "The apex does not matter, or an open apex guarantees survival.",
-  "Every transplanted tooth needs a root canal, or a mature transplant can skip it.",
+  "The apex does not matter, or an open apex guarantees survival. Never use the 99.7% figure alone.",
+  "Every transplanted tooth needs a root canal, a mature transplant can skip it, or an immature transplant will never need one.",
   "Root canal treatment two weeks after surgery cuts resorption from 40% to 11%.",
   "Postoperative root canal treatment or a rubber dam prevents loss of the transplant. These are associations in insurance data.",
   "58% survive 17 years stated as a certainty for a new patient. It is a survival-curve estimate from one country.",
   "3D-printed replicas or guides improve survival. A 2026 review calls their superiority over the conventional technique unproven.",
   "Implants are always contraindicated in teenagers. The review says only under special circumstances.",
-  "Anything from Abella 2018, J Endod 44:1567-1574 (3D templates, 91.7% success). It was retracted in 2019."
+  "Anything from Abella 2018, J Endod 44:1567-1574 (3D templates, 91.7% success). It was retracted (notice: J Endod 2019;45:219).",
+  "Reviews disagree about the open apex. Both reviews used here found no significant difference across all donor teeth; the third molar difference comes from one subgroup.",
+  "Studies prove that the timing of root canal treatment does not matter.",
+  "72% at 5 years is the typical result for a mature wisdom tooth. It is one center with an unusual protocol and an older group.",
+  "A healed gap rules out a transplant. One small cohort linked healed sites to more losses, with a very wide interval."
  ]
 }

@@ -2,6 +2,7 @@
  "slug": "20-who-gets-a-flare-up",
  "title": "Who gets a flare-up?",
  "cover_headline": "Who gets a flare-up?",
+ "cover_sub": "More often, the tooth that already hurts",
  "cover_visual": "Three upper incisors hanging from a cutaway band of bone, crowns down, roots pointing up like three candles. The middle root tip has a red ring and a tall layered paper flame in red, orange and gold. The neighbors on both sides are unlit. No numbers.",
  "hero": "An upper incisor as a candle. Upper teeth hang crown-down, so the root points up and the root tip is the wick: when a tooth flares up, a layered paper flame springs from its apex. The candle carries the whole argument. One lights in a row of three, then three in a field of a hundred. Flame height becomes relative risk while the stack of paper under the tooth becomes the amount of evidence. One of eight flagged candles lights when the prediction misses. Half a penicillin capsule becomes the snuffer that works in 1985 and isn't confirmed later. At the end every flame is out, the two riskier teeth carry gold flags and the capsule is closed and back on its shelf. Build: the kit incisor with upper:true, a flame from three nested D.flame shapes with the base pinned on the root tip and a small constant sway, a capsule from two rounded halves, and flat rounded sheets about 12 px thick for the evidence stacks.",
  "beats": [

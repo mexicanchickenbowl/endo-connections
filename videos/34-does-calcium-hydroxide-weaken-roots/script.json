@@ -1,0 +1,147 @@
+{
+ "slug": "34-does-calcium-hydroxide-weaken-roots",
+ "title": "Does calcium hydroxide weaken roots?",
+ "cover_headline": "Does calcium hydroxide weaken roots?",
+ "cover_visual": "The hourglass tooth, large and centered: an immature incisor in cutaway, crown up, standing between two gold plates and two slim posts. White paste falls through its narrow neck and has half filled the wide, open root. A dark hairline crosses the thin wall at the neck, with a soft gold glow behind it.",
+ "hero": "An hourglass that is an immature incisor. White paste is calcium hydroxide, so its level is dressing time. The glass is dentin, so its thickness is root development. RULES for the whole video: more white = longer dressing, thicker walls = more developed root, a hairline at the neck = weaker or fractured. BUILD: two gold plates (420 x 34) at y 640 and y 1290, two slim posts at x 340 and 740; the right post carries week ticks. Between them a cutaway incisor, crown up: enamel cap from y 685, waist about 190 wide at y 915, root to y 1270. The dentin is two mirrored sheets, left and right, so each can S.morph between THIN (wall about 26 px at the neck, root end open about 150 px) and THICK (wall about 62 px, root end nearly closed). The canal is dark; the paste is a cream sheet that wipes upward in the root plus a thin falling stream. TRANSFORMS: runs and cracks (b1), stands by while a strength block folds in half (b2), shrinks into two lamb teeth on a level balance (b3), matures and counts four weeks (b4), has the light move from its paste to its walls (b5), splits into two patients on podiums (b6), is matched with two unequal paste columns (b7), becomes twins that lean apart (b8), and is laid on its side so the paste stops (b9).",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Does calcium hydroxide weaken roots? Months of it might.",
+   "tts": "Does calcium hydroxide weaken roots? Months of it might.",
+   "headline": "Does calcium hydroxide weaken roots?",
+   "visual": "At t=0 the hourglass tooth already fills the stage, still rocking from being set down, white paste already falling through the neck. On 'weaken' the camera pushes in on the neck. On 'months' the white level climbs past halfway. On 'might' a short hairline (K.crack) opens across the thin wall at the neck and stops partway.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c7",
+    "c14"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In 2002, a lab study predicted it would halve the strength of sheep teeth in about a year.",
+   "tts": "In two thousand two, a lab study predicted it would halve the strength of sheep teeth in about a year.",
+   "headline": "Half gone in a year?",
+   "visual": "Camera pulls back and the hourglass slides right to x 780. On 'sheep' a cream paper sheep's head leans in from the left edge. A gold strength block (240 wide, 400 tall, baseline y 1312) stands between them. The block is up from the start of the beat; on 'halve' it folds down along its exact midline to 200 tall, and the missing top half stays as a dashed outline because this is a prediction. No force values.",
+   "number": "½",
+   "number_label": "strength predicted at about 1 year, lab",
+   "source": "Andreasen 2002, Dent Traumatol",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But in 2018, another lab treated lamb teeth for months and saw no significant difference from saline.",
+   "tts": "But in twenty eighteen, another lab treated lamb teeth for months and saw no significant difference from saline.",
+   "headline": "Lamb teeth: no difference",
+   "visual": "The sheep backs out left and a smaller lamb pops up behind a paper balance (K.balance) at center stage. The hourglass shrinks and becomes a small lamb incisor on each pan: white canal on the left, pale blue canal (saline) on the right. On 'months' a small calendar sheds nine pages. The beam rocks both ways and on 'no significant difference' settles level. One tag under each pan: 'paste', 'saline'. The level beam means no significant difference; no force values.",
+   "number": "9 months",
+   "number_label": "330 lamb teeth, longest test point, lab",
+   "source": "Kahler 2018, J Endod",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In human teeth, a 2024 meta-analysis of lab studies found mature roots weaker from four weeks on.",
+   "tts": "In human teeth, a twenty twenty-four meta-analysis of lab studies found mature roots weaker from four weeks on.",
+   "headline": "Weaker from four weeks",
+   "visual": "The balance drops away and the hourglass returns at full size with a human incisor in it. On 'mature' both walls S.morph thicker and the open root end closes to a narrow tip. White paste climbs the week ticks on the right post one at a time; on 'four weeks' the fourth tick lights gold and a hairline starts at the neck. Show the threshold only, with no size of effect, because the abstract gives none.",
+   "number": "4+ weeks",
+   "number_label": "mature human teeth, 27 lab studies",
+   "source": "Sunlakawit 2024, J Endod",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "In patients, there's a second suspect: the root. In a 1992 series, every injured incisor got calcium hydroxide.",
+   "tts": "In patients, there's a second suspect: the root. In a nineteen ninety-two series, every injured incisor got calcium hydroxide.",
+   "headline": "Second suspect: the root",
+   "visual": "The stage dims to one spotlight on the white paste. On 'second suspect' the light slides off the paste, which goes grey, and onto the two dentin walls, which turn gold. The frame falls away. On 'every' the hourglass splits like a paper doll into two patient incisors, x 330 and x 750, and the same white fills both canals at the same moment.",
+   "number": null,
+   "number_label": null,
+   "source": "Cvek 1992, Endod Dent Traumatol",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Among the least developed roots, 77% fractured. Among the most developed, far fewer did.",
+   "tts": "Among the least developed roots, seventy-seven percent fractured. Among the most developed, far fewer did.",
+   "headline": "Least developed broke most",
+   "visual": "Both teeth (360 px tall) rise on K.stat podiums from one baseline (y 1312) at 4 px per percent. Left: short root, paper-thin walls, wide open end; its podium grows to 308 px on '77%' and the crown tips a few degrees at a crack across the neck. Right: longer root, thicker walls, end nearly closed; its podium grows to 112 px on 'far fewer' and shows 28%. Both canals stay equally white.",
+   "number": "77% vs 28%",
+   "number_label": "neck fractures, immature teeth, least vs most developed",
+   "source": "Cvek 1992, Endod Dent Traumatol",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "But a small 2024 cohort can't separate the suspects. Fractured teeth were both very immature and dressed longer.",
+   "tts": "But a small twenty twenty-four cohort can't separate the suspects. Fractured teeth were both very immature and dressed longer.",
+   "headline": "Immature and dressed longer",
+   "visual": "The podiums sink. The left tooth now stands for the teeth that fractured, the right for those that didn't. On 'very immature' the left tooth's thin walls light gold. On 'dressed longer' a white paste column rises beside each tooth from one baseline (y 1312) at 20 px per month: 292 px left, 142 px right. Small tag under the left: '5 teeth'. Thin walls and tall column stay lit together, joined by one gold loop, so neither suspect wins.",
+   "number": "14.6 vs 7.1 months",
+   "number_label": "mean dressing time, fractured vs not",
+   "source": "Anjum 2024, Eur Arch Paediatr Dent",
+   "claims": [
+    "c9",
+    "c10"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "For shorter dressings, small lab studies disagree, and no patient study settles it.",
+   "tts": "For shorter dressings, small lab studies disagree, and no patient study settles it.",
+   "headline": "Short dressings: unsettled",
+   "visual": "The columns drop to a low white line and the teeth become identical hourglass twins at x 300 and x 780, each filled only to the week 2 tick. On 'disagree' they lean away from each other: the left gets a hairline and the tag 'weaker', the right stays whole with the tag 'no difference'. Equal size, no winner. On 'no patient study' an empty hourglass frame with a dotted tooth outline drops in between them and stays empty.",
+   "number": null,
+   "number_label": null,
+   "source": "Lima Neto 2019; Sobhnamayan 2026",
+   "claims": [
+    "c8",
+    "c15",
+    "c7"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "So dress for weeks, not months, above all in thin, immature roots.",
+   "tts": "So dress for weeks, not months, above all in thin, immature roots.",
+   "headline": "Weeks, not months",
+   "visual": "The twins and the empty frame slide off and one full-size hourglass remains, a gold paper band around its post from zero to the fourth tick. On 'weeks' the whole frame tips a quarter turn onto its side and the falling paste stops, still inside the band. On 'thin' the walls morph to their thinnest and a gold edge traces them at the neck, which is whole. Hold still on the resting hourglass tooth.",
+   "number": "up to 1 month",
+   "number_label": "injured mature teeth, 2020 guideline",
+   "source": "IADT 2020; EAPD 2017",
+   "claims": [
+    "c7",
+    "c12",
+    "c13"
+   ]
+  }
+ ],
+ "ig_caption": "Does calcium hydroxide weaken roots? Months of it might, in the lab. In patients, it's still an open question.\n\nAnimal teeth: a 2002 lab study of sheep incisors concluded that fracture strength would be halved in about a year, but its saline teeth were stored for only 2 months. In 2018, 330 lamb incisors showed no significant difference from saline out to 9 months.\n\nHuman teeth: a 2024 meta-analysis of 27 lab studies put the effect in mature teeth at 4 weeks or more, with a moderate to high risk of bias. At 1 to 3 weeks, small lab studies conflict.\n\nPatients: in Cvek's 1992 series, neck fractures in immature incisors ranged from 77% in the least developed roots to 28% in the most developed. Every tooth had calcium hydroxide, so the series can't clear the dressing. In a 2024 cohort of 51 children's incisors, five fractured. All five were very immature, and they had been dressed for a mean of 14.6 months against 7.1. Five teeth can't separate root stage from time.\n\nAt the chair: 2020 trauma guidelines recommend up to 1 month in injured mature teeth. European pediatric guidance (2017) advises a short period in immature teeth and avoiding prolonged use. A two-week dressing fits both, but that isn't proof of safety.\n\nRefs\nAndreasen et al. Dent Traumatol 2002\nKahler et al. J Endod 2018\nSunlakawit et al. J Endod 2024\nLima Neto et al. Iran Endod J 2019\nSobhnamayan et al. Clin Exp Dent Res 2026\nCvek. Endod Dent Traumatol 1992\nAnjum et al. Eur Arch Paediatr Dent 2024\nBourguignon et al. Dent Traumatol 2020\nDuggal et al. Eur Arch Paediatr Dent 2017\n\n#endodontics #calciumhydroxide #dentaltrauma #dentalresident #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Andreasen 2002, Cvek 1992, Kahler 2018, Sunlakawit 2024 and Zarei 2013. Open the full texts before posting if possible.",
+  "b1: 'months of it might' rests on lab data: the 2024 meta-analysis plus Zarei 2013 (100 human premolars, weaker than controls stored for the same time at 1, 3 and 6 months, but not at 1 week or 12 months). Hashim 2026 found no effect in human teeth at 1 or 12 months, 10 per group. Don't harden 'might' to 'does'. The caption's first line adds 'in the lab'; the narration labels the lab data from beat 2 on.",
+  "b2: the halving is the authors' projection for extracted immature sheep incisors. 'It' means calcium hydroxide from the line before. The folding block is schematic; no force values are in the abstract. The saline teeth were stored for 2 months only, so the 6 to 12 month teeth had no control stored as long. That is our reading of the abstract; it is in the caption, not the narration.",
+  "b3: 'no significant difference' is not proof of no effect, and the study stops at 9 months, so it does not test the one-year figure directly. Never say it debunked the 2002 study: the 2002 group's own 2006 study still found sheep teeth weaker than saline at 100 days. The level balance is schematic.",
+  "b4: four weeks is where the pooled lab effect appears in mature teeth. It is not a clinical cut-off or a safe limit. The review's wording on immature teeth ('no specific time limitation') is ambiguous and its full text was blocked, so nothing is said about immature teeth here.",
+  "b5: 'every injured incisor got calcium hydroxide' is from the abstract (885 luxated, non-vital incisors treated with calcium hydroxide, then gutta-percha). With no untreated group, the series cannot clear the dressing. 'Suspect' is a figure of speech, not a finding of cause.",
+  "b6: 77% and 28% are cervical root fractures among IMMATURE teeth only; 28% is on screen and in the caption, not spoken. 885 is the whole series, mature teeth included, and the denominators per stage are not in the abstract. Never say 77% of 885. The abstract also links fractures to cervical defects left after healed resorption. The least developed roots may also have been dressed longest.",
+  "b7: five fractured teeth against 43, retrospective, unadjusted, borderline p = 0.049. The paper's denominators are inconsistent (51 teeth, 48 in the fracture table). Every tooth also had a bioceramic apical plug. The narration doesn't mention that these were children; the caption does.",
+  "b8: Lima Neto 2019 (bovine roots) found no significant difference from controls at 7, 14 or 21 days, yet its authors warn about short-term loss because strength fell between day 7 and day 21. Sobhnamayan 2026 (human premolars) contradicts itself at 1 week: lower in the Results, no difference in the abstract. For a lower value at 14 days see Ghosh 2024 (5 teeth per subgroup), not cited on screen. The meta-analysis itself concludes that short-term use does not compromise dentin strength.",
+  "b8: 'no patient study settles it' means none comparing a short dressing with no dressing was located in the searches for this video, through December 2026. Two weeks must not be described as proven safe.",
+  "b9: 'weeks, not months' is a chairside reading of the lab data and two guidelines, not a tested rule. The 1-month limit is expert consensus for injured MATURE teeth (accepted manuscript read) and is not stated as a fracture threshold, so its label must keep the word 'mature' beside a line about immature roots. For immature teeth, EAPD 2017 supports a short period. Calcium hydroxide apexification over many months is still listed as an option in some guidance. A 2017 correction to the EAPD paper exists and its content was not seen.",
+  "Art check: paste does not pour through a canal, and the waist and wall thicknesses are schematic. The incisor is drawn crown up for the hourglass, although the clinical teeth are upper incisors. The block in b2 (halved exactly), the podiums in b6 (4 px per percent) and the columns in b7 (20 px per month) are to scale."
+ ]
+}

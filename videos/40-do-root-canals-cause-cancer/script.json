@@ -1,0 +1,174 @@
+{
+ "slug": "40-do-root-canals-cause-cancer",
+ "title": "Do root canals cause cancer?",
+ "cover_headline": "Do root canals cause cancer?",
+ "cover_visual": "The red movie-set front turned about 50 degrees: its painted molar is still readable on the face, and the bare struts and empty space behind it are plain to see. One small cream paper person stands in front, looking up. The blue-bordered twin is only a sliver at the right edge. Navy depth, warm light from behind the flat. No numbers on the cover, so the film's 97% never appears without its label.",
+ "hero": "Movie-set fronts, because the claim got famous through a film. A front is a flat paper panel, 520 x 640, painted with a molar and held up by two struts. RULES for the whole video: the front is a claim, whatever stands behind it is the evidence, and every claim gets turned around the same way. The red front (cancer) turns to show an empty card holder; its one prop is Price's 1923 book, which slides out. The blue front (protection) is the same size and shape and turns to show one small study card. The third, widest front is a crowd of Swedish adults and turns to show a single record tag tied to both a root canal treated tooth and a pulled one. Then the blue and red fronts fold flat, and the platform they make holds the only solid object in the video: a layered molar with thickness on every side. Build each front as a group with a face sheet and a back sheet, turned with flip, about 18 px of visible edge, and two strut strips behind.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Do root canals cause cancer? No study shows it, but both sides overreach.",
+   "tts": "Do root canals cause cancer? No study shows it, but both sides overreach.",
+   "headline": "Do root canals cause cancer?",
+   "visual": "On stage at frame 1: the red front, a tall movie-set flat (cream paper panel 520 x 640, x 280 to 800, y 640 to 1280, red border) painted with one big lower molar. A small cream paper person stands at lower left near (150, 1190), looking up at it. On 'cancer' the flat sways forward about 6 degrees and its long shadow slides over the person. On 'No study' it swings about 50 degrees on its right edge: from the side it is thin card on two bare wooden struts, with empty navy space and warm light behind it. On 'both sides' a second flat, same size but with a blue border, slides in from the right edge until about a quarter of it shows. Viewers now know there are two fronts to turn around.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c1",
+    "c6",
+    "c11",
+    "c16"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A film says 97% of women with breast cancer had a root canal on the same side. Searches found no supporting study.",
+   "tts": "A film says ninety-seven percent of women with breast cancer had a root canal on the same side. Searches found no supporting study.",
+   "headline": "No study behind it",
+   "visual": "The camera eases left so the blue flat leaves the frame, and the red front swings back to face us. On 'film' a strip of film with punched sprocket holes drops along its top edge. On '97%' the number lands on the panel at about 200 px, with the label 'the film's claim, not data' under it the whole time it is visible. On 'Searches' the whole flat turns 180 degrees. The back is bare canvas, two struts and one card holder with a dashed, empty, card-shaped outline. Hold on the empty holder through 'no supporting study'.",
+   "number": "97%",
+   "number_label": "the film's claim, not data",
+   "source": "Root Cause (film), as quoted by AAE, ADA and AADR, 2019",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "The older evidence, Weston Price's 1920s rabbit experiments, lacked proper controls.",
+   "tts": "The older evidence, Weston Price's nineteen twenties rabbit experiments, lacked proper controls.",
+   "headline": "1920s rabbit experiments",
+   "visual": "The camera drops to the foot of the left strut. On 'older evidence' we see what the strut stands on: a thick brown paper book, 1923 on its spine. On 'rabbit' the book opens like a pop-up and three cream paper rabbits stand up from the page in side view, each with a small tooth shape raised under the paper of its back, like a patch under cloth. The tag 'animal data' hangs beside them. On 'controls' a second row of three rabbits rises behind as dashed, unfinished outlines. No tumors, no blood, no counts.",
+   "number": null,
+   "number_label": "animal data",
+   "source": "Price 1923; Gutmann 2018, Dent J",
+   "claims": [
+    "c2",
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Even Price was careful not to say dental infection had been shown to cause cancer.",
+   "tts": "Even Price was careful not to say dental infection had been shown to cause cancer.",
+   "headline": "What Price actually wrote",
+   "visual": "The rabbits fold flat and one page turns. The new page is lines of plain gray strips standing for text. On 'careful' a gold highlighter strip wipes across one line and the words 'very careful not to say' lift off the page in quotation marks. On 'cancer' the book closes and slides out from under the strut. The red front loses its prop, tips slowly back about 20 degrees and rests there, still standing.",
+   "number": null,
+   "number_label": null,
+   "source": "Price 1923, Dental Infections, vol 1, p 392",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "The rebuttal overreaches too: 45% less cancer with root canals, from one 2013 head and neck cancer study.",
+   "tts": "The rebuttal overreaches too: forty-five percent less cancer with root canals, from one twenty thirteen head and neck cancer study.",
+   "headline": "The rebuttal overreaches",
+   "visual": "The camera eases right. On 'rebuttal' the blue flat from beat 1 rolls fully into view: same size, same shape, same molar, blue border instead of red. Both fronts stand side by side for a moment, equals. On '45%' the number lands on the blue front with its label. On 'one' a small cream study card appears at the center of the panel and is pulled outward from all four corners until it thinly covers the whole front and its paper goes see-through. On 'head and neck' a small head-and-neck silhouette lights up on the card.",
+   "number": "45%",
+   "number_label": "the rebuttal's claim, overstated",
+   "source": "AAE talking points 2019; Tezal 2013, JAMA Otolaryngol",
+   "claims": [
+    "c6",
+    "c11"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "That wasn't statistically significant, and untreated caries looked even more protective.",
+   "tts": "That wasn't statistically significant, and untreated caries looked even more protective.",
+   "headline": "Association isn't protection",
+   "visual": "The blue front turns around too. Behind it stands only one thing: the study card, back at its true small size. It opens into a dark panel, x 230 to 860, with one upright cream line at x 800 marking no difference. On 'significant' a gold bar slides out along a log scale (300 px per natural log unit) from x 439 to x 803 with its dot at x 621, a tooth with orange-filled canals and the number beside it. Its right end just touches past the line, which pulses once. On 'caries' a second bar slides out below from x 302 to x 621 with its dot at x 458, beside a tooth with a dark caries spot. That tooth is holding a big paper shield. On 'protective' the shield tips over and shows its bare cardboard back.",
+   "number": "0.30 to 1.01",
+   "number_label": "95% CI, includes no difference",
+   "source": "Tezal 2013, JAMA Otolaryngol",
+   "claims": [
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Swedish registers of over 5 million adults did link tooth infection to some digestive cancers.",
+   "tts": "Swedish registers of over five million adults did link tooth infection to some digestive cancers.",
+   "headline": "Sweden found some links",
+   "visual": "The red and blue fronts slide apart until only their edges show. On 'Swedish' a third, wider front rises between them. This one isn't painted: it is built from exactly 50 paper people in a 10 by 5 grid (each stands for 100,000 adults), filling up row by row and full on '5 million', when the number lands. On 'tooth infection' a cream record tag with a red-tipped root on it drops in on a string. On 'digestive cancers' a simple paper digestive tract unfolds beside the tag: the esophagus and the pancreas glow gold, the stomach stays dim.",
+   "number": "5 million+",
+   "number_label": "adults in each study",
+   "source": "Zhang 2022; Yu 2022; Ruan 2025",
+   "claims": [
+    "c13",
+    "c14",
+    "c15"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Results varied by cancer and age, and the records can't separate infection from treatment.",
+   "tts": "Results varied by cancer and age, and the records can't separate infection from treatment.",
+   "headline": "Infection or treatment?",
+   "visual": "On 'cancer' the dim stomach slides forward beside the glowing esophagus. On 'age' two small people step up beside the pancreas: the younger one is lit, the older one with a cane stays dim. On 'records' the crowd turns around like the other two fronts. Behind it hangs the same record tag, now large, tied by string to two teeth at once: at left a tooth with orange-filled canals, at right a pulled tooth above its empty socket. On 'separate' a tear starts down the middle of the tag and stops; the tag stays whole.",
+   "number": null,
+   "number_label": null,
+   "source": "Yu 2022; Zhang 2022; Ruan 2025; TLVFS 2012:2",
+   "claims": [
+    "c13",
+    "c14",
+    "c15",
+    "c16"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Zero risk isn't proven, but no good evidence blames the root canal.",
+   "tts": "Zero risk isn't proven, but no good evidence blames the root canal.",
+   "headline": "No good evidence blames it",
+   "visual": "The crowd sinks away and the two fronts slide back to center. On 'Zero risk' the blue front folds down flat on its bottom hinge. On 'no good evidence' the red front folds down the same way, same speed, same distance, and lands on top with a soft puff of paper dust. The two flat panels are now one low platform, x 220 to 860, y about 1250, and warm light fills the space they were blocking.",
+   "number": null,
+   "number_label": null,
+   "source": "Tezal 2013; Yu 2022; Zhang 2022; Ruan 2025",
+   "claims": [
+    "c6",
+    "c13",
+    "c14",
+    "c15",
+    "c16"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Tell worried patients that, and still treat the infected tooth.",
+   "tts": "Tell worried patients that, and still treat the infected tooth.",
+   "headline": "Treat the infected tooth",
+   "visual": "The first object in the video with real thickness rises onto the platform: a layered paper molar near (540, 960), turning about 12 degrees each way so its solid sides show, a red lesion at one root tip. On 'patients' the person from beat 1 steps up beside it, at eye level with a second figure, the clinician. On 'treat' orange fills the canals from the tips up. On 'infected tooth' the lesion glows once and bone-colored paper closes over part of it. The long shadow from beat 1 is gone. Hold still.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c6",
+    "c16"
+   ]
+  }
+ ],
+ "ig_caption": "Do root canals cause cancer? No study shows it, but both sides of the argument overreach.\n\nThe film Root Cause claims 97% of women with breast cancer had a root canal tooth on the same side. PubMed and Europe PMC searches in December 2026 found no published study behind it.\n\nThe older evidence is Weston Price, who put extracted teeth under the skin of rabbits in the 1920s. Later reviewers faulted the lack of proper controls and excessive doses of bacteria. Price himself wrote that he was \"very careful not to say that dental infections have been shown to be the cause of cancer,\" though he thought they might contribute.\n\nThe rebuttal, a 45% \"reduced risk of cancer,\" comes from one hospital case-control study of head and neck cancer (two or more root canal treated teeth vs none: OR 0.55, 95% CI 0.30 to 1.01, which includes no difference). In the same study, untreated caries had an OR of 0.32. Neither result shows protection.\n\nThree Swedish register studies followed 5.0 to 5.9 million adults each. A tooth infection record was linked with more esophageal adenocarcinoma, and with more pancreatic cancer under age 50 but not above it. Stomach cancer was borderline overall, with no clear difference between siblings. The code marks the infection, whether the tooth was root canal treated or pulled, and smoking was only partly captured.\n\nAll of this is observational, so zero risk isn't proven. For a worried patient: it's a fair question, no good evidence blames the root canal, and an infected tooth still needs treatment.\n\nRefs\nPrice, Dental Infections, 1923\nTezal et al., JAMA Otolaryngol Head Neck Surg 2013\nGutmann and Manjarrés, Dent J 2018\nAAE, ADA and AADR letter, 2019\nAAE talking points, 2019\nYu et al., Br J Cancer 2022\nZhang et al., Cancer Epidemiol Biomarkers Prev 2022\nRuan et al., BMC Med 2025\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #dentistry",
+ "check_before_posting": [
+  "'No study shows it' (beat 1) is an absence statement. It rests on the PubMed and Europe PMC searches of December 2026 and on the studies found: one counted root canal treated teeth (Tezal 2013), three used an infection code. Repeat the search before posting. It must never become 'proven safe' or 'zero risk'; beat 9 says so and should not be cut.",
+  "'Both sides overreach' (beat 1) and 'The rebuttal overreaches too' (beat 5) are editorial judgments. The rebuttal is the AAE's: its 2019 talking points say 45 percent, and its root canal safety page still carried that figure in December 2026. The narration doesn't name the AAE, but the on-screen citation and the caption refs do. Confirm the account owner is comfortable with that.",
+  "The 97% (beat 2) is the film's claim, quoted from the 2019 AAE, ADA and AADR letter. The film itself was not watched, and the AAE talking points quote the same line as 98%. Keep the label 'the film's claim, not data' on screen every second the number is visible, including on any cover or still.",
+  "'Searches found no supporting study' means none turned up in PubMed or Europe PMC. It does not mean a study tested the number and refuted it.",
+  "Price's rabbits (beat 3) are animal data and the tag must stay on screen. The outcome was death from illness, not cancer, so show no tumors. He did run some comparisons (sterile coins, for example), so keep 'lacked proper controls' and never 'no controls'. That judgment comes from later reviews (Gutmann 2018, written by endodontic authors); the 1951 JADA evaluation was not opened. 'The older evidence' means older evidence for the cancer claim in general, not a source for the 97%.",
+  "Price (beat 4) did speculate that dental infection could contribute indirectly to irritation that precedes cancer, and he blamed infected teeth for many other diseases. The caption says he thought they might contribute. The quote is from an archive.org scan, vol 1, p 392.",
+  "The 45% (beat 5) converts an odds ratio of 0.55 from head and neck cancer only, for people with two or more root canal treated teeth, with P for trend .15. The narration shortens this to 'with root canals'; the caption gives the full comparison. Keep the label 'the rebuttal's claim, overstated' on screen with the number.",
+  "Beat 6: caries OR 0.32 (0.19 to 0.55) is for three or more teeth with caries versus none. The authors proposed a biological explanation for it, so don't say they dismissed it. Listen to the finished audio: 'looked even more protective' must not sound like advice, and the headline 'Association isn't protection' has to be on screen with it.",
+  "Tezal 2013: Table 2 was read through a web page reader, not the PDF, and its root canal rows add up to 307 cases and 207 controls, not the 399 and 221 enrolled. Don't state a sample size for this result.",
+  "Swedish studies (beats 7 and 8): Zhang 2022 (esophagus) was read as abstract plus supplement only. All three share one register, the same years and one research group, so they aren't independent. They covered 5.0 to 5.9 million people each, largely the same people.",
+  "'Some digestive cancers' means esophageal adenocarcinoma (HR 1.41, 1.10 to 1.82) and pancreatic cancer under 50 (HR 1.58, 1.10 to 2.28, 35 cancers in the infection group). Pancreatic cancer from age 50 up and esophageal squamous cell cancer showed no clear link. Stomach cancer was borderline in the whole cohort (HR 1.16, 0.99 to 1.35) and 0.99 (0.75 to 1.30) between siblings, so say 'no clear difference', not 'no link'.",
+  "'Can't separate infection from treatment' (beat 8) is a conclusion drawn from the Swedish code definition (code 3051), not a sentence from the papers. The papers' supplements label the code 'Root canal infection and treatment'.",
+  "'Still treat the infected tooth' (beat 10) is the evidence file's bottom line for dental reasons and has no claim of its own. No study here shows that treating it lowers cancer risk, or that pulling it does.",
+  "Confounding by smoking, alcohol and income is only touched on in the caption, not in the narration.",
+  "Tone: the movie-set fronts poke at the two claims, never at the patient. Keep the patient figure calm and at eye level in the last beat."
+ ]
+}

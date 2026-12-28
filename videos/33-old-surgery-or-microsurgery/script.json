@@ -1,0 +1,146 @@
+{
+ "slug": "33-old-surgery-or-microsurgery",
+ "title": "Apical surgery: old way or microsurgery?",
+ "cover_headline": "59% vs 94%. Fair fight?",
+ "cover_sub": "Apical surgery, old way vs microsurgery",
+ "cover_visual": "A before-and-after photo of two root ends, torn apart down the middle. Left print: a wide hole in the bone and a steep slanted cut. Right print: a small hole and a clean, level cut. The two prints tilt away from each other with a jagged dark gap between them, and a strip of torn gold tape hangs from the edge of the right one.",
+ "hero": "A before-and-after photo that turns out to be two photos taped together. BUILD: two cream-bordered paper prints, each 450 px wide and 650 px tall, left centered at (315, 965), right at (765, 965), meeting at x 540 under a strip of gold tape 70 px wide. Each print holds an upper incisor root end in side view: root pointing up, facial side to the left, bone around it, crown out of frame below. Old way (left, steel tint): wide opening in the facial bone, a cut that slants steeply down toward the facial side, a shallow gray plug set off-angle. Microsurgery (right, warm yellow tint): a clearly smaller opening, a nearly level cut, a slim cream plug in line with the canal. Two small tags, 'old way' and 'microsurgery', are the only standing labels and travel with their prints. The tape carries the argument. Tape means separate studies placed side by side; one shared navy backing board means the patients came from the same clinic or trial. The photo rips open in beat 1, is taped back up for the famous numbers, comes apart into two stacks of studies, is rebuilt part by part, sits on one board for the two closer comparisons, is taped again for the two follow-up groups, and ends as a single unframed print with a tag on it. Results are plain blocks that rise inside the prints from y 1290, always 100% = 600 px, steel for the old way and yellow for microsurgery.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Microsurgery's famous 94% success rate was never a head-to-head result.",
+   "tts": "Microsurgery's famous ninety-four percent success rate was never a head-to-head result.",
+   "headline": "59% vs 94%. Fair fight?",
+   "visual": "Subline: 'Apical surgery, old way vs microsurgery'. At t=0 one wide before-and-after photo already fills the stage, x 90 to 990 and y 640 to 1290, still swinging gently from its top edge. It looks like a single print with a gold tape strip down the middle at x 540. Left half: old root end, big hole in the bone, steep slanted cut. Right half: microsurgery root end, small hole, nearly level cut. On '94%' the right half pushes forward and brightens. On 'never' the tape rips from the top down and the halves swing about 5 degrees apart, leaving a jagged dark gap up to 90 px wide, so it is plain they were always two photos. Cover frame here, with the torn tape hanging from the right half. Don't print 59% or 94% on the art, because the headline already shows them.",
+   "number": null,
+   "number_label": null,
+   "source": "Setzer 2010, J Endod",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2010 meta-analysis put traditional apical surgery at 59% success and microsurgery at 94%.",
+   "tts": "A twenty ten meta-analysis put traditional apical surgery at fifty-nine percent success and microsurgery at ninety-four percent.",
+   "headline": "The famous gap",
+   "visual": "On 'meta-analysis' the halves click back together and a fresh strip of gold tape slaps over the join, the way the comparison is usually shown. Flat camera. A plain paper block rises inside each half from the bottom edge of the print, y 1290, in front of the picture. On '59%' the steel block stops at 354 px. On '94%' the yellow block climbs past it to 564 px and the print jolts.",
+   "number": "59% vs 94%",
+   "number_label": "pooled success, different studies",
+   "source": "Setzer 2010, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But those numbers come from separate stacks of studies. None tested both.",
+   "tts": "But those numbers come from separate stacks of studies. None tested both.",
+   "headline": "Two separate stacks",
+   "visual": "On 'separate' the tape peels away and the halves slide 200 px apart. On 'stacks' each one tips back and proves to be only the top card of its own pile. The cards fan out below, blank and countable: exactly 12 steel cards on the left, exactly 9 yellow cards on the right. On 'None' a dashed empty card outline drops into the space between the piles. On 'both' it swings, stays empty and falls away.",
+   "number": "12 vs 9",
+   "number_label": "studies, none in both",
+   "source": "Setzer 2010, J Endod",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Microsurgery changed several things at once: smaller bone window, shallower bevel, ultrasonic tips, high magnification, no amalgam.",
+   "tts": "Microsurgery changed several things at once: smaller bone window, shallower bevel, ultrasonic tips, high magnification, no amalgam.",
+   "headline": "Several changes at once",
+   "visual": "The piles drop away and the camera pushes in on one large root end, an upper incisor in side view with the root pointing up and its facial side to the left, about 560 px tall in layered bone. It starts as the old operation and is converted part by part, one move per phrase. 'window': the bone sheet slides in and the opening on the facial side shrinks. 'bevel': the cut face, which slants down toward the facial side, swings up until it is almost level. 'ultrasonic': a round bur lifts out and a thin bent tip slides in, lined up with the canal. 'magnification': a round lens slides across and the root end swells inside it. 'amalgam': seen through the lens, the shallow gray plug pops out and a slim, deeper cream plug drops into line with the canal. Discarded old parts land in a small heap at lower left. No labels on the parts, because the voice names them.",
+   "number": null,
+   "number_label": null,
+   "source": "Setzer 2010, J Endod",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "So the gap can't show which change did the work.",
+   "tts": "So the gap can't show which change did the work.",
+   "headline": "Which step did it?",
+   "visual": "Flat camera. The five new parts lift off the root end and hang in a row on threads at y 940: bone ring, level cut, ultrasonic tip, lens, cream plug. On 'which' a spot of light runs along them, stops on none and goes out, leaving all five equally lit. On 'work' the strip of gold tape sweeps in and wraps the five into one tight bundle. No part ends up in front of the others.",
+   "number": null,
+   "number_label": null,
+   "source": "Setzer 2010, J Endod",
+   "claims": [
+    "c1",
+    "c3"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "A 2006 chart review came closer. One clinic, same filling, and far more teeth healed after microsurgery.",
+   "tts": "A two thousand six chart review came closer. One clinic, same filling, and far more teeth healed after microsurgery.",
+   "headline": "Same clinic, same filling",
+   "visual": "The bundle drops. On 'closer' both prints swing back in from the sides. On 'One clinic' they land together on a single navy backing board, with no tape. On 'same filling' two identical cream plugs drop into the two root ends together. On 'far more' the blocks rise from y 1290 on the same scale as before: steel stops at 265 px, yellow runs on to 547 px.",
+   "number": "44% vs 91%",
+   "number_label": "complete healing, not randomized",
+   "source": "Tsesis 2006, J Endod",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "A 2007 randomized trial changed only the tip, bur versus ultrasonic. The gap was smaller and just missed significance.",
+   "tts": "A two thousand seven randomized trial changed only the tip, bur versus ultrasonic. The gap was smaller and just missed significance.",
+   "headline": "Only the tip changed",
+   "visual": "Same board. On 'randomized' the blocks sink and the two pictures are redrawn as exact twins, same bone window, same cut, same filling. On 'bur' a round bur drops over the left twin. On 'ultrasonic' a thin bent tip drops over the right one, the single thing that differs. The tags change to 'bur' and 'ultrasonic', because neither twin is the full microsurgical technique. On 'smaller' the blocks rise to 425 px and 483 px, so the step between them is visibly shorter than in the last beat. On 'just missed' a paper check mark slides toward the step, stops a few pixels short and tips over.",
+   "number": "70.9% vs 80.5%",
+   "number_label": "1-year success, P = .056",
+   "source": "de Lange 2007, Oral Surg Oral Med Oral Pathol",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Time may matter too. A 2025 meta-analysis found lower microsurgery success, 80%, in studies of five years or longer.",
+   "tts": "Time may matter too. A twenty twenty-five meta-analysis found lower microsurgery success, eighty percent, in studies of five years or longer.",
+   "headline": "Lower in longer studies",
+   "visual": "On 'Time' the board and the left print slide off. On 'meta-analysis' the microsurgery print deals out a second print of the same operation beside it, and gold tape joins the pair, because these are separate studies again. The left print is crisp, with its yellow block already standing at 540 px. On '80%' the right block, also yellow and from the same baseline, settles at 480 px. On 'five years' the right print yellows and its corners curl. No arrow or line between the blocks, because these are not the same teeth over time.",
+   "number": "90% vs 80%",
+   "number_label": "under 5 years vs 5 or more",
+   "source": "Ko 2025, Restor Dent Endod",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Microsurgery is still the better bet. But tell patients 94% is an early result in selected cases, not a lifetime promise.",
+   "tts": "Microsurgery is still the better bet. But tell patients ninety-four percent is an early result in selected cases, not a lifetime promise.",
+   "headline": "Better, but not 94% forever",
+   "visual": "The tape lets go. On 'better bet' the microsurgery print from the first beat moves to the center and grows to about 640 px tall, while the old-way print slips behind it to the left, smaller and still visible. On '94%' a heavy gold trophy frame starts to close around the print from both sides. On 'selected' a cream luggage tag on a string loops over the corner of the print. On 'lifetime' the frame stops, swings open and drops behind the ground. Hold: one unframed print of a clean, level root end with its tag swaying slowly, the old print behind it and a strip of torn gold tape at the edge.",
+   "number": null,
+   "number_label": "early, selected cases",
+   "source": "Setzer 2010; Tsesis 2006; Ko 2025",
+   "claims": [
+    "c1",
+    "c4",
+    "c5",
+    "c13"
+   ]
+  }
+ ],
+ "ig_caption": "Microsurgery's famous 94% success rate was never a head-to-head result.\n\nA 2010 meta-analysis put success at 59% for traditional root-end surgery (12 studies, 925 teeth) and 94% for microsurgery (9 studies, 699 teeth). No study was in both groups. Era, case selection and follow-up differed along with technique, and lesions over 10 mm, periodontal defects and repeat surgery were excluded.\n\nSeveral things changed at once: a smaller bone window, a shallower bevel, ultrasonic tips instead of a bur, high magnification, and SuperEBA, IRM or MTA instead of amalgam. The same group pooled modern technique without high magnification at 88%.\n\nCloser comparisons point the same way but disagree on size. In one clinic's records (88 teeth, IRM in both groups), complete healing was 44% with the old technique and 91% with the modern one. In a randomized trial that changed only the tip (290 patients followed), 1-year success was 70.9% with a bur and 80.5% with ultrasonics (P = .056).\n\nBioceramics: a 2025 meta-analysis found no significant difference between newer bioceramics and MTA. Cochrane (2021) rated the evidence very low certainty. The newer premixed putties aren't in the 94%.\n\nTime: a 2025 meta-analysis pooled microsurgery at 90% in studies under 5 years and 80% at 5 years or more. Those are different studies, and only 4 were long.\n\nLimit: a search to December 2026 found no randomized trial of the full old technique against full microsurgery. Modern technique very likely heals more teeth, but the size of the gap is uncertain.\n\nRefs\nSetzer et al., J Endod 2010; 2012\nTsesis et al., J Endod 2006\nde Lange et al., Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2007\nLi et al., Cochrane 2021\nIbáñez-Aravena et al., Aust Endod J 2025\nKo et al., Restor Dent Endod 2025\n\n#endodontics #apicalsurgery #microsurgery #dentalresident #evidencebaseddentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Tsesis 2006 (b6), de Lange 2007 (b7, with method details from the full-text 2016 Cochrane review) and Ibáñez-Aravena 2025 (caption). Setzer 2010, Setzer 2012 and Ko 2025 were read in full, and Cochrane 2021 was read for its relevant sections. The editor re-checked every spoken and on-screen figure against the PubMed abstracts. 'None in both' (b3) rests on Table 1 of Setzer 2010, which the verifier read and the editor did not re-open.",
+  "b1: 'never a head-to-head result' describes the 94% in the 2010 analysis, where no study appears in both groups. It does not mean the techniques were never compared: Tsesis 2006 did that retrospectively and appears in b6. Keep b1 to b3 together.",
+  "b2: 59% (95% CI 55 to 63) and 94% (95% CI 89 to 98) are pooled across separate sets of studies, so the label 'different studies' must stay on screen. Success was complete or incomplete healing with no clinical signs. Minimum follow-up was 6 months for the old way and 12 months for microsurgery. One author declared a potential conflict of interest over ultrasonic tips.",
+  "b4: the list is the 2010 authors' own description, not measured data, and they name more differences than the five spoken here (microinstruments and direction of preparation, for example), so don't say or print 'five changes'. The replacement fillings were SuperEBA, IRM or MTA; the art must not label the cream plug as bioceramic putty. The drawing is schematic, so no angle or millimeter value should appear.",
+  "b6: 44.2% vs 91.1% (P < .0001) comes from retrospective records at one clinic, 88 teeth, not randomized. The abstract doesn't say how the technique was chosen or how long teeth were followed. 'Healed' here means complete healing. Keep 'not randomized' on screen.",
+  "b7: this is the larger of two randomized trials of the tip alone. The smaller one (Shearer and McManners 2009) had only 6 months of follow-up. Loss to follow-up was 24% and 30%, Cochrane rates the trial at high risk of bias, and the device maker supplied the equipment. The molar subgroup did reach significance (P = .02). 'Smaller' compares this 10-point difference with the 47-point one in b6, which is our reading across two studies.",
+  "b8: the 80% (95% CI 71 to 86) rests on 4 studies, against 90% (95% CI 88 to 92) in 18 shorter ones. They are different studies, not the same teeth getting worse, and a second test in the same paper (regression on years) was not significant (P = .29), which is why the line says 'may'. Neither figure has an old-technique group. Single long cohorts range from about 63% to 85%.",
+  "b9: 'the better bet' is a clinical reading of indirect and small direct evidence that all points the same way. No randomized trial of one full package against the other was found in searches to December 2026; that is 'none found', not 'none exists'. This limit is in the caption, not in the narration.",
+  "b9: 'early result' reflects a minimum follow-up of 12 months in the microsurgery studies, and 'selected cases' reflects the exclusion of lesions over 10 mm, periodontal and apicomarginal defects, repeat surgery, fractures and perforations.",
+  "Caption: the 88% without high magnification comes from the same research group and shares its 94% pool with the 2010 paper, so it isn't a separate confirmation. It is there to stop readers crediting the microscope with the whole gap. On bioceramics versus MTA, the 2025 authors call their evidence moderate, while Cochrane 2021 rated its own two-trial comparison very low certainty.",
+  "Spoken results are 59%, 94% and 80%. Listen to 'two thousand six' and 'two thousand seven', and to the short pauses around 'eighty percent' in b8."
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "question": "How big should you prepare the apex: does a larger apical preparation help infected teeth heal, and when does enlarging further stop paying off?",
- "bottom_line": "In infected mandibular molars, low-certainty randomized evidence suggests that stopping only two sizes past the first file that binds at working length is too small, and that about three sizes past it (around size 30 on average in the main trial) is adequate. No trial has shown a significant healing gain from going further, and lab work shows the extra enlargement costs dentin, so gauge the canal first, enlarge about three sizes, and go beyond that only for a reason you can name.",
- "tension": "Trials and cohorts seem to point in opposite directions. The 2012 randomized trial found healing rising from 48% at two sizes past the first binding file to 92% at six sizes (c1), and later reviews lean the same way (c2, c3, c4). Yet in the Eastman cohort of 1,170 primary-treatment roots, canals finished larger than size 30 did worse, 76.3% against 85.7% (c6), and a small trial from the same year saw no difference between two and three sizes (c5). A plausible reading (ours, not a tested result) is that they answer different questions. The trials mainly show the harm of under-preparing. In the cohort the protocol already aimed for a minimum of size 30, and canals that started larger than 30 were not enlarged further, so 'larger than 30' partly means 'was already a large canal'; the effect also dropped out of the adjusted model (c7). Meanwhile the biology pulls one way (fewer bacteria, c9; somewhat better irrigant flow, c10) and the dentin pulls the other (c11). It matters at the chair because the final file size is chosen in every case, and both stopping short and going further carry a cost.",
+ "bottom_line": "In infected mandibular molars, low-certainty randomized evidence suggests that stopping two sizes past the first file that binds at working length is probably too small and that about three sizes past it is adequate, so the right final size depends on the canal and is not size 30 for everyone. Going further has not produced a significant healing gain at one year, though the trials were too small to rule one out, and lab work shows it costs dentin, so go past three sizes only for a reason you can name.",
+ "tension": "The evidence pulls both ways. In the main randomized trial, healing rose from 48% at two sizes past the first binding file to 92% at six (c1), and a small 2016 trial saw faster healing with about six sizes than with three, until the gap lost significance at 12 months (c13). A third trial found no difference between two and three sizes in single-rooted teeth (c5). Yet in cohorts the largest preparations did worst: 76.3% above size 30 against 85.7% at 30 or below in London (c6), and about 54% at size 55 or above against 91% at size 50 or below in Hiroshima (c14). A plausible reading (ours, not a tested result) is that a trial assigns the size, while in a cohort the canal helps choose it: a wide or damaged apex ends up with a big file. That explains only part of the London gap. By our own arithmetic on Table 8, canals that started at size 30 or smaller and were taken past 30 still did worse, about 79% against 86%, and the authors' adjusted results are mixed (c7). Bacterial counts are also split (c9, c15), and dentin is lost with every step up (c11). It matters at the chair because the final file size is chosen in every case, and both stopping short and going further carry a cost.",
  "claims": [
   {
    "id": "c1",
@@ -11,23 +11,23 @@
    "where": "Abstract, Methods, Results and Conclusions",
    "source": "s1",
    "population": "167 patients randomized to five groups, 129 evaluated; mandibular first molars; 12 months; periapical index (PAI) on radiographs. A 2018 review table describes the teeth as necrotic with a periapical lesion.",
-   "caveat": "Abstract only. 38 of 167 patients (23%) were not evaluated (own arithmetic). The percentages fit groups of only about 25, 28, 25, 26 and 25 (own arithmetic, sums to 129), so the trial was too small to separate 71% from 92%: 'no significant difference' is not proof that six sizes equals three. The same abstract reports 'a significant and positive association between the master apical preparation size and an improvement in PAI scores (β = 0.037, P = .001)', which cuts against a hard stop at three. On our reconstructed counts, 48% against 71% is not significant by itself (Fisher P about 0.10, own arithmetic), so the step from two to three sizes is also less certain than the abstract sounds. FABF = first apical binding file.",
+   "caveat": "Abstract only. 38 of 167 patients (23%) were not evaluated (own arithmetic). The percentages fit groups of only about 25, 28, 25, 26 and 25 (own arithmetic, sums to 129), so 'no significant difference' is not proof that three sizes equals six. On those reconstructed counts, 48% against 92% is clearly significant (Fisher P about 0.0015), 71% against 92% is borderline (P about 0.08), and 48% against 71% is not significant by itself (P about 0.10); all own arithmetic. The same abstract reports 'a significant and positive association between the master apical preparation size and an improvement in PAI scores (β = 0.037, P = .001)', which cuts against a hard stop at three. FABF = first apical binding file.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed: every percentage, the 167/129 counts, 12 months, P < .05 for group A only and the conclusion match. Group sizes 25/28/25/26/25 reproduce all five percentages and sum to 129. The 'necrotic with periapical lesion' detail was confirmed in Table 2 of the 2018 review. Full text not available. No retraction or correction notice found."
   },
   {
    "id": "c2",
-   "text": "The newest systematic review (published online October 2026) pooled the two randomized trials built on the first-binding-file rule and found more complete healing at three sizes than at two.",
+   "text": "The newest systematic review (published online October 2026) pooled two randomized trials built on the first-binding-file rule and found more complete healing at three sizes than at two.",
    "number": "RR 0.78 (95% CI 0.67 to 0.91), two sizes relative to three",
    "quote": "In 2 initial apical binding file-based randomized trials, +3 enlargement showed a higher SPH rate than +2 enlargement (RR = 0.78; 95% confidence interval [CI], 0.67-0.91; P < .001). [...] CONCLUSIONS: Limited randomized evidence suggests that +3 enlargement is associated with a higher SPH rate than +2 enlargement in mandibular molars. [...] Single-arm data showed good SPH with final apical preparation sizes ≤ #30 but not equivalence with larger apical preparations.",
    "where": "Abstract, Results and Conclusions",
    "source": "s2",
    "population": "Mandibular molars, primary treatment; five studies in the synthesis, two of them in this comparison; search to May 18, 2026. SPH = strict periapical healing (no symptoms or signs and PAI 2 or less).",
-   "caveat": "Abstract only. A ratio below 1 here favors three sizes: healing at two sizes was about 0.78 times healing at three. Do not flip it into '22% more healing'. NOT independent of c1: the abstract does not name the two trials, but they are presumably Saini 2012 (s1) and Fatima 2021 (J Endod 47:1345-1351, PMID 34058250, https://doi.org/10.1016/j.joen.2021.05.010; 120 patients, lowest success 57.1% at two sizes with a 4% taper). The authors call the meta-analysis exploratory and the evidence limited. The P value printed (< .001) is slightly smaller than the interval implies (about .0015, own arithmetic); this does not change the conclusion. It compares three with two sizes only and says nothing about four or more.",
+   "caveat": "Abstract only. A ratio below 1 here favors three sizes: healing at two sizes was about 0.78 times healing at three. Do not flip it into '22% more healing'. NOT independent of c1: the abstract does not name the two trials, but they are presumably Saini 2012 (s1) and Fatima 2021 (J Endod 47:1345-1351, PMID 34058250, https://doi.org/10.1016/j.joen.2021.05.010; 120 patients). In Fatima only the group with two sizes AND a 4% taper did significantly worse (57.1% success); two sizes with a 6% taper did not, and the 2026 review adds that 'a greater taper may partly compensate when apical enlargement is conservative'. The authors call the meta-analysis exploratory and the evidence limited. The P value printed (< .001) is slightly smaller than the interval implies (about .0015, own arithmetic); this does not change the conclusion. It compares three with two sizes only and says nothing about four or more. Journal issue date is January 2027; in narration say 'a 2026 review' only with 'published online'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed: RR, CI, search date and conclusions match, and the confidence interval does imply P of about .0015. The open-access PDF was blocked, so the names of the two pooled trials remain an inference. Added the taper point, which weakens a blanket 'two sizes is too small'."
   },
   {
    "id": "c3",
@@ -37,23 +37,10 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s3",
    "population": "Nonsurgical root canal treatment; literature January 2000 to May 2023; two studies pooled",
-   "caveat": "Abstract only. Low certainty by the authors' own rating. The abstract does not name the two studies; they are likely the same small trials behind c1 and c2 (our inference), so do not present this as separate confirmation. RR 0.63 compares below 30 with 30 or more. The trials were designed around sizes past the first binding file, not around a fixed cutoff of 30.",
+   "caveat": "Abstract only. Low certainty by the authors' own rating. The abstract does not name the two studies; they are likely the same small trials behind c1 and c2 (our inference), so do not present this as separate confirmation. RR 0.63 compares below 30 with 30 or more. The trials were designed around sizes past the first binding file, not around a fixed cutoff of 30. An earlier review by one of the same authors (Aminoshariae and Kulild 2015, Int Endod J 48:639-47, https://doi.org/10.1111/iej.12370) found four articles and reached the same direction for 'patients with necrotic pulps and periapical lesions', while saying 'more evidence-based research in this area is needed'; it gives no pooled number. Their 2018 review (https://doi.org/10.22037/iej.v13i4.22287, full text read) concludes 'No single apical size accomplished all the tasks required for root canal system disinfection.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c4",
-   "text": "A 2015 systematic review of healing outcomes found only four eligible articles and concluded that, for necrotic teeth with periapical lesions, enlarging the apex favors healing, while stating that more evidence is needed.",
-   "number": "4 articles",
-   "quote": "Four articles were identified that met the inclusion criteria. [...] The results of the systematic review confirmed that more evidence-based research in this area is needed. With the limited information available, the best current available clinical evidence suggests that for patients with necrotic pulps and periapical lesions, enlargement of the apical size would result in an increased healing outcome in terms of clinical and radiographic evaluations.",
-   "where": "Abstract",
-   "source": "s4",
-   "population": "Patients having root canal treatment; four clinical articles",
-   "caveat": "Abstract only, no pooled number. The conclusion is limited to necrotic teeth with lesions, so do not extend it to vital teeth. It gives no ideal size. The same authors' 2018 review (Iran Endod J 13:424-437, https://doi.org/10.22037/iej.v13i4.22287, full text read) covers 12 clinical articles and says: 'No single apical size accomplished all the tasks required for root canal system disinfection.'",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed: 80.9%, 52.9%, RR 0.63 (0.46-0.79), two studies and low certainty all match. Not independent evidence. The separate claim for the 2015 review (old c4) was removed and folded into this caveat because it adds no number and reuses the same small literature."
   },
   {
    "id": "c5",
@@ -65,8 +52,21 @@
    "population": "80 patients randomized, 43 analyzed (24 and 19); single-rooted, single-canal incisors, canines and premolars, necrotic, lesion no more than 5 mm; undergraduate students; hand files; calcium hydroxide for 14 days; 2 years",
    "caveat": "37 of 80 patients (46%) were excluded or lost, so this cannot prove equivalence. It is too small to rule out a difference in either direction (own arithmetic: about 2 points lower with three sizes, 95% CI roughly 20 lower to 15 higher). Single-canal teeth with small lesions are likely easier to treat than the molars in c1, which may be why both groups did well. The two groups differ by one file only.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC3474552): 22/24 and 17/19, the group definitions, 37 exclusions, lesion limit of 5 mm, undergraduate operators and 2-year follow-up all match. Difference and interval recomputed."
+  },
+  {
+   "id": "c13",
+   "text": "One small randomized trial did test going well past three sizes. In 20 patients with matching infected teeth on both sides, more teeth had healed at 3, 6 and 9 months when the apex was taken three sizes beyond the usual three, but at 12 months the difference was no longer significant.",
+   "number": "P < .05 at 3, 6 and 9 months; P = .08 at 12 months",
+   "quote": "Group I (CAP, n = 20): Apical preparation three sizes greater (master apical file [MAF]) than the first binding file at the established working length. Group II (ACT, n = 20): Apical preparation three sizes greater than the MAF that was followed by dry reaming. [...] At 3, 6, and 9 months' time interval the proportion of healed teeth for Group II (ACT) was greater in comparison to Group I (CAP) (P < 0.05). However, at 12 months follow-up period this difference was not significant (P = 0.08).",
+   "where": "Abstract, Methods and Results; same in full text Results",
+   "source": "s11",
+   "population": "20 patients aged 15 to 35, 40 bilateral nonvital teeth with asymptomatic apical periodontitis, 2 patients lost; single visit; hand NiTi files; PAI on radiographs, healed = PAI below 3; 12 months",
+   "caveat": "Very small. 'About six sizes past the first binding file' is own arithmetic (three plus three). The larger group also got dry reaming at the final size, so size is not the only difference, and both groups had photoactivated disinfection. The healed counts are in an image-only table that could not be opened, so give no percentages. P = .08 in 18 pairs is not proof of equal outcome. The authors conclude the technique 'enhanced the healing kinetics' while the 12-month result was similar.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED. The first draft cited this trial only for a remark about oval canals and stated that no trial had shown a healing gain past three sizes. Full text read (PMC5026095). It is the closest direct test of three against about six sizes after c1."
   },
   {
    "id": "c6",
@@ -76,62 +76,75 @@
    "where": "Table 8, p. 597, primary treatment columns (roots, % success, odds ratio with 95% CI); the table is headed as unadjusted effects",
    "source": "s6",
    "population": "Primary root canal treatment, 1170 roots in 702 teeth of 534 patients; mostly postgraduate students in one London teaching hospital; 2 to 4 years; strict criteria",
-   "caveat": "UNADJUSTED association, never cause. Always pair it with c7. In retreatment (1314 roots) the difference was smaller and not significant: 81.4% against 78.2%, OR 0.82 (0.62, 1.08). Canals that were already large before treatment also did worse (initial size over 30: 70.3% against 84.0%, OR 0.45 [0.29, 0.71]), which points to confounding by the canal itself. The typeset table prints the 'less than or equal' sign, which text extraction renders as a pound sign.",
+   "caveat": "UNADJUSTED association, never cause. Always pair it with c7. In retreatment (1314 roots) the difference was smaller and not significant: 81.4% against 78.2%, OR 0.82 (0.62, 1.08). Canals that were already large before treatment also did worse (initial size over 30: 70.3% against 84.0%, OR 0.45 [0.29, 0.71]), but there were only 101 of them among the 358 finished larger than 30. Own arithmetic from Table 8: taking those 101 out leaves about 202 of 257 (79%) healed in canals that started at 30 or smaller and were enlarged past 30, still below 85.7% (crude OR about 0.61). So a large starting canal explains part of the gap, not all of it; other reasons a clinician went larger were not separated out. The typeset table prints the 'less than or equal' sign, which text extraction renders as a pound sign.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text PDF re-read (copy on aae.org): Table 8, p. 597 matches exactly, primary and retreatment columns. Counts back-calculate to 969 successes of 1170, which is the paper's strict-criteria total (82.8%). Added own arithmetic showing that canals that started out large do not explain the whole gap, which the first draft implied."
   },
   {
    "id": "c7",
-   "text": "That cohort effect did not hold up as an independent factor. Apical size lost its prognostic value in the combined multivariable model, and the authors say it was confounded by their protocol and by canals that started out large.",
+   "text": "That cohort effect is unsettled. In primary treatment, apical size was still significant after adjusting for periapical status and lesion size, but it lost its prognostic value once primary and retreatment cases were analyzed together, and the authors say it was confounded by their protocol and by canals that started out large.",
    "number": null,
-   "quote": "All except two factors (preoperative pulpal status and apical size of canal preparation) retained their prognostic value (results not shown). [...] The apical size of preparation was also confounded by the initial apical size of the canal because the protocol dictated that no further canal enlargement was necessary in those canals which were initially apical size 30 or larger.",
-   "where": "Results, 'Final multiple logistic regression model using the combined data set'; Discussion",
+   "quote": "Initially, each of the factors with prognostic value (Table 10) was entered simultaneously with 'preoperative periapical status' and 'size of periapical lesion' into a multiple logistic regression model. All except two factors (preoperative pulpal status and apical size of canal preparation) retained their prognostic value (results not shown). [...] The apical size of preparation was also confounded by the initial apical size of the canal because the protocol dictated that no further canal enlargement was necessary in those canals which were initially apical size 30 or larger.",
+   "where": "Results, 'Final multiple logistic regression model using the combined data set', p. 592; Table 10, p. 600 ('Apical size of canal preparation (≤30, >30)' listed for primary treatment, 'All the factors were significant at the 5% level'); Discussion",
    "source": "s6",
-   "population": "Same cohort as c6; the model combined primary and secondary treatment",
-   "caveat": "For balance: size did stay significant for primary treatment after adjusting only for periapical status and lesion size (Table 10, 5% level) and dropped out later when all prognostic factors were entered together. The protocol's 'recommended minimum or optimal apical size of canal preparation was size 30', so this cohort says little about stopping short of 30. Do not say the study proved size does not matter.",
+   "population": "Same cohort as c6; the combined model pooled 1170 primary and 1314 retreatment roots",
+   "caveat": "Pooling matters: retreatment showed no significant size effect on its own (c6), so adding those roots dilutes the primary-treatment signal. Do not say size 'was ruled out' or 'stopped mattering after adjustment'. The protocol's 'recommended minimum or optimal apical size of canal preparation was size 30', so this cohort says little about stopping short of 30. The adjusted estimates for size were not printed ('results not shown').",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORRECTED. The first draft said the effect 'did not hold up' and dropped out 'when all prognostic factors were entered together'. The paper says something narrower: size stayed significant at the 5% level in primary treatment (Table 10) and lost significance at the first step of the combined primary-plus-retreatment analysis, where it was entered with periapical status and lesion size. Text, quote and caveat rewritten to match pp. 591-592 and Table 10, p. 600."
+  },
+  {
+   "id": "c14",
+   "text": "In a Hiroshima retrospective study of 210 single-canal teeth, outcomes were good in about 91% of teeth filled at size 50 or smaller and about 54% of teeth filled at size 55 or larger.",
+   "number": "91% vs 54%; adjusted OR for a poor outcome 5.37 (95% CI 1.98 to 14.55)",
+   "quote": "≤50 144 68.6 14 6.7 <0.0001 [...] ≥55 28 13.3 24 11.4 [Table 3] [...] after adjusting for variables in Model 2, there was still a significant difference in treatment outcome between the two groups (odds ratio, 5.37; 95% confidence interval, 1.98–14.55; p=0.0009",
+   "where": "Table 3, rows for filling size (columns: good n, good %, poor n, poor %, p); Results, logistic regression; Table 4",
+   "source": "s12",
+   "population": "210 teeth in 152 patients with apical periodontitis, single-canal incisors, canines and premolars; 58% retreatment; experienced dentists; median follow-up 16 months; good = lesion gone or smaller and no symptoms",
+   "caveat": "Association, not cause. The percentages are own arithmetic (144/158 and 28/52); the abstract prints shares of all 210 teeth (68.6% and 13.3%), which are easy to misread. The authors had no first-binding-file data and suggest a size of 55 or more marks an apex already damaged by disease or earlier treatment. Only 210 of 1,085 treated teeth had an outcome. Lenient success definition. The paper's highlights give 27 and 25 for the large group where the table and abstract give 28 and 24. Sizes 35 to 50 all did well (88% to 94%), so this is not evidence against ordinary enlargement.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED. Missed in the first draft. Full text read (PMC11685516). It gives the disagreeing cohort side a second, more recent source with an adjusted estimate."
   },
   {
    "id": "c8",
-   "text": "The Eastman authors' practical reading is that about size 30 is enough. In the main randomized trial, three sizes past the first binding file came out at size 30 on average.",
+   "text": "The Eastman authors' practical reading is that about size 30 is enough when irrigation is adequate. They also report, second hand, that three sizes past the first binding file came out at size 30 on average in the main randomized trial.",
    "number": "ISO size 30",
-   "quote": "Enlargement of the canal to three sizes larger than the first file to bind apically led on average to an apical size of ISO 30, which was sufficient for periapical healing in a randomized controlled trial (Saini et al., 2012). Observational studies (Hoskinson et al., 2002; Ng et al., 2011a, 2011b; Strindberg, 1956), not specifically designed to test the effect of apical canal size found no statistically significant influence attributable to this factor but all reported the same inverse trend of decreasing periapical healing rates with increasing size of apical preparation, which seems counter-intuitive and unexpected.",
-   "where": "Section on the apical size of canal preparation, about p. 95",
+   "quote": "Enlargement of the canal to three sizes larger than the first file to bind apically led on average to an apical size of ISO 30, which was sufficient for periapical healing in a randomized controlled trial (Saini et al., 2012). Observational studies (Hoskinson et al., 2002; Ng et al., 2011a, 2011b; Strindberg, 1956), not specifically designed to test the effect of apical canal size found no statistically significant influence attributable to this factor but all reported the same inverse trend of decreasing periapical healing rates with increasing size of apical preparation, which seems counter-intuitive and unexpected. [...] Apical preparation size of ISO 30 coupled with a minimal 0.05 taper is more than sufficient, conditional upon adequate irrigation.",
+   "where": "Section on canal preparation, p. 95",
    "source": "s7",
    "population": "Narrative review by two of the authors of the c6 cohort",
-   "caveat": "Expert narrative review, so opinion plus secondary reporting. The 'average ISO 30' figure for the Saini trial is SECONDARY: it is not in the trial's abstract and the trial's full text was not available. It is an average from mandibular first molars, not a target for every canal. The authors' own 2011 wording is: 'over-enlarging the canal is not necessary; a preparation size of 30 with a 0.05 taper for stainless steel instrumentation or 0.06 taper for NiTi instrumentation is more than adequate and may even be optimal' (s6, Discussion). Their two explanations for the inverse trend (more procedural errors, more debris) are hypotheses.",
+   "caveat": "Expert narrative review, so opinion plus secondary reporting, by two authors of the c6 cohort. The 'average ISO 30' figure for the Saini trial is SECONDARY: it is not in the trial's abstract and the trial's full text was not available. It is an average from mandibular first molars, not a target for every canal. Three sizes past the first binding file depends on where the canal starts: Mittal 2016 (s11) works the example 'if the first apical binding file is an ISO size 20, with conventional apical preparation (CAP) the final apical size would be ISO size 35'. Their statement that their own 2011 cohort showed 'no statistically significant influence' glosses over the significant primary-treatment result (c6, c7). Their two explanations for the inverse trend (more procedural errors, more debris) are hypotheses.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (published version in the UCL repository): both sentences are on p. 95. Verified as an expert opinion and as second-hand reporting only. The trial's own abstract gives no final sizes, and the 2018 review lists the trial's preferred size as '>30', so treat the average of 30 as approximate."
   },
   {
    "id": "c9",
-   "text": "In a clinical study of 43 retreatment teeth, enlarging the apex to the third file in the sequence lowered bacterial counts significantly more than stopping at the first file.",
+   "text": "Evidence for going larger on bacteria: in 43 retreatment teeth, bacterial counts were significantly lower after the third file in the sequence than after the first. Each tooth served as its own before and after, so size was not the randomized comparison.",
    "number": "43 teeth",
    "quote": "Apical enlargement to the third instrument caused a significantly higher decrease in bacterial counts than the first instrument (P < .01). [...] CONCLUSIONS: Irrespective of the type of irrigant, an increase in the apical preparation size significantly enhanced root canal disinfection. The disinfecting benefit of NaOCl over saline was significant at large apical preparation sizes.",
    "where": "Abstract, Results and Conclusions",
    "source": "s8",
    "population": "43 teeth with posttreatment apical periodontitis; quantitative PCR samples before, after the first and after the third Twisted File Adaptive instrument",
-   "caveat": "Abstract only. Bacterial counts are a surrogate; healing was not measured. Teeth were randomized by irrigant, not by size: each tooth was its own before and after, so extra irrigation and extra time are mixed in with size. Retreatment teeth, not primary cases. The abstract gives no file sizes. Studies disagree. Card 2002 (J Endod 28:779-83, https://doi.org/10.1097/00004770-200211000-00008, 40 patients) found that further enlargement took culture-negative molar canals from 81.5% to 89%, but 'The differences between the samples that followed the two instrumentation regimens were not significant (p = 0.0617).' Yared and Dagher 1994 (J Endod 20:535-7, https://doi.org/10.1016/s0099-2399(06)80067-1, 60 teeth) found 'No statistically significant difference was noted between the size 25 and 40 file groups after instrumentation'.",
+   "caveat": "Abstract only. Bacterial counts are a surrogate; healing was not measured. Teeth were randomized by irrigant, not by size, so extra irrigation and extra time are mixed in with size. Retreatment teeth, not primary cases. The abstract gives no file sizes; the 2018 review (s3 caveat) lists final sizes of 35 in 4 canals and 50 in 39. Studies disagree, so never present this alone: see c15. Card 2002 (J Endod 28:779-83, https://doi.org/10.1097/00004770-200211000-00008, 40 patients) found that further enlargement took bacteria-free molar canals from 81.5% to 89%, but 'The differences between the samples that followed the two instrumentation regimens were not significant (p = 0.0617).' Yared and Dagher 1994 (J Endod 20:535-7, https://doi.org/10.1016/s0099-2399(06)80067-1, 60 teeth) found 'No statistically significant difference was noted between the size 25 and 40 file groups after instrumentation'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed: 43 teeth, P < .01 and the conclusion match. Card 2002 and Yared 1994 abstracts also re-read and match. Text now says plainly that size was not the randomized comparison. Must be paired with c15, a newer trial that did randomize by size and found no difference."
   },
   {
-   "id": "c10",
-   "text": "Lab data: computer models suggest syringe irrigation works better once the canal is larger than size 25, but the needle design matters more than the extra size.",
-   "number": null,
-   "quote": "Progressive apical enlargement improved shaping and irrigant dynamics, but additional increases offered limited benefits. Irrigant effectiveness was more influenced by needle design than by size alone, suggesting that optimizing delivery systems may enhance cleaning efficiency while minimizing unnecessary dentine removal.",
-   "where": "Abstract, Conclusions",
-   "source": "s9",
-   "population": "Computational fluid dynamics built from one extracted mandibular molar, ProTaper Next 25/.06v, 30/.07v and 40/.06v",
-   "caveat": "LAB AND COMPUTER DATA, abstract only. Fluid models show flow, not killed bacteria or healed lesions. The 'larger than size 25' part comes from an earlier model, Boutsioukis 2010 (Int Endod J 43:874-81, https://doi.org/10.1111/j.1365-2591.2010.01761.x): 'Root canal enlargement to sizes larger than 25 appeared to improve the performance of syringe irrigation.' The same model found 'The side-vented needle could not achieve irrigant replacement to the WL even in a size 55, .06 taper root canal.' Both modeled syringe irrigation only.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "id": "c15",
+   "text": "Evidence against going larger on bacteria: a small randomized trial published in December 2025 finished canals at size 25 or size 35 in 24 patients and found no significant difference in bacterial reduction.",
+   "number": "24 patients; size 25 vs size 35",
+   "quote": "Twenty-four patients were divided into two groups: minimally invasive (25/0.04) and conventional (35/0.04). [...] Both groups demonstrated a significant reduction in bacterial load exceeding 95% (p < 0.01), with no significant intergroup differences (p > 0.05).",
+   "where": "Abstract; Table 3 gives P = 0.266 after shaping and P = 0.713 after ultrasonic irrigation",
+   "source": "s13",
+   "population": "24 patients (12 per group) with apical periodontitis; same taper, irrigation and operator; droplet digital PCR before shaping, after shaping and after passive ultrasonic irrigation",
+   "caveat": "Bacterial counts are a surrogate; healing was not reported. Twelve per group can only detect a very large difference (the authors powered it for an effect size of 1.3), so this is not proof that 25 cleans as well as 35. Do not quote 'exceeding 95%': Table 3 shows mean reductions of 73% and 53% after shaping and 81% and 80% after ultrasonic irrigation. Sizes were fixed at 25 and 35 and not set from the first binding file. Registered after the trial had finished.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED as the counterweight to c9. Full text read (PMC12789669). Unlike c9, patients were randomized by apical size."
   },
   {
    "id": "c11",
@@ -141,23 +154,23 @@
    "where": "Abstract, Results",
    "source": "s9",
    "population": "Ten mesial canals from 5 extracted mandibular molars, micro-CT before and after each ProTaper Next instrument",
-   "caveat": "LAB DATA, abstract only, very small sample, one file system. The thin spot is 1 to 2 mm below the furcation, not at the apex: it reflects the whole file (size plus taper), so a smaller-taper instrument could reach the same apical size at a different cost. Thinner dentin is not a measured fracture. A 2023 systematic review of 8 lab studies (Usta, Restor Dent Endod 48:e34, https://doi.org/10.5395/rde.2023.48.e34) concluded that 'the impact of reduced apical size and/or taper on the fracture resistance of the ETT can be considered uncertain'. The cost depends on the root: in 30 extracted mandibular incisors, 'dentine thickness always remained greater than 1 mm, even after using the largest instrument' (Pérez 2018, https://doi.org/10.1111/iej.12873).",
+   "caveat": "LAB DATA, abstract only, very small sample, one file system. The thin spot is 1 to 2 mm below the furcation, not at the apex: it reflects the whole file (size plus taper), so a smaller-taper instrument could reach the same apical size at a different cost. Thinner dentin is not a measured fracture. A 2023 systematic review of 8 lab studies (Usta, Restor Dent Endod 48:e34, https://doi.org/10.5395/rde.2023.48.e34) concluded that 'the impact of reduced apical size and/or taper on the fracture resistance of the ETT can be considered uncertain', and a 2025 lab study in premolars found no significant fracture-resistance difference between sizes 30 and 40 at a 4% taper (Br Dent J, https://doi.org/10.1038/s41415-025-8405-0). The cost depends on the root: in 30 extracted mandibular incisors, 'dentine thickness always remained greater than 1 mm, even after using the largest instrument' (Pérez 2018, https://doi.org/10.1111/iej.12873).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed: about 1 mm to 0.60 mm, 0% to 26%, 10 canals from 5 molars and the 1-2 mm below the furcation location all match. Usta 2023 and Pérez 2018 abstracts re-read and match. The open-access PDF was blocked. Added a 2025 lab study that found no fracture-resistance difference."
   },
   {
    "id": "c12",
-   "text": "The American Association of Endodontists' treatment standards name no target size. They say enlargement depends on the initial canal size, the irrigation plan and the obturation technique, and must not cost coronal dentin.",
+   "text": "The American Association of Endodontists' treatment standards say there can be no standardized apical canal size. Enlargement depends on the initial canal size, the irrigation plan and the obturation technique, and must not cost coronal dentin.",
    "number": null,
-   "quote": "The degree of enlargement is dictated by the initial canal size, the irrigation regime, and the obturation technique. Apical canal enlargement must not be done at the expense of coronal dentin.",
-   "where": "Executive Summary, 'Standards in Canal Preparation', Standards, item 3",
+   "quote": "Because morphology is variable, there can be no standardized apical canal size. Rather, the degree of enlargement is dictated by the initial canal size, the irrigation regimen and the obturation technique employed. [...] Apical canal enlargement must not be done at the expense of coronal dentin, where in molars the radicular wall thickness towards the furcation is in some sections, 1.0 mm or less.",
+   "where": "White Paper, 'Degree of Apical Enlargement'; same standard in shorter form in the Executive Summary, 'Standards in Canal Preparation', Standards, item 3",
    "source": "s10",
    "population": "Educational and practice standards for nonsurgical root canal treatment",
-   "caveat": "A professional standard based on expert consensus, not a trial result. Read in the Executive Summary (copyright 2019), not the full white paper. The European S3 guideline (Duncan 2023, https://doi.org/10.1111/iej.13974) was also checked: a text search of the full document found recommendations on instrument type and none on apical size.",
+   "caveat": "A professional standard based on expert consensus, not a trial result. The European S3 guideline was checked through the open-access summary by its authors (Br Dent J 2025;238:580-586, https://doi.org/10.1038/s41415-025-8335-x): it has a weak recommendation for engine-driven NiTi preparation and no mention of apical size. The full S3 document (Duncan 2023, https://doi.org/10.1111/iej.13974) could not be opened by the verifier.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both AAE PDFs opened and read. The Executive Summary quote matches Standards in Canal Preparation, item 3. The full White Paper is stronger and was added: it says outright that no standard apical size can exist. The full European S3 document was blocked, so that part of the caveat now rests on the guideline group's own open-access summary, which I searched."
   }
  ],
  "sources": [
@@ -193,17 +206,6 @@
    "pmid": "38135112",
    "doi": "10.1016/j.joen.2023.11.007",
    "url": "https://doi.org/10.1016/j.joen.2023.11.007"
-  },
-  {
-   "id": "s4",
-   "short": "Aminoshariae and Kulild 2015, Int Endod J",
-   "full": "Aminoshariae A, Kulild J. Master apical file size - smaller or larger: a systematic review of healing outcomes. Int Endod J 2015;48(7):639-47",
-   "design": "Systematic review, no pooled estimate in the abstract",
-   "n": "4 clinical articles",
-   "followup": "not stated in the abstract",
-   "pmid": "25113106",
-   "doi": "10.1111/iej.12370",
-   "url": "https://doi.org/10.1111/iej.12370"
   },
   {
    "id": "s5",
@@ -262,36 +264,74 @@
   },
   {
    "id": "s10",
-   "short": "AAE 2019, Treatment Standards",
-   "full": "American Association of Endodontists. Treatment Standards: Executive Summary. 2019",
+   "short": "AAE Treatment Standards (White Paper and 2019 summary)",
+   "full": "American Association of Endodontists. Treatment Standards: White Paper, and Treatment Standards: Executive Summary (2019)",
    "design": "Professional standards document (expert consensus)",
    "n": "not applicable",
    "followup": "not applicable",
    "pmid": "",
    "doi": "",
-   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2019/11/TreatmentStandards_ExecutiveSummary_v1.pdf"
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2018/04/TreatmentStandards_WhitePaper_v1.pdf"
+  },
+  {
+   "id": "s11",
+   "short": "Mittal 2016, J Conserv Dent",
+   "full": "Mittal P, Logani A, Shah N, Pandey RM. Effect of apical clearing technique on the treatment outcome of teeth with asymptomatic apical periodontitis: A randomized clinical trial. J Conserv Dent 2016;19(5):396-401",
+   "design": "Randomized controlled trial, matched bilateral teeth in the same patient",
+   "n": "20 patients, 40 teeth; 18 patients followed",
+   "followup": "12 months",
+   "pmid": "27656054",
+   "doi": "10.4103/0972-0707.190006",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5026095/"
+  },
+  {
+   "id": "s12",
+   "short": "Hirata-Tsuchiya 2024, Eur Endod J",
+   "full": "Hirata-Tsuchiya S, Furutama D, Saito-Nakayama N, Naruse T, Kawayanagi T, Nishihama S, et al. Increasing the Apical Sizes of Root Enlarged for Root Canal Obturation Influences the Outcome of Single-Root-Canal Teeth Affected by Apical Periodontitis. Eur Endod J 2024;9(4):418-424",
+   "design": "Retrospective cohort with logistic regression",
+   "n": "210 teeth, 152 patients",
+   "followup": "median 16 months (IQR 7 to 31.75)",
+   "pmid": "39480125",
+   "doi": "10.14744/eej.2023.04274",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685516/"
+  },
+  {
+   "id": "s13",
+   "short": "Yavuz 2025, Sci Rep",
+   "full": "Yavuz M, Eyuboglu TF, Eroglu SE, Hepsenoglu YE. The effect of apical preparation size and passive ultrasonic activation on microbial load in root canals with periapical lesions. Sci Rep 2025;16(1):1264 (online December 6, 2025)",
+   "design": "Randomized controlled trial, bacterial counts only",
+   "n": "24 patients",
+   "followup": "none reported (samples taken during treatment)",
+   "pmid": "41350378",
+   "doi": "10.1038/s41598-025-30950-1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12789669/"
   }
  ],
  "limits": [
   "The healing evidence for three sizes over two comes from two small randomized trials in mandibular first molars, read at about 12 months on radiographs. The systematic reviews appear to reuse those same trials, so four papers agreeing is closer to two trials agreeing.",
-  "No trial found is large enough to show whether four, five or six sizes heals better than three. The raw percentages kept rising in the 2012 trial, and the difference was not significant.",
+  "No trial found is large enough to show whether four, five or six sizes heals better than three. The raw percentages kept rising in the 2012 trial, its regression found a positive link between size and PAI improvement, and the 2016 trial was at P = .08 at 12 months.",
+  "Bigger trials are missing. A Rohtak trial comparing sizes 25, 30 and 35 (NCT07166679, 270 patients planned) was listed as recruiting when checked. A San Antonio randomized trial of small against large apical preparation (NCT00223379, 36 patients, completed 2007) has no results posted on the registry.",
   "The evidence is almost all from teeth with necrotic pulps and periapical lesions. It does not tell us how large to go in a vital, uninfected canal.",
-  "The first file that binds is a rough gauge, because many canals are oval near the apex. One trial report puts it this way: 'since majority of the canals are oval in shape, the validity of this approach is debatable' (Mittal 2016, J Conserv Dent, https://doi.org/10.4103/0972-0707.190006).",
-  "The cohort's link between larger size and lower success is observational and confounded. It cannot show that enlarging a canal causes failure, and it cannot fully rule it out.",
-  "The dentin and irrigant data are from extracted teeth and computer models. No study found links a given final apical size to later root fracture in patients.",
+  "The first file that binds is a rough gauge, because many canals are oval near the apex. The authors of the 2016 trial put it this way: 'since majority of the canals are oval in shape, the validity of this approach is debatable' (s11).",
+  "The cohort links between larger size and lower success are observational and confounded. They cannot show that enlarging a canal causes failure, and they cannot rule it out.",
+  "A 2025 meta-analysis of cone beam CT outcome studies (Brochado Martins, J Endod 51:687-706, https://doi.org/10.1016/j.joen.2025.03.004) lists apical preparation size and taper among outcome predictors, but the abstract does not say in which direction and the full text was not available. Not entered as a claim.",
+  "The dentin data are from extracted teeth. No study found links a given final apical size to later root fracture in patients.",
+  "Computer flow models suggest syringe irrigation improves once the canal is larger than size 25 (Boutsioukis 2010, https://doi.org/10.1111/j.1365-2591.2010.01761.x), but needle design matters more than size, and a side-vented needle did not reach working length even at size 55 (same study; s9 agrees on needle design). Models show flow, not killed bacteria or healing, so this was removed as a separate claim.",
   "Size and taper travel together in rotary files, so most studies cannot fully separate them. The 2026 review found the evidence insufficient on taper alone.",
-  "Possible short-term cost: a 2025 randomized trial of 56 mandibular molars found more pain at 24 hours when one more file was used after single-file preparation, with no significant difference at 48 hours and 7 days (Harter, Braz Oral Res 39:e108, https://doi.org/10.1590/1807-3107bor-2025.vol39.108). The Fatima 2021 trial found no significant pain difference between sizes. Not entered as a claim.",
-  "A 2024 trial of 180 patients (Bioinformation, PMID 39917216) also concluded that going past three sizes adds nothing. It was left out because its tables are mislabeled and its group descriptions are inconsistent."
+  "Short-term pain is unsettled. More pain with the larger preparation was reported in a 2025 randomized trial of 56 mandibular molars (24 hours only, no significant difference at 48 hours and 7 days; Harter, Braz Oral Res 39:e108, https://doi.org/10.1590/1807-3107bor-2025.vol39.108) and in a 2024 split-mouth study of 25 patients with vital molars, three sizes against two (through one week; Kataia, BMC Oral Health 24:800, https://doi.org/10.1186/s12903-024-04527-9), where the smaller size was always done first and on the left side. The Fatima 2021 trial found no significant pain difference between sizes. Not entered as a claim.",
+  "A 2024 trial of 180 patients (Bioinformation, PMID 39917216) concluded that going past three sizes adds nothing, but it only tested two and three sizes, its tables are mislabeled and its group descriptions are inconsistent. It was left out."
  ],
  "do_not_say": [
   "Do not say bigger is always better, or that six sizes heals 92% so everyone should go six sizes larger. The differences past three sizes were not significant.",
-  "Do not say three sizes is proven to be as good as six. The trial was too small to show equivalence.",
-  "Do not say the cohort proved that large preparations fail or cause failure. Never give 76.3% against 85.7% without saying the canals often started out large and that the effect dropped out of the adjusted model.",
+  "Do not say three sizes is proven to be as good as six. The trials were too small to show equivalence.",
+  "Do not say no trial has seen any benefit past three sizes. The 2016 trial saw faster healing through 9 months.",
+  "Do not say the cohorts proved that large preparations fail or cause failure. Never give 76.3% against 85.7% without saying it is an unadjusted link and that some of those canals started out large.",
+  "Do not say the cohort effect vanished after adjustment. It stayed significant in primary treatment and dropped out only when retreatment cases were added to the analysis.",
   "Do not say size 30 is right for every canal. It was an average, reported second hand, from mandibular first molars. A canal that already gauges at 40 is not finished at 30.",
-  "Do not present the 2015, 2024 and 2026 reviews as independent confirmation of the 2012 trial.",
-  "Do not say enlarging the apex sterilizes the canal, or treat fewer bacteria as if it were healing.",
+  "Do not present the 2024 and 2026 reviews as independent confirmation of the 2012 trial.",
+  "Do not say a larger apex is proven to leave fewer bacteria, that enlarging sterilizes the canal, or that fewer bacteria is the same as healing.",
   "Do not say 26% of roots became weak or fractured. It was 26% of measured sections under 0.5 mm in 10 extracted-tooth canals, just below the furcation and not at the apex.",
-  "Do not say the guidelines tell you to go three sizes larger. The AAE standards name no size, and no size recommendation was found in the European guideline.",
-  "Do not call the irrigant-flow results clinical evidence. They are computer models."
+  "Do not say the guidelines tell you to go three sizes larger. The AAE says there can be no standardized size, and no size recommendation was found in the European guideline summary.",
+  "Do not call the dentin or irrigant-flow results clinical evidence. They are extracted teeth and computer models."
  ]
 }

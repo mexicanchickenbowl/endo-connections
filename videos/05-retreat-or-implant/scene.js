@@ -77,10 +77,10 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  const tTorn=torn(),tBone=boneSheet(),tSock=socket(PM),lesA=lesion(),glA=S.glow({x:0,y:346,r:190,color:'red',a:0}),tGum=gumSheet(),pA=premolar();
  T.add(tTorn,tBone,tSock,glA,lesA,tGum,pA);
  const lesB=lesion(40,34,332,5),crypt=S.paper(G.blob(0,330,70,52,{seed:8,amp:.1}),{color:mix('bone','cream',.25),to:'bone',lift:0,thick:0,rim:0,shadow:0,rough:3,paint:c=>{for(const[x,y,a]of[[-34,306,.3],[8,318,-.2],[36,340,.6],[-14,350,0],[-44,344,1]]){c.fillStyle='rgba(176,132,74,.7)';c.beginPath();c.ellipse(x,y,11,6,a,0,7);c.fill()}}}),ring=S.paper(G.add(G.ellipse(0,270,66),G.ellipse(0,270,56)),{color:'gold',lift:8,thick:3}),pB=premolar({cut:278,gp:'new'}),tip=S.paper(cutY(G.svg(PM),278,false),{color:cem,lift:12,thick:4,paint:c=>{c.fillStyle=mix('dentin','marrow',.12);c.fill();c.beginPath();c.moveTo(-26,270);c.lineTo(30,270);c.lineTo(4,326);c.closePath();c.fill();c.fillStyle=PAL.orange;c.fillRect(-6,270,12,46)}}),plug=S.paper('M-12 236 L13 236 L17 280 L-16 280Z',{color:'white',lift:4,thick:2,rough:.3});
- T.kids.splice(5,0);T.add(crypt,lesB,pB,tip,plug,ring);
+ T.kids.splice(5,0);const snip=at('b5','microsurgery')-.32,pB0=premolar({gp:'new'});T.add(crypt,lesB,pB0,pB,tip,plug,ring);
  const pC=premolar({gp:'new'});T.add(pC);
  for(const n of[lesA,glA,pA])n.hide(flipB+FD);
- for(const n of[crypt,lesB,pB,tip]){n.show(flipB+FD);n.hide(flipC+FD)}plug.hide(flipC+FD);
+ for(const n of[lesB,pB0])n.show(flipB+FD);pB0.hide(snip);lesB.hide(flipC+FD);for(const n of[crypt,pB,tip]){n.show(snip);n.hide(flipC+FD)}plug.hide(flipC+FD);
  pC.show(flipC+FD);
  // implant slice: whole bone, cratered bone, whole bone again (a different implant after the flip)
  const lose=at('b3','lose');
@@ -96,9 +96,9 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
 
  // ================================================================== b1: the failed tooth, then its rival
  S.headline('b1',{sub:'It depends how you keep score'});
- T.from(-.7,{y:'+=90',rot:-3},1.1,'soft').sway({rot:.5,period:5.2});
+ T.from(-.42,{y:'+=210',rot:-9},1.05,'soft').sway({rot:.5,period:5.2});
  lesA.sway({rot:2.5,x:1.5,y:1.5,period:2.6});
- const fail=at('b1','failed');
+ const fail=at('b1','failed'),cn=at('b1','root'),gA=S.group({a:0});for(const[y,q]of[[20,110],[130,120],[230,100]])gA.add(S.glow({x:0,y,r:q,color:'gold',a:.8}));T.add(gA);gA.to(cn,{a:.85},.25,'out').to(cn+.45,{a:0},.45,'sine').hide(fail+.6);S.sfx(cn,'tick',.4);
  lesA.set(-1,{s:.72}).to(fail,{s:1.12},.5,'spring').to(fail+.75,{s:1},.5,'sine');
  glA.to(fail,{a:.85},.2,'out').to(fail+.4,{a:.35},.9,'sine');S.sfx(fail,'thud',.7);
  T.to(fail,{rot:-4,y:'+=8'},.12,'out').to(fail+.12,{rot:0,y:'-=8'},.55,'spring');
@@ -109,14 +109,14 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  I.to(at('b1','longer'),{y:'-=34'},.2,'out').to(at('b1','longer')+.2,{y:Y()},.32,'bounce');
 
  // ================================================================== b2: 98 v 85, survival
- S.headline('b2',{sub:'8-year survival, 124 premolars'});
+ S.headline('b2',{sub:'124 failing premolars, one center'});
  const pr=at('b2','probably');
  I.to(pr,{y:'-=64',rot:3},.24,'out').to(pr+.24,{y:Y(),rot:0},.42,'bounce');T.to(pr+.1,{rot:-3},.3,'out').to(pr+.9,{rot:0},.4,'soft');
- const ch=at('b2','in');T.to(ch,{s:.48,x:XL},.7,'soft');I.to(ch+.08,{s:.48,x:XR},.7,'soft');
- const b98=res({x:XR,color:'steel',label:'Implant',value:'98%',sub:'lasted'}),b85=res({x:XL,color:'yellow',label:'Retreated',value:'85%',sub:'lasted'});
+ const ch=at('b2','in');T.to(ch,{s:.6,x:XL},.7,'soft');I.to(ch+.08,{s:.6,x:XR},.7,'soft');
+ const b98=res({x:XR,color:'steel',label:'Implant',value:'98%',sub:'8-year survival'}),b85=res({x:XL,color:'yellow',label:'Retreated',value:'85%',sub:'8-year survival'});
  const t98=at('b2','98%'),t85=at('b2','85%');
- b98.show(t98-.1).to(t98,{y:top(98)},.75,'soft');I.to(t98,{y:Y(98*U)},.75,'soft');S.sfx(t98,'slide',.7);
- b85.show(t85-.1).to(t85,{y:top(85)},.75,'soft');T.to(t85,{y:Y(85*U)},.75,'soft');S.sfx(t85,'slide',.7);
+ b98.show(t98-.1).to(t98,{y:top(98)},.75,'soft');I.to(t98,{y:Y(98*U),s:.48},.75,'soft');T.to(t98+.1,{s:.52},.7,'soft');S.sfx(t98,'slide',.7);
+ b85.show(t85-.1).to(t85,{y:top(85)},.75,'soft');T.to(t85,{y:Y(85*U),s:.48},.75,'soft');S.sfx(t85,'slide',.7);
  // year dial between them
  const yr=S.group({x:540,y:880,order:28}),yc=S.counter({size:128,color:'navy',from:0,y:18,thick:1,lift:2});
  yr.add(S.paper(G.ellipse(0,0,112),{color:'gold2',lift:16,thick:5}),S.paper(G.ellipse(0,0,98),{color:'enamel',lift:2,thick:0,rim:-1}),S.dyn((c,t)=>{const v=yc.get('v',t);c.lineWidth=12;c.lineCap='butt';for(let i=0;i<8;i++){const a=(-90+i*45+4)*Math.PI/180,b=(-90+(i+1)*45-4)*Math.PI/180;c.strokeStyle=i<Math.floor(v+.02)?PAL.blue2:'rgba(20,33,63,.16)';c.beginPath();c.arc(0,0,86,a,b);c.stroke()}}),S.text('year',{size:36,color:'navy',y:-52,lift:0,thick:0,weight:600,shadow:0,rim:0}),yc);
@@ -132,7 +132,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  yr.exit(b3-.1,{s:0,rot:40},.3);
  b85.to(b3,{y:FL+24},.55,'io').hide(b3+.6);b98.to(b3,{y:FL+24},.55,'io').hide(b3+.6);S.sfx(b3,'slide',.6);
  T.to(b3,{y:Y()},.55,'io').to(b3+.2,{x:-260},.7,'in');
- I.to(b3,{y:Y()},.55,'io').to(b3+.35,{x:540,s:.84},.85,'soft');
+ I.to(b3,{y:Y()},.55,'io').to(b3+.35,{x:540,s:.81},.85,'soft');
  y1.to(b3,{y:BAR-150,rot:0},.55,'io');
  const lb=at('b3','low'),pL=post(112),pR=post(968);
  for(const p of[pL,pR]){p.show(b3+.3);p.to(lb-.35,{y:BAR-34},.5,'back')}
@@ -145,7 +145,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  I.to(lose,{rot:3},.09,'out').to(lose+.09,{rot:-2},.1,'sine').to(lose+.19,{rot:0},.4,'spring');
  // it still steps over the bar
  const st=at('b3','still');S.cam.to(st-.35,{s:1,x:0,y:0},.7,'io');
- I.to(st-.1,{y:'+=0',sy:.96},.12,'out').to(st+.02,{y:Y(118),sy:1,rot:4},.36,'out').to(st+.38,{y:Y(),rot:0},.3,'in').to(st+.68,{sy:.97},.07,'out').to(st+.75,{sy:1},.35,'spring');S.sfx(st,'whoosh',.6);S.sfx(st+.66,'thud',.8);
+ I.to(st-.1,{y:'+=0',sy:.96},.12,'out').to(st+.02,{y:Y(108),sy:1,rot:4},.36,'out').to(st+.38,{y:Y(),rot:0},.3,'in').to(st+.68,{sy:.97},.07,'out').to(st+.75,{sy:1},.35,'spring');S.sfx(st,'whoosh',.6);S.sfx(st+.66,'thud',.8);
  y1.hide(st+.36);const y1b=stick({order:10,x:540,y:BAR}).show(st+.36);
  const ck=S.group({x:850,y:1010,order:32});ck.add(S.paper(G.ellipse(0,0,74),{color:'gold',to:'gold2',lift:16,thick:5}),S.paper(G.tf(G.svg(D.check),{s:.36,x:0,y:2}),{color:'night',lift:1,thick:0,rim:0,shadow:0}));
  const sv=at('b3','count');ck.from(Math.max(sv,st+.62),{s:0,rot:-60},.45,'back');S.sfx(Math.max(sv,st+.62),'pop',.7);
@@ -153,9 +153,10 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  // ================================================================== b4: success is a higher bar
  const b4=B.b4.t0-.1;ck.exit(b4-.05,{s:0},.25);
  I.to(b4,{x:XR,s:.62},.8,'soft');T.set(b4-.02,{s:.62,x:-260,y:Y(),rot:0}).to(b4+.1,{x:XL},.85,'soft');S.sfx(b4+.1,'slide',.6);
+ S.cam.to(b4+.75,{s:1.15,x:-78,y:18},1.5,'io').to(at('b4','higher')-.2,{s:1,x:0,y:0},.7,'io');
  const pLi=post(484),pRi=post(596);for(const[p,k]of[[pLi,0],[pRi,.08]]){p.show(b4+.5);p.to(b4+.55+k,{y:BAR-34},.4,'back')}
  // symptoms: a red bolt by the crown
- const bolt=S.paper(G.tf(G.svg(D.bolt),{s:.46}),{x:XL+148,y:842,color:'red',to:'#b8343c',lift:14,thick:5,order:19,px:0,py:0});
+ const bolt=S.paper(G.tf(G.svg(D.bolt),{s:.46}),{x:XL+140,y:846,color:'red',to:'#b8343c',lift:14,thick:5,order:19,px:0,py:0});
  const jd=at('b4','judged');bolt.from(jd,{s:0,rot:-50},.45,'back').sway({rot:6,s:0,period:.9});S.sfx(jd,'pop',.6);
  const lh=at('b4','higher');lesA.to(jd+.35,{s:1.16},.3,'spring').to(jd+.8,{s:1},.4,'sine');glA.to(jd+.35,{a:.7},.25).to(jd+.9,{a:.3},.6);
  // left half ratchets up its posts
@@ -174,14 +175,14 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  const win=S.glow({x:XL,y:700,r:330,color:'gold',a:0,order:9});win.to(hl+.55,{a:.75},.25,'out').to(hl+1,{a:.3},.6,'sine').hide(flipB+.3);
 
  // ================================================================== b5: same bar for both, then the numbers
- S.headline('b5',{sub:'Success at 5 years or more'});
+ S.headline('b5',{sub:'4 microsurgery and 6 implant studies'});
  const jb=at('b5','judge');hR.to(jb,{rot:-4},.1,'out');for(let k=1;k<=5;k++){const u=jb+.1+(k-1)*.13;hR.to(u,{y:lerp(BAR,HI,k/5),rot:k===5?0:(k%2?1.4:-1.4)},.12,'back');for(const p of[pR,pRi])p.to(u,{y:lerp(BAR,HI,k/5)-34},.12,'back');S.sfx(u,'tick',.45)}
  I.to(jb+.95,{y:Y(66)},.22,'out').to(jb+1.17,{y:Y()},.26,'in');   // the damaged implant hops, and does not reach it
  const bo=at('b5','microsurgery')-.42;for(const h of[hL,hR])h.exit(bo,{y:'-=330'},.4);for(const p of[pL,pR,pLi,pRi])p.to(bo,{y:FL+30},.4,'in').hide(bo+.42);
  const flip=(n,t)=>n.to(t,{flip:90},FD,'in').set(t+FD,{flip:-90}).to(t+FD,{flip:0},.3,'out');
  step.to(flipB,{y:FL+24},.4,'in').hide(flipB+.42);T.to(flipB,{y:Y()},.45,'io');flip(T,flipB);flip(I,flipB+.06);S.sfx(flipB,'flip',.7);
  const ms=at('b5','microsurgery'),ip=at('b5','implants'),al=at('b5','almost');
- const b80=res({x:XL,color:'yellow',label:'Microsurgery',value:'80%',sub:'success'}),b78=res({x:XR,color:'steel',label:'Implant',value:'78%',sub:'success'});
+ const b80=res({x:XL,color:'yellow',label:'Microsurgery',value:'80%',sub:'5+ year success'}),b78=res({x:XR,color:'steel',label:'Implant',value:'78%',sub:'5+ year success'});
  b80.show(ms-.1).to(ms+.02,{y:top(80)},.65,'soft');T.to(ms+.02,{y:Y(80*U),s:.5},.65,'soft');S.sfx(ms,'slide',.7);
  b78.show(ip-.1).to(ip,{y:top(78)},.6,'soft');I.to(ip,{y:Y(78*U),s:.5},.6,'soft');S.sfx(ip,'slide',.7);
  tip.to(ms-.3,{x:26,rot:-20},.2,'out').to(ms-.1,{x:120,y:170,rot:-140,a:0},.5,'in');lesB.to(ms-.3,{s:0},.35);plug.from(ms+.1,{y:'+=70',s:.3},.35,'back');ring.from(ms+.2,{s:2.4,a:0},.45,'out').exit(ms+1.35,{a:0},.4);S.sfx(ms-.3,'snip',.9);
@@ -191,7 +192,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  y2.from(al-.2,{y:'-=560',rot:9},.5,'in').to(al+.3,{rot:lay(80,78).rot+2.2},.12,'out').to(al+.42,{rot:lay(80,78).rot-1.2},.16,'sine').to(al+.58,{rot:lay(80,78).rot},.3,'spring');S.sfx(al+.28,'tap',.9);
 
  // ================================================================== b6: indirect, then the same cohort
- S.headline('b6',{sub:'8-year success, same premolar cohort'});
+ S.headline('b6',{sub:'Separate studies, then one cohort'});
  const sp=at('b6','indirect'),SH=44,dj=flipC-.1;
  const floorL=S.paper([[[-240,FL-2],...jag,[-240,FL+300]]],FO).show(sp).hide(dj+.42),floorR=S.paper([[...jag,[1320,FL+300],[1320,FL-2]]],FO).show(sp).hide(dj+.42);
  y2.hide(sp);const l2=lay(80,78),h2L=half(-1,{order:30,...l2}).show(sp),h2R=half(1,{order:30,...l2}).show(sp);S.sfx(sp,'tear',.9);
@@ -200,9 +201,9 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  h2L.hide(dj+.42);h2R.hide(dj+.42);floor1.k.a=[{t:-1e9,d:0,a:1,b:1,e:E.lin}];floor1.set(sp,{a:0}).set(dj+.42,{a:1});
  const y3=stick({order:30,...l2}).show(dj+.42);
  // same islands, one study: the cards turn over
- const c80=res({x:XL,color:'yellow',label:'Retreated',value:'80.5%',sub:'success'}),c94=res({x:XR,color:'steel',label:'Implant',value:'93.9%',sub:'success'});
- const ft=dj+.44;flip(T,flipC);flip(b80,ft);b80.hide(ft+FD);c80.set(-1,{y:top(80)}).show(ft+FD).set(ft+FD-.01,{flip:-90}).to(ft+FD,{flip:0},.3,'out');flip(b78,ft+.08);b78.hide(ft+.08+FD);c94.set(-1,{y:top(78)}).show(ft+.08+FD).set(ft+.07+FD,{flip:-90}).to(ft+.08+FD,{flip:0},.3,'out');S.sfx(ft,'flip',.7);
- const led=Math.max(at('b6','led')-.1,ft+.7),l3=lay(80.5,93.9);
+ const c80=res({x:XL,color:'yellow',label:'Retreated',value:'80.5%',sub:'8-year success'}),c94=res({x:XR,color:'steel',label:'Implant',value:'93.9%',sub:'8-year success'});
+ const ft=Math.max(dj+.44,at('b6','implants'));flip(T,flipC);flip(b80,ft);b80.hide(ft+FD);c80.set(-1,{y:top(80)}).show(ft+FD).set(ft+FD-.01,{flip:-90}).to(ft+FD,{flip:0},.3,'out');flip(b78,ft+.08);b78.hide(ft+.08+FD);c94.set(-1,{y:top(78)}).show(ft+.08+FD).set(ft+.07+FD,{flip:-90}).to(ft+.08+FD,{flip:0},.3,'out');S.sfx(ft,'flip',.7);
+ const led=ft+FD+.12,l3=lay(80.5,93.9);
  c80.to(led,{y:top(80.5)},.7,'back');T.to(led,{y:Y(80.5*U)},.7,'back');c94.to(led,{y:top(93.9)},.7,'back');I.to(led,{y:Y(93.9*U)},.7,'back');y3.to(led,{y:l3.y,rot:l3.rot},.7,'back');S.sfx(led,'slide',.8);
  const sh=at('b6','short'),nt=S.tag('Not\nsignificant',{x:540,y:812,size:42,color:'enamel',sub:'p = 0.057',order:34,rot:-3});nt.from(sh,{y:'-=260',rot:10,a:0},.5,'bounce');S.sfx(sh+.2,'thud',.6);
 
@@ -220,15 +221,15 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  const fp=d=>{const q=G.svg(d)[0];return(c,f)=>{c.fillStyle=f;c.beginPath();q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fill()}},fD=fp(PMD),fF=fp(FILL),fC=fp(CANAL);
  const toothPaint=c=>{rootPaint(c);fD(c,PAL.dentin);fC(c,PAL.orange);fF(c,'#cfdcee')};
  const lost=[];for(let k=0;k<10;k++){const col=k<8?k%4:4,row=k<8?Math.floor(k/4):k-8,g=S.group({x:CO[col],y:(row?R2:R1)-30,s:ms7,order:12});
-  if(k<8){const l=S.paper(leftH,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:300}),r=S.paper(rightH,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:300});g.add(l,r);g.h=[l,r]}
+  if(k<8){const l=S.paper(leftH,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:300}),r=S.paper(rightH,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:300});const wh=S.paper(PM,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:300});g.add(l,r,wh);g.h=[l,r];g.wh=wh;l.show(9e8);r.show(9e8)}
   else{const w=S.paper(PM,{color:'enamel',lift:9,thick:5,rough:.8,paint:toothPaint,px:0,py:100});if(k===8){const le=lesion(74,64,352,6);g.add(le);g.les=le}g.add(w);g.w=w}
   const u=b7+.62+k*.075;g.from(u,{y:'-=160',s:.05,rot:k%2?24:-24},.42,'back');if(k%3===0)S.sfx(u+.1,'pop',.35);lost.push(g)}
- const fr=at('b7','fractured');lost.slice(0,8).forEach((g,k)=>{const u=fr-.05+k*.085;g.h[0].to(u,{rot:-5,x:-7},.32,'back');g.h[1].to(u,{rot:5,x:7},.32,'back');g.to(u,{y:'+=5'},.05).to(u+.05,{y:'-=5'},.2,'spring');if(k%2===0)S.sfx(u,'snip',.55)});
+ const fr=at('b7','fractured');lost.slice(0,8).forEach((g,k)=>{const u=fr-.05+k*.085;g.wh.hide(u);g.h.forEach(h=>h.show(u));g.h[0].to(u,{rot:-5,x:-7},.32,'back');g.h[1].to(u,{rot:5,x:7},.32,'back');g.to(u,{y:'+=5'},.05).to(u+.05,{y:'-=5'},.2,'spring');if(k%2===0)S.sfx(u,'snip',.55)});
  const e8=S.group({x:376,y:1243,order:28});
  e8.add(S.text('8 of 10',{size:112,x:0,y:0,color:'yellow',lift:10}));e8.from(fr+.5,{s:.3,a:0},.45,'back');S.sfx(fr+.5,'pop',.6);
  const rl=at('b7','lesion');lost[8].les.set(-1,{s:0}).to(rl-.1,{s:1},.6,'spring');S.sfx(rl-.1,'pop',.6);
- const one=at('b7','one');lost[9].to(one+.35,{rot:13,y:'+=16'},.5,'back');
- const g1=S.tag('1',{x:778,y:R1,size:58,sub:'lesion',order:32,rot:-2}).from(one-.05,{s:.3,a:0},.35,'back'),g2=S.tag('1',{x:778,y:R2,size:58,sub:'periodontal',color:'enamel',order:32,rot:2}).from(one+.4,{s:.3,a:0},.35,'back');S.sfx(one,'pop',.4);
+ const one=at('b7','one');lost[9].to(one+.1,{rot:13,y:'+=16'},.5,'back');
+ const g1=S.tag('1',{x:778,y:R1,size:54,sub:'lesion',order:32,rot:-2}).from(one-.05,{s:.3,a:0},.35,'back'),g2=S.tag('1',{x:771,y:R2,size:48,sub:'periodontal',color:'enamel',order:32,rot:2}).from(one+.2,{s:.3,a:0},.35,'back');S.sfx(one,'pop',.4);
 
  // ================================================================== b8 + b9: one large tooth in the jaw
  S.headline('b8',{sub:'European guideline: expert consensus'});
@@ -262,7 +263,8 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  const band=S.paper(bandS,{color:'gold',to:'gold2',lift:9,thick:4,rough:.4,px:0,py:-92,paint:c=>{c.fillStyle='rgba(64,36,8,.78)';for(let i=-9;i<=9;i++){const u=i/9.6,x=Math.sin(u*1.45)*102,y=-116+14*(1-(x/101)**2);c.fillRect(x-1.5,y,3,i%3?11:18)}c.fillStyle='rgba(255,255,255,.3)';c.fillRect(-52,-130,26,80)}});stp.add(band);band.show(rs+.2).to(rs+.2,{s:1.12},.07,'out').to(rs+.27,{s:1},.4,'spring');S.sfx(rs+.2,'snip',1);S.sfx(rs+.02,'whoosh',.4);
  // if so: the crown it could carry, as a dashed cutting line
  const crP=G.svg('M-100 -118 C-120 -150 -124 -178 -122 -208 C-118 -258 -96 -302 -58 -312 C-34 -318 -16 -292 2 -270 C18 -284 34 -292 56 -288 C94 -280 116 -246 114 -204 C112 -176 108 -150 98 -118')[0],so=at('b8','if'),b9=B.b9.t0;
- const ghost=S.dyn((c,t)=>{const p=E.io(clamp((t-so)/1)),q=1-clamp((t-b9+.15)/.3),n=Math.max(2,Math.round(crP.length*p));if(p<=0||q<=0)return;c.globalAlpha*=q;c.beginPath();crP.slice(0,n).forEach((v,i)=>i?c.lineTo(...v):c.moveTo(...v));c.save();if(p>=1){c.fillStyle='rgba(255,248,226,.20)';c.fill()}c.lineCap='round';c.lineJoin='round';c.setLineDash([20,17]);c.lineWidth=11;c.strokeStyle='rgba(20,14,10,.45)';c.translate(2,4);c.stroke();c.translate(-2,-4);c.lineWidth=8;c.strokeStyle=PAL.enamel;c.stroke();c.restore()});stp.add(ghost);S.sfx(so,'slide',.4);
+ const ghost=S.dyn((c,t)=>{const p=E.io(clamp((t-so)/1)),q=1-clamp((t-b9+.15)/.3),n=Math.max(2,Math.round(crP.length*p));if(p<=0||q<=0)return;c.globalAlpha*=q;c.beginPath();crP.slice(0,n).forEach((v,i)=>i?c.lineTo(...v):c.moveTo(...v));c.save();if(p>=1){c.fillStyle='rgba(255,248,226,.20)';c.fill()}c.lineCap='round';c.lineJoin='round';c.setLineDash([20,17]);c.lineDashOffset=-(t-so)*26;c.lineWidth=11;c.strokeStyle='rgba(20,14,10,.45)';c.translate(2,4);c.stroke();c.translate(-2,-4);c.lineWidth=8;c.strokeStyle=PAL.enamel;c.stroke();c.restore()});stp.add(ghost);S.sfx(so,'slide',.4);
+ const cg=S.glow({x:0,y:-205,r:200,color:'gold',a:0}),co=at('b8','consensus');stp.add(cg);stp.kids.splice(0,0,stp.kids.pop());cg.to(so+.9,{a:.35},.4,'sine').to(co,{a:.95},.3,'out').to(co+.45,{a:.5},.6,'sine').to(b9-.2,{a:0},.3);S.cam.to(so+.3,{x:14},1.8,'sine');S.sfx(co,'tick',.35);
  // root canal treatment: the canal lights from crown to tip
  const rc=at('b8','root'),gold=S.paper(CANAL,{color:'#ffd75e',to:'gold',...flat,dir:'down'}),gg=S.group({});for(const[y,r]of[[20,120],[140,130],[260,120]])gg.add(S.glow({x:0,y,r,color:'gold',a:.8}));
  stp.add(gg,gold);gold.set(-1,{wipe:0}).to(rc,{wipe:1},.75,'io').to(b9-.1,{a:0},.3);gg.set(-1,{a:0}).to(rc+.2,{a:.8},.6).to(rc+1,{a:.45},.5,'sine').to(b9-.1,{a:0},.3);S.sfx(rc,'slide',.6);
@@ -278,11 +280,11 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  // b9: two routes to the same lesion
  S.cam.to(b9-.1,{s:1.2,x:-26,y:104},1.1,'io');
  const rt=at('b9','retreat'),op=at('b9','operate'),file=K.file(S,{x:0,y:296,s:.86,color:'purple',len:360});stp.add(file);
- file.from(rt-.05,{y:'-=520'},.6,'out').to(rt+.55,{y:'-=46',rot:-1.2},.16,'sine').to(rt+.71,{y:'+=46',rot:1},.16,'sine').to(rt+.87,{y:'-=46',rot:-1},.16,'sine').to(rt+1.03,{y:'+=46',rot:0},.16,'sine');S.sfx(rt,'slide',.6);S.sfx(rt+.6,'tick',.3);S.sfx(rt+.9,'tick',.3);
+ file.from(rt-.05,{y:'-=520'},.6,'out').to(rt+.55,{y:'-=46',rot:-1.2},.16,'sine').to(rt+.71,{y:'+=46',rot:1},.16,'sine').to(rt+.87,{y:'-=46',rot:-1},.16,'sine').to(rt+1.03,{y:'+=46',rot:0},.16,'sine');for(let u=rt+1.35,k=0;u<at('b9','no')-.75;u+=.62,k++)file.to(u,{y:'-=30',rot:k%2?1.2:-1.2},.24,'sine').to(u+.24,{y:'+=30',rot:0},.24,'sine');S.sfx(rt,'slide',.6);S.sfx(rt+.6,'tick',.3);S.sfx(rt+.9,'tick',.3);
  stp.parts.gp.to(rt+.02,{wipe:0},.55,'out');
  flap.show(op-.12).to(op-.12,{s:1.16,lift:22,rot:-8},.24,'back').to(op+.14,{y:'+=300',x:'-=70',rot:-150},.5,'in').hide(op+.66);hole.show(op-.12);S.sfx(op-.1,'pop',.8);
  const tool=S.group({x:-96,y:352,rot:-30,s:.8});tool.add(S.paper(G.strip([[0,-10],[-10,8],[-46,12],[-190,-2],[-330,-20]],[9,20]),{color:'pale',to:'#8fa0b6',lift:12,thick:3,rough:.4}),S.paper(G.tf(G.rrect(-300,-24,300,48,20),{x:-300,y:-17,rot:7}),{color:'blue2',to:'blue',lift:16,thick:5,paint:c=>{c.strokeStyle='rgba(20,33,63,.35)';c.lineWidth=5;for(let x=-560;x<-320;x+=24){c.beginPath();c.moveTo(x,-100);c.lineTo(x-4,60);c.stroke()}}}));J.add(tool);
- tool.from(op+.3,{x:'-=340',y:'+=196'},.5,'out').sway({x:2.5,y:1.5,rot:0,period:.42});
+ tool.from(op+.3,{x:'-=340',y:'+=196'},.5,'out').sway({x:7,y:-4,rot:1.2,period:.62});
  // no clear winner: the same gold on both
  const nw=at('b9','no'),AR=(p,h)=>{const n=p.length,[a,b]=[p[n-2],p[n-1]],r=Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI;return[G.strip(p,20),G.tf([[[-6,-30],[42,0],[-6,30]]],{x:b[0],y:b[1],rot:r})]};
  const up=[[0,-250],[0,-100],[0,60],[0,246]],si=[[-420,528],[-330,476],[-210,407],[-108,350]];
@@ -314,7 +316,8 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,font,rng})=>{
  const topS=FL-(BOT+172)*.84,mk=S.group({x:556,y:topS,order:23});
  mk.add(S.paper(G.rrect(-30,-13,60,26,8),{color:'enamel',lift:10,thick:4,rough:.4}));
  const ld=S.dyn((c,t)=>{const p=E.out(clamp((t-tt-.45)/.4));if(p<=0)return;c.strokeStyle=PAL.enamel;c.lineWidth=6;c.lineCap='round';c.setLineDash([14,13]);c.beginPath();c.moveTo(526,topS);c.lineTo(lerp(526,334,p),topS);c.stroke()},{order:22});
+ const gl2=S.glow({x:0,y:-110,r:170,color:'gold',a:0});T2.add(gl2);T2.kids.splice(0,0,T2.kids.pop());gl2.to(lf,{a:.8},.3,'out').to(lf+.6,{a:.4},.7,'sine');
  mk.from(tt-.1,{y:FL-600,a:0},.75,'back');S.sfx(tt+.1,'slide',.5);S.sfx(tt+.55,'tick',.6);
  S.cam.to(jg+.3,{s:1.05,x:-10,y:14},2.2,'sine');
- S.coverAt=lh+.94;S.coverCam={s:1.1,x:0,y:60};
+ S.coverAt=Math.min(lh+.9,ns-.02);S.coverCam={s:1.1,x:0,y:82};
 };

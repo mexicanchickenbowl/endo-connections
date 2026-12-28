@@ -1,7 +1,7 @@
 {
  "question": "In adults, does root canal treatment or tooth extraction hurt more, during the procedure and over the first week afterward?",
- "bottom_line": "In the largest direct comparison (2,674 US adults, observational), extraction was followed by more pain than nonsurgical root canal treatment over the first week, modestly for simple extractions and more so for surgical ones, and an older 250-patient survey found extraction more painful during the procedure as well. The average gap was small (roughly half a point to one point on a 10-point scale on day 1), at least one older study points the other way, and no randomized comparison was found, so pain alone should not decide between saving a tooth and removing it.",
- "tension": "Root canal treatment has the painful reputation, yet the two direct comparisons that favor one side (Rousseau 2002 during treatment, Walji 2026 in the week after) both put extraction higher. Levin 2006 disagrees: at 24 hours, pain was most common after root canal filling. The adjusted odds in Walji also sound bigger than the raw gap, because average pain scores were low after every procedure plotted and fell to 1.3 or less within a week. A viewer cares because fear of pain pushes some patients toward extraction, and this evidence does not support choosing extraction to avoid pain.",
+ "bottom_line": "In the largest comparison found (a US observational cohort of 2,674 adults, about 2,000 of whom had one of these procedures), extraction was followed by more pain than nonsurgical root canal treatment over the first week, modestly for simple extractions and more so for surgical ones, and an older 250-patient survey found extraction more painful during the procedure as well. The average gap was small (roughly half a point to one point on a 10-point scale on day 1), at least one older study points the other way, and no randomized comparison was found, so pain alone should not decide between saving a tooth and removing it.",
+ "tension": "Root canal treatment has the painful reputation, yet the two direct comparisons that favor one side (Rousseau 2002 during treatment, Walji 2026 in the week after) both put extraction higher. Levin 2006 disagrees: at 24 hours, pain was most common after root canal filling. Tickle 2012 complicates the chairside part: extraction predicted pain during treatment when tested alone, but dental anxiety and local anesthetic use were the strongest predictors once factors were combined. The adjusted odds in Walji also sound bigger than the raw gap, because average pain scores were low after every procedure plotted and fell to 1.3 or less within a week. A viewer cares because fear of pain pushes some patients toward extraction, and this evidence does not support choosing extraction to avoid pain.",
  "claims": [
   {
    "id": "c1",
@@ -10,11 +10,11 @@
    "quote": "Extractions - Simple 1.308 0.214 0.857 1.995 1.732 0.027 1.065 2.816 2.131 0.024 1.104 4.113 [...] In contrast, non-surgical endodontic treatments (reference group) were associated with the lowest pain intensity scores.",
    "where": "Table 2 row, then a sentence from Results, 'Adjusted Association Between Procedure Type and Outcomes' (PMC13317059, accepted manuscript). Table columns in order: OR, P value, 95% CI low, 95% CI high for mild vs none, then moderate vs none, then severe vs none. Baseline row: 'Endodontics - Non-surgical (Baseline)'",
    "source": "s1",
-   "population": "2,674 US adults in a practice-based network; 547 nonsurgical root canal treatments and 765 simple extractions; reported by phone survey on days 1, 3, 5 and 7",
-   "caveat": "Observational, so an association. Odds ratio, not risk ratio: do not say 'twice as likely'. The mild-pain comparison was not significant (OR 1.31, 95% CI 0.86 to 2.00). Severe = 8 to 10, moderate = 4 to 7. Only single-visit endodontic treatment was included, which the authors say can underestimate endodontic pain. The model also adjusted for swelling and pain medication, which can be consequences of the procedure. Read from the accepted manuscript; the typeset JADA table was not seen.",
+   "population": "547 nonsurgical root canal treatments versus 765 simple extractions, within a cohort of 2,674 US adults in a practice-based network; text-message surveys on days 1, 3, 5 and 7",
+   "caveat": "Observational, so an association. Odds ratio, not risk ratio: do not say 'twice as likely'. The mild-pain comparison was not significant (OR 1.31, 95% CI 0.86 to 2.00), and the lower confidence limits for moderate and severe pain are close to 1, with no correction for multiple comparisons described. Severe = 8 to 10, moderate = 4 to 7, each compared with no pain. Only single-visit endodontic treatment was included. The authors say that can underestimate endodontic pain, but the 2022 Cochrane review does not support that direction: more single-visit patients reported pain within one week (RR 1.55, 95% CI 1.14 to 2.09, 5 studies, moderate certainty; PMID 36512807), with no clear difference on its other pain measures. The model also adjusted for swelling and pain medication, which can be consequences of the procedure. Read from the accepted manuscript; the typeset JADA table was not seen.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read PMC13317059 in full. Table 2 row, column order, baseline group and the Results sentence all match. Procedure counts match Table 1. Corrected: surveys came by text message, the comparison involves 1,312 of the 2,674 patients, and the single-visit caveat now carries the Cochrane 2022 finding that points the other way. Lower confidence limits sit close to 1."
   },
   {
    "id": "c2",
@@ -24,10 +24,10 @@
    "where": "Table 2 row (PMC13317059, accepted manuscript). Same column order and baseline as c1",
    "source": "s1",
    "population": "689 surgical extractions versus 547 nonsurgical root canal treatments in the same US network cohort",
-   "caveat": "Same limits as c1. The accepted-manuscript abstract gives a different figure for surgical extraction (moderate-to-severe aOR 2.1, 95% CI 1.3 to 3.5), and that sentence was replaced in the published JADA abstract. The published abstract's figures for multiple procedures (4.2) and periodontal surgery (3.9) match Table 2. Surgical extraction did not have the highest odds in Table 2: implant surgery, periodontal surgery and multiple procedures were all higher for moderate and for severe pain.",
+   "caveat": "Same limits as c1. The accepted-manuscript abstract gives a different figure for surgical extraction (moderate-to-severe aOR 2.1, 95% CI 1.3 to 3.5), and that sentence was replaced in the published JADA abstract. The published abstract's figures for multiple procedures (4.2) and periodontal surgery (3.9) match Table 2. Surgical extraction did not have the highest odds in Table 2: implant surgery, periodontal surgery and multiple procedures were all higher for moderate and for severe pain, even though the published conclusion still says surgical extractions and multiple procedures carry the highest risk. Do not call surgical extraction the most painful procedure.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 2 row matches exactly. Both abstracts re-read: the accepted-manuscript figure (aOR 2.1) and the published figures (4.2 and 3.9) are as described. Added that the published conclusion still names surgical extraction among the highest-risk procedures, which Table 2 does not bear out."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Slide 12, 'Pain levels ranged from 0.9 to 4.7' (study authors' slide deck, 12 May 2026). The ranges are printed; which procedure sits at each end is read from the line graph on the same slide",
    "source": "s2",
    "population": "Same 2,674-patient cohort as s1",
-   "caveat": "Unadjusted means from a presentation by the study authors, not from the peer-reviewed article. Visits with multiple procedures are not plotted, and endodontic surgery ties for lowest on day 7. Simple extraction plots at about 2.2 on day 1 and 0.8 on day 7, but those two values are read off the graph and are not printed. Day 0 is labeled '24-hr worst pain', so do not treat day 0 and day 1 as the same measure. The article gives a 0 to 10 scale; the slide axis says 1 to 10.",
+   "caveat": "Unadjusted means from a presentation by the study authors, not from the peer-reviewed article. Visits with multiple procedures are not plotted, and endodontic surgery ties for lowest on day 7. Simple extraction plots at about 2.2 on day 1 and 0.8 on day 7, but those two values are read off the graph and are not printed. Pain before treatment was similar for root canal treatment and simple extraction (about 3.6 and 3.8, read off the graph) and about 3.0 for surgical extraction. Day 0 is labeled '24-hr worst pain', so do not treat day 0 and day 1 as the same measure. The printed day 0 range starts at 0.9 although implant surgery plots lower, near 0.7. The article gives a 0 to 10 scale; the slide axis says 1 to 10.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the slide deck and measured the plotted points on slide 12. Root canal treatment is lowest on day 1 (1.7) and surgical extraction highest (2.7); day 7 is 0.5 and 1.3. Simple extraction measures 2.2 and 0.8. Added pretreatment values and one inconsistency on the slide."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract",
    "source": "s3",
    "population": "250 patients questioned after treatment: 150 pulpectomy, 50 single extraction, 50 single restoration",
-   "caveat": "Abstract only, so no effect size is available. Not randomized, one small older study, and pain was recalled right after the visit. The endodontic arm was pulpectomy. Pak and White's Table 3 lists treatment pain in this study as 8 on a 100-point scale, meaning pain during treatment was low in absolute terms.",
+   "caveat": "Abstract only, so no effect size is available. Not randomized, one small older study, and pain was recalled right after the visit. The endodontic arm was pulpectomy. Pak and White's Table 3 lists pain during root canal treatment in this study as 8 on a 100-point scale, so it was low in absolute terms; the matching extraction score was not found. Read alongside c13: in a larger study, anxiety and local anesthetic use predicted pain during treatment more strongly than procedure type.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote and sample split confirmed in the PubMed abstract. The value of 8 out of 100 confirmed in Pak and White Table 3 and p.431, and it refers to pain during root canal treatment only. No extraction score could be found. Full text not available."
   },
   {
    "id": "c5",
@@ -65,47 +65,47 @@
    "population": "150 patients who had a pulpectomy",
    "caveat": "Abstract only. Expectation was judged after treatment, which invites hindsight bias. The abstract gives no matching figure for extraction, so do not contrast 92% with an extraction number.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. The 92% applies to the root canal (pulpectomy) group of 150, and no equivalent extraction figure is given."
   },
   {
    "id": "c6",
-   "text": "When expectations were recorded before treatment, about twice as many patients anticipated high pain as went on to experience it.",
-   "number": "43% anticipated vs 22% experienced",
+   "text": "When expectations were recorded before root canal treatment, 43% of patients anticipated high levels of pain or unpleasantness, and 22% went on to report high pain.",
+   "number": "43% anticipated high levels; 22% experienced high pain",
    "quote": "Before ET, 43 percent of all patients anticipated high outcome levels, yet only 22 percent experienced high pain levels, and only 18 percent experienced high unpleasantness levels.",
    "where": "Abstract, Results",
    "source": "s4",
    "population": "333 adults treated by dental school faculty or residents",
-   "caveat": "Abstract only. 'High outcome levels' before treatment covers pain and unpleasantness, so 43% and 22% may not be the identical item. Still, about one in five did have high pain: this is not evidence that root canal treatment is painless.",
+   "caveat": "Abstract only. 'High outcome levels' before treatment covers pain and unpleasantness, so 43% and 22% may not be the identical item: do not say 'half as many' or 'twice as many'. Still, about one in five did have high pain: this is not evidence that root canal treatment is painless.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. Claim reworded because the 43% covers high expected 'outcome levels' (pain and unpleasantness), so 'twice as many expected high pain as felt it' went further than the abstract."
   },
   {
    "id": "c7",
-   "text": "The expectation gap is not special to root canals: patients having extraction or root canal treatment expected more pain, in general, than they then felt.",
+   "text": "In a mixed group of extraction and root canal patients, people in general expected more pain than they then felt.",
    "number": "",
    "quote": "Participants were 97 patients undergoing extraction and root canal treatment. [...] The results demonstrated that patients, in general, expected more pain than they subsequently experienced.",
    "where": "Abstract",
    "source": "s5",
    "population": "97 patients, extraction and root canal treatment analyzed together",
-   "caveat": "Abstract only, small sample, and no separate result per procedure in the abstract. Patients with both high dental anxiety and high pain sensitivity did not have their high expectations disconfirmed.",
+   "caveat": "Abstract only, small sample, and no separate result per procedure in the abstract, so it cannot show that the gap is the same size for extraction and root canal treatment. Patients with both high dental anxiety and high pain sensitivity did not have their high expectations disconfirmed.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both quoted sentences confirmed in the PubMed abstract (they are not adjacent). Reworded: the original said the expectation gap 'is not special to root canals', but the abstract pools both procedures and gives no result for either one."
   },
   {
    "id": "c8",
-   "text": "Pain falls quickly after root canal treatment: mean severity went from 54 before treatment to 24 at one day and 5 at one week on a 100-point scale.",
-   "number": "54 to 24 to 5 (out of 100)",
+   "text": "Pain falls quickly after root canal treatment. Across studies in a 2011 systematic review, average severity was 54 out of 100 before treatment, 24 at one day and 5 at one week.",
+   "number": "54, then 24, then 5 (out of 100)",
    "quote": "Pretreatment, 24-hour posttreatment, and 1-week posttreatment pain severities, on a 100-point scale, were 54 (24%), 24 (12%), and 5 (5%), respectively.",
    "where": "Abstract; also Results, 'Pretreatment Pain Severity' and 'Posttreatment Pain Severity', p.431",
    "source": "s6",
    "population": "72 studies of nonsurgical root canal treatment in adults; severity from 22 studies before treatment, 18 at 24 hours and 6 at 7 days",
-   "caveat": "Figures in parentheses are standard deviations. These are crude means from different sets of studies at each time point, not one group followed over time. The authors say study designs likely selected patients already in pain. There is no extraction comparison. Prevalence fell in parallel: 81%, 40%, 11%.",
+   "caveat": "Figures in parentheses are standard deviations. These are crude means from different sets of studies at each time point, not one group followed over time. The authors say study designs likely selected patients already in pain. There is no extraction comparison. Prevalence was lower at each later time point too: 81%, 40%, 11%.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read the full paper. Abstract and p.431 figures match, with 22, 18 and 6 studies at the three time points. Reworded so it no longer sounds like one group followed over time. The direction is sound: in the studies measuring pain both before and after, severity fell in every case (p.431)."
   },
   {
    "id": "c9",
@@ -117,8 +117,8 @@
    "population": "Cochrane review of 49 trials and 6,771 participants on preventing and treating dry socket",
    "caveat": "The range is stated by the review as context; it is not a pooled estimate, and nearly all included trials were of third molars. A later multicenter prospective study supports the low end: dry socket in 13 of 1,357 routine extraction patients, 1% (Cardoso 2024, PMID 38288852, doi 10.4317/medoral.26391). The third-molar figure does not apply to a tooth being considered for root canal treatment.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Both quoted passages confirmed in the Cochrane abstract, and the Cardoso 2024 figures (13 of 1,357, 1%) in its own abstract. The range is background context in the review, not a result it calculated."
   },
   {
    "id": "c10",
@@ -128,23 +128,23 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "255 patients aged 18 to 42 having restorations, root canal instrumentation, root canal filling, posts or extractions",
-   "caveat": "Abstract only. The extraction percentage is not in the abstract, so no head-to-head number can be quoted; 'highest' implies extraction was below 52.8%. Root canal instrumentation and filling were counted as separate procedures. Single time point, no adjustment for pain before treatment reported in the abstract.",
+   "caveat": "Abstract only. The extraction percentage is not in the abstract, so no head-to-head number can be quoted; 'highest' implies extraction was below 52.8%. Root canal instrumentation and filling were counted as separate procedures. Single time point, no adjustment for pain before treatment reported in the abstract. An overlapping research group found the same order in 472 children (highest after root canal treatment, 62.5%; Ashkenazi 2007, PMID 17273178), which does not transfer to adults.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. This is a genuine counter-finding and should stay in the script's reasoning. Added a similar result in children from an overlapping research group. No extraction percentage is available from the abstract."
   },
   {
    "id": "c11",
    "text": "No randomized trial was found that assigned patients to root canal treatment or extraction and compared pain. Authors of a 2024 cohort say that design has not been used for teeth needing root canal treatment.",
-   "number": "65 patients (37 root canal, 28 extraction)",
+   "number": "",
    "quote": "However, the comparison between the groups may not be fair because the patient and dentist had voluntarily chosen which treatment, RCT or extraction, would be preferred in the individual case. For a fair comparison, RCT or extraction should be selected by random. That study design, to our knowledge, hasn't been adopted for teeth in need of RCT event, other than when it comes to endodontic revision treatment versus extraction and implants",
    "where": "Discussion, p.593",
    "source": "s9",
    "population": "65 patients in 6 Swedish public dental clinics, third molars excluded, followed for 1 year",
-   "caveat": "In the quote, RCT means root canal treatment. Absence of trials rests on these authors' statement plus our own PubMed and ClinicalTrials.gov searches (December 2026), which were not a formal systematic search. This cohort measured quality of life at 1, 6 and 12 months, not first-week pain. The pain dimension improved in both groups at 1 year, with no significant between-group difference in change.",
+   "caveat": "In the quote, RCT means root canal treatment. Absence of trials rests on these authors' statement plus PubMed and ClinicalTrials.gov searches run twice for this file (December 2026), which were not a formal systematic search, so say 'no trial was found', not 'no trial exists'. This cohort (37 root canal, 28 extraction) measured quality of life at baseline and at 1, 6 and 12 months, not first-week pain. The pain dimension improved in both groups at 1 year, with no significant between-group difference in change.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed on p.593 of the PDF and in PMC11487112. Repeated the search on PubMed, ClinicalTrials.gov and the web and also found no randomized comparison. Removed the sample size from the number field because it does not support this claim. The 1-year pain result matches Table 2 (P = 0.010, 0.009, between groups 0.430)."
   },
   {
    "id": "c12",
@@ -153,11 +153,24 @@
    "quote": "73% of patients with moderate pain, 83% of the patients with severe pain, and 92% of the patients with \"pain as bad as it could be\" had decreased pain following RCT, while 47% of the patients with no pain and 35% of the patients with mild pain had an increase in pain following RCT.",
    "where": "Conclusions (PMC4254176); subgroup sizes in Table 3",
    "source": "s10",
-   "population": "708 US and Scandinavian network patients enrolled, 655 with one-week data; 154 had no pain beforehand",
-   "caveat": "No extraction comparison. Worst pain in the past week, by recall. The increase was mild to moderate for most (78%). Overall, 19% still reported worst pain of 7 or more in the week after treatment. In the quote, RCT means root canal treatment.",
+   "population": "708 US and Scandinavian network patients enrolled, 655 with one-week data, 639 in the subgroup analysis; 154 had no pain beforehand",
+   "caveat": "No extraction comparison. Worst pain in the past week, by recall. A patient who starts with no pain can only stay the same or get worse, so part of this pattern is built in. In the group with no pain beforehand, average worst pain rose to 2.1 out of 10, and the increase was mild to moderate for most (78%). Overall, 19% still reported worst pain of 7 or more in the week after treatment. In the quote, RCT means root canal treatment.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the Conclusions of PMC4254176; subgroup sizes confirmed in Table 3 and the 19% in Table 2. Added the floor effect: a patient who starts at zero can only stay the same or get worse."
+  },
+  {
+   "id": "c13",
+   "text": "In a general-practice study of 451 dental patients, three in four reported no pain during their procedure. Extraction predicted pain during treatment when tested alone, but dental anxiety and local anesthetic use were the strongest predictors once the factors were combined.",
+   "number": "75% (339 of 451) reported no pain during treatment",
+   "quote": "Seventy-five percent of patients (339/451) reported no pain during their procedure when the data were collected immediately postoperatively (NRS score = 0). Univariate analyses showed that dental anxiety, LA use and type of procedure (extractions) were significant (P < 0.05) predictors of reported intra-operative pain. However, when these factors were combined in a multivariate model, the strongest predictor of pain was dental anxiety [odds ratio (OR) = 4.98 (95% CI 1.42-17.44)] and LA use [OR = 2.79 (95% CI 1.39-5.61)].",
+   "where": "Abstract, Results",
+   "source": "s11",
+   "population": "451 patients having a variety of common procedures in general dental practice, asked right after treatment and one day later",
+   "caveat": "Abstract only. The abstract does not mention root canal treatment or give pain by procedure, so this is not a head-to-head comparison and the 75% must not be quoted as a root canal or extraction figure. The abstract does not say whether extraction stayed significant in the combined model. Local anesthetic use probably marks more invasive work and does not show that anesthetic causes pain. The confidence interval for anxiety is wide.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Quote read in the PubMed abstract. It corrects the earlier statement that Rousseau 2002 was the only study relating extraction to pain during treatment, and it weakens a simple 'extraction hurts more in the chair' message."
   }
  ],
  "sources": [
@@ -270,26 +283,41 @@
    "pmid": "25190605",
    "doi": "10.1016/j.joen.2014.07.011",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4254176/"
+  },
+  {
+   "id": "s11",
+   "short": "Tickle 2012, Community Dent Oral Epidemiol",
+   "full": "Tickle M, Milsom K, Crawford FI, Aggarwal VR. Predictors of pain associated with routine procedures performed in general dental practice. Community Dent Oral Epidemiol 2012;40(4):343-350",
+   "design": "Observational patient survey with multivariable model (abstract only)",
+   "n": "451 patients",
+   "followup": "1 day",
+   "pmid": "22316006",
+   "doi": "10.1111/j.1600-0528.2012.00673.x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22316006/"
   }
  ],
  "limits": [
   "No randomized comparison of pain after root canal treatment versus extraction was found. In practice, teeth sent for extraction differ from teeth chosen for root canal treatment, and adjustment cannot fully remove that.",
-  "Only one large study compares the two directly over the first week. It covered single-visit endodontic treatment in US smartphone users who agreed to take part, so multi-visit cases and flare-ups may be under-represented.",
-  "The only direct comparison of pain during the procedure is one 250-patient study from 2002, read here as an abstract with no effect size.",
-  "Rousseau 2002, Watkins 2002, Klages 2004, Levin 2006 and the Cochrane dry socket figures were read as abstracts, not full papers.",
+  "Only one large peer-reviewed study compares the two directly over the first week. It covered single-visit endodontic treatment in US smartphone users who agreed to take part, so multi-visit cases may behave differently. Which way that shifts the result is unclear: the authors expect more pain with multiple visits, while the 2022 Cochrane review found more patients with pain within one week after single-visit treatment.",
+  "The only head-to-head comparison found of pain during the procedure is one 250-patient study from 2002, read here as an abstract with no effect size. Tickle 2012 links extraction to pain during treatment but does not report a comparison with root canal treatment in its abstract.",
+  "Rousseau 2002, Watkins 2002, Klages 2004, Levin 2006, Tickle 2012 and the Cochrane dry socket figures were read as abstracts, not full papers.",
   "Pak and White pooled crude means from different sets of studies at each time point, many of which recruited patients already in pain. It describes the course after root canal treatment and says nothing about extraction.",
   "None of these sources weighs the pain of replacing an extracted tooth later, such as implant surgery, or long-term persistent pain.",
-  "First-week pain is a short-term outcome. It does not tell us which treatment is the better choice for a given tooth."
+  "First-week pain is a short-term outcome. It does not tell us which treatment is the better choice for a given tooth.",
+  "A 2012 Consumer Reports reader survey, seen only through a news report, put severe pain at 5% after root canal treatment and 6% after a tooth was pulled. It is not peer reviewed and was not read at source, so it is not used as a claim, but it also suggests a small gap."
  ],
  "do_not_say": [
   "Root canals don't hurt, or are painless. In Law 2014, 19% reported worst pain of 7 or more in the week after treatment.",
-  "Extraction is twice as painful, or twice as likely to hurt. The figures are odds ratios for pain categories, and the average day-1 gap was one point or less.",
+  "Extraction is twice as painful, or twice as likely to hurt. The figures are odds ratios for pain categories, and the average day 1 gap was about one point or less.",
   "Studies prove extraction hurts more. The comparisons are observational, and Levin 2006 points the other way.",
   "Dry socket happens in 30% of extractions. That figure is for surgically removed third molars; routine extractions run about 1% to 5%.",
   "Pain dropped from 54 to 5 in the same patients. The time points come from different sets of studies.",
   "Root canal is the most feared dental procedure. In Eli 1997 (92 patients, doi 10.1016/S0099-2399(97)80404-9) anxiety and expected pain ranked extraction above root canal treatment.",
   "The Swedish cohort showed equal pain intensity after both treatments. Its pain intensity scale was given only to the root canal group.",
-  "Patients who had a root canal are six times more likely to call it painless than extraction patients. This circulates online credited to the AAE, and no primary data were found.",
-  "Choose root canal treatment because it hurts less. Restorability, prognosis, cost and patient preference drive that decision."
+  "Root canal patients are six times more likely to call it painless than extraction patients. An American Association of Endodontists patient handout makes the six-times claim against people who have never had a root canal, and a May 2026 press article changed the comparison to extraction patients. Neither gives primary data.",
+  "Choose root canal treatment because it hurts less. Restorability, prognosis, cost and patient preference drive that decision.",
+  "Surgical extraction is the most painful dental procedure. In Walji's Table 2, implant surgery, periodontal surgery and multiple procedures all had higher odds of moderate and severe pain.",
+  "All 2,674 patients had a root canal or an extraction. About 2,000 did; the rest had other procedures.",
+  "Three in four extraction or root canal patients feel no pain. The 75% in Tickle 2012 covers a mix of common dental procedures."
  ]
 }

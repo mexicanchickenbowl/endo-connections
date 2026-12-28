@@ -1,0 +1,153 @@
+{
+ "slug": "35-how-big-should-the-apex-be",
+ "title": "How big should you prepare the apex?",
+ "cover_headline": "Bigger apex, better healing?",
+ "cover_sub": "Why trials and cohorts disagree",
+ "cover_visual": "Two paper staircases back to back: a gold one climbing from the left, a steel-blue one stepping down to the right. A large paper file balances on the narrow gap at the top, tilted, about to go either way. Tags TRIAL and COHORTS on the two faces.",
+ "hero": "A paper staircase where one step means one file size, and a single paper file that climbs it and gets a notch thicker with every step. It transforms four times. (1) In the trial it's gold and climbs, each step cut to its true healing rate. (2) For the cohorts the same flight turns over like a page and runs downhill in steel blue. (3) One low step opens like a drawer to show the wide, damaged root tip that got the big file; that root then turns to face us as an end-on disc. (4) It comes back as a plain counting stair beside a molar: three solid steps up from the first file that binds, tracing paper beyond that. BUILD: each step is a rect with a lighter tread strip along the top and a darker side strip, all on one baseline at y 1300. Data flights use 5.6 px per percent (5 px in beat 1). COLOR RULE: gold = trial, steel blue = cohort, cream = counting only, tracing paper = not shown to help.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Bigger apex, better healing? A trial says yes, but cohorts say no.",
+   "tts": "Bigger apex, better healing? A trial says yes, but cohorts say no.",
+   "headline": "Bigger apex, better healing?",
+   "visual": "At t=0 two paper staircases already stand back to back, still settling, with a narrow gap at x 540. The gold flight (x 60 to 520, five steps) climbs toward the middle; the steel-blue flight (x 560 to 1020, two wide steps) drops away from it. A paper file starts on the lowest gold step and hops up on 'Bigger' and 'better', a notch thicker each hop. On 'trial' a TRIAL tag drops onto the gold face, and on 'yes' the flight brightens and the file reaches its top step. On 'cohorts' a COHORTS tag drops onto the steel face. On 'no' the file rocks onto the gap, tips toward the downhill side and teeters there. Step heights are real data at 5 px per percent (gold 48, 71.4, 80, 84.6, 92; steel 91.1, 53.8 from Hiroshima), but no figures show yet. Cover frame.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c1",
+    "c6",
+    "c14"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2012 randomized trial counted up from the first file that binds. Two sizes past it, 48% of molars healed.",
+   "tts": "A twenty twelve randomized trial counted up from the first file that binds. Two sizes past it, forty-eight percent of molars healed.",
+   "headline": "Count from the binding file",
+   "visual": "The steel flight folds flat and slides off right. The gold flight sinks below the ground line and the camera eases left to a low plate at x 60 to 250, y 1300. On 'first file' a thin file drops into a narrow slot in the plate, and on 'binds' it stops with a small jolt and stays upright. That plate is zero. On 'Two sizes' two short ticks light along the ground to its right, then the first gold step rises at x 270 to 420 to a height of 269 px (48 percent at 5.6 px per percent). The file hops onto it. On '48%' the figure lands large in the open area at upper left, about x 80, y 760.",
+   "number": "48%",
+   "number_label": "of mandibular first molars, at 1 year",
+   "source": "Saini 2012, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "At three sizes, 71%. At six, 92%, though the gains past three weren't statistically significant.",
+   "tts": "At three sizes, seventy-one percent. At six, ninety-two percent, though the gains past three weren't statistically significant.",
+   "headline": "Past three, no clear gain",
+   "visual": "One counter does all the number work: the 48% from the last beat rolls to 71% and then to 92%. On 'three' the second step rises beside the first (400 px, 71.4 percent) and the file jumps onto it with a thud on '71%'; this step turns brighter gold and stays that way. On 'six' the next three steps rise in quick succession, 448, 474 and 515 px (80, 84.6 and 92 percent), each 150 px wide, ending at x 1020, and the file hops to the top on '92%'. On 'gains' the three upper steps lift slightly off the flight as loose sheets. On 'significant' they lose their shine, turn translucent and sway a little, while the third-size step stays solid. They must not shrink or vanish: the percentages really did keep rising.",
+   "number": "71% to 92%",
+   "number_label": "three sizes to six, not significant",
+   "source": "Saini 2012, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Yet in cohorts from London and Hiroshima, larger preparations did worse.",
+   "tts": "Yet in cohorts from London and Hiroshima, larger preparations did worse.",
+   "headline": "Cohorts run downhill",
+   "visual": "On 'Yet' the whole gold flight turns over like a page, right to left, and its back is steel blue. On 'London' it opens as a two-step flight going down, x 60 to 560, each tread 250 px wide: 480 px high (85.7 percent) then 427 px (76.3 percent), with 86% and 76% printed large on the faces. On 'Hiroshima' a second two-step flight unfolds at x 640 to 1020: 510 px (91.1 percent) then 301 px (53.8 percent), city tag only, no figures. On 'larger' a thick file appears on the high tread of each flight, and on 'worse' both drop to the low tread together. Same 5.6 px per percent and one shared baseline, so the two drops can be compared honestly.",
+   "number": "86% vs 76%",
+   "number_label": "London: size 30 or under vs above 30, unadjusted",
+   "source": "Ng 2011, Int Endod J; Hirata-Tsuchiya 2024, Eur Endod J",
+   "claims": [
+    "c6",
+    "c14"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Trials assign the size. In cohorts, a wide or damaged apex gets a bigger file, which may explain part of the gap.",
+   "tts": "Trials assign the size. In cohorts, a wide or damaged apex gets a bigger file, which may explain part of the gap.",
+   "headline": "Did the canal choose?",
+   "visual": "On 'assign' a small gold ticket stamped with a file outline flips face up in front of the flight, then blows away: chance picked the size. On 'cohorts' push in on London's low steel tread and its front sheet slides down like a drawer front, showing a root tip standing inside in long section: dentin sides, dark canal, red lesion around the tip. On 'wide' the opening at the tip spreads to about 130 px; on 'damaged' its edge tears into a ragged outline. A thin file drops in and rattles without touching either wall, then lifts out. On 'bigger' the thick file from the last beat drops in and fits snugly. The root is wide before the thick file arrives, and that order of events is the whole point. On 'part' the drawer front slides back up only halfway: some of the gap is still unexplained.",
+   "number": null,
+   "number_label": null,
+   "source": "Ng 2011, Int Endod J; Hirata-Tsuchiya 2024, Eur Endod J",
+   "claims": [
+    "c1",
+    "c6",
+    "c7",
+    "c14"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "The AAE sets no standard size. It depends on the canal, your irrigation and your obturation.",
+   "tts": "The A A E sets no standard size. It depends on the canal, your irrigation and your obturation.",
+   "headline": "No standard size",
+   "visual": "The wide root from the drawer turns to face us and becomes a thick dentin disc seen end-on, 330 px across, at (790, 960), with a slightly oval 150 px opening. A second disc with a 50 px opening slides in at (290, 960). On 'standard' one gold disc, 100 px across, swings down on a thread, bumps against the small opening and can't go in, then swings right and on 'size' drops straight through the wide one and out of sight. On 'canal' both openings get a thin gold rim. On 'irrigation' a curl of sky-blue paper washes around inside each opening. On 'obturation' two orange gutta-percha discs, each cut to its own canal, drop in and seat with a tap. No labels; the two different orange plugs are the answer.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE Treatment Standards",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "For an infected lower molar, small trials point to about three sizes past the first file that binds.",
+   "tts": "For an infected lower molar, small trials point to about three sizes past the first file that binds.",
+   "headline": "About three sizes up",
+   "visual": "The left disc slides right as it turns edge-on and becomes a root tip of a cutaway lower molar (x 850, y 985, scale 0.85) with dark canals; on 'infected' a red lesion swells at the root tips. On the left the staircase returns as a plain counting stair: zero plate at x 40 to 160, then three steps 85 px wide with equal 90 px risers. It is cream instead of gold, so nobody reads it as healing data. The file already stands in the zero plate. On 'three' it hops one, two, three steps, a tick on each, and the canal in the molar widens by one thin layer per hop. The third step turns bright gold and a small paper flag springs up on it. On 'binds' the zero plate gives the same small jolt as in beat 2, to show where the count started.",
+   "number": "+3",
+   "number_label": "sizes past the first file that binds",
+   "source": "Saini 2012, J Endod; Shao 2027, J Endod",
+   "claims": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Past three, extra healing is unproven, and in extracted molars, bigger files thinned dentin near the furcation.",
+   "tts": "Past three, extra healing is unproven, and in extracted molars, bigger files thinned dentin near the furcation.",
+   "headline": "Unproven gain, thinner dentin",
+   "visual": "On 'Past three' three more steps unfold beyond the flag (x 415 to 670, same width and risers) in translucent tracing paper with dashed edges; on 'unproven' they sway and never lock into the solid flight. On 'extracted' the molar lifts clear of its lesion and a small LAB tag drops onto it. Push in on its furcation, which becomes one big slab of dentin 420 px wide between a dark canal on the left and the furcation notch on the right (420 px = 1 mm). On 'bigger' files of growing width pass down the canal, and with each pass a thin strip peels off the canal side, curls and falls. On 'thinned' the slab reaches 252 px (0.6 mm) and a gold bracket closes in to its new width. Only the first and last widths are measured data; the strips between are equal and schematic.",
+   "number": "1 mm to 0.6 mm",
+   "number_label": "thinnest wall, lab, up to size 40",
+   "source": "Saini 2012, J Endod; Furtado 2026, J Endod (lab)",
+   "claims": [
+    "c1",
+    "c13",
+    "c11"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "So go bigger only for a reason you can name.",
+   "tts": "So go bigger only for a reason you can name.",
+   "headline": "Name your reason",
+   "visual": "Pull back to the counting stair with the molar at right, seated again. The peeled dentin strips drift down and settle along the foot of the whole flight, not just under the top three steps, because the lab loss began with the first file. On 'bigger' the file leans toward the fourth, tracing-paper step, then rocks back onto the third. On 'reason' a gold luggage tag swings in on a string and hooks onto the edge of the fourth step, and only that step turns a little more solid. Final hold: three solid steps, flag on the third, file standing beside it, tracing-paper steps breathing behind the tag, the molar's lesion slightly smaller.",
+   "number": null,
+   "number_label": null,
+   "source": "Saini 2012, J Endod; AAE Treatment Standards",
+   "claims": [
+    "c1",
+    "c12",
+    "c13"
+   ]
+  }
+ ],
+ "ig_caption": "Does a bigger apical preparation heal more teeth? A trial says yes, up to a point. Cohorts lean the other way.\n\nA 2012 randomized trial enlarged mandibular first molars two to six sizes past the first file that bound. At one year, 48% healed at two sizes, 71% at three and 92% at six. Only the two-size group did significantly worse, but with 129 patients in five groups, that doesn't prove three equals six.\n\nA 2026 review pooling two trials also favored three over two, though it probably reuses that trial. A small 2016 trial saw faster healing well past three, but the gap wasn't significant at a year. In single-rooted teeth, a small trial found no difference between two and three.\n\nIn a London cohort, 76% of roots finished above size 30 healed, against 86% at 30 or smaller (primary treatment, unadjusted). In Hiroshima, about 54% of teeth filled at size 55 or larger did well, against 91% at 50 or smaller. These are associations. Canals already wide or damaged may explain part of the gap, not all of it.\n\nDentin has a cost: in extracted molars, enlarging to size 40 took the thinnest wall, just below the furcation, from about 1 mm to 0.6 mm.\n\nThe AAE says there can be no standardized apical size. It depends on the initial canal size, the irrigation and the obturation technique. In infected lower molars, about three sizes past the first binding file is a reasonable target. Go further for a reason you can name. This says little about vital cases.\n\nRefs\nNg, Int Endod J 2011\nSaini, J Endod 2012\nSouza, Eur J Dent 2012\nMittal, J Conserv Dent 2016\nHirata-Tsuchiya, Eur Endod J 2024\nFurtado, J Endod 2026\nShao, J Endod 2027 (online 2026)\nAAE Treatment Standards\n\n#endodontics #rootcanal #apicalpreparation #dentalresident #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Saini 2012 (the main trial), Shao 2027 and Furtado 2026. Full text was read for Ng 2011, Hirata-Tsuchiya 2024, Souza 2012, Mittal 2016 and the AAE standards.",
+  "Beat 1: 'a trial says yes, but cohorts say no' is the overall lean, qualified in beats 3 to 5. The trial's own conclusion is that three sizes is adequate and more adds nothing. One small trial in single-rooted teeth (Souza 2012) found no difference between two and three sizes, and Ng 2011 found no significant size effect in retreatment.",
+  "Beats 2 and 3: 129 of 167 patients were evaluated, at 12 months, in mandibular first molars. Only the two-size group was significantly worse in the authors' analysis. By our own arithmetic on reconstructed group sizes, 48% vs 71% taken alone is not significant (P about .10).",
+  "Beat 3: not significant doesn't mean equal. The same abstract reports a positive link between final size and improvement in the periapical score, so the upper steps should look loose, never wrong or removed.",
+  "Beat 4: 85.7% vs 76.3% is unadjusted and covers primary treatment in Ng 2011. Keep 'unadjusted' on screen. After adjustment for periapical status and lesion size the effect stayed significant in primary treatment, then dropped out once retreatment cases were added. The Hiroshima percentages (91.1% and 53.8%) are our arithmetic from Table 3; its outcome counts a smaller lesion as good, and size there means filling size.",
+  "Beat 5: the canal influencing the file is our reading plus the authors' own comments, not a tested result. 'May' and 'part of' have to stay: canals that started at 30 or smaller and were taken past 30 still did worse (about 79% vs 86%, our arithmetic).",
+  "Beat 6: paraphrases the AAE Treatment Standards White Paper (expert consensus): 'there can be no standardized apical canal size', with enlargement dictated by initial canal size, irrigation regimen and obturation technique. The AAE does not recommend three sizes; keep beats 6 and 7 visually separate.",
+  "Beat 7: 'about three sizes' rests on small trials in mandibular molars. 'Infected' comes from a 2018 review table describing the Saini teeth, not from the trial's abstract. The 2026 review very likely pools Saini with one other small trial. The first file that binds is a rough gauge because many canals are oval near the apex.",
+  "Beat 8: 'unproven' is not 'disproven'. The 2016 trial (20 patients) healed faster at 3, 6 and 9 months with about six sizes, with P = .08 at 12 months.",
+  "Beat 8, dentin: ten canals from five extracted molars, one file system. The thin spot is 1 to 2 mm below the furcation, not at the apex, and reflects taper as well as tip size. Thinner dentin is not a measured fracture.",
+  "Spoken results are 48%, 71% and 92% only; two, three and six are file-size counts and 2012 is a year. 86% vs 76% and 1 mm to 0.6 mm appear on screen only.",
+  "Left out of the narration: the 2015 Aminoshariae and Kulild review and the 2024 Sabeti meta-analysis (same few trials), and the bacterial studies, which are split (Rodrigues 2017 for larger sizes, Yavuz 2025 against)."
+ ]
+}

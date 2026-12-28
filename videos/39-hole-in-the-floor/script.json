@@ -1,0 +1,147 @@
+{
+ "slug": "39-hole-in-the-floor",
+ "title": "Hole in the floor: is the tooth lost?",
+ "cover_headline": "Through the floor. Tooth lost?",
+ "cover_visual": "One large cut-open lower molar standing between two gold end plates and two slim gold posts, so the tooth itself reads as an hourglass. There is a ragged hole in the floor of its pulp chamber, and a stream of dark red paper grains falls through it into a small pile in the bone between the roots. A gold round bur is still poking through the hole. At thumbnail size: molar, hourglass frame, red stream.",
+ "hero": "A molar that is an hourglass. The pulp chamber is the top bulb, the hole in the floor is the neck, and the bone between the roots is the bottom bulb. RULES for the whole video: red grains = contamination and disease; grains falling = the hole is leaking; pale plug = the repair; gold frame = time. BUILD: K.tooth lowerMolar at (540, 965), s 0.95, so the crown top is near y 674, the chamber floor near y 925, the furcation near y 1011 and the root tips near y 1275. Add a navy access opening about 56 px wide from the crown top down into the chamber. The hole is a ragged navy slot through the floor at x 540, about 24 px wide when small and 60 px when large, running from the chamber floor to the furcation. Behind the roots goes a bone sheet (x 297 to 783, y 993 to 1288) with a hollow under the furcation where grains pile up, and a gum strip above it (y 918 to 993) hugging the neck. Gold end plates, 580 px wide and 30 px thick, sit at y 622 and y 1288, with 22 px posts at x 275 and x 805. TRANSFORMS: the bur breaks through and the grains run; the tooth becomes 1 of 55 and 12 are pulled; it returns plugged, still and clean; 14 year marks light up the post and the plug starts leaking again; it splits into a small-hole and a big-hole hourglass; time rewinds to day zero and the camera dives to the neck for the repair; the whole hourglass lies down on its side because no human trial has tested the clock; it stands back up and gets turned over like a timer, the way a recall resets the clock.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "You drilled through the floor. Is the tooth lost?",
+   "tts": "You drilled through the floor. Is the tooth lost?",
+   "headline": "Through the floor. Tooth lost?",
+   "visual": "At t=0 the hourglass molar already fills the stage and is still settling, with a gold round bur spinning down through the access opening. On 'through' the bur punches out of the chamber floor, a chip of dentin paper drops into the furcation and the tooth jolts about 3 degrees. On 'floor' the ragged hole is open and red grains start streaming through it into the hollow between the roots. On 'lost' two navy forceps beaks slide in from the left and right edges at crown level and stop just short of the tooth. The stream keeps running.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c2",
+    "c16"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a 1989 series of root perforations, more than one in five teeth were pulled as hopeless.",
+   "tts": "In a nineteen eighty-nine series of root perforations, more than one in five teeth were pulled as hopeless.",
+   "headline": "1989: pulled as hopeless",
+   "visual": "The camera pulls back fast and the molar shrinks into the first cell of a grid of exactly 55 small paper teeth, 11 across and 5 down (K.grid mini). Each has one red dot on its root, at varied heights with most near mid-root, because this series was mainly root perforations and not floor holes. On 'one in five' exactly 12 of them lift out of the sheet in a quick ripple and leave dark sockets. On 'pulled' those 12 drop off the bottom left of the stage into a loose heap. 43 stay in place in steel. The big '12 of 55' lands under the grid.",
+   "number": "12 of 55",
+   "number_label": "judged hopeless, extracted",
+   "source": "Kvinnsland 1989, Int Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "A 2026 meta-analysis found about 90% of repaired teeth did well. But it only counts teeth chosen for repair.",
+   "tts": "A twenty twenty-six meta-analysis found about ninety percent of repaired teeth did well. But it only counts teeth chosen for repair.",
+   "headline": "Most repairs did well",
+   "visual": "The grid sheet flips over. Its back is a cream tray holding exactly 10 small teeth in two rows of 5, each with a pale plug in its root, at varied heights. On '90%' nine of them turn gold and one stays steel, and the big 90% lands beside the tray. On 'only counts' the camera slides left and a low paper fence comes into view along the tray's edge. Behind it lies the dim heap of pulled teeth from the last beat, cropped by the frame. A small tag on the fence reads 'not counted'. No number goes on the heap.",
+   "number": "90%",
+   "number_label": "favorable at 12+ months, any site",
+   "source": "Ang 2026, J Endod (low certainty)",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A 2016 Italian cohort study concluded that healed repairs rarely get worse.",
+   "tts": "A twenty sixteen Italian cohort study concluded that healed repairs rarely get worse.",
+   "headline": "Healed means safe?",
+   "visual": "One gold tooth lifts off the tray and grows back into the full hourglass molar, frame snapping closed around it. The pale plug fills the hole, the last three red grains land, and nothing else falls. On '2016' a small cream tag reading '2016' swings from the top plate. On 'healed' a sheet of new bone paper slides in and closes the hollow between the roots. On 'rarely' everything goes still except a slow sway. The calm is the point.",
+   "number": null,
+   "number_label": null,
+   "source": "Gorni 2016, J Endod (at 8 years)",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "The same team kept watching. By 14 years, disease was back in an estimated 62% of healed repairs.",
+   "tts": "The same team kept watching. By fourteen years, disease was back in an estimated sixty-two percent of healed repairs.",
+   "headline": "Then disease came back",
+   "visual": "Same hourglass, no cut. On 'kept watching' 14 small gold notches light one after another down the right post, and the '2016' tag drops off. The plug holds at first, then a hairline crack opens along its edge and grains slip past it. The red pile between the roots steps up only at notches 5, 10 and 14, to heights in the exact ratio 6 : 30 : 62 (11, 54 and 112 px if 100% is 180 px), pushing the new bone aside. Do not animate values between those steps. On '62%' the pile reaches its last height and the big number lands to the left of the frame.",
+   "number": "62%",
+   "number_label": "disease again by 14 years, not tooth loss",
+   "source": "Gorni 2022, J Endod",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Bigger holes relapsed more. So did teeth that already had a gum pocket.",
+   "tts": "Bigger holes relapsed more. So did teeth that already had a gum pocket.",
+   "headline": "Big hole, or a pocket",
+   "visual": "The hourglass splits like a paper-doll chain into two, side by side at about two thirds size, each with a cracked pale plug. The left one has a narrow neck and a thin trickle. On 'Bigger' the right one's hole tears wider, to about two and a half times the width, and its stream turns thick. On 'gum pocket' the pink gum strip on the outer side of the left, small-hole tooth peels away from the neck, a thin steel probe slides down the gap, and its trickle thickens too. One label, '> 3 mm', sits under the wide neck. The streams show direction only, so no percentages and no scale.",
+   "number": "> 3 mm",
+   "number_label": "relapsed more often",
+   "source": "Gorni 2022, J Endod",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "So repair it right away: clean the edges, stop the bleeding, and seal it with MTA.",
+   "tts": "So repair it right away: clean the edges, stop the bleeding, and seal it with M T A.",
+   "headline": "Clean, dry, seal",
+   "visual": "The right hourglass slides off, the probe lifts out and the left one grows to center. On 'right away' time rewinds to day zero: the 14 gold notches go dark from top to bottom in a fast ripple, the cracked plug drops out and the hole is fresh, with grains just starting to run. The camera dives into the neck until the hole is about 200 px wide. On 'clean' a small steel hand instrument sweeps round the ragged rim, torn chips fly off and the edge turns smooth. On 'bleeding' a round cream cotton pellet presses down into the hole and the stream thins and stops. On 'seal' the pellet lifts away and a pale MTA plug is pressed in with a flat-ended plugger until it sits flush with the chamber floor. The hole is closed by the end of 'MTA'.",
+   "number": null,
+   "number_label": null,
+   "source": "Gorni 2022 protocol; AAE decision guide",
+   "claims": [
+    "c15",
+    "c10"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "The AAE guide rates immediate repair favorable, but the case for speed rests mainly on dog studies, not human trials.",
+   "tts": "The A A E guide rates immediate repair favorable, but the case for speed rests mainly on dog studies, not human trials.",
+   "headline": "Thin proof for speed",
+   "visual": "The camera pulls back out to the whole hourglass, plug in place. On 'guide' a small closed paper booklet slides in low on the left as a support block. On 'speed' the entire frame tips over and comes to rest on its side at about 0.7 scale, one end on the booklet, so the grains can't measure time either way. On 'dog studies' a second, thicker block carrying a simple dog silhouette slides under the middle and takes the weight. On 'human trials' the third support is revealed as only a dashed outline of a person with nothing solid behind it, and that end of the hourglass sags a few degrees over the gap.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE decision guide; Pitt Ford 1995 (dogs)",
+   "claims": [
+    "c10",
+    "c12",
+    "c13"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "A hole in the floor isn't an automatic extraction. A healed one still needs checking for years.",
+   "tts": "A hole in the floor isn't an automatic extraction. A healed one still needs checking for years.",
+   "headline": "Repair, then keep checking",
+   "visual": "The blocks drop away and the hourglass swings upright at full size. The two forceps beaks from the opening are back at the edges of the stage, and on 'automatic extraction' they open and withdraw out of frame. On 'healed' new bone closes between the roots under the pale plug. On 'checking' the whole hourglass makes one slow full turn, the way you turn over a timer, and lands upright with a soft bounce. On 'years' the gold notches on the right post light up again one at a time, all 14. Hold on that: whole molar, pale plug, gold frame, slow sway.",
+   "number": null,
+   "number_label": null,
+   "source": "Ang 2026; Ng 2011; Gorni 2022",
+   "claims": [
+    "c1",
+    "c5",
+    "c16"
+   ]
+  }
+ ],
+ "ig_caption": "You drilled through the floor. The tooth isn't automatically lost.\n\nIn a 1989 series, 12 of 55 perforated teeth were judged hopeless and extracted. A 2026 meta-analysis of observational studies (low certainty) found a favorable outcome in about 90% of repaired teeth. Don't compare the two directly: the newer figure counts only teeth chosen for repair.\n\nA Milan cohort called later progression very unlikely in 2016. With follow-up to 14 years, an estimated 62% of its healed repairs had relapsed (95% CI 46 to 73%). That means signs of disease, not extraction. Relapse was more common with holes over 3 mm or an existing periodontal pocket.\n\nThese studies mix holes at any level of the root. Floor-only data are thin: in one 10-tooth MTA series, all 9 teeth followed to 5 years were successful. The AAE guide rates a furcal hole questionable, and unfavorable once it opens to the sulcus with bone loss.\n\nTooth loss: in a 2011 London cohort, perforation went with about 3.7 times the hazard of extraction, yet most perforated teeth were still there at up to 4 years.\n\nOn the day, the Milan group cleaned the margins, disinfected, stopped bleeding with gentle pressure and placed MTA under a moist pellet. The AAE guide lists immediate repair as favorable, but the support for speed is mainly dog histology. No randomized trial of immediate against delayed repair was found.\n\nRefs\nKvinnsland et al., Int Endod J 1989\nPitt Ford et al., Oral Surg 1995\nPace et al., J Endod 2008\nNg et al., Int Endod J 2011\nAAE, Treatment Options for the Compromised Tooth\nGorni et al., J Endod 2016, 2022\nAng et al., J Endod 2026\n\n#endodontics #rootcanal #perforation #dentalresident #dentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Ang 2026 (90%), Kvinnsland 1989 (12 of 55), Gorni 2016, Pitt Ford 1995 and Pace 2008 (caption). Gorni 2022, Ng 2011 and the AAE guide page were read in full.",
+  "The hook is a floor (furcal) hole, but every spoken figure covers perforations at any level of the root. The 1989 abstract says mid-root was the most common area and 74.5% of the teeth were maxillary, so beats 2 and 3 must not show floor holes. Beat 2 says 'root perforations', the 90% label says 'any site', and the caption states it.",
+  "The AAE guide's location row rates a furcal hole with no sulcular communication or osseous defect 'questionable', and 'unfavorable' with them. That is in the caption, not the narration. Beat 8 uses only the time-of-repair row (immediate = favorable). The guide cites no evidence on that page.",
+  "12 of 55 and 90% are not a before-and-after comparison. The 1989 series counts teeth that were given up on and the 2026 pooled figure does not. Material, magnification, case selection and success criteria also differ, so don't credit MTA for the gap. The 1989 repairs were gutta-percha with Kloro-percha, not amalgam.",
+  "'Did well' is a favorable outcome at 12 months or more in low-certainty observational studies. It is not tooth survival.",
+  "Beat 4: 'rarely get worse' paraphrases 'the likelihood of progressing is very low' (teeth healed after MTA repair, analyzed at 8 years). The 2016 and 2022 papers follow one cohort for longer, so this is not two teams disagreeing.",
+  "62% is a time-to-event estimate (95% CI 46 to 73%) from one operator's cohort. The raw count is 48 of 115, and only 30% of patients were still followed at 14 years. There was no unperforated comparison group.",
+  "'Disease was back' shortens the paper's definition of reversal: signs or symptoms, loss of function, periradicular periodontitis, radiolucency at the site, or resorption. The study does not report how many of these teeth were extracted, so keep the on-screen 'not tooth loss'.",
+  "Beat 6 is association in one cohort: 23 of 29 against 25 of 86 for size, and 27 of 41 against 21 of 74 for a pocket. Small holes aren't safe either: about half were also estimated to have relapsed by 14 years. Don't let the left hourglass look dry.",
+  "Beat 7 is one group's same-day protocol plus the AAE's immediate-repair row. No step has been tested in a comparison. Disinfection is in the caption without naming an irrigant, because published protocols use sodium hypochlorite and some experts advise against it here. MTA is named because the long follow-up is with MTA.",
+  "Beat 8: 'not human trials' reflects the evidence search, which found no randomized comparison of immediate and delayed repair in people. A human series of old infected perforations still healed in 48 of 51 (Mancino 2018), but it had no fresh perforations to compare with. No study defines a safe number of minutes.",
+  "Spoken statistics are 'more than one in five', 90% and 62%. Study years (1989, 2026, 2016) and the 14-year time point are extra spoken numbers."
+ ]
+}

@@ -1,98 +1,98 @@
 {
  "question": "Before a root canal, which patients should take a preventive antibiotic, and how solid is the evidence behind that advice?",
- "bottom_line": "Before nonsurgical or surgical root canal treatment, offer single-dose prophylaxis to patients in the AHA's highest-risk cardiac groups (usually amoxicillin 2 g, 30 to 60 minutes before, and not clindamycin for penicillin allergy), and do not give it routinely for prosthetic joints, pacemakers, stents or mitral valve prolapse. The benefit is supported only by observational data that come mostly from extractions and oral surgery, so for endodontics this is a precaution in patients who do badly if infected, not a proven protection.",
- "tension": "Guidelines tell clinicians to cover a root canal in a high-risk heart patient, and a large 2022 US study plus a 2024 meta-analysis link prophylaxis to less endocarditis after invasive dental work. But the endodontic result in that US study rested on 2 procedures (OR 1.20, 0.28 to 5.17), and a 2026 Danish study of about 4.2 million people found no link between dental care and endocarditis even in high-risk patients (HR 0.96, 0.83 to 1.10). Viewers should care because two habits run against the guidance: giving antibiotics for joints and pacemakers, and reaching for clindamycin when a patient reports penicillin allergy.",
+ "bottom_line": "Before root canal treatment, offer a single preventive dose only to patients in the highest-risk cardiac groups (usually amoxicillin 2 g, 30 to 60 minutes before; clindamycin is no longer an alternative for penicillin allergy), and do not give it routinely for prosthetic joints, pacemakers, stents or mitral valve prolapse. No randomized trial supports this: the apparent benefit comes from observational data driven by extractions and oral surgery, and pooled studies show no clear link between endodontic treatment and endocarditis (OR 1.04, 0.73 to 1.49), so for root canals it is a precaution for patients who do badly if infected, not a proven protection.",
+ "tension": "Guidelines tell clinicians to cover a root canal in a high-risk heart patient, and a large 2022 US study plus a 2024 meta-analysis link prophylaxis to less endocarditis after invasive dental work. But that signal comes from extractions and oral surgery: a separate 2024 meta-analysis found no clear link for endodontic treatment (OR 1.04, 0.73 to 1.49), and register studies from Sweden (2023) and Denmark (2026) found no clear link between dental procedures and endocarditis even in high-risk patients. Viewers should care because two habits run against the guidance: giving antibiotics for joints and pacemakers, and reaching for clindamycin when a patient reports penicillin allergy.",
  "claims": [
   {
    "id": "c1",
-   "text": "The AHA suggests antibiotic prophylaxis before dental procedures only for four groups at highest risk of a bad outcome from endocarditis: prosthetic cardiac valves or valve-repair material (plus ventricular assist devices or an implantable heart); previous, relapsed or recurrent endocarditis; specified congenital heart disease; and cardiac transplant recipients who develop valve disease.",
+   "text": "The AHA reserves antibiotic prophylaxis before dental procedures for four groups at highest risk of a bad outcome from endocarditis: a prosthetic heart valve or prosthetic valve-repair material; previous endocarditis; certain congenital heart disease; and a heart transplant with valve disease.",
    "number": "4 patient groups",
-   "quote": "Prosthetic cardiac valve or material [...] Previous, relapse, or recurrent IE [...] Unrepaired cyanotic congenital CHD, including palliative shunts and conduits [...] Completely repaired congenital heart defect with prosthetic material or device, whether placed by surgery or by transcatheter during the first 6 mo after the procedure [...] Repaired CHD with residual defects at the site of or adjacent to the site of a prosthetic patch or prosthetic device [...] Surgical or transcatheter pulmonary artery valve or conduit placement such as Melody valve and Contegra conduit [...] Cardiac transplant recipients who develop cardiac valvulopathy",
-   "where": "Table 3, p. e971 (row headings and entries; [...] marks entries left out). Abstract: 'We continue to recommend VGS IE prophylaxis only for categories of patients at highest risk for adverse outcome'",
+   "quote": "leaving only 4 categories thought to confer the highest risk of adverse outcome [...] We continue to recommend VGS IE prophylaxis only for categories of patients at highest risk for adverse outcome // List (s16, Table 1, citing the AHA): Prosthetic cardiac valves, including transcatheter-implanted prostheses and homografts [...] Prosthetic material used for cardiac valve repair, such as annuloplasty rings, chords or clips [...] History of previous IE [...] Unrepaired cyanotic congenital heart defect or repaired congenital heart defect, with residual shunts or valvular regurgitation at the site of or adjacent to the site of a prosthetic patch or prosthetic device [...] Patients with cardiac transplant with valve regurgitation due to a structurally abnormal valve",
+   "where": "s1 Abstract (Background and Conclusions); list from s16, Table 1, which cites the AHA statement; also s18 Table 1",
    "source": "s1",
    "population": "US patients having dental procedures",
-   "caveat": "The list is defined by how badly these patients do if they get endocarditis, not only by how likely they are to get it. Congenital disease is not a blanket yes: only the listed types count, and a complete repair with prosthetic material counts for the first 6 months only. The 2021 statement kept the 2007 categories; its Table 3 wording also names transcatheter valves, assist devices and implantable hearts.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "The groups are defined by how badly these patients do if they get endocarditis. Congenital disease is not a blanket yes: only the listed types count, and a repair with prosthetic material and no residual defect counts for the first 6 months only (s18 Table 1). The ESC differs on transplant: prophylaxis 'may be considered'. The list wording is from a secondary source.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "AHA full text not opened (publisher returned 403). Replaced the original Table 3 quote, which I could not check, with the AHA abstract plus an open-access reproduction of the list. The 6-month limit was seen in s18 Table 1 and matches ESC wording in s15 Box 2. Removed 'implantable heart' and 'relapsed or recurrent', not seen."
   },
   {
    "id": "c2",
-   "text": "The AHA does not suggest prophylaxis for a pacemaker or similar device, coronary or other vascular stents, completely closed septal defects, or for valve conditions it classes as low or moderate risk, such as mitral valve prolapse, bicuspid aortic valve and rheumatic heart disease.",
+   "text": "A coronary stent, a pacemaker or a defibrillator does not call for prophylaxis under AHA guidance. Mitral valve prolapse, bicuspid aortic valve and rheumatic heart disease are not routine reasons for it either.",
    "number": "",
-   "quote": "AP for a dental procedure not suggested [...] Implantable electronic devices such as a pacemaker or similar devices [...] Septal defect closure devices when complete closure is achieved [...] Coronary artery stents or other vascular stents // Text: These factors and those discussed previously do not warrant a change in the suggestion against AP for dental procedures in patients at low or moderate risk of adverse outcome from VGS IE as defined in the 2007 AHA guidelines.",
-   "where": "Table 3, p. e971; text p. e972, closing the section 'Feasibility of Including Additional High-Risk Groups' (starts p. e971), whose question names 'rheumatic heart disease, aortic stenosis, bicuspid aortic valve, mitral valve prolapse, or other valvar heart disease'",
-   "source": "s1",
-   "population": "US patients with cardiac or vascular conditions outside the highest-risk list",
-   "caveat": "A patient can have a pacemaker AND a prosthetic valve; the valve still counts. The AHA text acknowledges a Spanish cohort in which bicuspid valve and mitral prolapse patients had high complication rates but lower mortality than the high-risk group.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "quote": "Prescribing AP in patients after aortocoronary bypass surgery or following the implantation of coronary stents in arteries, electronic devices such as pacemakers or defibrillators, or ventriculoatrial shunts in the central nervous system, is not necessary // s18 Table 1: Moderate-risk cardiac conditions [...] AP may be considered individually (Class IIb) [...] Not recommended // s15 Box 2: Antibiotic prophylaxis not recommended routinely* in patients with [...] Rheumatic heart disease [...] Non-rheumatic degenerative valve disease, e.g., mitral valve prolapse [...] Congenital valve abnormalities including bicuspid aortic valve disease [...] Cardiovascular implanted electronic devices, e.g., implanted pacemakers and defibrillators",
+   "where": "s16, section 2.1 (citing the AHA statement); s18 Table 1 (columns: ESC, AHA); s15 Box 2 (adapted from ESC 2023 and SDCEP)",
+   "source": "s16",
+   "population": "Patients with cardiac or vascular conditions outside the highest-risk list",
+   "caveat": "Secondary sources only. A patient can have a pacemaker AND a prosthetic valve; the valve still counts. For the moderate-risk valve conditions the ESC lets the clinician consider prophylaxis individually, so say 'not routinely', not 'never'.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA text not opened. Re-sourced: s16 states the AHA position on stents, pacemakers and defibrillators; s18 Table 1 gives AHA 'Not recommended' for moderate-risk conditions; s15 Box 2 names the valve conditions under ESC and UK guidance. Removed 'completely closed septal defects' and the Spanish-cohort remark, not seen."
   },
   {
    "id": "c3",
    "text": "For those patients, the AHA counts any procedure that manipulates gingival tissue or the periapical region, or perforates the oral mucosa. A routine local anesthetic injection through noninfected tissue and radiographs do not count.",
    "number": "",
-   "quote": "All dental procedures that involve manipulation of gingival tissue or the periapical region of teeth or perforation of the oral mucosa [...] AP not suggested [...] Anesthetic injections through noninfected tissue, taking dental radiographs, placement of removable prosthodontic or orthodontic appliances",
-   "where": "Table 4, p. e972",
-   "source": "s1",
+   "quote": "Antibiotic prophylaxis is recommended for every dental procedure which involves the gingival tissue, the periapical tooth area, or biopsy/perforation of the oral mucosal tissue [...] Antibiotic prophylaxis should not be used in the case of [...] the application of anesthetic in non-inflamed tissue [...] taking dental X-rays",
+   "where": "s16, section 2.1 (citing the AHA statement)",
+   "source": "s16",
    "population": "The highest-risk cardiac groups only",
-   "caveat": "The AHA does not name root canal treatment and does not define 'manipulation of the periapical region'. It gives no cut-off for vital pulp therapy or for instrumentation kept inside the canal. The step from this wording to 'root canal treatment counts' is an interpretation, although US researchers coded it that way (Thornhill 2022) and the ESC says it outright (c4).",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "In the secondary texts read, the AHA wording does not name root canal treatment; it says 'periapical region'. The step to 'root canal treatment counts' is an interpretation, although US researchers coded it that way (s4) and the ESC says it outright (c4). No cut-off for vital pulp therapy or for instrumentation kept inside the canal was found.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA Table 4 not opened. Quote replaced with an open-access article that cites the AHA, matching the ADA topic page ('for all dental procedures that involve manipulation of gingival tissue or the periapical region of the teeth')."
   },
   {
    "id": "c4",
    "text": "The European Society of Cardiology is explicit: its at-risk dental procedures include root canal procedures, and prophylaxis for high-risk patients is a Class I, Level B recommendation.",
    "number": "Class I, Level B",
-   "quote": "At-risk dental procedures include dental extractions, oral surgery procedures (including periodontal surgery, implant surgery, and oral biopsies), and dental procedures involving manipulation of the gingival or periapical region of the teeth (including scaling and root canal procedures).",
-   "where": "Section 3.3.1 Dental procedures, p. 14 (advance-article pagination); class and level in Recommendation Table 2, p. 16: 'Antibiotic prophylaxis is recommended in dental extractions, oral surgery procedures, and procedures requiring manipulation of the gingival or periapical region of the teeth' - I, B",
-   "source": "s2",
+   "quote": "dental extractions, oral surgery procedures (including periodontal surgery, implant surgery, and oral biopsies) and procedures that involve manipulation of the gingival or periapical region of the teeth (including scaling and root canal procedures) (Class I recommendation; level of evidence B)",
+   "where": "SDCEP page 'At-risk dental procedures', 'Basis for these recommendations', describing the ESC guideline (s2); same definition quoted in s15",
+   "source": "s12",
    "population": "Patients at high risk of endocarditis, European guidance",
-   "caveat": "Class I is the strength of the recommendation. Level B rests on observational data here, not on a randomized trial. European document; for a US audience it supports, and does not replace, the AHA statement. Read in the August 2023 advance version; three later corrections (listed in the source) were not opened. The first author of the Danish study in c12 (Fosbøl) was on this task force.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "Class I is the strength of the recommendation. There is no randomized trial behind it. European document; for a US audience it supports, and does not replace, the AHA statement. The first author of the Danish study in c12 (Fosbøl) is a guideline author. Three ESC corrections (listed in s2) were not opened.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "ESC full text not opened (403). The definition appears verbatim in two independent secondary documents: the SDCEP page and s15. Class I, Level B is stated on the SDCEP page."
   },
   {
    "id": "c5",
    "text": "The AHA adult regimen is a single 2 g oral dose of amoxicillin, 30 to 60 minutes before the procedure. The pediatric dose is 50 mg/kg.",
    "number": "2 g",
-   "quote": "Antibiotic Regimens for a Dental Procedure Regimen: Single Dose 30 to 60 Minutes Before Procedure [...] Oral: Amoxicillin; Adults 2 g; Children 50 mg/kg",
-   "where": "Table 5, p. e973. The second part of the quote is table cells read across one row, checked against the page image",
-   "source": "s1",
+   "quote": "Antibiotic prophylaxis regimens for dental procedures according to AHA [...] include oral Amoxicillin in doses of 2 g or 50 mg/kg in children. [...] Prophylaxis should be taken in one dose, 30-60 min before the procedure. If prophylaxis is not given before the procedure, it can be given afterwards within 2 h.",
+   "where": "s16, section 2.1; s18 Table 2; s15 'Amoxicillin' and Table 1",
+   "source": "s16",
    "population": "Highest-risk patients able to take oral medication and not allergic to penicillin",
-   "caveat": "If the dose is missed, the same page says it 'may be administered up to 2 hours after the procedure'. ESC Table 6 gives the same 2 g adult dose. If oral medication is impossible, the AHA lists ampicillin 2 g IM or IV, or cefazolin or ceftriaxone 1 g IM or IV (all 50 mg/kg in children). This is a prevention dose, not a treatment course.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "Secondary sources only. The 2-hour window is for a dose that was missed by mistake. If oral medication is impossible, the listed options are ampicillin 2 g, or cefazolin or ceftriaxone 1 g, IM or IV. This is a prevention dose, not a treatment course.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA Table 5 not opened. Dose, timing and child dose confirmed in s16 (citing the AHA), adult dose and timing in s18 Table 2 (based on ESC and AHA), and the same ESC regimen in s15. The 2-hour rule is also on the ADA topic page."
   },
   {
    "id": "c6",
    "text": "For adults allergic to penicillin, the AHA oral options are cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg. Cephalosporins are ruled out after anaphylaxis, angioedema or urticaria with penicillin.",
    "number": "2 g | 500 mg | 100 mg",
-   "quote": "Allergic to penicillin or ampicillin-oral: Cephalexin* 2 g, 50 mg/kg OR Azithromycin or clarithromycin 500 mg, 15 mg/kg OR Doxycycline 100 mg; <45 kg, 2.2 mg/kg; >45 kg, 100 mg [...] Cephalosporins should not be used in an individual with a history of anaphylaxis, angioedema, or urticarial with penicillin or ampicillin.",
-   "where": "Table 5, p. e973: table cells read across the row 'Allergic to penicillin or ampicillin-oral' (columns: agent, adults, children), checked against the page image; second part is the dagger footnote, verbatim",
-   "source": "s1",
+   "quote": "If the patient is allergic to penicillin or ampicillin, oral Cephalexin in a dose of 2 g in adults [...] An alternative medication is oral Azithromycin or Clarithromycin in a dose of 500 mg in adults [...] or Doxycycline in a dose of 100 mg in adults [...] in case of a history of anaphylaxis, angioedema, or urticaria to penicillin, Cephalosporins should not be used",
+   "where": "s16, section 2.1; s15 Table 1 and footnote; s18 Table 2",
+   "source": "s16",
    "population": "Highest-risk patients reporting penicillin or ampicillin allergy",
-   "caveat": "'Urticarial' is the wording printed in the source. The AHA also urges caution with macrolides in people prone to a long QTc and notes that penicillin skin testing is negative in about 90% of patients reporting an allergy. A published 2021 correction (PMID 34460329) affected this table; the copy read shows the corrected child doxycycline dose of 2.2 mg/kg. A second correction (April 2022, PMID 35467960) could not be opened: the verifier should check that it does not change a dose.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "Secondary sources only; adult doses only. The content of the two AHA corrections (PMID 34460329 and 35467960) is unknown to us.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA Table 5 not opened. Adult doses and the cephalosporin exclusion agree across s16, s15 Table 1 and s18 Table 2. Removed the QTc and 90% skin-test remarks (not seen) and the statement that the 2021 correction changed this table (unconfirmed). Neither AHA correction could be read, so check the live AHA table before showing any dose on screen, and do not give child doses."
   },
   {
    "id": "c7",
-   "text": "Clindamycin is off the AHA prophylaxis list because even one dose has been linked to serious C. difficile infection.",
+   "text": "Clindamycin is no longer an AHA option for dental prophylaxis because its reactions can be more frequent and more severe, including C. difficile infection. Serious harm has been reported after a single 600 mg dose.",
    "number": "",
-   "quote": "A recent study in the United Kingdom suggested that a single dose of clindamycin may cause complications, including death, from Clostridioides difficile infection. Clindamycin may cause more frequent and severe reactions than other antibiotics used for AP, and its use is no longer suggested in this document.",
-   "where": "Text p. e972 (reference mark 59a removed); Table 5 footnote p. e973: 'Clindamycin is no longer recommended for antibiotic prophylaxis for a dental procedure.'",
-   "source": "s1",
+   "quote": "clindamycin \"may cause more frequent and severe adverse reactions than other antibiotics used for antibiotic prophylaxis\" (this also includes infection with C. difficile) // s15: several studies have demonstrated a significant risk of fatal and non-fatal adverse events (particularly Clostridioides difficile infections) after a single 600 mg dose",
+   "where": "s16, Introduction (quoting the AHA statement); s15, 'Alternatives for those with a history of penicillin allergy'",
+   "source": "s16",
    "population": "Patients needing dental prophylaxis, especially those reporting penicillin allergy",
-   "caveat": "Applies to prophylaxis before a dental procedure. This is not a statement about every therapeutic use of clindamycin. The ESC reached the same position in 2023: 'this Task Force does not recommend the use of clindamycin for antibiotic prophylaxis' (p. 15).",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "Applies to prophylaxis before a dental procedure, not to every therapeutic use of clindamycin. s15 says clindamycin is no longer recommended for this under ESC and UK guidance either.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA text not opened. The AHA's reason is quoted inside s16; the single-dose harm is stated in s15. Reworded so the AHA is credited only with 'more frequent and severe reactions', not with the single-dose finding."
   },
   {
    "id": "c8",
@@ -104,8 +104,8 @@
    "population": "Prophylactic prescriptions in England, January 2004 to March 2014",
    "caveat": "Voluntary Yellow Card reports: under-reporting is likely and a report does not prove the drug was the cause. The amoxicillin dose was the older UK 3 g dose, not the US 2 g dose. Say 'reported'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read on PubMed; quote and both rates match. Full text not available in PMC."
   },
   {
    "id": "c9",
@@ -117,8 +117,8 @@
    "population": "High-risk subset of 7,951,972 US enrollees with commercial or Medicare-supplemental cover",
    "caveat": "Observational insurance-claims data with no organism recorded. The authors 'cannot exclude the possibility that the pathology necessitating the procedure (rather than the procedure itself) conferred this increased risk'. The signal comes from extractions and oral surgery. Do not transfer the 0.49 to root canal treatment (see c10).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract and accepted manuscript (Table 5) re-read; figures match. Correct as association only. The separate Medicaid study by the same group points the same way (AP OR 0.20, 0.06-0.53; PMID 37103475, abstract)."
   },
   {
    "id": "c10",
@@ -128,10 +128,10 @@
    "where": "Accepted manuscript, Table 5 (case-crossover, high IE-risk columns) and Discussion; Table 4 cohort analysis for endodontics: OR 0.82 (0.16-2.55)",
    "source": "s4",
    "population": "High-risk US patients; 6,621 endodontic procedures in the high-risk cohort, 36.2% with prophylaxis",
-   "caveat": "Too few events to show either risk or safety: absence of evidence, not evidence of no risk. Prophylaxis versus none for endodontics was uninformative (OR 1.87, 0.10-34.97). The companion Medicaid study by the same group (PMID 37103475, doi 10.1111/odi.14585) had 0 endodontic procedures in the high-risk case period and too few with prophylaxis 'to determine if AP was effective or not'.",
+   "caveat": "Too few events to show either risk or safety: absence of evidence, not evidence of no risk. Prophylaxis versus none for endodontics was uninformative (OR 1.87, 0.10-34.97).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 5, Table 4 and the Discussion re-read in the accepted manuscript; all figures match. Removed the Medicaid companion details, which I could not see in its abstract. For a more precise endodontic estimate use c21."
   },
   {
    "id": "c11",
@@ -141,10 +141,10 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s5",
    "population": "High-risk individuals having invasive dental procedures",
-   "caveat": "Observational studies only (case-control, crossover, cohort, self-controlled); the 22 time-trend studies were inconsistent (9 no change, 7 increase, 3 decrease). Partly overlaps with c9 and shares authors with it (Thornhill, Lockhart), so do not present it as independent confirmation. Search ended May 2023, before the Danish study (c12). Not specific to endodontics.",
+   "caveat": "Observational studies only (case-control, crossover, cohort, self-controlled); the 22 time-trend studies were inconsistent (9 no change, 7 increase, 3 decrease). Partly overlaps with c9 and shares authors with it (Thornhill, Lockhart), so do not present it as independent confirmation. Search ended May 2023, before the Danish study (c12). Not specific to endodontics. A 2025 commentary says only 4 studies were in the pooled estimate.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; quote and figures match. A 2025 commentary (PMID 40877388) notes that only four studies fed the pooled estimate."
   },
   {
    "id": "c12",
@@ -156,34 +156,34 @@
    "population": "4,178,514 Danes over 18 who had dental care; 3,754 endocarditis cases over 9 years",
    "caveat": "Abstract only. The abstract does not say how many high-risk patients took prophylaxis, so an effective antibiotic could hide a real risk. The exposure is any dental visit, which dilutes invasive work, and endodontic results are not reported. A letter and an author reply were published in December 2026 (PMIDs 43166693 and 43166694) and were not readable.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; quote and figures match. Letter and reply exist without abstracts and were not readable."
   },
   {
    "id": "c13",
-   "text": "Sweden stopped recommending dental prophylaxis for endocarditis in 2012, and a national cohort found no increase in oral streptococcal endocarditis among high-risk people over the next 5 years.",
+   "text": "Sweden stopped recommending dental prophylaxis for endocarditis in 2012, and a national cohort found no statistically significant increase in oral streptococcal endocarditis among high-risk people over the next 5 years.",
    "number": "",
    "quote": "This study found no increased incidence of oral streptococcal IE among high-risk individuals during the 5 years after the cessation, compared with before. [...] Point estimates for interaction with time period were 1.4 (95% CI: .6-3.5) and 0.8 (95% CI: .5-1.3) for prevalent and incident high-risk individuals, respectively.",
    "where": "Abstract, Results; Discussion read in full text (PMC9525079)",
    "source": "s7",
    "population": "Swedish adults at high risk of endocarditis, January 2008 to January 2018",
-   "caveat": "Wide intervals: the prevalent-group interval runs up to 3.5, so a meaningful rise is not excluded. Dentists' amoxicillin prescriptions fell about 40% overall, but prescribing to these individual patients was not measured, and dental procedures in the cohort were not recorded. Opposing ecological data exist: in England endocarditis admissions rose after prophylaxis was stopped in 2008 (Thornhill, PMID 43032403), also without proof of cause.",
+   "caveat": "Wide intervals: the prevalent-group interval runs up to 3.5, so a meaningful rise is not excluded, and the crude rate in that group did go up (33.6 to 40.5 per 100,000). Dentists' amoxicillin prescriptions fell about 40% overall, but prescribing to these patients was not measured. From March 2016 prophylaxis was again allowed if the patient's physician advised it. Opposing ecological data exist: in England endocarditis admissions rose after prophylaxis was stopped in 2008 (Thornhill, PMID 43032403), also without proof of cause.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC9525079). Changed 'no increase' to 'no statistically significant increase': crude rates in the prevalent high-risk group rose from 33.6 to 40.5 per 100,000. Added the 2016 addendum. The England figures were checked in the abstract of PMID 43032403."
   },
   {
    "id": "c14",
-   "text": "The AHA itself tells clinicians to explain that prophylaxis has no proven benefit, and that everyday chewing and toothbrushing are a much more likely source than a dental procedure.",
+   "text": "The guideline committees themselves accept that it is unclear whether prophylaxis prevents endocarditis, and that daily chewing and toothbrushing are a likelier source than an occasional dental procedure.",
    "number": "",
-   "quote": "It should be emphasized to the patient that there is no proven benefit from AP to prevent VGS IE from a dental procedure, and there are risks from administration of AP. // Table 6: VGS IE is much more likely to develop as a result of transient VGS bacteremia attributable to routine daily activities such as chewing food and toothbrushing than from a dental procedure.",
-   "where": "Text p. e974 and Table 6, p. e974",
-   "source": "s1",
-   "population": "Highest-risk cardiac patients",
-   "caveat": "Written in 2021, before the 2022 to 2026 observational studies. Still true in the sense that no randomized trial exists; the AHA abstract calls for one. Table 6 adds that good oral health and regular dental care matter more than prophylaxis.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "quote": "Expert committees revising the guidelines acknowledge that it is unclear whether AP prevents VGS-IE and that VGS-IE is more likely the result of daily bacteraemia caused by chewing and brushing of teeth, than by occasional dental procedures. // s1 Abstract: Randomized controlled studies to determine whether antibiotic prophylaxis is effective against VGS IE are needed to further refine recommendations.",
+   "where": "s17, Introduction (citing the European and American guidelines); s1 Abstract, Conclusions",
+   "source": "s17",
+   "population": "Patients at high risk of endocarditis",
+   "caveat": "Secondary wording for the guideline position; the call for randomized trials is from the AHA abstract itself. Guidelines still recommend prophylaxis for the highest-risk groups, so this is an honest limit, not a reason to skip it.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "The original AHA quotes ('no proven benefit' and Table 6) could not be opened, so I removed them and rewrote the claim. Support now comes from s17, which cites the European and American guidelines for it, plus the AHA abstract. Do not put 'no proven benefit' on screen as an AHA quotation."
   },
   {
    "id": "c15",
@@ -193,10 +193,10 @@
    "where": "Abstract, Practical Implications and Conclusions",
    "source": "s8",
    "population": "Dental patients with prosthetic joints",
-   "caveat": "'In general' matters. The ADA chairside guide, quoted on the ADA topic page (ada.org, Antibiotic Prophylaxis Prior to Dental Procedures), says that after complications with the joint surgery antibiotics 'should only be considered after consultation with the patient and orthopedic surgeon'. The guideline rested on 4 case-control studies. The ADA issued a 2026 position statement on shared decision making (PMID 41984012) that was not readable in full.",
+   "caveat": "'In general' matters. The ADA topic page says that for patients with previous joint complications 'prophylactic antibiotics should only be considered after consultation with the patient and orthopedic surgeon'. The guideline rested on 4 case-control studies. A 2026 ADA position statement on shared decision making (PMID 41984012) was not readable in full.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; quote matches. The consultation wording was confirmed on the ADA topic page. ADA News (May 2026) says the 2026 ADA position statement reaffirms this; the statement itself was not readable."
   },
   {
    "id": "c16",
@@ -208,8 +208,8 @@
    "population": "9,427 hospital admissions for late prosthetic joint infection with dental records, England, December 2011 to March 2017",
    "caveat": "Case-crossover design, so it shows timing and not cause. The upper limit of 1.52 does not rule out a small effect. It covers late infections; the AAOS guideline notes it did not examine the first few months after joint surgery.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-read (PMC8771300); abstract result and the endodontic row of Table 2 match. Corrected the n in s9."
   },
   {
    "id": "c17",
@@ -219,10 +219,10 @@
    "where": "Recommendation statement, p. 19; timing from Table 3, p. 27: 'endodontic treatment (root canal therapy)' - minimum time after TJA '3 months'; 'Treatment of Active Dental Infection' - 'Same day'",
    "source": "s10",
    "population": "Patients with, or scheduled for, total hip or knee replacement",
-   "caveat": "Low-quality evidence. The 3-month interval is opinion ('In the absence of reliable evidence'), and an ADA council member publicly called it 'a clinical opinion, not an evidence-informed recommendation' (ADA News, May 2026). Too few revision and immunocompromised patients were studied 'to draw meaningful conclusions'.",
+   "caveat": "Low-quality evidence. The 3-month interval is opinion ('In the absence of reliable evidence'), and the ADA does not fully agree with it: the chair of its Council on Scientific Affairs called the delay 'a clinical opinion, not an evidence-informed recommendation' and asked for a shared decision instead of routine delay (ADA News, May 2026). Too few revision and other high-risk patients were studied 'to draw meaningful conclusions'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Official AAOS PDF re-read: statement p. 19, Table 3 p. 27, 8 included articles and 4 low-quality studies all match. The ADA quotation was confirmed on ADA News, but the speaker is the council chair (Jennifer Holtzman), not 'a council member'; corrected."
   },
   {
    "id": "c18",
@@ -232,23 +232,23 @@
    "where": "Abstract",
    "source": "s11",
    "population": "26 patients with 26 single-rooted teeth and asymptomatic apical periodontitis",
-   "caveat": "Bacteremia is a surrogate, not endocarditis. Very small, and the difference was not tested in the abstract. A 2016 study (Reis, PMID 27372161, doi 10.1016/j.joen.2016.05.013) found no bacteremia by culture after treating infected canals, and bacterial DNA in blood at similar rates with prophylaxis (4 of 21) and without (2 of 11). A 2024 letter misquotes Group 1 as 1 mm beyond the apex; the abstract says 2 mm.",
+   "caveat": "Bacteremia is a surrogate, not endocarditis. Very small, and the difference was not tested in the abstract. A 2016 study (Reis, PMID 27372161, doi 10.1016/j.joen.2016.05.013) found no bacteremia by culture after treating infected canals, and bacterial DNA in blood at similar rates with prophylaxis (4 of 21) and without (2 of 11).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-read; counts and distances match. Reis 2016 checked in its abstract. Removed the remark about a 2024 letter misquoting this study, which I could not see."
   },
   {
    "id": "c19",
-   "text": "For high-risk patients needing several appointments, the AHA prefers waiting 10 days after the last antibiotic dose before the next procedure, if possible. That matters for a two-visit root canal.",
+   "text": "When a high-risk patient needs prophylaxis more than once, the AHA suggests leaving 10 days between the procedures. That matters for a two-visit root canal.",
    "number": "10 days",
-   "quote": "In patients undergoing multiple sequential dental appointments, if possible, it is preferable to delay the next procedure for 10 days after the last dose of antibiotic therapy.",
-   "where": "Text p. e973",
-   "source": "s1",
+   "quote": "Where repeated prophylaxis is unavoidable, the AHA suggests an interval of 10 days between procedures requiring prophylaxis",
+   "where": "s18, clinical practice discussion of repeated prophylaxis",
+   "source": "s18",
    "population": "Highest-risk cardiac patients having staged dental treatment",
-   "caveat": "A preference ('if possible'), not a rule, and expert opinion. Applying it to two-visit endodontics is our inference; the AHA does not mention root canal visits. For a patient already on a short antibiotic course, the AHA prefers a different class from Table 5.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "caveat": "Secondary source, single author. A preference, not a rule. Applying it to two-visit endodontics is our inference. For procedures on consecutive days, the ADA topic page says the regimen 'should be repeated prior to the second appointment'.",
+   "level": "secondary",
+   "verified": true,
+   "verifier_note": "AHA text not opened. Quote replaced with s18, which reports the AHA interval. Added the ADA advice on consecutive-day visits."
   },
   {
    "id": "c20",
@@ -258,17 +258,56 @@
    "where": "Web page 'At-risk dental procedures'; 'Periodontal and endodontic surgery' is listed under 'offer antibiotic prophylaxis prior to extractions and oral surgery procedures'",
    "source": "s12",
    "population": "UK patients at high risk of endocarditis",
-   "caveat": "UK implementation advice, not US guidance. Weaker for root canal treatment ('consider', shared decision) than the ESC Class I wording; the page cites 'the uncertain risk of infective endocarditis associated with the dental procedure'. The March 2026 date comes from Thornhill 2026, Br Dent J (PMID 42547524, doi 10.1038/s41415-026-0005-0).",
+   "caveat": "UK implementation advice, not US guidance. Weaker for root canal treatment ('consider', shared decision) than the ESC Class I wording. The date comes from s15.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Page re-opened; wording matches. Date (24 March 2026) confirmed in s15. s15 prints 'achieved' where the SDCEP page prints 'established'."
+  },
+  {
+   "id": "c21",
+   "text": "A 2024 meta-analysis of nine observational studies found endocarditis linked to extractions and oral surgery, but no significant link to endodontic treatment.",
+   "number": "endodontics OR 1.04 (95% CI 0.73-1.49)",
+   "quote": "there was no significant association between IE and invasive dental procedures such as tooth scaling (OR 1.00, 95% CI 0.85 to 1.18; p = 1.00; I2 = 0%; Figure 3), endodontic treatment (OR 1.04, 95% CI 0.73 to 1.49; p = 0.82; I2 = 0%; Figure 3) // tooth extraction (OR 1.90, 95% CI 1.17 to 3.08; p = 0.010; I2 = 80%; Figure 3) and oral surgery (OR 3.11, 95% CI 1.20 to 8.05; p = 0.02; I2 = 77%; Figure 3)",
+   "where": "Results, procedure-type subgroups (full text, PMC11750435)",
+   "source": "s13",
+   "population": "People aged 15 or older in nine observational studies, all cardiac risk levels combined",
+   "caveat": "The endodontic estimate mixes high-, moderate- and low-risk people; no high-risk-only endodontic figure is given in the text. In high-risk patients the ORs were 2.73 for extraction and 6.33 for oral surgery. Several included studies share an author group. It does not test antibiotics. The UK advice group rates a review with these findings as low certainty (s12). An upper limit of 1.49 does not rule out a small effect.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: the most precise endodontic estimate found, and missing from the original file. Full text read."
+  },
+  {
+   "id": "c22",
+   "text": "In US claims data, endocarditis within 4 months of endodontic treatment was far more common in high-risk heart patients than in low-risk patients: about 1,139 versus 21 cases per million procedures.",
+   "number": "1,139 v 21 per million",
+   "quote": "Endodontic treatment 7024 8 1139 55.322 (25.354-120.712), P<.001 117,328 15 128 6.204 (3.338-11.530), P<.001 1,455,540 30 21",
+   "where": "Table 3, All Patients, endodontic row (columns: procedures, IE cases, IE per million and OR for high-, moderate- and low-risk patients); full text PMC12650783",
+   "source": "s14",
+   "population": "US adults with commercial, Medicare-supplemental or Medicaid cover, 2007 to 2015",
+   "caveat": "Only 8 cases in the high-risk row. The comparison is between types of patient, not between root canal and no root canal, so it does not show that the root canal caused the infection. Counts are corrected by modelling for antibiotic use. Same databases and author group as s4.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: explains why the advice targets the patient's heart and not the procedure. Full text read. 1,139 per million is about 1 in 880."
+  },
+  {
+   "id": "c23",
+   "text": "A 2023 Swedish study of 76,762 high-risk people could not confirm that invasive dental procedures were more common before oral streptococcal endocarditis. Fewer than 5% of cases followed one within 3 months.",
+   "number": "OR 1.22 (95% CI 0.64-2.3)",
+   "quote": "The study could not confirm that IDPs were more common among cases (4.6%) than controls (4.1%), OR = 1.22 [95% Confidence Interval (CI) 0.64-2.3] [...] The finding of a small (<5%) proportion of cases temporally associated with IDPs is similar to that of the previous large-scale study on IDPs and VGS-IE.",
+   "where": "Abstract, Findings and Interpretation; Table 3 (full text, PMC10480552)",
+   "source": "s17",
+   "population": "Swedish adults with a prosthetic valve, previous endocarditis or complex congenital heart disease; 240 cases and 2,373 matched controls",
+   "caveat": "Invasive procedures here meant extractions, subgingival scaling and oral surgery; root canal treatment was not counted. Only 11 cases followed a procedure, so power is low. The case-crossover result differs inside the paper (abstract 0.89, 0.68-1.17; text and Table 2 0.86, 0.34-2.18), so quote only the case-control figure.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: contrary evidence with organism data, which the US claims studies lack. Full text read."
   }
  ],
  "sources": [
   {
    "id": "s1",
    "short": "Wilson 2021, Circulation (AHA)",
-   "full": "Wilson WR, Gewitz M, Lockhart PB, Bolger AF, DeSimone DC, Kazi DS, et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation 2021;143(20):e963-e978. Corrections: Circulation 2021;144(9):e192 (PMID 34460329); Circulation 2022;145(17):e868 (PMID 35467960)",
+   "full": "Wilson WR, Gewitz M, Lockhart PB, Bolger AF, DeSimone DC, Kazi DS, et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation 2021;143(20):e963-e978. Corrections: Circulation 2021;144(9):e192 (PMID 34460329); Circulation 2022;145(17):e868 (PMID 35467960). Verifier could open the abstract only",
    "design": "Scientific statement (expert panel with literature review)",
    "n": "",
    "followup": "",
@@ -279,7 +318,7 @@
   {
    "id": "s2",
    "short": "Delgado 2023, Eur Heart J (ESC)",
-   "full": "Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44(39):3948-4042. Corrections: 2023;44(45):4780 (PMID 37738322); 2024;45(1):56 (PMID 38086544); 2025;46(11):1082 (PMID 39824219)",
+   "full": "Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44(39):3948-4042. Corrections: 2023;44(45):4780 (PMID 37738322); 2024;45(1):56 (PMID 38086544); 2025;46(11):1082 (PMID 39824219). Verifier could not open the full text",
    "design": "Clinical practice guideline",
    "n": "",
    "followup": "",
@@ -358,7 +397,7 @@
    "short": "Thornhill 2022, JAMA Netw Open",
    "full": "Thornhill MH, Crum A, Rex S, Stone T, Campbell R, Bradburn M, et al. Analysis of Prosthetic Joint Infections Following Invasive Dental Procedures in England. JAMA Netw Open 2022;5(1):e2142987",
    "design": "Case-crossover and time-trend study, national records",
-   "n": "9,427 late prosthetic joint infection admissions; 308 courses with endodontic treatment in the case period",
+   "n": "9,427 late prosthetic joint infection admissions; 308 courses with endodontic treatment in Table 1 (all recorded courses, not the case period alone)",
    "followup": "3-month case period v the preceding 12 months",
    "pmid": "35044470",
    "doi": "10.1001/jamanetworkopen.2021.42987",
@@ -396,17 +435,85 @@
    "pmid": "",
    "doi": "",
    "url": "https://www.antibioticprophylaxis.sdcep.org.uk/implementation-advice/advice-for-dental-teams/at-risk-dental-procedures/"
+  },
+  {
+   "id": "s13",
+   "short": "Kussainova 2024, Public Health Rev",
+   "full": "Kussainova Z, Kulmaganbetov M, Abiltayev A, Bulegenov T, Salikhanov I. Risk of Infective Endocarditis Following Invasive Dental Procedures: A Systematic Review and Meta-Analysis. Public Health Rev 2024;45:1607684 (online 8 January 2025)",
+   "design": "Systematic review and meta-analysis of observational studies",
+   "n": "9 studies",
+   "followup": "Search to December 2023",
+   "pmid": "39840023",
+   "doi": "10.3389/phrs.2024.1607684",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11750435/"
+  },
+  {
+   "id": "s14",
+   "short": "Thornhill 2025, Mayo Clin Proc Innov Qual Outcomes",
+   "full": "Thornhill MH, Lockhart PB, Dayer MJ, Prendergast BD, Baddour LM. Infective Endocarditis Risk After Invasive Dental Procedures. Mayo Clin Proc Innov Qual Outcomes 2025;9(6):100676",
+   "design": "Retrospective cohort, US insurance claims",
+   "n": "9.6 million patients; 53.6 million invasive dental procedures",
+   "followup": "4 months after each procedure",
+   "pmid": "41311730",
+   "doi": "10.1016/j.mayocpiqo.2025.100676",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12650783/"
+  },
+  {
+   "id": "s15",
+   "short": "Thornhill 2026, Br Dent J",
+   "full": "Thornhill MH, Eckhardt C, Prendergast B, Dayer M, Hutton G, Baddour LM. An important change in infective endocarditis prevention guidance. Br Dent J 2026;241(4):261-266",
+   "design": "Guidance commentary comparing NICE, SDCEP and ESC (secondary source)",
+   "n": "",
+   "followup": "",
+   "pmid": "42547524",
+   "doi": "10.1038/s41415-026-0005-0",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13524779/"
+  },
+  {
+   "id": "s16",
+   "short": "Vidovic Juras 2024, Dent J",
+   "full": "Vidović Juras D, Škrinjar I, Križnik T, Andabak Rogulj A, Lončar Brzak B, Gabrić D, et al. Antibiotic Prophylaxis Prior to Dental Procedures. Dent J (Basel) 2024;12(11):364",
+   "design": "Narrative review (secondary source for the AHA 2021 statement)",
+   "n": "",
+   "followup": "",
+   "pmid": "39590414",
+   "doi": "10.3390/dj12110364",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11592561/"
+  },
+  {
+   "id": "s17",
+   "short": "Vahasarja 2023, EClinicalMedicine",
+   "full": "Vähäsarja N, Lund B, Ternhag A, Götrick B, Olaison L, Hultin M, Krüger Weiner C, Naimi-Akbar A. Oral streptococcal infective endocarditis among individuals at high risk following dental treatment: a nested case-crossover and case-control study. EClinicalMedicine 2023;63:102184",
+   "design": "Nested case-control and case-crossover study in a national cohort",
+   "n": "76,762 high-risk individuals; 240 cases, 2,373 controls",
+   "followup": "July 2008 to January 2018; 3-month exposure window",
+   "pmid": "37680946",
+   "doi": "10.1016/j.eclinm.2023.102184",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10480552/"
+  },
+  {
+   "id": "s18",
+   "short": "Bijoch 2026, J Clin Med",
+   "full": "Bijoch J. Antibiotic Prophylaxis of Infective Endocarditis in Dentistry: An Update on the ESC, AHA, and NICE Guidelines. J Clin Med 2026;15(19):7434",
+   "design": "Narrative review, single author (secondary source comparing the guidelines)",
+   "n": "",
+   "followup": "",
+   "pmid": "42881897",
+   "doi": "10.3390/jcm15197434",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666449/"
   }
  ],
  "limits": [
   "No randomized trial has tested prophylaxis against endocarditis. All the outcome evidence is observational.",
-  "Endodontic data are too sparse to show risk, safety or benefit. Results for 'invasive dental procedures' are driven by extractions and oral surgery.",
-  "The AHA does not say what counts as manipulating the periapical region. Vital pulp therapy and instrumentation kept inside the canal are not addressed; the UK advice draws a line at establishing the apical stop.",
-  "The AAE's 2017 quick reference guide could not be opened (access refused). Search excerpts suggest it lists endodontic instrumentation only when it goes beyond the apex, which is narrower than the usual reading of the AHA wording. Unconfirmed, so it is not used as a claim.",
-  "Abstract only: Danish 2026 cohort, 2024 meta-analysis, 2015 adverse reaction study, 2015 ADA joint guideline, 1995 bacteremia study.",
+  "The verifier could not open the AHA 2021 statement beyond its abstract, or the ESC 2023 guideline. Claims c1 to c7 and c19 rest on the AHA abstract and on secondary sources that cite the guidelines (c4 on the SDCEP page). Check them against the AHA tables before posting, doses first.",
+  "Both AHA corrections (PMID 34460329 and 35467960) were unreadable; whether they change a dose is unknown to us.",
+  "Endodontic data show no clear link to endocarditis in the pooled estimate (c21), but that estimate mixes cardiac risk groups. For high-risk patients alone the endodontic data are too sparse to show risk, safety or benefit (c10).",
+  "Results for 'invasive dental procedures' are driven by extractions and oral surgery. The Swedish study did not count root canal treatment, and the Danish abstract does not report it.",
+  "What counts as manipulating the periapical region is not spelled out in the AHA wording we could read. Vital pulp therapy and instrumentation kept inside the canal are not addressed; the UK advice draws a line at establishing the apical stop.",
+  "The AAE's 2017 quick reference guide could not be opened by either the researcher or the verifier. Search excerpts suggest it lists endodontic instrumentation only when it goes beyond the apex, which is narrower than the usual reading of the AHA wording. Unconfirmed, so it is not used as a claim.",
+  "Abstract only: Danish 2026 cohort, 2024 prophylaxis meta-analysis, 2015 adverse reaction study, 2015 ADA joint guideline, 1995 bacteremia study.",
   "The Danish abstract does not report how many high-risk patients took prophylaxis, so an effective antibiotic could mask a real risk.",
-  "The US studies linking dental work to endocarditis (2022, 2024 and 2025) come from one author group using overlapping insurance databases, and members of that group co-wrote the meta-analysis, the English joint study and the adverse reaction study. They are not independent confirmations.",
-  "The April 2022 AHA correction (PMID 35467960) was not readable; its content is unknown to us.",
+  "The US studies linking dental work to endocarditis (2022, 2024 and 2025) come from one author group using overlapping insurance databases, and members of that group co-wrote the prophylaxis meta-analysis, the English joint study, the adverse reaction study and s15. They are not independent confirmations.",
   "Few patients with revision joints, previous joint infection or immunocompromise were studied, so the general advice on joints is least certain for them."
  ],
  "do_not_say": [
@@ -423,6 +530,10 @@
   "Cephalexin is fine for anyone allergic to penicillin. (Not after anaphylaxis, angioedema or urticaria.)",
   "Amoxicillin 3 g as a US dose. (That is the older UK sachet dose.)",
   "Endocarditis rose in England because prophylaxis was stopped. (Timing only; the authors say causality is not established.)",
-  "This dose treats a tooth infection. (Prevention and treatment are different decisions.)"
+  "This dose treats a tooth infection. (Prevention and treatment are different decisions.)",
+  "The AHA says there is 'no proven benefit', shown as a direct quotation. (That wording could not be checked; use c14.)",
+  "A root canal gives a high-risk heart patient a 1 in 880 chance of endocarditis. (The rate is what followed the procedure, not what it caused, and rests on 8 cases.)",
+  "Every study links dental work to endocarditis in high-risk hearts. (The US claims studies do; the Swedish and Danish register studies found no clear link.)",
+  "The ADA and the orthopedic surgeons agree on waiting 3 months after a joint replacement. (The ADA does not fully agree with that delay.)"
  ]
 }

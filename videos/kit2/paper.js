@@ -78,14 +78,15 @@ function finish(mask,cw,ch,o,res,texAt=[0,0]){ // mask canvas (white alpha) -> l
  c.drawImage(f,0,0);
  const sh=[];if(o.shadow!==0){const k=.25/res;for(const b of LV){const p=Math.ceil(b*3*.25),t=createCanvas(Math.ceil(cw*k)+p*2,Math.ceil(ch*k)+p*2),q=t.getContext('2d');q.filter=`blur(${b*.25}px)`;q.drawImage(mask,p,p,cw*k,ch*k);q.filter='none';q.globalCompositeOperation='source-in';q.fillStyle='#030920';q.fillRect(0,0,t.width,t.height);sh.push({c:t,p:p*4,w:t.width*4,h:t.height*4})}}
  return{face,sh}}
-function bakeShape(shape,o){const b=G.bbox(shape),res=o.res||(b.w*b.h>9e5?1:1.2),pad=10+(o.thick??3),cw=Math.ceil((b.w+pad*2)*res),ch=Math.ceil((b.h+pad*2)*res),s=roughen(shape,o.rough??1.4,o.seed||SEED++),m=createCanvas(cw,ch),c=m.getContext('2d');
+const LO=+(process.env.KIT_LO||1); // previews cut the paper at a lower resolution: a fraction of the memory and time
+function bakeShape(shape,o){const b=G.bbox(shape),res=(o.res||(b.w*b.h>9e5?1:1.2))*LO,pad=10+(o.thick??3),cw=Math.ceil((b.w+pad*2)*res),ch=Math.ceil((b.h+pad*2)*res),s=roughen(shape,o.rough??1.4,o.seed||SEED++),m=createCanvas(cw,ch),c=m.getContext('2d');
  c.scale(res,res);c.translate(pad-b.x,pad-b.y);trace(c,s);c.fillStyle='#fff';c.fill('evenodd');
  const p=o.paint;const r=finish(m,cw,ch,{...o,paint:p&&((x,rs)=>{x.scale(rs,rs);x.translate(pad-b.x,pad-b.y);p(x)})},res,[(-b.x*res)%512,(-b.y*res)%512]);
  return{...r,x:b.x-pad,y:b.y-pad,w:cw/res,h:ch/res,b}}
 const MEAS=createCanvas(8,8).getContext('2d');
 const font=(sz,w=700)=>`${sz}px Int${w}`;
 const measure=(t,sz,w=700,ls=0)=>{MEAS.font=font(sz,w);return MEAS.measureText(t).width+ls*[...t].length};
-function bakeText(t,o){const res=o.res||1.25,sz=o.size||100,lines=String(t).split('\n'),ls=(o.ls??-.028)*sz,lh=(o.lh??.98)*sz,wd=Math.max(...lines.map(l=>measure(l,sz,o.weight||700,ls))),pad=sz*.18+8,cw=Math.ceil((wd+pad*2)*res),ch=Math.ceil((lh*lines.length+sz*.3+pad*2)*res),m=createCanvas(cw,ch),c=m.getContext('2d');
+function bakeText(t,o){const res=(o.res||1.25)*LO,sz=o.size||100,lines=String(t).split('\n'),ls=(o.ls??-.028)*sz,lh=(o.lh??.98)*sz,wd=Math.max(...lines.map(l=>measure(l,sz,o.weight||700,ls))),pad=sz*.18+8,cw=Math.ceil((wd+pad*2)*res),ch=Math.ceil((lh*lines.length+sz*.3+pad*2)*res),m=createCanvas(cw,ch),c=m.getContext('2d');
  c.scale(res,res);c.font=font(sz,o.weight||700);c.fillStyle='#fff';c.textBaseline='alphabetic';
  const al=o.align||'center';lines.forEach((l,i)=>{let x=pad+(al==='center'?(wd-measure(l,sz,o.weight||700,ls))/2:al==='right'?wd-measure(l,sz,o.weight||700,ls):0);for(const g of [...l]){c.fillText(g,x,pad+sz*.82+i*lh);x+=measure(g,sz,o.weight||700,0)+ls}});
  const r=finish(m,cw,ch,{color:'white',thick:Math.min(3,sz*.02),tex:.22,lit:.25,...o},res),hx=al==='center'?wd/2:al==='right'?wd:0,hh=lh*lines.length;
@@ -140,8 +141,13 @@ class Scene{
   let face=m.face,clip=null;const dir=n.o.dir||'up';
   if(wipe<1){const b=m;clip=dir==='up'?[b.x,b.y+b.h*(1-wipe),b.w,b.h*wipe+99]:dir==='down'?[b.x,b.y,b.w,b.h*wipe]:dir==='right'?[b.x,b.y,b.w*wipe,b.h+99]:[b.x+b.w*(1-wipe),b.y,b.w*wipe+99,b.h+99]}
   if(rev<1&&n.o.along){const p=n.o.along.length>2?G.smooth(n.o.along,false)[0]:n.o.along,L=[0];for(let i=1;i<p.length;i++)L.push(L[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));const T=L[L.length-1]*rev,cv=n._tc||(n._tc=createCanvas(m.face.width,m.face.height)),c=cv.getContext('2d');c.globalCompositeOperation='source-over';c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);const r=m.face.width/m.w;c.setTransform(r,0,0,r,-m.x*r,-m.y*r);c.beginPath();c.moveTo(...p[0]);for(let i=1;i<p.length;i++){if(L[i]<=T)c.lineTo(...p[i]);else{const u=(T-L[i-1])/(L[i]-L[i-1]);c.lineTo(lerp(p[i-1][0],p[i][0],u),lerp(p[i-1][1],p[i][1],u));break}}c.lineWidth=n.o.alongW||80;c.lineCap=n.o.cap||'butt';c.lineJoin='round';c.strokeStyle='#fff';c.stroke();c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='source-in';c.drawImage(m.face,0,0);face=cv}
-  if(m.sh.length&&lift>0&&!(rev<1)){const q=clamp(Math.log2(Math.max(1,lift)/5)/1.35,0,1.999),i=Math.floor(q),u=q-i;for(const[j,al]of[[i,1-u],[i+1,u]]){if(al<.02)continue;const s=m.sh[j];ctx.save();const M=S.slice();M[4]+=Math.cos(la)*ds*this._z;M[5]+=Math.sin(la)*ds*this._z;ctx.setTransform(...M);if(clip){ctx.beginPath();ctx.rect(...clip);ctx.clip()}ctx.globalAlpha=A*al*(n.o.sh??.62);ctx.drawImage(s.c,m.x-s.p,m.y-s.p,s.w,s.h);ctx.restore()}
-   ctx.save();const M=S.slice();M[4]+=Math.cos(la)*2.5;M[5]+=Math.sin(la)*3;ctx.setTransform(...M);if(clip){ctx.beginPath();ctx.rect(...clip);ctx.clip()}ctx.globalAlpha=A*.32;const s=m.sh[0];ctx.drawImage(s.c,m.x-s.p,m.y-s.p,s.w,s.h);ctx.restore()}
+  if(m.sh.length&&lift>0&&!(rev<1)){const q=clamp(Math.log2(Math.max(1,lift)/5)/1.35,0,1.999),so=n.o.sh??.62,live=n.bakeAt||n.bakeV,key=Math.round(q*16)+'/'+so,still=!live&&m._lk===key;m._lk=key;
+   const hole=!live&&!clip&&A>=.999?(m.hole===undefined?(m.hole=holeOf(m)):m.hole):null;
+   const put=(s,ox,oy,al)=>{ctx.save();if(hole){ctx.setTransform(...S);ctx.beginPath();ctx.rect(m.x-600,m.y-600,m.w+1200,m.h+1200);ctx.rect(...hole);ctx.clip('evenodd')}const M=S.slice();M[4]+=ox;M[5]+=oy;ctx.setTransform(...M);if(clip){ctx.beginPath();ctx.rect(...clip);ctx.clip()}ctx.globalAlpha=al;ctx.drawImage(s.c,m.x-s.p,m.y-s.p,s.w,s.h);ctx.restore()};
+   const X=Math.cos(la)*ds*this._z,Y=Math.sin(la)*ds*this._z;
+   if(still)put((m.mix||(m.mix={}))[key]||(m.mix[key]=mixShadow(m,Math.round(q*16)/16,so)),X,Y,A);
+   else{const i=Math.floor(q),u=q-i;for(const[j,al]of[[i,1-u],[i+1,u]])if(al>=.02)put(m.sh[j],X,Y,A*al*so)}
+   put(m.sh[0],Math.cos(la)*2.5,Math.sin(la)*3,A*.32)}
   ctx.save();ctx.setTransform(...S);if(clip){ctx.beginPath();ctx.rect(...clip);ctx.clip()}ctx.globalAlpha=A;ctx.drawImage(face,m.x,m.y,m.w,m.h);
   const sd=n.get('shade',t)+Math.abs(Math.sin(flip*Math.PI/180))*.45+Math.abs(Math.sin(fold*Math.PI/180))*.4;
   if(sd>.02&&!n.bakeV&&!n.bakeAt){const k=n._dk||(n._dk=(()=>{const c=createCanvas(Math.ceil(m.face.width/2),Math.ceil(m.face.height/2)),x=c.getContext('2d');x.drawImage(m.face,0,0,c.width,c.height);x.globalCompositeOperation='source-in';x.fillStyle='#050c26';x.fillRect(0,0,c.width,c.height);return c})());ctx.globalAlpha=A*clamp(sd,0,.85);ctx.drawImage(k,m.x,m.y,m.w,m.h)}
@@ -161,13 +167,26 @@ class Scene{
   ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.fillStyle='#1c2436';ctx.fillRect(0,0,W,H);
   const L=this._sorted||(this._sorted=this.nodes.map((n,i)=>({n,i,o:n.o.order??n.get('z',0)})).sort((a,b)=>a.o-b.o||a.i-b.i).map(e=>e.n));
   if(opt.cover){const k={s:1.14,x:0,y:70,...(this.coverCam||{})};this._cr=mul([k.s,0,0,k.s,W/2*(1-k.s)+k.x,900*(1-k.s)+k.y],this._cr)}
-  const cam=[this._cx,this._cy,this._cz,this._cr];for(const n of L){if(opt.cover?n.sub:n.coverOnly)continue;if(n.o.hud){this._cx=this._cy=this._cz=0;this._cr=[1,0,0,1,0,0]}else[this._cx,this._cy,this._cz,this._cr]=cam;this._node(ctx,n,t,[1,0,0,1,0,0],1,0)}
+  const cam=[this._cx,this._cy,this._cz,this._cr];
+  // the pinned ground hides everything behind it: find its opaque edge and do not draw below that
+  let gi=-1,gy=H;L.forEach((n,i)=>{if(!n.o.hud||n.kids||n.draw||n.bakeAt||n.bakeV||!n.bake||t<n.t0||t>=n.t1||n.get('a',t)<.999||n.get('wipe',t)<1||n.get('reveal',t)<1||n.get('rot',t)||n.sw||n.get('s',t)!==1||n.get('sx',t)!==1||n.get('sy',t)!==1||n.get('flip',t)||n.get('fold',t)||n.get('z',t))return;const m=n.bake();if(m.w<W)return;const y=n._gy??(n._gy=solidFrom(m,-n.get('x',t),W-n.get('x',t)));if(y==null)return;const Y=y+n.get('y',t);if(Y<gy&&m.y+m.h+n.get('y',t)>=H-1){gy=Y;gi=i}});
+  let idx=-1;if(gi>=0&&!opt.cover){ctx.save();ctx.beginPath();ctx.rect(0,0,W,Math.ceil(gy)+2);ctx.clip()}
+  for(const n of L){idx++;if(idx===gi&&!opt.cover)ctx.restore();if(opt.cover?n.sub:n.coverOnly)continue;if(n.o.hud){this._cx=this._cy=this._cz=0;this._cr=[1,0,0,1,0,0]}else[this._cx,this._cy,this._cz,this._cr]=cam;this._node(ctx,n,t,[1,0,0,1,0,0],1,0)}
   // light pool, vignette, film grain
   ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;const lx=360+Math.sin(t*.25)*90+(this.light.k.x?this.light.get('x',t):0),ly=520+Math.sin(t*.17+1)*70+(this.light.k.y?this.light.get('y',t):0);
-  let g=ctx.createRadialGradient(lx,ly,60,lx,ly,1150);g.addColorStop(0,'rgba(255,226,170,.12)');g.addColorStop(.5,'rgba(255,236,190,.04)');g.addColorStop(1,'rgba(255,236,190,0)');ctx.globalCompositeOperation='screen';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
-  g=ctx.createRadialGradient(540,900,620,540,960,1290);g.addColorStop(0,'rgba(3,8,30,0)');g.addColorStop(1,'rgba(6,8,20,.42)');ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  const B=this._lg||(this._lg=(()=>{const mk=(w,h,g0,st)=>{const c=createCanvas(w,h),q=c.getContext('2d'),g=q.createRadialGradient(...g0);for(const[o,k]of st)g.addColorStop(o,k);q.fillStyle=g;q.fillRect(0,0,w,h);return c};
+   return{light:mk(2300,2300,[1150,1150,60,1150,1150,1150],[[0,'rgba(255,226,170,.12)'],[.5,'rgba(255,236,190,.04)'],[1,'rgba(255,236,190,0)']]),vig:mk(W,H,[540,900,620,540,960,1290],[[0,'rgba(3,8,30,0)'],[1,'rgba(6,8,20,.42)']])}})());
+  ctx.globalCompositeOperation='screen';ctx.drawImage(B.light,Math.round(lx)-1150,Math.round(ly)-1150);ctx.globalCompositeOperation='source-over';ctx.drawImage(B.vig,0,0);
   ctx.globalAlpha=.07;ctx.translate(-(Math.floor(t*6)*137%256),-(Math.floor(t*6)*89%256));ctx.fillStyle=this._pt||(this._pt=ctx.createPattern(TEX,'repeat'));ctx.fillRect(0,0,W+256,H+256);ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1}
 }
+// the height below which a sprite is solid across x0..x1 (its own units), or null
+function solidFrom(m,x0,x1){const f=m.face,r=f.width/m.w,c=createCanvas(200,400),x=c.getContext('2d');if(x0<m.x||x1>m.x+m.w)return null;x.drawImage(f,(x0-m.x)*r,0,(x1-x0)*r,f.height,0,0,200,400);const d=x.getImageData(0,0,200,400).data;let y=400;for(;y>0;y--){let ok=1;for(let i=0;i<200;i++)if(d[((y-1)*200+i)*4+3]<253){ok=0;break}if(!ok)break}return y>=399?null:m.y+(y+1.5)/400*m.h}
+// the largest fully opaque rectangle of a sprite, in its own units: the shadow under it is never seen, so it is not drawn
+function holeOf(m){if(m.w*m.h<4e4)return null;const n=40,c=createCanvas(n*4,n*4),x=c.getContext('2d');x.drawImage(m.face,0,0,n*4,n*4);const d=x.getImageData(0,0,n*4,n*4).data,ok=[...Array(n)].map((_,r)=>[...Array(n)].map((_,q)=>{for(let y=r*4;y<r*4+4;y++)for(let z=q*4;z<q*4+4;z++)if(d[(y*n*4+z)*4+3]<253)return 0;return 1}));
+ let best=0,b=null;const h=Array(n).fill(0);for(let r=0;r<n;r++){for(let q=0;q<n;q++)h[q]=ok[r][q]?h[q]+1:0;for(let q=0;q<n;q++){let k=h[q];for(let w=q;w<n&&h[w];w++){k=Math.min(k,h[w]);const a=k*(w-q+1);if(a>best){best=a;b=[q,r-k+1,w-q+1,k]}}}}
+ if(best<n*n*.06||b[2]<3||b[3]<3)return null;const u=m.w/n,v=m.h/n;return[m.x+(b[0]+.5)*u,m.y+(b[1]+.5)*v,(b[2]-1)*u,(b[3]-1)*v]}
+// two blur levels blended once into one bitmap while the paper keeps the same height
+function mixShadow(m,q,so){const i=Math.min(1,Math.floor(q)),u=q-i,L=[[m.sh[i],1-u],[m.sh[i+1],u]].filter(e=>e[1]>=.02),P=Math.max(...L.map(e=>e[0].p)),a=L[0][0],r=a.c.width/a.w,w=m.w+2*P,h=m.h+2*P,c=createCanvas(Math.ceil(w*r),Math.ceil(h*r)),x=c.getContext('2d');x.scale(c.width/w,c.height/h);for(const[s,al]of L){x.globalAlpha=al*so;x.drawImage(s.c,P-s.p,P-s.p,s.w,s.h)}return{c,p:P,w,h}}
 function resample(p,n){const L=[0],q=[...p,p[0]];for(let i=1;i<q.length;i++)L.push(L[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]));const T=L[L.length-1],o=[];let j=1;for(let i=0;i<n;i++){const d=T*i/n;while(L[j]<d)j++;const u=(d-L[j-1])/((L[j]-L[j-1])||1);o.push([lerp(q[j-1][0],q[j][0],u),lerp(q[j-1][1],q[j][1],u)])}return o}
 function align(a,b){const n=b.length;let best=0,bd=1e18,rev=false;for(const r of[false,true]){const c=r?[...b].reverse():b;for(let k=0;k<n;k+=3){let d=0;for(let i=0;i<n;i+=6){const q=c[(i+k)%n];d+=(a[i][0]-q[0])**2+(a[i][1]-q[1])**2}if(d<bd){bd=d;best=k;rev=r}}}const c=rev?[...b].reverse():b;return a.map((_,i)=>c[(i+best)%n])}
 module.exports={Scene,Node,G,E,PAL,W,H,mix,rng,noise1,lerp,clamp,measure,wrap,font,createCanvas,hex,rgb};

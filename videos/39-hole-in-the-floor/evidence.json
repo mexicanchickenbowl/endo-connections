@@ -1,7 +1,7 @@
 {
  "question": "A bur or file has gone through the floor or wall of the root. If the hole is repaired without surgery, does the tooth heal, does it stay healed, and what decides that?",
- "bottom_line": "A perforation is not an automatic extraction: when the hole is cleaned and sealed, usually with MTA, most teeth in observational studies look healed in the first years. The best long-term cohort shows that many of those healed teeth later break down again, more often when the hole was larger than 3 mm or there was already a periodontal pocket, so the tooth needs prompt sealing, an honest prognosis and years of recall.",
- "tension": "Three disagreements. (1) Old against new: in a 1989 series 12 of 55 perforated teeth were judged hopeless and extracted, while a 2026 meta-analysis pools about 90% favorable outcomes. (2) Early against late, inside one cohort: in 2016 the Milan group wrote that once healed, the likelihood of the problem progressing was 'very low'; in 2022, with follow-up to 14 years, the same group estimated that 62% of healed repairs had relapsed. (3) Textbook against cohorts: crestal or furcal position is taught as the main prognostic factor, but the 2026 meta-analysis found no significant effect of location, and the 14-year cohort (which did not record crestal level) found none by root third. A viewer cares because the decision to pull or repair is made at the chair within minutes, and because a clean 2-year film is not the end of the story.",
+ "bottom_line": "A perforation is not an automatic extraction: when the tooth is judged worth repairing and the hole is cleaned and sealed, usually with MTA, most teeth in low-certainty observational studies look healed in the first years. It is still a real setback: in a prospective London cohort a perforated tooth had about 3.7 times the hazard of being extracted over follow-up of up to 4 years, and in the longest repair cohort found an estimated 62% of healed repairs had relapsed by 14 years, more often when the hole was larger than 3 mm or a periodontal pocket was already there, so seal it promptly, give an honest prognosis and keep recalling for years.",
+ "tension": "Three disagreements, strongest first. (1) Early against late, inside one cohort: in 2016 the Milan group wrote that once healed, the likelihood of the problem progressing was 'very low'; in 2022, with follow-up to 14 years, the same group estimated that 62% of healed repairs had relapsed. (2) Healed against kept: a 2026 meta-analysis pools about 90% favorable outcomes after repair, yet when perforated teeth are compared with teeth that were never perforated they do worse: about 3.7 times the hazard of extraction in a 2011 London cohort, and 56% against 87% healed after retreatment in the Toronto study. (3) Textbook against cohorts: crestal or furcal position is taught as the main prognostic factor, but the 2026 meta-analysis found no significant effect of location, and the 14-year cohort (which did not record crestal level) found none by root third. Old against new is weaker than it looks: in a 1989 series 12 of 55 perforated teeth were judged hopeless and extracted, but the modern success rates count only teeth that someone chose to repair, so the two figures do not share a denominator. A viewer cares because the decision to pull or repair is made at the chair, and because a clean 2-year film is not the end of the story.",
  "claims": [
   {
    "id": "c1",
@@ -11,23 +11,23 @@
    "where": "Abstract, Results",
    "source": "s1",
    "population": "Permanent teeth with a repaired root perforation, studies published January 2000 to February 2026, at least 12 months of follow-up",
-   "caveat": "Abstract only. The authors call it low-certainty evidence with substantial clinical heterogeneity. No control group. Covers perforations anywhere on the root, not only the furcation. 'Favorable' at 12 months or more is not the same as lasting.",
+   "caveat": "Abstract only. The authors call it low-certainty evidence with substantial clinical heterogeneity. No control group. Counts only teeth that someone chose to repair, so teeth judged hopeless are not in the denominator. Covers perforations anywhere on the root, not only the furcation. 'Favorable' at 12 months or more is not the same as lasting. Not every clinic gets there: a 2021 Virginia Commonwealth University thesis (abstract, unpublished, 24 of 47 teeth recalled at 6 to 24 months) reported 16 of 24 (66%) healed or healing.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Matches the PubMed abstract word for word; no retraction or correction notice. A repository copy of the full text needs a login, so this stays abstract-only. Added the selection caveat and the lower VCU figure."
   },
   {
    "id": "c2",
-   "text": "Before MTA the picture was much gloomier: in a 1989 series, 12 of 55 perforated teeth were judged hopeless and extracted, and only 56% of the primary treatment group succeeded.",
+   "text": "In a 1989 series from before MTA, 12 of 55 perforated teeth were judged hopeless and extracted, and 56% of the teeth in the primary treatment group succeeded.",
    "number": "12 of 55 extracted; 56% success",
    "quote": "twelve perforations showed a size and location hopeless for repair; the teeth were therefore extracted. [...] The overall success rate in the primary treatment group of teeth was 56 per cent while 36 per cent became failures.",
    "where": "Abstract",
    "source": "s4",
    "population": "55 perforated teeth, mean recall 3 years 5 months; 28 repaired through the canal with gutta-percha and Kloro-percha, 8 with combined canal and surgical repair, 3 by surgery alone",
-   "caveat": "Abstract only. Do not call this an amalgam study: the orthograde repairs were gutta-percha with Kloro-percha N-phi. The abstract does not state the denominator for 56%; 22 of the 39 repaired teeth fits the arithmetic, but that is an inference. The surgical repair material is not stated. The same abstract reports 92% success for combined orthograde and surgical repair, so the old results were not uniformly poor. Different criteria and era, so not a head-to-head comparison with c1.",
+   "caveat": "Abstract only. Do not call this an amalgam study: the orthograde repairs were gutta-percha with Kloro-percha N-phi. The abstract does not state the denominator for 56%; 22 of the 39 repaired teeth fits the arithmetic, but that is an inference. The surgical repair material is not stated. The same abstract reports 92% success for combined orthograde and surgical repair, so the old results were not uniformly poor. Not comparable with c1: this series counts the teeth that were given up on, c1 does not, and the criteria and era differ.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: 12 extracted, 56% success, 36% failure, 92% for combined repair. The five groups add up to 55, and 22/39 and 14/39 do reproduce 56% and 36%. Reworded so it no longer implies MTA explains the change."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results",
    "source": "s2",
    "population": "17 clinical studies published 1950 to mid-2014, 12 suitable for meta-analysis",
-   "caveat": "Abstract only. A Dental Elf appraisal (nationalelfservice.net) notes that only 6 of the 17 studies were prospective, none were randomized, and the authors did not assess risk of bias. It also reports a lesion beside the hole as unfavorable (odds ratio 2.57 for no lesion), which the 2026 review (c7) did not confirm.",
+   "caveat": "Abstract only. A Dental Elf appraisal (nationalelfservice.net) says the overall figure pooled 10 studies and the MTA figure 5, that only 6 of the 17 studies were prospective and none randomized, and that the authors did not assess risk of bias. It also reports better odds with no lesion beside the hole (OR 2.57, 95% CI 1.15-5.75), which the 2026 review (c7) did not confirm, and better odds in maxillary teeth (OR 2.33, 1.11-4.87), which the 2026 review did confirm (OR 2.31).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed. The Dental Elf page was opened and supports 6 prospective studies, no randomized trials, no risk-of-bias assessment and OR 2.57. Added its study counts and the maxillary finding."
   },
   {
    "id": "c4",
@@ -52,12 +52,12 @@
    "population": "64 teeth repaired from inside the canal with MTA between 2000 and 2012, one university clinic",
    "caveat": "Abstract only. Titled 'long-term results', but the median is 27.5 months. The first phase (Mente 2010, PMID 20113776) also reported 86%, 18 of 21 teeth; the 2014 paper describes itself as a follow-on with a larger sample, so do not count them as two independent results. No prognostic factor held up in the multivariate analysis.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: 64 teeth, 85% recall, 86% healed, median 27.5 months, nothing significant in the multivariate model. The 2010 report (18 of 21, 86%) also confirmed."
   },
   {
    "id": "c5",
-   "text": "In the longest cohort, 93% of MTA repairs had healed by 2 years, but the estimated chance that a healed repair had relapsed was 6% at 5 years, 30% at 10 years and 62% at 14 years.",
+   "text": "In the longest repair cohort found, 93% of MTA repairs had healed by 2 years, but the estimated chance that a healed repair had relapsed was 6% at 5 years, 30% at 10 years and 62% at 14 years.",
    "number": "115 of 124 healed (93%); relapse 6%, 30%, 62% (95% CI 46-73%) at 5, 10, 14 years",
    "quote": "Considering the 115 teeth healed by the second year follow-up visit, perforations recurred in 48 teeth during the 14-year follow-up with the estimated probability of reversal at 5, 10, and 14 years of 6% (95% CI, 2-10%), 30% (95%CI, 20-38%) and 62% (95% CI,46-73%), respectively",
    "where": "Results, 'Predictive factors for risk of reversal in healed lesions'; Abstract; Table 1 for 115 (93)",
@@ -65,8 +65,8 @@
    "population": "124 patients with one perforation each, treated 1999 to 2009 by one experienced operator in Milan; median follow-up 12 years",
    "caveat": "Read in the accepted-manuscript version. 62% is a time-to-event estimate; the raw count is 48 of 115, and only 30% of patients were still followed at 14 years. 'Reversal' means any of: clinical signs or symptoms, loss of function, periradicular periodontitis, radiolucency at the site or resorption. It does NOT mean the tooth was extracted, and it was not compared with root-filled teeth that were never perforated.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read in the full accepted manuscript. 115/124, the three probabilities with CIs, 48 recurrences, 30% still followed at 14 years, median 12 years (IQR 10-16) and one operator are all there. No correction or retraction found. No tooth-loss figure is reported."
   },
   {
    "id": "c6",
@@ -78,8 +78,8 @@
    "population": "110 patients of the same Milan cohort, analyses at 8 years",
    "caveat": "Abstract only. Pair with c5: the 2022 abstract concludes that the risk of reversal, 'initially relatively low, vastly increases over time.' The change is longer follow-up of one cohort (110 patients analyzed in 2016, 124 in 2022), not a contradiction between two teams.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: 110 patients, 101 judged healing, analyses at 8 years, conclusion quoted exactly. The 2022 paper says itself that failures stayed low up to 8 years and rose after that, so the two reports fit together."
   },
   {
    "id": "c7",
@@ -88,11 +88,11 @@
    "quote": "Smaller perforations (≤3 mm) were associated with higher odds of a favorable outcome than larger defects (odds ratio = 2.69; 95% CI: 1.29-5.59; P = .008) [...] Tooth type, perforation location, gender, preoperative radiolucency, and preoperative signs and symptoms were not significantly associated with favorable outcomes.",
    "where": "Abstract, Results",
    "source": "s1",
-   "population": "7 pooled observational studies, 2000 to 2026",
-   "caveat": "Abstract only. 'Not significant' in a few small studies is not proof that location does not matter, and the abstract does not say how location was defined (root third, or level relative to the crestal bone). An odds ratio of 2.69 is not '2.7 times as likely'. Association, not causation.",
+   "population": "Observational studies published 2000 to 2026; 7 were pooled overall, and the abstract does not say how many contributed to the size or location analyses",
+   "caveat": "Abstract only. 'Not significant' in a few small studies is not proof that location does not matter, and the abstract does not say how location was defined (root third, or level relative to the crestal bone). The lesion finding is contested: the 2015 meta-analysis (c3) and the 90-tooth practice series (c11) both found worse healing with a lesion at the perforation. An odds ratio of 2.69 is not '2.7 times as likely'. Association, not causation. Maxillary teeth also did better (OR 2.31, 95% CI 1.12-4.75).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: OR 2.69 (1.29-5.59), P = .008, and the list of non-significant factors. Added two disagreeing human sources on the lesion, and corrected the population line: the abstract does not say how many studies fed each factor analysis."
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Results, 'Predictive factors for risk of reversal'; counts and hazard ratios in Table 2",
    "source": "s3",
    "population": "115 healed teeth in the Milan cohort",
-   "caveat": "Hazard ratios are adjusted (95% CI 2.3-7.4 for size, 1.8-6.0 for probing). Methods define positive probing as 4 mm or more; the Results sentence says >4 mm. Association in one single-operator cohort.",
+   "caveat": "Hazard ratios are adjusted (95% CI 2.3-7.4 for size, 1.8-6.0 for probing). Small holes are not safe: the adjusted chance of staying free of relapse at 14 years was 49.4% (46.5-53.5%) for smaller holes and 11.5% (9.6-12.8%) for holes over 3 mm. Methods define positive probing as 4 mm or more; the Results sentence says >4 mm. Association in one single-operator cohort.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text confirmed: counts, HRs and CIs in Table 2. Added the size-specific 14-year estimates, because the claim alone could suggest that small holes are safe."
   },
   {
    "id": "c9",
@@ -115,23 +115,23 @@
    "where": "Table 2, Perforation site rows; Results: 'Overall, there was no evident association between the perforation site and healing (p=0.2)'",
    "source": "s3",
    "population": "115 healed teeth in the Milan cohort",
-   "caveat": "The paper sorts by root third, not by distance to the crestal bone, so it does not refute the crestal-zone teaching. The abstract lists site, size and gender as linked to early non-healing, but the full-text Table 1 shows only probing was significant (P = 0.003; site 0.2, size 0.17). Trust the table. A smaller series of 50 repairs (Pontius 2013, PMID 24139253, abstract) did find location significant.",
+   "caveat": "Only 4 of the 124 perforations were apical, so this is really upper against middle third. The paper sorts by root third, not by distance to the crestal bone, so it does not refute the crestal-zone teaching. The confidence interval (0.5 to 1.9) leaves room for a real difference. The abstract lists site, size and gender as linked to early non-healing, but the full-text Table 1 shows only probing was significant (P = 0.003; site 0.2, size 0.17, gender 1). Trust the table. A smaller series of 50 repairs (Pontius 2013, PMID 24139253, abstract) did find location significant.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 2 and the Results text confirmed. Added that only 4 of 124 perforations were apical, so 'deeper' here means the middle third."
   },
   {
    "id": "c10",
-   "text": "The American Association of Endodontists decision guide rates a perforation favorable when it is small and repaired immediately, and unfavorable when a furcal or crestal hole communicates with the sulcus and has a probing defect with bone loss.",
+   "text": "The American Association of Endodontists decision guide grades location, time and size separately: a furcal hole with no opening to the sulcus and no bone defect is 'questionable', and one that opens to the sulcus with a probing defect and bone loss is 'unfavorable'. Immediate repair and a small hole count as favorable.",
    "number": null,
-   "quote": "Apical, crestal or furcal with sulcular communication and a probing defect with osseous destruction",
-   "where": "p. 11, Perforations: Treatment Considerations/Prognosis, Location row, Unfavorable column. Time of Repair row: Favorable 'Immediate repair'; Questionable 'Delayed repair'. Size row: Favorable 'Small (relative to tooth and location)'; Unfavorable 'Large'",
+   "quote": "Mid-root or furcal with no sulcular communication or osseous defect [Questionable] [...] Apical, crestal or furcal with sulcular communication and a probing defect with osseous destruction [Unfavorable]",
+   "where": "p. 11, Perforations: Treatment Considerations/Prognosis, Location row. Time of Repair row: Favorable 'Immediate repair'; Questionable 'Delayed repair'; Unfavorable 'No repair or gross extrusion of the repair materials'. Size row: Favorable 'Small (relative to tooth and location)'; Questionable 'Medium'; Unfavorable 'Large'",
    "source": "s7",
    "population": "Expert guidance, any perforated tooth",
-   "caveat": "A chairside guide, not a graded guideline, and it cites no evidence on that page. A furcal hole WITHOUT sulcular communication or an osseous defect is listed as 'Questionable', not favorable. The ESE S3 guideline (2023) makes no recommendation on perforation repair that I could find.",
+   "caveat": "A chairside guide, not a graded guideline, and it cites no evidence on that page. 'Favorable' for location is reserved for an apical hole with no sulcular communication or osseous defect. The ESE S3 guideline (Duncan 2023, full text searched) makes no recommendation on perforation repair; it mentions root perforations only as an exclusion.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Page 11 of the PDF read directly. The guide grades location, time and size in separate rows; the old wording merged them and implied that a small, promptly sealed furcal hole is 'favorable', when its location row says 'Questionable'. Claim reworded. ESE S3 full text searched: the only mention of perforation is as an exclusion in one review question."
   },
   {
    "id": "c11",
@@ -141,10 +141,10 @@
    "where": "Abstract, Results",
    "source": "s8",
    "population": "90 of 128 eligible teeth recalled (70.3%), endodontic practice, mean follow-up 3.4 years",
-   "caveat": "Abstract only, retrospective, and the abstract gives no percentage for the open-to-mouth subgroup. This is the best human support I found for 'contamination matters'.",
+   "caveat": "Abstract only, retrospective, and the abstract gives no percentage for the open-to-mouth subgroup. The same abstract also found a lower healing rate when a lesion was already present at the perforation, against c7. This is the best human support found for 'contamination matters'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed: 66 of 90 (73.3%), recall 70.3%, mean 3.4 years, lowest success with oral communication. Added the lesion finding, which the file had left out."
   },
   {
    "id": "c12",
@@ -154,36 +154,36 @@
    "where": "Abstract",
    "source": "s9",
    "population": "Animal study: furcations of 28 mandibular premolars in 7 dogs, histology at 4 months",
-   "caveat": "ANIMAL data, must be labeled. This is the source for the amalgam story; I found no human cohort giving a success rate for amalgam alone. Tiny groups, so read immediate versus delayed as a direction. A second dog study agrees that lateral perforations left open 7 days healed worse, and that a calcium hydroxide dressing did not make up for it (Holland 2007, J Endod, PMID 17889688, abstract). Do not cite the 2018 dog study of immediate versus delayed furcal repair (Alsulaimani, PMID 29680721): it was RETRACTED (notice PMID 30477671).",
+   "caveat": "ANIMAL data, must be labeled. This is the source for the amalgam story. A human recall study of perforations repaired with amalgam and gutta-percha does exist (Benenati 1986, J Endod 12:161-6, PMID 3461104), but it has no abstract and could not be read, so give no human amalgam figure. Tiny groups, so read immediate versus delayed as a direction. A second dog study agrees that lateral perforations left open 7 days healed worse, and that a calcium hydroxide dressing did not make up for it (Holland 2007, J Endod, PMID 17889688, abstract). Do not cite the 2018 dog study of immediate versus delayed furcal repair (Alsulaimani, PMID 29680721): it was RETRACTED (notice PMID 30477671).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed, all counts correct. Holland 2007 and the Alsulaimani retraction (notice PMID 30477671) also confirmed on PubMed. Corrected the statement that no human amalgam series exists."
   },
   {
    "id": "c13",
-   "text": "Evidence against 'too late to save': in a series of old, infected perforations sealed with Biodentine in one visit, 48 of 51 teeth were classed as healed.",
+   "text": "Evidence against 'too late to save': in a series of infected perforations left unrepaired for at least 6 months, then sealed with Biodentine in one visit, 48 of 51 teeth were classed as healed.",
    "number": "48 of 51 (94%)",
    "quote": "Of 51 examined teeth, 48 (94%) were classified as healed. The time, the size and the location of the perforations did not have a significant effect on the outcome.",
-   "where": "Abstract, Results",
+   "where": "Abstract, Results; Table 1; Case selection ('Time lapse between perforation injury and its repair was 6 months or more')",
    "source": "s10",
-   "population": "51 patients with old infected iatrogenic perforations, 18 to 64 months of follow-up, supervised students and an endodontist using a microscope",
-   "caveat": "Abstract only (read through OpenAlex; the publisher and repository copies would not open). Uncontrolled retrospective case series, small, medium-term. Three failures are too few to test any prognostic factor. Use it to say delay is not automatic extraction, never to say delay is harmless.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "population": "51 patients with old infected iatrogenic perforations; all seen at 18 months, 18 to 64 months of follow-up; supervised students and an endodontist using a microscope",
+   "caveat": "Uncontrolled retrospective case series, small, medium-term, one department. The comparison by time was 6 to 12 months against more than 12 months; there were no fresh perforations, so it cannot show that delay is harmless. Crestal holes healed in 23 of 24 and teeth with furcation involvement in 10 of 11, but three failures in total are too few to test any prognostic factor. Use it to say delay is not automatic extraction, never to say delay does not matter.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Full text opened from the HAL repository, so level raised to fulltext. 48 of 51 confirmed. Key correction: 'time had no effect' compares 6 to 12 months with over 12 months, not fresh with old, so it says nothing about the benefit of immediate repair."
   },
   {
    "id": "c14",
-   "text": "For holes in the furcation itself the human evidence is thin: one case series of 10 teeth repaired with MTA, 9 of them followed to 5 years and all 9 successful.",
+   "text": "For holes in the furcation itself the human evidence is thin: in a 10-tooth series repaired with MTA, the 9 teeth that could be followed to 5 years were all successful.",
    "number": "9 of 10 teeth, 5 years",
    "quote": "After 5 years, the absence of periradicular radiolucent lesions, pain. and swelling along with functional tooth stability indicated a successful outcome of sealing perforations in 9 out of 10 teeth. One patient dropped out of the study after the 1-year follow-up and could not be contacted for further recalls.",
    "where": "Abstract",
    "source": "s11",
    "population": "10 selected furcal perforations, University of Florence",
-   "caveat": "Abstract only. Selected cases, no control. The tenth tooth was lost to follow-up, not a recorded failure. Useful to show that the pooled figures are not furcation figures.",
+   "caveat": "Abstract only. Selected cases, no control. The tenth tooth was lost to follow-up, not a recorded failure. A larger furcal series is much shorter and weaker: Nazeer 2024 (Cureus, PMID 38425600, full text) reported 'efficacy' in 61 of 76 (80%) mandibular molars at 6 months, without a clear outcome definition, and left out teeth with endo-perio lesions. Useful to show that the pooled figures are not furcation figures.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract confirmed. The original wording ('one case series') was wrong: other furcal series exist, including Nazeer 2024 with 76 teeth, read in full. Claim reworded and the other series added to the caveat."
   },
   {
    "id": "c15",
@@ -193,10 +193,49 @@
    "where": "Materials and Methods, 'Treatment of perforations'",
    "source": "s3",
    "population": "Protocol used in all 124 teeth, with loupes or a microscope, done the same day the perforation occurred",
-   "caveat": "One operator's protocol, not a tested comparison. No step has been shown in a trial to change the outcome. The wait applied to a slow-setting MTA. The group also irrigated with 5% sodium hypochlorite for 1 minute, which not everyone accepts: a Compendium roundtable (2016;37(4):228, Bahcall) advises that 'anesthetic solution or sterile saline should be used as an irrigant instead of sodium hypochlorite.' That is expert opinion against one group's protocol, so do not script an irrigant as settled. In 26 hypochlorite accidents, 'iatrogenic perforations were detected in 19.23% of the cases' (Cho-Kee 2025, J Endod, PMID 40482705, abstract).",
+   "caveat": "One operator's protocol, not a tested comparison. No step has been shown in a trial to change the outcome. The wait applied to a slow-setting MTA. The group also irrigated with 5% sodium hypochlorite for 1 minute, as did other series (Pace 2008; Mancino 2018 at 6%; Nazeer 2024 at 1%). Not everyone accepts this: a Compendium roundtable (2016;37(4):228, Bahcall), discussing holes that cannot be seen directly, advises that 'anesthetic solution or sterile saline should be used as an irrigant instead of sodium hypochlorite.' That is expert opinion against published protocols, so do not script an irrigant as settled. In 26 hypochlorite accidents, 'iatrogenic perforations were detected in 19.23% of the cases' (Cho-Kee 2025, J Endod, PMID 40482705, abstract).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text confirmed, including same-day treatment, loupes or microscope, 5% NaOCl for 1 minute and the 48 to 72 hour wait. The Compendium quote and Cho-Kee abstract were also opened and match. Added the context of the Compendium sentence and the other series that used hypochlorite."
+  },
+  {
+   "id": "c16",
+   "text": "In a prospective London cohort of 1,617 root-treated teeth, a perforation before or during treatment went with about 3.7 times the hazard of losing the tooth, yet most perforated teeth were still there at follow-up of up to 4 years.",
+   "number": "HR 3.7 (95% CI 1.6-8.4); extracted: 12.9% of 31 and 20.0% of 10 teeth perforated during treatment, against 4.3% and 4.5% of the rest",
+   "quote": "The presence of pre- or intra-operative perforation increased tooth loss by nearly 300% (HR = 3.7; P = 0.002).",
+   "where": "Results, p. 621; Table 9 model 1 (3.68, 95% CI 1.62-8.35) and model 2 (3.77, 1.65-8.60); Table 5, Perforation rows for the percentages",
+   "source": "s12",
+   "population": "759 primary and 858 secondary root canal treatments by endodontic postgraduate students, 1997 to 2005, annual follow-up for 2 to 4 years; outcome was extraction",
+   "caveat": "Few events: the percentages work out to 4 of 31 and 2 of 10 teeth (verifier's arithmetic), or 6 of 41 lost, so the interval is wide. Only teeth whose treatment was finished and restored were included, so any tooth extracted when the hole was made is missing. The hazard ratio covers mid-root and coronal perforations only. The paper does not say how the holes were repaired. Association, not causation. A hazard ratio is not '3.7 times as many teeth lost'.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier: this is the direct answer to 'is the tooth lost?' and was missing. Read in the full PDF hosted by the AAE; both tables and the sentence checked."
+  },
+  {
+   "id": "c17",
+   "text": "When teeth were retreated in the Toronto study, 56% of those with an existing perforation healed, against 87% of those without one.",
+   "number": "56% vs 87% healed; OR 4.01 (95% CI 1.28-12.62)",
+   "quote": "perforation (OR, 4.01; CI, 1.28-12.62; healed: absent, 87%; present, 56%)",
+   "where": "Abstract",
+   "source": "s13",
+   "population": "229 teeth examined 4 to 6 years after orthograde retreatment, phases 1 to 4 pooled",
+   "caveat": "Abstract only. These are old perforations in teeth already needing retreatment, not a fresh hole sealed the same day. The abstract does not give the number of perforated teeth or the repair material, and recall was low (41%). The earlier report of phases 1 and 2 (Farzaneh 2004, PMID 15329565) gave 42% against 89%; those teeth are inside this pooled figure, so do not count them twice. Association, not causation.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier: a comparison with unperforated teeth, which the file said did not exist. Both abstracts read on PubMed."
+  },
+  {
+   "id": "c18",
+   "text": "A 2026 computer model comparing the options for a perforated molar estimated that repairing it keeps the tooth longer than an implant would last: about 49 years against 44, and 53 with no perforation.",
+   "number": "49.4 vs 44.0 years (52.9 without perforation)",
+   "quote": "The cumulative retention time after RCT without perforation was 52.9 years [...] Perforation repair resulted in a longer retention time of 49.4 years but was also more costly (3485.94 EUR) compared to extraction and implant placement, which yielded a retention time of 44.0 years at a cost of 2813.46 EUR.",
+   "where": "Abstract, Results",
+   "source": "s14",
+   "population": "Simulated molar perforated during root canal treatment in a 25-year-old, German fees",
+   "caveat": "Abstract only. A Markov SIMULATION, not patients: must be called a model. Transition probabilities came from systematic reviews, and the abstract does not say whether the late relapses in c5 were included, which would shorten the repair arm. The model also charges for follow-up treatment, so these are not trouble-free years.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier: the only repair-versus-extraction comparison found. Abstract read on PubMed; the publisher full text would not open."
   }
  ],
  "sources": [
@@ -269,7 +308,7 @@
   {
    "id": "s7",
    "short": "AAE decision guide",
-   "full": "American Association of Endodontists. Treatment Options for the Compromised Tooth: A Decision Guide (2014 edition), p. 11",
+   "full": "American Association of Endodontists. Treatment Options for the Compromised Tooth: A Decision Guide (2014 guide; the PDF read is marked copyright 2017), p. 11",
    "design": "Society expert guidance, not graded",
    "n": "",
    "followup": "",
@@ -303,12 +342,12 @@
    "id": "s10",
    "short": "Mancino 2018, G Ital Endod",
    "full": "Mancino D, Meyer F, Haikel Y. Improved single visit management of old infected iatrogenic root perforations using Biodentine. Giornale Italiano di Endodonzia 2018;32(1):17-24",
-   "design": "Retrospective case series, no control",
+   "design": "Retrospective case series, no control; open-access full text read",
    "n": "51 teeth",
    "followup": "18 to 64 months",
    "pmid": "",
-   "doi": "10.4081/j.gien.2018.11",
-   "url": "https://doi.org/10.4081/j.gien.2018.11"
+   "doi": "10.1016/j.gien.2018.05.001",
+   "url": "https://hal.science/hal-03471697"
   },
   {
    "id": "s11",
@@ -320,25 +359,63 @@
    "pmid": "18718380",
    "doi": "10.1016/j.joen.2008.05.019",
    "url": "https://doi.org/10.1016/j.joen.2008.05.019"
+  },
+  {
+   "id": "s12",
+   "short": "Ng 2011, Int Endod J",
+   "full": "Ng Y-L, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival. Int Endod J 2011;44(7):610-25",
+   "design": "Prospective cohort, multivariable Cox regression; read in full",
+   "n": "1,617 teeth (759 primary, 858 secondary)",
+   "followup": "2 to 4 years",
+   "pmid": "21366627",
+   "doi": "10.1111/j.1365-2591.2011.01873.x",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2017/07/ngnonsurgicaloutcomestoothsurvival.pdf"
+  },
+  {
+   "id": "s13",
+   "short": "de Chevigny 2008, J Endod (Toronto study)",
+   "full": "de Chevigny C, Dao TT, Basrani BR, Marquis V, Farzaneh M, Abitbol S, Friedman S. Treatment outcome in endodontics: the Toronto study--phases 3 and 4: orthograde retreatment. J Endod 2008;34(2):131-7",
+   "design": "Prospective cohort of retreatments",
+   "n": "229 teeth, phases 1 to 4 pooled",
+   "followup": "4 to 6 years",
+   "pmid": "18215667",
+   "doi": "10.1016/j.joen.2007.11.003",
+   "url": "https://doi.org/10.1016/j.joen.2007.11.003"
+  },
+  {
+   "id": "s14",
+   "short": "Benz 2026, Int Endod J (model)",
+   "full": "Benz L, Leontiev W, Schwendicke F, Walter E. Effects of Endodontic Perforations on Tooth Retention and Treatment Costs: A Cost-Effectiveness Analysis. Int Endod J 2026;59(2):215-224",
+   "design": "Markov model, not patient data",
+   "n": "simulated",
+   "followup": "lifetime model",
+   "pmid": "41188638",
+   "doi": "10.1111/iej.70051",
+   "url": "https://doi.org/10.1111/iej.70051"
   }
  ],
  "limits": [
-  "No randomized trial compares repair with extraction, or immediate with delayed repair, in people. Every human outcome figure here comes from cohorts or case series, mostly with specialists or supervised operators and a microscope or loupes.",
-  "The pooled success rates mix holes at every level of the root. The only furcation-only human series found here has 10 teeth (c14).",
-  "'Seal it at once' rests mainly on dog histology and biological reasoning. The 14-year cohort treated every perforation the same day, so it cannot test delay, and the one series of old perforations found here had no comparison group.",
-  "The 14-year relapse figure comes from one cohort, one operator and older MTA, with no unperforated comparison group, and it counts disease, not tooth loss. How many of these teeth were eventually extracted is not reported.",
-  "Long-term results for newer premixed bioceramic putties in perforations were not found; most of the evidence is MTA, with one Biodentine series.",
+  "No randomized trial found compares repair with extraction, or immediate with delayed repair, in people. The one repair-versus-extraction comparison is a computer model (c18). Every human outcome figure here comes from cohorts or case series, mostly with specialists or supervised operators and a microscope or loupes.",
+  "The repair series count only teeth that someone chose to repair. How many perforated teeth are given up on at the start is not known from modern data; in 1989 it was 12 of 55 (c2).",
+  "The pooled success rates mix holes at every level of the root. The furcation-only human series are small or short: 10 teeth to 5 years (c14) and 76 teeth to 6 months.",
+  "'Seal it at once' rests mainly on dog histology and biological reasoning. The 14-year cohort treated every perforation the same day, and the series of old perforations had no fresh ones to compare with, so neither can test delay.",
+  "The 14-year relapse figure comes from one cohort, one operator and older MTA, with no unperforated comparison group, and it counts disease, not tooth loss. How many of those teeth were eventually extracted is not reported. The tooth-loss figures in c16 come from another cohort with only up to 4 years of follow-up.",
+  "Newer materials have little perforation-specific follow-up: a 2021 VCU thesis that mixed MTA and premixed putties (24 teeth, 66% healed or healing at 6 to 24 months; abstract at scholarscompass.vcu.edu/etd/6563), one Biodentine series (c13), and a 2026 French multicenter Biodentine study (Guidez, J Dent, PMID 41207457) with 42 perforation repairs whose abstract gives no separate perforation result. A small trial of MTA against bioceramic putty (NCT06976411) was still listed as open.",
   "The 1989 and 2026 results differ in material, magnification, case selection and success criteria, so the improvement cannot be credited to MTA alone. The 2015 meta-analysis did not find the MTA difference significant."
  ],
  "do_not_say": [
-  "'90% of perforated teeth are saved' or 'survive': the outcome was favorable healing at 12 months or more, not tooth survival.",
+  "'90% of perforated teeth are saved' or 'survive': the outcome was favorable healing at 12 months or more, among teeth chosen for repair, not tooth survival.",
   "'62% of repaired teeth are lost by 14 years': it is an estimated relapse of disease among teeth that had healed.",
-  "'Location does not matter' or 'crestal holes do as well as the rest': not significant in small mixed studies is not equivalence, and the AAE guide still lists sulcular communication as unfavorable.",
-  "'MTA has been proven better than amalgam in patients': the direct comparison is in dogs and the laboratory.",
+  "'Location does not matter' or 'crestal holes do as well as the rest': not significant in small mixed studies is not equivalence, and the AAE guide lists a furcal hole as questionable at best.",
+  "'MTA has been proven better than amalgam in patients': the direct comparison read here is in dogs, and the human amalgam series (Benenati 1986) could not be read.",
   "'Amalgam repairs failed 44% of the time': the 1989 repairs were gutta-percha, and 36% were recorded as failures.",
   "'You have X minutes': no study defines a time window.",
   "'Bioceramic putty lasts longer than MTA': not shown clinically for perforations.",
   "Do not present dog or bench data without saying so, and do not use Alsulaimani 2018 (retracted).",
-  "'Irrigate with bleach' or 'never use bleach' as settled fact: published protocols and expert opinion conflict."
+  "'Irrigate with bleach' or 'never use bleach' as settled fact: published protocols and expert opinion conflict.",
+  "'Small holes are safe': about half of the smaller-hole repairs were also estimated to have relapsed by 14 years.",
+  "'Delay makes no difference' from the Biodentine series: it compared 6 to 12 months with over 12 months, never fresh with old.",
+  "'A perforation makes you lose the tooth' or '3.7 times as many teeth lost': c16 is a hazard ratio built on few extractions, and most perforated teeth were kept.",
+  "'Repaired teeth last 49 years': that is a simulated figure from a cost model (c18), not patients followed for that long."
  ]
 }
