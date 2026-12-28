@@ -1,7 +1,7 @@
 {
  "question": "Does passing a small file just through the apical foramen (apical patency) help or harm: does it change post-operative pain, periapical healing, or the amount of debris pushed out of the canal?",
- "bottom_line": "Passing a size 10 file about 1 mm past the working length has not been shown to make root canal patients hurt more overall: a 2024 meta-analysis of 12 randomized trials found less pain on days 1 and 2 with patency (low to moderate certainty), although single trials point in different directions and the difference may be too small to matter to patients. In a large prospective cohort, roots where patency was achieved had about twice the odds of complete periapical healing, but that is an association, and the one randomized trial found on healing (50 teeth, 12 months) saw no difference.",
- "tension": "Three disagreements. (1) Fear against trials: the worry is that a file through the foramen carries infected debris into the periapical tissues and causes pain, yet the pooled randomized trials lean toward less early pain, not more (c2). One 160-patient trial using stainless steel hand files in step-back found more pain with patency (c4), and a 2026 trial in vital teeth found no difference (c5). (2) Cohort against trial on healing: the Eastman cohort of 2,484 roots linked patency to about double the odds of healing (c7), while the only randomized trial found on healing reported 85.0% against 86.4% (c9). The two are not asking the same thing. The cohort compares canals where the clinician could reach patency with canals where they could not, so a blocked or complex canal may be the real problem; the trial assigned whether to keep passing the file, but it was far too small to rule out a useful effect. (3) Teaching has moved without a large healing trial behind it: the share of responding US dental schools teaching patency went from 50% in 1997 to 73% in 2021 (c1). A viewer cares because it is a small step that is repeated, or deliberately avoided, throughout the shaping of a canal.",
+ "bottom_line": "Trials do not show that passing a size 10 file about 1 mm past the working length makes root canal patients hurt more overall. A 2024 systematic review of 12 randomized trials found less pain on days 1 and 2 with patency (low to moderate certainty), but single trials disagree, two of them reported higher pain scores with patency, and the difference may be too small to matter to patients. In a large prospective cohort, roots where patency was achieved had about twice the odds of complete periapical healing, but that is an association. The only published randomized trial found on healing (50 teeth, 12 months) saw no significant difference and was too small to settle it.",
+ "tension": "Three disagreements. (1) Fear against trials: the worry is that a file through the foramen carries infected debris into the periapical tissues and causes pain, yet the pooled randomized trials lean toward less early pain, not more (c2). The single trials do not agree with each other: a 160-patient trial using stainless steel hand files in step-back found more pain with patency (c4), a 60-patient trial using rotary files reported higher average scores but almost the same number of people in pain (c13), and a 2026 trial in vital teeth found no difference (c5). (2) Cohort against trial on healing: the Eastman cohort of 2,484 roots linked patency to about double the odds of healing (c7), while the only published randomized trial found on healing reported 85.0% against 86.4% (c9). The two are not asking the same thing. The cohort compares canals where the clinician could reach patency with canals where they could not, so a blocked or complex canal may be the real problem; the trial assigned whether to keep passing the file, but it was far too small to rule out a useful effect. (3) Teaching has moved without a large healing trial behind it: the share of responding US dental schools teaching patency went from 50% in 1997 to 73% in 2021 (c1). A viewer cares because it is a small step that is repeated, or deliberately avoided, throughout the shaping of a canal.",
  "claims": [
   {
    "id": "c1",
@@ -13,34 +13,34 @@
    "population": "United States dental schools; survey sent to 65 schools, 46 responded (July to September 2021)",
    "caveat": "Self-report by responding schools, not all US schools. 46 of 65 is a 71% response (own arithmetic). The 1997 figure comes from 48 of 53 schools (Cailleteau and Mullaney, J Endod 1997;23:394-6, PMID 9545951: '50% of the schools surveyed teach the concept of patency to their undergraduates or graduates or both'). Teaching something is not evidence that it works.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Opened the PubMed abstracts of both surveys. Quote, 73%, 46 schools and the 1997 figure (48 of 53 schools, 50%) match. 73% is not an exact count of 46 (33 would be 72%, 34 would be 74%), so never convert it to a number of schools."
   },
   {
    "id": "c2",
-   "text": "A 2024 systematic review and meta-analysis of 12 trials found lower pain scores on days 1 and 2, and lower odds of having pain at 24 hours, when patency was maintained.",
+   "text": "A 2024 systematic review of 12 trials found lower pooled pain scores on days 1 and 2, and lower odds of having pain at 24 hours, when patency was maintained.",
    "number": "12 trials; OR 0.59",
    "quote": "Twelve studies were considered eligible for meta-analysis. The mean pain scores on days 1 (mean difference [MD] = -1.69) and 2 (MD = -0.85) differed significantly between the apical patency and non-patency groups. The odds for pain after 24 h were significantly lower (OR 0.59) in the apical patency group than in the non-patency group.",
    "where": "Abstract",
    "source": "s2",
    "population": "People having root canal treatment in permanent teeth, mixed pulp diagnoses; searches to May 2023",
-   "caveat": "The authors grade this 'low-quality evidence' for pain scores and 'moderate evidence' for incidence of pain. The abstract gives no 95% CIs, no heterogeneity value and does not name the pain scale behind the mean differences, so do not say '1.7 points out of 10'. The benefit faded: the commentary (s3) says it 'became non-significant over the remainder of the 7-day monitoring period'. That commentary prints the 24-hour odds ratio as 1.69, which is about 1 divided by 0.59, so it appears to be the same result with the groups reversed; use the review's own 0.59. An earlier 2018 meta-analysis of 4 trials (Abdulrab, J Endod, PMID 30170845) saw less pain with patency but 'the difference was not statistically significant'. The largest single trial read here (Yaylali 2018, 320 molars with necrotic pulps and apical periodontitis, PMID 29370942) favored patency for the first 5 days.",
+   "caveat": "The authors grade this 'low-quality evidence' for pain scores and 'moderate evidence' for incidence of pain. Not all 12 trials feed each number: the commentary (s3) says 'Pain scores were reported within one week by ten studies, but three were excluded from meta-analysis due to methodological issues', so the pain-score pools hold at most 7 trials. It also reports mixed trial quality (4 high, 3 moderate, 5 low) and high heterogeneity. The abstract gives no 95% CIs and does not name the pain scale behind the mean differences, so do not say '1.7 points out of 10'. The benefit faded: s3 says it 'became non-significant over the remainder of the 7-day monitoring period'. That commentary prints the 24-hour odds ratio as 1.69, which is about 1 divided by 0.59, so it appears to be the same result with the groups reversed; use the review's own 0.59. Single trials vary. Yaylali 2018 (320 molars with necrotic pulps and apical periodontitis, PMID 29370942) favored patency for the first 5 days. Yousaf 2021 (240 patients, PMID 34601833; no pain at 24 hours in 65% against 55.83%, p = 0.345) and Arora 2016 (65 analyzed, PMID 25866134; pain in 34% against 52%, P = 0.163) found no significant difference. An earlier 2018 meta-analysis of 4 trials (Abdulrab, PMID 30170845) saw less pain with patency but 'the difference was not statistically significant'. The search ended in May 2023, so c5 and c13 are not in it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract opened in PubMed: 12 studies, MD -1.69 and -0.85, OR 0.59 and the two certainty grades all match. Full text not accessible. Text softened because the pain-score pool cannot be all 12 trials (at most 7, per s3). Newer trials (c5, c13) do not reverse the direction but add disagreement."
   },
   {
    "id": "c3",
-   "text": "The pain benefit may not matter to patients: pain scores in the pooled trials were low, painkiller use did not differ, and a published commentary cautions that a statistically significant difference may not be a clinically important one.",
+   "text": "The pain benefit may not matter to patients: average pain scores in the included trials were low, painkiller use did not differ, and a published commentary cautions that a statistically significant difference may not be a clinically important one.",
    "number": null,
    "quote": "The overall pain scores in the included RCTs were quite low, with a pain score of 2.2 at 12 h, which reduced daily up to seven days, reaching as low as 0.01. [...] A statistically significant difference in pain score may not translate to a clinically important difference.",
    "where": "Commentary section; the abstract adds 'There was no significant difference in analgesic use between groups (OR = 0.82, P = 0.42).'",
    "source": "s3",
    "population": "The 12 trials pooled in s2",
-   "caveat": "This is an expert commentary on s2, not new data. It also raises selection bias (cases without patency may be 'self-selecting' because of complex apical anatomy), and notes that irrigant, instrumentation, number of visits and pre-operative pain were not considered in the analysis. Despite the caution, its practice point still favors patency: 'It does not increase postoperative pain and may help reduce pain within the first 24-48 h.'",
+   "caveat": "This is an expert commentary on s2, not new data. It also raises selection bias (cases without patency may be 'self-selecting' because of complex apical anatomy), and notes that irrigant, instrumentation, number of visits and pre-operative pain were not considered in the analysis. Despite the caution, its practice point still favors patency: 'It does not increase postoperative pain and may help reduce pain within the first 24-48 h.' 'Quite low' describes the average, not every trial: in the 320-molar trial (Yaylali 2018, PMID 29370942) mean scores on a 100-mm scale were 42.90 with patency and 64.46 without at 12 hours, and 37.78 and 65.74 at 24 hours, a gap that could matter to patients.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC11953037). Both quoted sentences, OR 0.82, P = 0.42 and the practice point match. Added the largest trial as a counterexample, because 'quite low' is an average and does not hold for every trial."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results; Table 1 (p = 0.033, 0.036 and 0.031)",
    "source": "s4",
    "population": "Vital and non-vital anterior and posterior teeth without a periapical radiolucency, single and multiple visits, one operator, Nepal",
-   "caveat": "Reported as mean ranks, so the size of the difference in pain points is not given. All canals were shaped with stainless steel K-files in step-back, with a size 10 file passed 1 mm beyond working length after every file. The authors themselves suggest this 'requires more frequent number of filing and recapitulations, increasing the possibility of greater extrusion'. That is their explanation, not something they tested. In the vital/non-vital by visit breakdown only vital teeth on day 1 of multiple-visit treatment reached significance (p = 0.020). Allocation was by a shuffled deck of cards. 18 of 178 enrolled patients were excluded after the start, 4 of them to equalize subgroups.",
+   "caveat": "Reported as mean ranks, so the size of the difference in pain points is not given. All canals were shaped with stainless steel K-files in step-back, with a size 10 file passed 1 mm beyond working length after every file. The authors themselves suggest this 'requires more frequent number of filing and recapitulations, increasing the possibility of greater extrusion'. That is their explanation, not something they tested, and it does not cover c13, where rotary files were used and pain scores were still reported as higher. In the vital/non-vital by visit breakdown only vital teeth on day 1 of multiple-visit treatment reached significance (p = 0.020). Allocation was by a shuffled deck of cards. 18 of 178 enrolled patients were excluded after the start, 4 of them to equalize subgroups.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC8173919). 160 analyzed, p = 0.033, 0.036 and 0.031, the p = 0.020 subgroup, the card-deck allocation and the exclusions (5 dropouts, 9 procedural difficulty, 4 to equalize groups) all match. This is no longer the only trial reporting more pain with patency: see c13."
   },
   {
    "id": "c5",
@@ -63,23 +63,23 @@
    "where": "Abstract, Results; Table 2",
    "source": "s5",
    "population": "Asymptomatic vital single-rooted teeth, one visit, rotary instrumentation, 2.5% NaOCl, single operator, Turkey",
-   "caveat": "A low-risk group, where little pain was expected, so it cannot speak for necrotic or painful teeth or molars. Pain was followed for only 48 hours. In Table 3 the patency counts add up to 39 at several time points although 36 patients were allocated, an unexplained inconsistency. The same table records pre-operative pain scores above 0 in more than half of each group despite the 'asymptomatic' label. Use it as supporting evidence only.",
+   "caveat": "A low-risk group, where little pain was expected, so it cannot speak for necrotic or painful teeth or molars. Pain was followed for only 48 hours. In Table 3 the patency counts add up to 39 at several time points although 36 patients were allocated, an unexplained inconsistency. The same table records pre-operative pain scores above 0 in more than half of each group despite the 'asymptomatic' label. The text says jaw did not differ between groups, but Table 1 shows p = 0.034 (14 against 23 upper teeth). Use it as supporting evidence only.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC12935705). Quote, 72 patients, 36 per group and the 48-hour limit match. Table 3 inconsistency confirmed, and a baseline imbalance by jaw added."
   },
   {
    "id": "c6",
-   "text": "A 2018 systematic review of 5 randomized trials (848 patients) found no flare-ups caused by maintaining patency.",
+   "text": "A 2018 systematic review of 5 randomized trials (848 patients) reported that maintaining patency did not cause flare-ups (0%), a finding its authors rate as low evidence.",
    "number": "848 patients",
    "quote": "Five RCTs that included a total of 848 patients were found eligible and included in the review. [...] The available evidence indicated that maintaining AP (1) did not increase postoperative pain in teeth with nonvital pulp, (2) did not increase postoperative pain in teeth with vital pulp, and (3) did not cause (0%) flare-ups.",
    "where": "Abstract, Results",
    "source": "s6",
    "population": "Randomized trials of patency against no patency, vital and non-vital teeth",
-   "caveat": "The authors rate the flare-up finding 'low evidence'. Flare-ups are uncommon, so 848 patients split across small trials cannot exclude a small increase. No meta-analysis was possible. It predates the 2021 trial that found more pain (c4).",
+   "caveat": "The authors rate the flare-up finding 'low evidence'. Flare-ups are uncommon, so 848 patients split across small trials cannot exclude a small increase. No meta-analysis was possible. Only 1 of the 5 trials was at low risk of bias. It predates both trials that reported higher pain scores with patency (c4, c13); in c13 one patient of 60 had severe pain needing an unscheduled visit, in the patency group.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract opened in PubMed. 5 trials, 848 patients and the 0% flare-up wording match. Risk of bias was 1 low, 1 high, 3 unclear. The authors' 'low evidence' rating moved into the claim text so it cannot be quoted without it."
   },
   {
    "id": "c7",
@@ -88,37 +88,37 @@
    "quote": "During treatment, achieving patency at the canal terminus significantly increased the odds of success by 2-fold (OR 2.22, 95% CI 1.37, 3.59).",
    "where": "Thesis section 3.5.4, p. 187; Table 3.5.29, p. 186 prints the CI as 1.38 to 3.59",
    "source": "s8",
-   "population": "1,170 roots with primary treatment and 1,314 with retreatment, treated by endodontic postgraduate students, followed 2 to 4 years",
-   "caveat": "Association, not cause. The published paper from this cohort (s7, Int Endod J 2011) was read as an abstract only; it lists 'achievement of patency at the canal terminus (P = 0.001)' among the factors that improved healing but prints no odds ratio there. The odds ratio comes from the lead author's open-access PhD thesis on the same cohort, so the journal table may differ slightly. The authors' own 2023 review repeats the size of the effect: 'Achieving technical patency at the canal terminus significantly increased the odds of periapical healing 2-fold (Ng et al., 2011a, 2011b)' (Gulabivala and Ng, Int Endod J 2023, open access at UCL Discovery). 'Twice the odds' is not 'twice as likely to heal': see c8 for the actual rates. In this cohort a size 8 or 10 file was passed passively to 0.5 mm beyond the terminus. A 2024 systematic review (Kuzhanchinathan, PMID 39777384) also says 'two-fold', but it did no meta-analysis and the figure appears to come from this same cohort, the only large study it included, so it is not independent confirmation.",
+   "population": "1,170 roots with primary treatment and 1,314 with retreatment, treated by postgraduate students or staff in the Unit of Endodontology, followed 2 to 4 years",
+   "caveat": "Association, not cause. The published paper from this cohort (s7, Int Endod J 2011) was read as an abstract only; it lists 'achievement of patency at the canal terminus (P = 0.001)' among the factors that improved healing but prints no odds ratio there. The odds ratio comes from the lead author's open-access PhD thesis on the same cohort, so the journal table may differ slightly. The authors' own 2023 review repeats the size of the effect: 'Achieving technical patency at the canal terminus significantly increased the odds of periapical healing 2-fold (Ng et al., 2011a, 2011b)' (Gulabivala and Ng, Int Endod J 2023, doi 10.1111/iej.13897). 'Twice the odds' is not 'twice as likely to heal': see c8 for the actual rates. In this cohort a size 8 or 10 file was passed passively to 0.5 mm beyond the terminus. A 2024 systematic review (Kuzhanchinathan, PMID 39777384) also says 'two-fold', but it did no meta-analysis and that figure traces back to this same cohort, so it is not independent confirmation. Independent observational studies point the same way but share the same weakness: Eliyas 2024 (646 teeth, retrospective, PMID 38888078, abstract: 'When patency filing was reported as being carried out, complete radiographic healing was more likely') and Serefoglu 2021 (103 retreated lower first molars, PMID 34516682, abstract: success was lower when the root filling was 'more than 2 mm short of the radiographic apex in teeth where apical patency was not established', p = .023). Tooth survival in the same Eastman program (Ng 2011 part 2, 1,617 teeth, PMID 21366627): 'Patency at the apical terminus reduced tooth loss (HR = 0.3; P < 0.01) within the first 22 months after treatment but had no significant effect on tooth survival beyond 22 months.'",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Thesis PDF opened. The sentence on p. 187 (CI 1.37 to 3.59) and Table 3.5.29 on p. 186 (1.38 to 3.59) both seen, and the 2023 review quote seen in the UCL copy. Corrected two errors: the operators were postgraduate students or staff, and the Eastman cohort was not the only large study in the 2024 review (it also included the 1,617-tooth survival paper from the same program). Added two independent observational studies and the survival result."
   },
   {
    "id": "c8",
-   "text": "The healing gap was clearest in retreatment: 81.9% of roots healed with patency and 69.6% without. In first-time treatment the gap was smaller (83.3% against 76.3%) and could have been chance.",
+   "text": "The healing gap was clearest in retreatment: 81.9% of roots healed with patency and 69.6% without. In first-time treatment the gap was smaller (83.3% against 76.3%) and not statistically significant.",
    "number": "82% vs 70% (retreatment)",
    "quote": "Patent at apical terminus No 76 76.3 1 184 69.6 1 yes 1094 83.3 1.54 (0.89, 2.68) 1130 81.9 1.97 (1.39, 2.80)",
    "where": "Thesis Table 3.5.15, p. 172 (columns: primary roots, success %, unadjusted OR and 95% CI; then retreatment roots, success %, unadjusted OR and 95% CI)",
    "source": "s8",
    "population": "Same cohort as c7. Not patent: 76 primary roots and 184 retreatment roots",
-   "caveat": "The thesis states that the effect 'was only significant at the 5% level for secondary root canal treatment cases', and it stayed that way after adjusting for periapical status (primary OR 1.68, 95% CI 0.81 to 3.45; retreatment OR 2.37, 95% CI 1.64 to 3.44; Table 3.5.16). The comparison is canals that could be made patent against canals that could not, so blockage, ledges, separated instruments and calcification are mixed into the result. Most roots healed even without patency. A 2025 UK specialist-practice cohort of 289 necrotic teeth with lesions found no detectable link (failure 5.1% with patency, 7.7% without, p = 0.7), but only 13 teeth were not patent (Ferrandez 2025, Eur Endod J, PMID 41685850, Table 3).",
+   "caveat": "The thesis states that the effect 'was only significant at the 5% level for secondary root canal treatment cases', and it stayed that way after adjusting for periapical status (primary OR 1.68, 95% CI 0.81 to 3.45; retreatment OR 2.37, 95% CI 1.64 to 3.44; Table 3.5.16). Do not read this as proof that patency matters only in retreatment: just 76 primary roots were not patent, and the thesis discussion (p. 229) says the study 'did not find any difference in the effects of these two factors on the success of the two treatments (primary and secondary)', patency being one of the two. The comparison is canals that could be made patent against canals that could not, so blockage, ledges, separated instruments and calcification are mixed into the result. Most roots healed even without patency. A 2025 UK specialist-practice cohort of 289 necrotic teeth with lesions found no detectable link (failure 5.1% with patency, 7.7% without, p = 0.7), but only 13 teeth were not patent (Ferrandez 2025, Eur Endod J, PMID 41685850, Table 3).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Thesis Tables 3.5.15 and 3.5.16 opened; every rate, count, OR and CI matches. Ferrandez 2025 figures confirmed in full text (PMC12686870). Added the thesis's own statement that the effect did not differ between primary treatment and retreatment, because the claim could otherwise be read as a retreatment-only effect."
   },
   {
    "id": "c9",
-   "text": "The one randomized trial found on healing saw no difference at 12 months: 85.0% success with patency and 86.4% without.",
+   "text": "The only published randomized trial found on healing saw no significant difference at 12 months: 85.0% success with patency and 86.4% without.",
    "number": "85% vs 86%",
    "quote": "Seventeen teeth in the patency group (85.0%) and 19 teeth in the nonpatency group (86.4%) were classified as being successfully treated (P = .900).",
    "where": "Abstract, Results",
    "source": "s9",
    "population": "50 mature teeth with necrotic pulps and periapical lesions, 25 per group, followed 12 months",
-   "caveat": "Too small to settle the question. The percentages imply that 20 and 22 teeth were assessed, so 8 of 50 were lost (own arithmetic), and a rough 95% CI on the difference runs from about 23 points worse to 20 points better with patency (own calculation, not in the paper). 'No difference found' is not 'no difference exists'. Twelve months is early for full healing. The 2024 systematic review (PMID 39777384) also identified this as the only randomized trial among its 5 included studies.",
+   "caveat": "Too small to settle the question. The percentages imply that 20 and 22 teeth were assessed, so 8 of 50 were lost (own arithmetic), and a rough 95% CI on the difference runs from about 23 points worse to 20 points better with patency (own calculation, not in the paper). 'No difference found' is not 'no difference exists'. Twelve months is early for full healing. The 2024 systematic review (PMID 39777384) also identified this as the only randomized trial among its 5 included studies. It is not the only trial done: a second randomized trial of patency and 12-month healing (NCT03454815, PGIDS Rohtak, 65 enrolled, completed November 2014) has no posted results and no publication was found, so unpublished data may exist.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract opened in PubMed; quote and P = .900 match. Recalculated: 17 of 20 and 19 of 22, 8 of 50 lost, 95% CI on the difference about -23 to +20 points. 'The one randomized trial' changed to 'the only published randomized trial found' because the registry shows a second, unpublished one."
   },
   {
    "id": "c10",
@@ -128,23 +128,23 @@
    "where": "Abstract (group I = patency, II = no patency; M = manual files, PT = ProTaper)",
    "source": "s10",
    "population": "Extracted human mandibular incisors, retreatment, 10 teeth per group",
-   "caveat": "Laboratory study with no periapical tissue or back pressure, weighing old filling material, not infected debris. Only 10 teeth per group. With manual files the patency group averaged about twice as much (0.95 against 0.47 mg), which was not significant but is not reassuring either. The same study collected extra debris whenever the foramen itself was cleaned with size 15 to 25 files. According to the open-access full text on SciELO, a size 15 file was used for patency, larger than the size 10 in the pain trials. Debris risk is therefore unproven in both directions.",
+   "caveat": "Laboratory study with no periapical tissue or back pressure, weighing old filling material, not infected debris. Only 10 teeth per group. With manual files the patency group averaged about twice as much (0.95 against 0.47 mg), which was not significant but is not reassuring either. The same study collected extra debris whenever the foramen itself was cleaned with size 15 to 25 files. A second lab study of retreatment (80 extracted premolars, 2022, PMID 36589768) also concluded 'Apical patency did not affect the debris extrusion', although its own Table 4 lists p = 0.038 for patency. Debris risk is therefore unproven in both directions.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract opened in PubMed; all four means and the p value match. The SciELO full text returned a bot-check page that was not bypassed, so the sentence saying a size 15 patency file was used could not be confirmed and was removed. Added a second lab study with a similar conclusion, read in full (PMC9797296)."
   },
   {
    "id": "c11",
-   "text": "Why it is taught: in a randomized study in patients, more large canals had irrigant in the last 2 mm when a size 10 patency file was used.",
+   "text": "One reason given for it: in a randomized study in patients, more large canals had irrigant in the last 2 mm when a size 10 patency file was used.",
    "number": "last 2 mm",
    "quote": "There were significantly more canals with irrigant in the apical 2 mm when apical patency was maintained with a no. 10- Kfile 1 mm beyond the WL than when apical patency was not maintained throughout the cleaning and shaping procedures (P = .04).",
    "where": "Abstract, Results",
    "source": "s11",
    "population": "43 large human root canals in vivo, imaged with a radiopaque irrigant",
-   "caveat": "A surrogate outcome: where irrigant reached on a radiograph, not healing or pain. Large canals only. The abstract gives no percentages.",
+   "caveat": "A surrogate outcome: where irrigant reached on a radiograph, not healing or pain. Large canals only, 22 with patency and 21 without. The abstract gives no percentages.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract opened in PubMed; quote, 43 canals and P = .04 match. 'Why it is taught' was an interpretation the paper does not support, so it was reworded."
   },
   {
    "id": "c12",
@@ -154,10 +154,23 @@
    "where": "Abstract, Results",
    "source": "s12",
    "population": "Asymptomatic necrotic mature teeth treated in one visit; enlargement groups were shaped to 0.0 mm from the major foramen, controls to 1 mm short",
-   "caveat": "Low certainty with very high inconsistency (I2 = 92.3%). It studied foraminal enlargement, not patency files, so it supports the distinction and does not show harm from patency. The authors describe the extra pain as transient. The 24-hour and 48-hour results taken alone were not significant.",
+   "caveat": "Low certainty with very high inconsistency (I2 = 92.3%). It studied foraminal enlargement, not patency files, so it supports the distinction and does not show harm from patency. The authors describe the extra pain as transient. The 24-hour (SMD 1.23, 95% CI -0.03 to 2.50) and 48-hour (2.68, -0.94 to 6.31) results taken alone were not significant; the 12-hour and 72-hour results were.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read (PMC13869813). 6 trials, 426 teeth, SMD 1.02 (0.24 to 1.80), I2 92.3% and the low certainty rating match. The comparison is working length at 0.0 mm against 1 mm short, not a patency file."
+  },
+  {
+   "id": "c13",
+   "text": "More evidence against: a 2025 randomized trial of 60 patients, all with necrotic pulps and apical periodontitis but no symptoms, found about the same number of people in pain with and without patency (11 of 30 against 10 of 30), but reported higher average pain scores with patency over the first five days.",
+   "number": "11 of 30 vs 10 of 30",
+   "quote": "Overall, 21 (35%) patients experienced post-operative pain, with similar incidence between AP (n=11, 36.6%) and NAP (n=10; 33.3%) groups (p =0.787). Overall, the AP group exhibited significantly higher mean pain scores during the first five days (P <0.05), with a greater proportion of patients requiring analgesics (16.7% vs. 10%) compared to the NAP group.",
+   "where": "Abstract, Results; Tables II and III",
+   "source": "s13",
+   "population": "Asymptomatic premolars and molars with necrotic pulp and apical periodontitis, rotary files (ProTaper Universal), size 10 K-file 1 mm beyond working length, 30 per group, one dental college in Peshawar, Pakistan",
+   "caveat": "The incidence result is the safe one to quote. The gap in average scores was small (24 hours: 1.33 against 0.93 on a 0 to 10 scale) and its significance does not reproduce: from the means and standard deviations printed in Table III, a standard t-test gives about p = 0.33 at 24 hours and p = 0.19 on day 2, not the 0.000 the paper prints (own calculation). The same goes for painkillers: 5 of 30 against 3 of 30 gives about p = 0.45, not P < 0.05 (own calculation). Single-blinded, single center. Not found in PubMed, and published after the search in c2 ended.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Full PDF read from the journal site; quote and Tables II and III seen. The statement that scores were higher is what the paper reports, but its p values do not match its own standard deviations, so never say 'significantly more pain' for this trial. Say 'reported higher average scores'."
   }
  ],
  "sources": [
@@ -292,27 +305,45 @@
    "pmid": "42816185",
    "doi": "10.5395/rde.2026.51.e40",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13869813/"
+  },
+  {
+   "id": "s13",
+   "short": "Akbar 2025, Khyber Med Univ J",
+   "full": "Akbar I, Majeed A, Islam J, Qureshi R. Comparison of postoperative pain with and without apical patency technique in asymptomatic necrotic teeth: a randomized control trial. Khyber Med Univ J 2025;17(1):13-8",
+   "design": "Randomized controlled trial (NCT05574088)",
+   "n": "60 (30 per group)",
+   "followup": "7 days",
+   "pmid": "",
+   "doi": "10.35845/kmuj.2025.23691",
+   "url": "https://www.kmuj.kmu.edu.pk/article/view/23691"
   }
  ],
  "limits": [
-  "No large randomized trial has tested whether routine patency improves healing or tooth survival. The one healing trial found had 50 teeth and 12 months of follow-up.",
+  "No large randomized trial has tested whether routine patency improves healing or tooth survival. The only published healing trial found had 50 teeth and 12 months of follow-up. A second randomized healing trial (NCT03454815, 65 enrolled, completed 2014) has no posted results or publication that could be found, and a non-randomized study of lesion healing (NCT07867314, 113 enrolled, completed October 2026) has not posted results yet.",
   "Cohort data compare canals where patency could be reached with canals where it could not. They cannot separate the benefit of the file from the harm of a blocked, ledged or calcified canal.",
   "The pain trials differ in diagnosis, visits, files, irrigant and pain scale. The operator knows which technique is being used. At least one trial (s4) excluded pulp canal obliteration and 'variable anatomy where maintaining patency is difficult', so the hardest canals are not covered.",
   "Debris evidence comes from extracted teeth with small samples and does not measure infection or symptoms.",
   "The European Society of Endodontology 2023 S3-level guideline (Int Endod J, doi 10.1111/iej.13974, open access) does not contain the word 'patency' in a text search of the full document, so it gives no named recommendation on this step. This is a word search, not a statement by the society.",
-  "The full texts of Xiqian 2024, Ng 2011, Arslan 2019, Do 2023, Yaylali 2018 and Vera 2012 were not accessible and were read as abstracts. The publisher page returned an access error, and the copy of Ng 2011 on the AAE site sat behind a browser check that was not bypassed.",
-  "Most trials used a size 10 file 1 mm beyond working length. These findings should not be extended to larger files or to repeated forceful passes."
+  "The full texts of Xiqian 2024, Ng 2011, Arslan 2019, Do 2023, Yaylali 2018, Deonizio 2013 and Vera 2012 were not accessible and were read as abstracts.",
+  "Most trials used a size 10 file 1 mm beyond working length. These findings should not be extended to larger files or to repeated forceful passes.",
+  "At least two more trials are cited by others as finding more pain with patency at 6 to 24 hours (Chaudhari 2021 and Sharaan). Neither could be opened, so they are not used here, but the pain trials may be more divided than c2 suggests."
  ],
  "do_not_say": [
   "Patency doubles healing, or makes a tooth twice as likely to heal. It was about twice the odds, in a cohort: 82% against 70% in retreatment.",
   "Patency causes better healing, or losing patency causes failure.",
   "A randomized trial proved patency makes no difference to healing. It was too small to show that.",
   "Patency is proven to reduce pain. Say pooled trials found less pain in the first two days, with low to moderate certainty.",
-  "Patency never causes flare-ups or never pushes debris out.",
+  "Patency never causes flare-ups or never pushes debris out. The 0% flare-up finding is rated low evidence.",
   "Patency lowered pain by 1.7 points out of 10. The scale is not stated in the abstract.",
   "73% of all US dental schools teach it. It was 73% of the 46 that responded.",
   "The 2024 systematic review independently confirmed a two-fold gain in healing. That number appears to come from the Ng cohort.",
   "Lambrianidis 2001 (PMID 11716084) shows that a patency file reduces or increases extrusion. No patency file was used in that study.",
-  "Patency and foraminal enlargement are the same thing."
+  "Patency and foraminal enlargement are the same thing.",
+  "Only one trial found more pain with patency. At least two reported higher pain scores (c4, c13).",
+  "The extra pain in the hand-file trial is explained by hand files. That was the authors' guess, and a rotary-file trial also reported higher scores.",
+  "The 2025 trial found significantly more pain or painkiller use with patency. Its p values do not match its own printed data.",
+  "Patency only matters in retreatment. The cohort had few non-patent first-time roots and its author reports no difference in effect between the two.",
+  "All 12 trials were pooled for the pain scores.",
+  "Only one randomized trial has ever tested healing. It is the only published one found."
  ]
 }

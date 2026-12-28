@@ -1,0 +1,164 @@
+{
+ "slug": "22-root-canal-while-pregnant",
+ "title": "Can you do a root canal during pregnancy?",
+ "cover_headline": "Root canal while pregnant?",
+ "cover_visual": "The paper belly dome fills the lower stage, layered pale to deep navy, with a small curled cream baby glowing at its center. A big molar sits astride the very top of the rim like a rider, roots hanging inside the layers. A cream luggage tag reading 'After birth' has just been cut loose and tips away to the right on its snipped thread. Tooth, baby and falling tag must all read at thumbnail size.",
+ "hero": "The forty-week belly: a half dome of nested paper layers that is a pregnant belly and a week dial at once, with a molar that rides along its rim. BUILD: concentric half rings centered at (540, 1300): pale rim band radius 430 to 490 with 40 small ticks, then blue2 to 430, blue to 360, navy2 to 290, and a night-colored hollow of radius 220 holding a curled cream paper baby in a soft gold glow. Week w sits at angle 180 minus 4.5w degrees, so x = 540 + 460cos, y = 1300 - 460sin: week 0 is the left foot, week 20 is exactly the top (540, 840), week 30 is (865, 975), week 40 is the right foot. The molar (scale about 0.55) straddles the rim with its furcation on it, roots hanging inside, and tilts with the curve. TRANSFORMS: the tooth is cut loose and rides the whole rim (any trimester); threads from a dental film tug at the baby (the JAMA signal); the film turns over to show a sore tooth glued to its back (the reason it was taken); the dome becomes a gauge for the yearly radiation limit with one sliver lit; it shrinks to a dial while two rows of women pop up from the weeks when they were treated; it sinks to a horizon behind two result blocks; its first-trimester third peels to tracing paper (thin data); then two gates drop at weeks 20 and 30 for the ibuprofen capsule only. It ends whole, treated tooth on top, a gold hand sweeping the weeks. The baby stays calm and unharmed throughout.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "She's pregnant. Her root canal doesn't have to wait.",
+   "tts": "She's pregnant. Her root canal doesn't have to wait.",
+   "headline": "Root canal while pregnant?",
+   "visual": "Frame 1: the belly dome already fills the stage and breathes slowly (scale 1.00 to 1.015), the curled baby glowing gold in the hollow. The molar strains against a taut thread low on the left of the rim, at about week 6, tied to a cream luggage tag that reads 'After birth'. On 'pregnant' the baby stretches once and the glow swells. On 'root' the molar tugs twice. On 'doesn't' the thread snips, the tag flips over and tumbles away, and the tooth swings free up the rim, landing at the top with a small bounce on 'wait'. Small subline under the headline: 'It doesn't have to wait'.",
+   "number": null,
+   "number_label": null,
+   "source": "ACOG Committee Opinion 569",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "Obstetric guidance supports urgent treatment in any trimester. Waiting may complicate things.",
+   "tts": "Obstetric guidance supports urgent treatment in any trimester. Waiting may complicate things.",
+   "headline": "Any trimester",
+   "visual": "On 'any trimester' the tooth dips back to the left foot, then glides the whole rim to the right in one smooth move while the three thirds of the rim light gold behind it, one, two, three. No gate, no stop. On 'Waiting' it halts near week 34 and leans. On 'complicate' a red paper lesion pops at one root tip and grows in two steps (radius 16, then 40), and a smaller one starts at the second root tip. The red stays at the roots and never spreads toward the baby: the source says a more complex dental problem, not harm to the fetus.",
+   "number": null,
+   "number_label": null,
+   "source": "ACOG Committee Opinion 569",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "But a 2004 JAMA study linked dental x-rays to low birth weight. A British cohort partly agreed.",
+   "tts": "But a two thousand four Jamma study linked dental x-rays to low birth weight. A British cohort partly agreed.",
+   "headline": "Linked to low birth weight",
+   "visual": "The tooth slides back down to the left, small and out of the way, and its lesion folds shut. On 'JAMA' a study card lands at the upper left with the single word 'Case-control'. On 'x-rays' a large dental film swings in at the upper right, about (850, 740). On 'linked' a gold thread snaps tight from the film to the baby. On 'low' the thin gold cradle under the baby lifts a little, like the light pan of a scale. The baby keeps its size. On 'British' a second, thinner steel thread draws in beside the gold one, and on 'partly' it sags, clearly slacker than the first. No beam is shown reaching the baby.",
+   "number": "2.27",
+   "number_label": "odds ratio (95% CI 1.11 to 4.66)",
+   "source": "Hujoel 2004, JAMA; Daniels 2007",
+   "claims": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Neither proves cause. The culprit could be whatever made the x-ray necessary.",
+   "tts": "Neither proves cause. The culprit could be whatever made the x-ray necessary.",
+   "headline": "The x-ray, or the reason?",
+   "visual": "Camera pushes in on the film. On 'Neither' both threads go slack together. On 'culprit' the film turns on its vertical axis and shows a second sheet glued to its back: a sore molar with a red lesion. On 'whatever' the sore tooth pulses red. On 'made' the two sheets try to slide apart, film left, sore tooth right, and the glue stretches into three gold paper strands. On 'necessary' the strands snap them back together, and both threads are seen to be tied to the pair, so nobody can tell which one is pulling.",
+   "number": null,
+   "number_label": null,
+   "source": "Daniels 2007; Gamba 2024",
+   "claims": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "The fetal dose in a lab phantom was a sliver of the yearly limit.",
+   "tts": "The fetal dose in a lab phantom was a sliver of the yearly limit.",
+   "headline": "A sliver of the limit",
+   "visual": "Camera returns to full view. On 'phantom' the layers go plain and jointed like a mannequin, steel gray with two rivets, and the baby becomes a small round dose sensor, so it is clearly a lab model. A pale beam crosses the stage sideways above the dome, through the film, never aimed at the belly, and only a hair-thin line of scattered light drops through the layers to the sensor. On 'sliver' everything dims except one thin gold wedge at the top of the dome, exactly 1.8 degrees of the 180, about 15 px wide at the rim. On 'yearly' the whole half dome outlines itself in cream to show what 100 percent looks like. The scale is exact: the whole dome is the 1 mSv yearly public limit, the wedge is 1 percent, and the measured dose was below that.",
+   "number": "<1%",
+   "number_label": "of the 1 mSv public limit, lab data",
+   "source": "Kelaranta 2016, Dentomaxillofac Radiol",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "In a 2008 analysis, about 1 in 8 women delivered early, whether they had dental treatment or needed none.",
+   "tts": "In a two thousand eight analysis, about one in eight women delivered early, whether they had dental treatment or needed none.",
+   "headline": "Early births about equal",
+   "visual": "Color floods back and the dome shrinks to half size about (540, 1300), a small dial with weeks 13 to 21 glowing gold, which is when the women were treated. From those weeks two paper ledges unfold upward like a pop-up book, one with its floor at y 800 and one at y 1010, and eight upright paper women about 130 px tall stand up along each, 115 px apart from x 137 to x 943. On '1 in 8' exactly one woman in the upper row turns gold and steps forward, and the big number lands on the face of the small dome. On 'treatment' every woman in the upper row lifts a tiny cream tooth. On 'none' the lower row opens empty hands, and exactly one of them, directly under the first, turns gold too. The two rows match.",
+   "number": "1 in 8",
+   "number_label": "preterm birth, both groups",
+   "source": "Michalowicz 2008, J Am Dent Assoc",
+   "claims": [
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "A 2015 cohort found no significant rise in major birth defects after dental anesthetic, often for root canals.",
+   "tts": "A twenty fifteen cohort found no significant rise in major birth defects after dental anesthetic, often for root canals.",
+   "headline": "No significant rise",
+   "visual": "The ledges fold down and the dome sinks to a low horizon. On 'cohort' two result blocks start to rise from one shared zero baseline at y 1312, at x 290 and x 530, each 200 px wide, drawn to scale at 100 px per percentage point: gold for anesthetic, 480 px tall (4.8%), and steel for no exposure, 330 px tall (3.3%). The gold block is visibly taller and stays that way. On 'significant' a small tag with the P value settles across both. On 'anesthetic' a paper syringe slides in from the right toward the molar, which stands at the right of the stage about (850, 1120). On 'root' the molar's canals fill with orange from the tips up.",
+   "number": "4.8% vs 3.3%",
+   "number_label": "major anomalies, P = .30",
+   "source": "Hagai 2015, J Am Dent Assoc",
+   "claims": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "First-trimester data are thin, and no trial has randomized root canals in pregnancy.",
+   "tts": "First trimester data are thin, and no trial has randomized root canals in pregnancy.",
+   "headline": "Where the evidence thins",
+   "visual": "The blocks drop and the dome rises back to full size. On 'First-trimester' the left part of the dome, weeks 0 to 13 (180 down to 121.5 degrees), separates and slides out a little. On 'thin' its layers peel off one after another until a single sheet of tracing paper is left, with light shining through and the edge fluttering. On 'randomized' a gold coin with a paper tooth on one face rolls up the rim and balances on its edge at the top. It wobbles and never falls to either side.",
+   "number": null,
+   "number_label": null,
+   "source": "Michalowicz 2008; Hagai 2015",
+   "claims": [
+    "c3",
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Ibuprofen is different. The FDA says limit NSAIDs from 20 weeks and avoid them after 30.",
+   "tts": "Ibuprofen is different. The F D A says limit N-saids from twenty weeks and avoid them after thirty.",
+   "headline": "Ibuprofen is the exception",
+   "visual": "The coin flips flat and becomes a two-tone capsule (keep it moving, no empty stage). On 'different' it drops to the left side of the rim and starts to roll up the weeks the way the tooth did. The rim before week 20 stays plain pale paper, never green. On '20' a yellow gate arm swings down to half height at the very top of the dome, the rim from 20 to 30 turns yellow, and the capsule has to shrink and squeeze under. On '30' a red gate slams shut at (865, 975), the rim from 30 to 40 turns red, and the capsule bounces back and tumbles off the front of the dome.",
+   "number": "20 / 30",
+   "number_label": "weeks: limit, then avoid",
+   "source": "FDA Drug Safety Communication 2020",
+   "claims": [
+    "c11"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Treat the tooth, take the x-rays you need, and check the week before prescribing.",
+   "tts": "Treat the tooth, take the x-rays you need, and check the week before prescribing.",
+   "headline": "Treat now. Check the week.",
+   "visual": "The gates fold flat into the rim as colored bands, yellow for 20 to 30 and red for 30 to 40. On 'treat' the molar swings back to the top, its canals fill with orange gutta-percha from the tips up and the red lesion shrinks to nothing. On 'x-rays' the film clicks in behind it at the upper left like a small sail. On 'week' a slim gold hand rises from the center of the dome and sweeps the weeks from left to right, passing in front of the bands. On 'prescribing' it settles upright and a small blank prescription slip lands at the lower right. The baby turns over once in the hollow. Hold still, warm light, everything complete.",
+   "number": null,
+   "number_label": null,
+   "source": "ACOG 569; ADA 2025; FDA 2020",
+   "claims": [
+    "c1",
+    "c2",
+    "c11",
+    "c15"
+   ]
+  }
+ ],
+ "ig_caption": "A needed root canal doesn't have to wait until after the birth.\n\nACOG says conditions that need immediate treatment, root canals included, can be managed at any time in pregnancy, and that delay may make them more complex. The ADA says local anesthetic and dental x-rays are safe at any stage.\n\nThe evidence against is mostly on x-rays. A 2004 case-control study in JAMA linked them to low birth weight (OR 2.27, 95% CI 1.11 to 4.66). A British cohort saw a weaker link at term, and none with birth weight overall. Neither proves cause. In one phantom study, the fetal dose was under 1% of the 1 mSv yearly public limit.\n\nIn a US trial's safety analysis, 12.5% of women who completed dental treatment at 13 to 21 weeks delivered preterm, versus 12.8% who needed none. Serious adverse events were 10.3% versus 7.6%, not a significant difference. Few had root canals. In a cohort of 210 pregnancies exposed to dental anesthetic, 43% of treatments were endodontic. Major anomalies were 4.8% versus 3.3% (P = .30).\n\nLimits: no trial has randomized root canals in pregnancy, first-trimester data are thin, and rare harms could be missed.\n\nThe FDA says to limit NSAIDs from 20 to 30 weeks and avoid them after 30. That doesn't make them risk-free earlier. ACOG's analgesic of choice is acetaminophen, at the lowest effective dose for the shortest time, in consultation with the obstetric clinician.\n\nRefs\nHujoel et al., JAMA 2004\nDaniels et al., Paediatr Perinat Epidemiol 2007\nMichalowicz et al., J Am Dent Assoc 2008\nACOG Committee Opinion 569, 2013\nHagai et al., J Am Dent Assoc 2015\nKelaranta et al., Dentomaxillofac Radiol 2016\nFDA Drug Safety Communication, 2020\nGamba et al., Imaging Sci Dent 2024\nADA Oral Health Topics: Pregnancy, 2025\nACOG Practice Advisory, 2025\n\n#endodontics #pregnancy #dentalresident #endodontist #dentistry",
+ "check_before_posting": [
+  "The JAMA paper (Hujoel 2004) is a case-control study that points AGAINST x-rays. It is not a trial. The randomized trial is Michalowicz 2006 in NEJM, and it randomized periodontal treatment. The '1 in 8' beat comes from its 2008 safety analysis in JADA, where dental treatment was not randomized.",
+  "Hujoel 2004 was read as an abstract only. The odds ratio of 2.27 is for exposure above 0.4 mGy, an estimated dose to the mother's thyroid, and rests on 21 exposed case mothers. The link was stronger for term low birth weight (OR 3.61). A 2024 systematic review (Gamba) rated the study at high risk of bias.",
+  "'A British cohort partly agreed' is Daniels 2007: term low birth weight OR 1.9 (1.0 to 3.4) from 14 exposed cases, no link with birth weight overall or preterm birth. X-rays were self-reported 33 months after birth.",
+  "'Neither proves cause. The culprit could be whatever made the x-ray necessary' follows Daniels, whose authors write that the association 'could result from the underlying indication for x-rays rather than radiation'. For Hujoel it rests on the case-control design and on the 2024 review (Gamba), which rated it at high risk of bias for confounding and for exposure measurement. The full Hujoel paper was not opened, so do not say its authors conceded this.",
+  "'A sliver' of 'the yearly limit' means under 1% of the 1 mSv yearly limit for a member of the public, in one phantom study (Kelaranta 2016) for single exams up to a large cone beam scan. Another phantom study (Rottke 2013, seen only through the 2024 review) reported higher panoramic values, up to 85 microgray, still under a tenth of the limit. A root canal needs several films. Never say the dose is zero or always under 1%.",
+  "'About 1 in 8' is 12.5% (43 of 345, completed treatment) versus 12.8% (43 of 336, none needed). All were women with periodontitis, treated at 13 to 21 weeks, and 'needed none' refers to essential dental treatment; some in both groups also had scaling and root planing. Few had root canals (mean 0.1 teeth per treated woman). Serious adverse events were numerically higher with treatment (10.3% versus 7.6%), not significant.",
+  "Hagai 2015 was read as an abstract only. The rate was numerically higher after anesthetic (4.8% versus 3.3%, P = .30), so the blocks on screen must show that. 'Often for root canals' is 'endodontic treatment (43%)', the most common treatment type; outcomes are not reported separately for those women. JADA published an erratum (2015;146(12):874) that is paywalled and was not seen. Open it before posting if possible.",
+  "'No trial has randomized root canals in pregnancy' means none was found. A PubMed search during the edit returned 8 randomized trials for endodontic and pregnancy terms, none of root canal treatment in pregnant women. A nonrandomized cohort of 62 women (Zhang 2022) exists and is left out of the video.",
+  "'Obstetric guidance' is ACOG Committee Opinion 569, an expert committee opinion from the US. 'Any trimester' is its 'any time during pregnancy' and applies to conditions needing immediate treatment. 'Waiting may complicate things' is its 'Delaying treatment may result in more complex problems', about the dental problem, not a stated risk to the fetus. The wording was read in the 2017 reaffirmation copy; the ACOG site lists the opinion as reaffirmed 2025.",
+  "The FDA lines are advice on prescribing. Its advice to patients is stricter: avoid NSAIDs from 20 weeks unless a clinician advises them. Low-dose aspirin prescribed for pregnancy conditions is an exception. 'Check the week before prescribing' must not be read as ibuprofen being fine before 20 weeks, so the early part of the dial must never be green.",
+  "Acetaminophen appears only in the caption, attributed to ACOG. It is publicly contested since the FDA started a label change in September 2025, and the final label wording could not be confirmed. Recheck on the day of posting.",
+  "Lead aprons are not mentioned. The ADA no longer recommends them, the ACOG copy read still describes shielding, and state rules differ. Expect comments asking about it.",
+  "The curled baby is a simple symbol, not a scale drawing of fetal size by week. It keeps its size in every beat and is never shown harmed."
+ ]
+}

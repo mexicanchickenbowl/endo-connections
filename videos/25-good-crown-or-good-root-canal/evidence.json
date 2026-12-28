@@ -1,33 +1,20 @@
 {
  "question": "For a healthy root tip, which matters more after a root canal: the quality of the restoration on top or the quality of the root filling?",
- "bottom_line": "Teeth do best when both are sound, and most studies since 1995 have found the root filling at least as important as the restoration for the bone at the root tip. A good restoration has not been shown to make up for a poor root canal, although restoration quality appears more closely tied to whether the tooth is eventually kept.",
- "tension": "Two near-identical film studies of about 1,000 teeth each reached opposite answers. Philadelphia, 1995: the restoration matters more. Oslo, 2000: the root filling matters more. A 2011 meta-analysis of nine studies, including both, called it a tie, and large studies from 2022 and 2026 lean toward the root filling. A viewer should care because the 1995 result is still repeated as 'the crown matters more than the root canal', and it can be used to justify a new crown over a short, poorly filled canal.",
+ "bottom_line": "Teeth do best when both are sound, and the evidence gives no dependable winner: film surveys lean toward the root filling, but a 2011 meta-analysis and a 2026 cohort of crowned teeth found no difference between a flaw in one and a flaw in the other. A good restoration has not been shown to make up for a poor root canal, so judge the root filling as well as the margins before placing a new crown.",
+ "tension": "Two near-identical film studies of about 1,000 teeth each reached opposite answers. Philadelphia, 1995: the restoration matters more. Oslo, 2000: the root filling matters more. A 2011 meta-analysis of nine studies, including both, called it a tie. Newer film surveys (2022 and 2026) lean toward the root filling, but studies that followed teeth over time tie both to the outcome, and a December 2026 cohort that compared the two mismatched groups directly found no difference. A viewer should care because the 1995 result is still used to argue that the crown matters more than the root canal, and that can justify a new crown over a short, poorly filled canal.",
  "claims": [
   {
    "id": "c1",
    "text": "In Ray and Trope 1995, a sound restoration over a poor root filling went with a healthy root tip more often (67.6 percent) than a poor restoration over a good root filling (44.1 percent), and the authors concluded that the restoration mattered more.",
    "number": "67.6% vs 44.1%",
    "quote": "The technical quality of the coronal restoration was significantly more important than the technical quality of the endodontic treatment for apical periodontal health.",
-   "where": "Conclusions, point 2, p.17. Percentages from Table 2 (GE+PR 72.5 of 164.5 teeth = 44.1%; PE+GR 204.5 of 302.5 = 67.6%). The fractional counts are printed that way in the paper.",
+   "where": "Conclusions, point 2, p.17. Percentages from Table 2 (GE+PR 72.5 of 164.5 teeth = 44.1%; PE+GR 204.5 of 302.5 = 67.6%). The fractional counts are printed that way in the paper. The two extremes are in the abstract and Table 2: 'The combination of GR and GE had the highest API rate of 91.4%, significantly higher than PR and PE with a API rate of 18.1%.' (330.5 teeth with both good, 188 with both poor).",
    "source": "s1",
-   "population": "1,010 root filled teeth with a permanent restoration, on full-mouth films of new patients at Temple University dental school; no dental treatment in the previous year; post and core cases excluded",
-   "caveat": "One radiograph per tooth at one point in time, with no record of whether a lesion was there before treatment. 'Good restoration' meant any permanent restoration, fillings included, that looked sealed on the film, so do not say it tested crowns. Read from a machine-read transcript of an uploaded copy, not the publisher PDF. The percentages are backed up twice: Kraljevic 2005 (Acta Stomatol Croat 39:397-398) reports 44% and 68% for these groups, and the two percentages give an odds ratio of 0.378, the value Gillen 2011 prints for this study in Fig. 4.",
+   "population": "Root filled teeth with a permanent restoration, on full-mouth films of new patients at Temple University dental school; no dental treatment in the previous year; post and core cases excluded. The paper reports 1,010 teeth, but the four groups in Table 2 add up to 985.5, and no explanation was found.",
+   "caveat": "One radiograph per tooth at one point in time, with no record of whether a lesion was there before treatment. 'Good restoration' meant any permanent restoration, fillings included, that looked sealed on the film, so do not say it tested crowns. API = absence of periradicular inflammation. Do not use the abstract sentence giving '30.2% versus 48.6%' as disease rates: Table 1 shows those are rates of ABSENCE of inflammation, so the abstract mislabels them. Read from a machine-read transcript of an uploaded copy, not the publisher PDF.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c2",
-   "text": "In the same 1995 study, 91.4 percent of teeth with both a good root filling and a good restoration had no sign of disease at the root tip, against 18.1 percent when both were poor.",
-   "number": "91.4% vs 18.1%",
-   "quote": "The combination of GR and GE had the highest API rate of 91.4%, significantly higher than PR and PE with a API rate of 18.1%.",
-   "where": "Abstract; same figures in Table 2",
-   "source": "s1",
-   "population": "Same 1,010 teeth (330.5 with both good, 188 with both poor)",
-   "caveat": "GR = good restoration, GE = good endodontics, API = absence of periradicular inflammation. Do not use the abstract sentence giving '30.2% versus 48.6%' as disease rates: Table 1 shows those two figures are rates of absence of inflammation, so the abstract mislabels them.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS, merged with old c2. Conclusions wording, both percentages and Table 2 counts seen in a machine-read copy of the full paper. 44% and 68% confirmed independently in Kraljevic 2005, and OR 0.378 in Gillen 2011. Added: the table groups total 985.5 teeth, not 1,010. Old c2 (91.4% vs 18.1%) also passed and now sits in 'where'."
   },
   {
    "id": "c3",
@@ -39,8 +26,8 @@
    "population": "1,001 root filled teeth with a permanent restoration, on full-mouth films at the University of Oslo dental faculty",
    "caveat": "A cross-sectional film study like Ray and Trope, NOT a cohort: nobody was followed over time. Teeth with posts were included here and excluded in 1995, which may explain part of the difference.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS. All four percentages and the quote confirmed in the PubMed abstract. Cross-sectional design confirmed by the MeSH heading. No full text seen."
   },
   {
    "id": "c4",
@@ -49,11 +36,11 @@
    "quote": "Note that 6 of the studies (2, 3, 5, 6, 7, 9) found that IR/AE yielded greater odds of no apical periodontitis, whereas 3 of the studies (1, 4, 8) found that AR/IE yielded greater odds of no apical periodontitis.",
    "where": "Results, third comparison (IR/AE vs AR/IE). Pooled estimate from the same paragraph: 'OR 1.04, 95% C.I. 0.90–1.20, p = 0.598'. Study-level values in Fig. 4.",
    "source": "s3",
-   "population": "9 observational studies published 1995 to 2009, mostly judged on radiographs alone; Ray and Trope and Tronstad are both among the nine",
-   "caveat": "IR/AE = inadequate restoration over adequate root canal treatment; AR/IE = the reverse. The studies disagreed strongly (heterogeneity chi-square 94.65, p < 0.001) and were pooled only after statistical adjustment, so the tie is an average of conflicting results. The 6 to 3 count is direction only. By the intervals in Fig. 4, five of the nine were significant on their own: two for the restoration (Ray and Trope, Georgopoulou) and three for the root filling (Tronstad, Siqueira, Tavares).",
+   "population": "9 observational studies published 1995 to 2009, 7 of them judged on radiographs alone; Ray and Trope and Tronstad are both among the nine",
+   "caveat": "IR/AE = inadequate restoration over adequate root canal treatment; AR/IE = the reverse. The studies disagreed strongly (heterogeneity chi-square 94.65, p < 0.001) and were pooled only after statistical adjustment, so the tie is an average of conflicting results. The 6 to 3 count is direction only. The Results text names Kirkevang, Hommez, Dugas and Segura-Egea as not significant for this comparison, which leaves five that were: two for the restoration (Ray and Trope, Georgopoulou) and three for the root filling (Tronstad, Siqueira, Tavares).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS on the 6 vs 3 count, OR, interval and heterogeneity (PMC author manuscript). Corrected the basis for the 'five were significant' note: it rests on the Results text and study list, since the Fig. 4 intervals were not visible to me."
   },
   {
    "id": "c5",
@@ -65,8 +52,21 @@
    "population": "Same 9 studies",
    "caveat": "These are odds, not chances: do not say 'nearly three times as likely to heal'. The abstract prints narrower intervals (2.61-2.88 and 2.64-2.97) than the Results section of the author manuscript in PMC. The point estimates match; avoid quoting the intervals.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS. Both point estimates and both sets of intervals (Results vs abstract) confirmed."
+  },
+  {
+   "id": "c13",
+   "text": "In a December 2026 cohort of 689 root canal treated teeth that all received full-coverage restorations, 81.2 percent succeeded when both phases were sound and 36.1 percent when both were poor. The two groups with only one flaw did not differ from each other.",
+   "number": "81.2% both sound; 56.8% and 64.5% with one flaw (P = .879); 36.1% both poor",
+   "quote": "Group success was 81.2% (sound/sound), 56.8% (sound/poor), 64.5% (poor/sound), and 36.1% (poor/poor); groups 2 and 3 did not differ (P=.879).",
+   "where": "Abstract, Results",
+   "source": "s11",
+   "population": "689 teeth in 546 patients at a US dental school clinic (Tufts); first-time nonsurgical root canal treatment, then a permanent full-coverage restoration; at least 1 year of radiographic follow-up",
+   "caveat": "Abstract only, published online December 23, 2026. The abstract does not spell out the label order; endodontic first, restorative second is inferred from its phrase 'combined endodontic and restorative quality'. So do not say on screen which single flaw got 56.8% and which got 64.5%. Group sizes are not given, and 'did not differ' does not prove the two are equal. Success was a composite: tooth kept, no retreatment, surgery, signs of vertical root fracture, enlarging lesion or persistent periapical index of 3 or more. Retrospective, one teaching clinic. A longer wait for the final restoration also went with lower odds of success (adjusted OR 0.76 per 90 days, 95% CI 0.70-0.84), but the authors did not record interim restorations and say this does not demonstrate a benefit of timing.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "ADDED. Newest and most direct evidence found: it follows teeth over time, all were crowned, and it compares the two mismatched groups head to head. It shifts the bottom line from 'root filling at least as important' to 'no dependable winner'. All numbers seen in the PubMed abstract; the publisher page did not open."
   },
   {
    "id": "c6",
@@ -78,8 +78,8 @@
    "population": "1,350 permanently restored root filled teeth in adults attending a hospital dental clinic for the first time; root canals done more than 2 years earlier, by general practitioners",
    "caveat": "Cross-sectional, periapical films, one examiner. Restorations were graded clinically and on film. After adjustment, a poor restoration had an odds ratio of 1.29 (95% CI 0.98-1.70, p = 0.070), so a small effect is not ruled out. Say 'no detectable difference', not 'the crown makes no difference'. Missing and temporary restorations were excluded, so this does not cover an open tooth. The clinic's teeth were not randomized.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS. Quote, Table 4 counts and the adjusted OR of 1.29 confirmed in the PMC full text. In the same model a short root filling (OR 4.08) and poor density (OR 4.14) were much stronger predictors."
   },
   {
    "id": "c7",
@@ -91,34 +91,47 @@
    "population": "18,023 root canal treated teeth on panoramic films of adults in Argentina, Colombia, Ecuador, Guatemala, Mexico, Dominican Republic, Uruguay and Venezuela, 2018 to 2022",
    "caveat": "Cross-sectional convenience sample on panoramic films, so small lesions are missed and healing lesions cannot be told from failing ones. The paper words odds ratios as 'likelihood'; say odds. This is the paper's sensitivity model; in the main model (Table 6) the restoration odds ratio is 1.88 and short fillings are 4.28.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS. OR 3.59 and the restoration figures (1.82, 2.12) confirmed in Tables 6 and 7 of the PMC full text; all covariates were in one model, so 'each adjusted for the other' is correct."
   },
   {
-   "id": "c8",
-   "text": "In CBCT scans of 15,981 root canal treated teeth from 54 countries, short root fillings and missed canals each went with nearly three times the odds of a lesion, while an unrestored or cavitated tooth had 1.2 times the odds of one with a crown or overlay.",
-   "number": "OR 2.83 (short) and 2.91 (missed canal) vs 1.21 (unrestored or cavitated)",
-   "quote": "Coronal restoration type showed comparatively weaker associations, with unrestored/cavitated teeth having modestly higher odds of post-treatment periapical radiolucency than teeth restored with crowns/overlays (OR, 1.21; P = .028).",
-   "where": "Abstract, Results. Same paragraph: missed canals 'odds ratio [OR], 2.91; 95% confidence interval [CI], 2.60-3.26'; short fillings 'OR, 2.83; 95% CI, 2.62-3.06'",
-   "source": "s6",
-   "population": "6,688 patients with existing CBCT scans, 54 countries, 5 continents",
-   "caveat": "Abstract only; published online October 28, 2026, no volume or pages yet. It compared the TYPE of restoration, not its quality or seal, so it does not directly answer the question. Scans were taken for clinical reasons, which may favor teeth with problems. No confidence interval is given for the 1.21.",
+   "id": "c14",
+   "text": "In a 2024 cohort of 1,259 teeth treated by one endodontist, an unsatisfactory root filling and a defective restoration were each tied to lower odds of success in the same analysis.",
+   "number": "OR for success 0.18 (95% CI 0.08-0.40) with an unsatisfactory root filling; 0.35 (0.21-0.56) with a defective restoration",
+   "quote": "One factor was post-operative: defective coronal restoration (OR = 0.35[0.21-0.56]).",
+   "where": "Abstract, Results. Root filling, same paragraph: 'root filling of unsatisfactory quality (OR = 0.18[0.08-0.40])'",
+   "source": "s12",
+   "population": "1,259 teeth (primary or secondary root canal treatment) in one private practice in Slovenia, followed 1 to 4 years; recall rate 91%",
+   "caveat": "Abstract only. These are odds of success, so lower is worse. The two intervals overlap, so this does not rank one above the other. One specialist did all the root canals, so poor fillings were probably uncommon and results may not carry over to general practice. Observational.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "ADDED. Follow-up evidence with both factors in one multivariable model. Numbers seen in the PubMed abstract."
   },
   {
    "id": "c9",
-   "text": "A 10-year Danish follow-up suggests the two parts protect different things: root filling quality was tied mainly to a lasting lesion, and restoration quality mainly to losing the tooth.",
+   "text": "A 10-year Danish follow-up suggests the two parts may protect different things: root filling quality was tied mainly to a lasting lesion, and restoration quality mainly to losing the tooth. A 2023 follow-up that added a second Danish cohort tied both to a lesion at 10 years.",
    "number": null,
    "quote": "The root filling quality primarily affected the risk of persistent AP and to a smaller extent the risk of extraction, whereas the quality of the coronal restoration primarily affected the risk of extraction and to a smaller extent the risk of persistent AP.",
-   "where": "Abstract, Conclusions",
+   "where": "Abstract, Conclusions (Kirkevang 2014). Second sentence from Razdan 2023 (s15), Abstract, Results: 'Furthermore, inadequate quality of RFs (p = .02) and coronal restorations (p = .04) increased the risk of AP at follow-up in C1 and C2.'",
    "source": "s7",
-   "population": "327 randomly selected Danish adults with full-mouth films in 1997, 2003 and 2008",
-   "caveat": "Abstract only. Observational, despite the word 'affected'. The authors add: 'If adjusted for AP present at the initial examination, the associations were less pronounced both in relation to extraction and persistence of AP.' Restoration quality was judged on films as overhang or open margin.",
+   "population": "Kirkevang 2014: 327 randomly selected Danish adults with full-mouth films in 1997, 2003 and 2008. Razdan 2023: 330 people from the 1997 to 2008 cohort (overlapping with the first study) and 170 from a 2009 to 2019 cohort.",
+   "caveat": "Both abstract only. Observational, despite the words 'affected' and 'increased'. The 2014 authors add: 'If adjusted for AP present at the initial examination, the associations were less pronounced both in relation to extraction and persistence of AP.' The 2023 abstract gives p values without effect sizes and does not report a link between restoration quality and extraction, so treat the tooth-loss half as one study's finding.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS on wording (abstract). Softened, because a 2023 paper from the same group (Razdan, s15) followed an overlapping cohort plus a second one and tied BOTH the root filling (p = .02) and the restoration (p = .04) to apical periodontitis at 10 years. Seen in that abstract."
+  },
+  {
+   "id": "c15",
+   "text": "In a prospective London study of about 1,450 teeth followed for 2 to 4 years, roots under a satisfactory restoration had far higher odds of healing than roots whose filling was exposed to the mouth.",
+   "number": "OR 10.73 (95% CI 3.65-31.54), satisfactory restoration vs exposed root filling",
+   "quote": "Finally, a good-quality coronal restoration significantly increased the odds of success by 11-fold (OR = 10.73, 95% CI 3.65, 31.54).",
+   "where": "Conclusion, p. 606; Table 13 for the reference group ('Exposed root filling 1; Marginal defect 7.69; Satisfactory 10.73'); raw counts in Table 9",
+   "source": "s13",
+   "population": "702 teeth with primary and 750 with secondary root canal treatment by endodontic postgraduate students at UCL Eastman; analyzed by root (1,170 and 1,314 roots)",
+   "caveat": "The comparison group is an EXPOSED root filling, not a leaky crown, and it held only 23 roots (15 primary, 8 retreatment), hence the very wide interval. Roots under a restoration with a marginal defect healed almost as often as roots under a satisfactory one after primary treatment (81.6% of 38 vs 83.4% of 1,117). Never say a good crown makes healing 11 times more likely. Observational.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED, replacing old c11 with a larger prospective study. Full text read: quote, Table 13 and the Table 9 counts seen directly. The quoted sentence on its own is misleading without the reference group, so keep the caveat with it."
   },
   {
    "id": "c10",
@@ -127,37 +140,24 @@
    "quote": "No significant difference in periapical healing was found regardless of the coronal restoration type.",
    "where": "Conclusion; estimates in Results 3.2.1 and 3.2.2 and Table 5",
    "source": "s8",
-   "population": "11 studies (10 cohorts, 1 small RCT) with at least 2 years of follow-up; 10 studies for survival, 4 for healing",
+   "population": "11 studies (10 cohorts, 1 small RCT) with a mean follow-up of at least 2 years; 10 studies for survival, 4 for healing",
    "caveat": "GRADE low for survival and very low for healing. The healing interval is so wide that it cannot rule out a benefit or a harm. The authors warn of selection bias: dentists tend to crown the teeth with the best outlook. Compares restoration type, not quality. The 0.44 favors indirect restorations (odds of loss).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PASS. Both ORs, the GRADE ratings, the study mix and the quote confirmed in the PMC full text. Fixed the follow-up: it is a MEAN of at least 2 years, and the shortest follow-up in some studies was 0 to 0.1 years."
   },
   {
-   "id": "c11",
-   "text": "Clinical data that question the leakage argument: when 55 root filled teeth exposed to the mouth were each matched with an intact restored tooth, 43 of the 55 pairs had the same finding at the root tip.",
-   "number": "43 of 55 pairs (78%)",
-   "quote": "In 43 of the 55 matched pairs (78%), there were identical periapical conditions.",
-   "where": "Abstract, Results",
-   "source": "s9",
-   "population": "55 root filled teeth exposed by caries or a lost restoration, matched 1 to 1 with intact teeth for diagnosis, time since treatment, tooth type, age and root filling quality; at least 3 years of follow-up",
-   "caveat": "Abstract only, and small. Among the pairs that differed, the lesion was in the open tooth in 9 and the intact tooth in 3; the odds ratio was 3.0 but not statistically significant (P > .10), so harm from exposure is not ruled out. The authors limit their conclusion to cases where 'instrumentation and root fillings are carefully performed'. Never use this to suggest a tooth can be left open.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c12",
-   "text": "European guidelines from 2006 list a poor root filling under a restoration that needs replacing as an indication for root canal retreatment.",
-   "number": null,
-   "quote": "Teeth with inadequate root canal filling when the coronal restoration requires replacement or the coronal dental tissue is to be bleached.",
-   "where": "Indications for root canal retreatment, item 2",
-   "source": "s10",
-   "population": "Consensus guidance, not patient data",
-   "caveat": "Expert consensus from 2006. The society's 2023 S3 guideline was written 'to replace and update the ESE 2006 treatment guidelines' and covers pulpitis and apical periodontitis; this indication was not found in it on a text search. Call it older European guidance, not current policy. It lists an indication, not an obligation, and symptoms, films, restorability and patient preference still decide.",
+   "id": "c16",
+   "text": "In a Swedish study of roots with healthy tips that were about to get a cast post, 22.9 percent of roots with a poor root filling developed a lesion at least 5 years later when the filling was left alone, against 2.4 percent when it was redone first.",
+   "number": "22.9% (27 of 118) vs 2.4% (1 of 41)",
+   "quote": "Analyses including only roots with preoperatively inadequate root filling quality showed a statistically significant difference (p = .017) between the two treatment groups (2.4% vs. 22.9%).",
+   "where": "Abstract, Results; counts and OR 0.084 (95% CI 0.011-0.642) in Table 5",
+   "source": "s14",
+   "population": "159 roots with an inadequate root filling and no lesion at baseline, all restored with cast posts at a hospital prosthodontic department; at least 5 years of follow-up",
+   "caveat": "A subgroup result resting on one event in the retreated group. Across all 305 roots the difference was not significant (4.3% vs 15.4%, p = .061; adjusted p = .099). Dentists chose which roots to retreat, 30.8% of roots were lost to follow-up, and only cast posts were studied, so it does not cover every new crown. Most poor fillings left alone (77.1%) did not develop a lesion. Supports considering retreatment first, not a rule. Older European guidance (ESE 2006) listed a poor root filling under a restoration that needs replacing as an indication for retreatment, but the society's 2023 S3 guideline replaced that document and the indication was not found in it.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "ADDED, replacing old c12 with patient data on the chairside decision. Full text read; counts seen in Table 5."
   }
  ],
  "sources": [
@@ -166,7 +166,7 @@
    "short": "Ray and Trope 1995, Int Endod J",
    "full": "Ray HA, Trope M. Periapical status of endodontically treated teeth in relation to the technical quality of the root filling and the coronal restoration. Int Endod J 1995;28(1):12-18",
    "design": "Cross-sectional radiographic study",
-   "n": "1,010 teeth",
+   "n": "1,010 teeth reported (985.5 in the four-group table)",
    "followup": "None (single time point; treatment at least 1 year earlier)",
    "pmid": "7642323",
    "doi": "10.1111/j.1365-2591.1995.tb00150.x",
@@ -217,17 +217,6 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13775148/"
   },
   {
-   "id": "s6",
-   "short": "Martins 2026, J Endod",
-   "full": "Martins JNR, GPHS Research Group, Versiani MA. The Global Periapical Health Study: treatment-related factors associated with post-treatment periapical radiolucencies in endodontically treated teeth. J Endod 2026 (online October 28, 2026)",
-   "design": "Multinational cross-sectional CBCT study",
-   "n": "6,688 patients; 15,981 root canal treated teeth",
-   "followup": "None (single time point)",
-   "pmid": "42946043",
-   "doi": "10.1016/j.joen.2026.10.011",
-   "url": "https://doi.org/10.1016/j.joen.2026.10.011"
-  },
-  {
    "id": "s7",
    "short": "Kirkevang 2014, Int Endod J",
    "full": "Kirkevang LL, Vaeth M, Wenzel A. Ten-year follow-up of root filled teeth: a radiographic study of a Danish population. Int Endod J 2014;47(10):980-988",
@@ -244,52 +233,90 @@
    "full": "Kaaber W, Ranjkesh B, Kirkevang LL. Effect of type of coronal restoration on periapical healing and tooth survival of root filled teeth: systematic review and meta-analysis. Aust Endod J 2025;51(3):849-860",
    "design": "Systematic review and meta-analysis (10 cohorts, 1 RCT)",
    "n": "11 studies",
-   "followup": "At least 2 years",
+   "followup": "Mean of at least 2 years",
    "pmid": "40851324",
    "doi": "10.1111/aej.70008",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12712884/"
   },
   {
-   "id": "s9",
-   "short": "Ricucci 2000, Oral Surg Oral Med Oral Pathol",
-   "full": "Ricucci D, Gröndahl K, Bergenholtz G. Periapical status of root-filled teeth exposed to the oral environment by loss of restoration or caries. Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2000;90(3):354-359",
-   "design": "Retrospective matched cohort",
-   "n": "55 matched pairs",
-   "followup": "At least 3 years",
-   "pmid": "10982958",
-   "doi": "10.1067/moe.2000.108802",
-   "url": "https://doi.org/10.1067/moe.2000.108802"
+   "id": "s11",
+   "short": "Patel 2026, J Dent",
+   "full": "Patel S, Schwartz K, Finkelman M, Karp T, DeLuca S, Fida Z, Ptak D. Association of restorative interval and treatment quality with treatment outcome after primary root canal treatment: a retrospective cohort study. J Dent 2026:107274 (online December 23, 2026)",
+   "design": "Retrospective cohort",
+   "n": "689 teeth, 546 patients",
+   "followup": "At least 1 year (radiographic)",
+   "pmid": "43234143",
+   "doi": "10.1016/j.jdent.2026.107274",
+   "url": "https://doi.org/10.1016/j.jdent.2026.107274"
   },
   {
-   "id": "s10",
-   "short": "ESE 2006, Int Endod J",
-   "full": "European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. Int Endod J 2006;39(12):921-930",
-   "design": "Consensus guideline",
-   "n": "",
-   "followup": "",
-   "pmid": "17180780",
-   "doi": "10.1111/j.1365-2591.2006.01180.x",
-   "url": "https://doi.org/10.1111/j.1365-2591.2006.01180.x"
+   "id": "s12",
+   "short": "Jurič 2024, Int Endod J",
+   "full": "Jurič R, Vidmar G, Blagus R, Jan J. Factors associated with the outcome of root canal treatment: a cohort study conducted in a private practice. Int Endod J 2024;57(4):377-393",
+   "design": "Cohort, multivariable analysis",
+   "n": "1,259 teeth",
+   "followup": "1 to 4 years",
+   "pmid": "38243912",
+   "doi": "10.1111/iej.14022",
+   "url": "https://doi.org/10.1111/iej.14022"
+  },
+  {
+   "id": "s13",
+   "short": "Ng 2011, Int Endod J",
+   "full": "Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. Int Endod J 2011;44:583-609",
+   "design": "Prospective cohort, multivariable analysis",
+   "n": "1,452 teeth (702 primary, 750 retreatment)",
+   "followup": "2 to 4 years",
+   "pmid": "21366626",
+   "doi": "10.1111/j.1365-2591.2011.01872.x",
+   "url": "https://doi.org/10.1111/j.1365-2591.2011.01872.x"
+  },
+  {
+   "id": "s14",
+   "short": "Johansson 2024, Clin Exp Dent Res",
+   "full": "Johansson L, Jonsson Sjögren J, Wirén A, Eliasson A, Frisk F. Frequency of apical periodontitis in root-filled teeth restored with post and core: a 5-year retrospective study. Clin Exp Dent Res 2024;10(3):e881",
+   "design": "Retrospective cohort",
+   "n": "305 roots in 144 patients; 159 roots in the poor root filling subgroup",
+   "followup": "At least 5 years (mean 78 months)",
+   "pmid": "38798057",
+   "doi": "10.1002/cre2.881",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11128751/"
+  },
+  {
+   "id": "s15",
+   "short": "Razdan 2023, Int Endod J",
+   "full": "Razdan A, Schropp L, Vaeth M, Kirkevang LL. Root filled teeth in two parallel Danish cohorts: a repeated longitudinal cohort study. Int Endod J 2023;56(5):558-572",
+   "design": "Longitudinal population cohorts (two)",
+   "n": "330 and 170 people",
+   "followup": "10 years",
+   "pmid": "36722362",
+   "doi": "10.1111/iej.13901",
+   "url": "https://doi.org/10.1111/iej.13901"
   }
  ],
  "limits": [
-  "No trial has randomized teeth to good or poor root canals and restorations, and none ethically could. All of this is association.",
-  "Nearly all of the evidence is a single film at one time point. It cannot show whether a lesion was there before treatment, or whether it is healing or failing.",
+  "No trial that randomized teeth to good or poor root canals and restorations was found, and it would be hard to justify one. All of this is association.",
+  "Ray and Trope, Tronstad, most of the 2011 meta-analysis, Persic Bukmir and Hernández rest on one examination at one time point. They cannot show whether a lesion was there before treatment, or whether it is healing or failing.",
+  "The studies that followed teeth over time (Ng, Jurič, Patel, Kirkevang, Razdan, Johansson) are stronger on timing but still observational, and they define success and quality differently.",
   "A tidy root filling on a radiograph is a stand-in for good cleaning and disinfection. It does not prove the filling itself does the work.",
   "Restoration quality is hard to judge on film. An open margin on the facial or lingual side can be invisible, which may make the restoration look less important than it is.",
-  "'Coronal restoration' in these studies means any permanent filling or crown. Only c8 and c10 look at crowns as such, and both compare type rather than quality.",
+  "'Coronal restoration' in most of these studies means any permanent filling or crown. Only Patel 2026 (all full-coverage restorations) and Kaaber 2025 (type of restoration, not quality) look at crowns as such.",
   "Dentists tend to put better restorations on teeth that already look promising, so the groups were not equal to begin with.",
-  "Tronstad 2000, Martins 2026, Kirkevang 2014 and Ricucci 2000 were read as abstracts only. Ray and Trope 1995 was read from a machine-read transcript, not the publisher PDF."
+  "Read as abstracts only: Tronstad 2000, Kirkevang 2014, Razdan 2023, Jurič 2024 and Patel 2026. Ray and Trope 1995 was read from a machine-read transcript, not the publisher PDF."
  ],
  "do_not_say": [
   "The crown matters more than the root canal.",
   "The crown doesn't matter.",
+  "The root canal always matters more. Film surveys lean that way, but the 2011 meta-analysis and the 2026 cohort found no difference.",
+  "The 2026 cohort proved a tie. It found no difference between the two groups, which is not proof that they are equal.",
   "Ray and Trope were wrong, or have been debunked. Their result stands for their sample, and at least one other study in the 2011 review agreed with it.",
   "Ray and Trope studied crowns. They studied any permanent restoration that looked sealed on a film.",
   "Tronstad 2000 was a cohort or follow-up study. It was cross-sectional, like Ray and Trope.",
   "The 2011 meta-analysis proved the root canal matters more. It found no difference between the two.",
+  "A good crown makes healing 11 times more likely. That figure compares a sound restoration with an exposed root filling.",
   "A good root canal can be left without a restoration.",
-  "Every short root filling must be redone before a new crown.",
+  "Every short or poor root filling must be redone before a new crown, or redoing it cuts lesions tenfold. That contrast is a small subgroup with one event.",
+  "Delaying the crown causes failure. The 2026 cohort shows an association and did not record temporary restorations.",
   "Two or three times as likely to heal. The figures are odds ratios from observational data."
  ]
 }

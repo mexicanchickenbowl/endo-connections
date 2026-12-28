@@ -2,15 +2,15 @@
  "slug": "09-cold-or-ept",
  "title": "Cold test or electric pulp test: which do you trust?",
  "cover_headline": "Cold or EPT?",
- "cover_visual": "The large paper molar with its small door swung wide open and a vital red pulp chamber glowing behind it. A frosted pale blue cotton pellet with a snowflake cutout touches the left side of the crown, a navy probe with a cream lightning bolt points in from the right, and the gold bell on the crown's shoulder hangs still. No numbers.",
- "hero": "A molar with a door, a bell and a bell wire. The bell is the test result, the wire is the nerve, the red ribbon beside it is the blood supply, and the door shows what is really inside. Cold and EPT can only ring the bell. RULE for the whole video: gold bell swinging = the tooth answered, bell still = silent, red behind the door = vital, dark behind the door = necrotic. Build in K.tooth lowerMolar coordinates at about (540, 955), scale 1.1: door = cream rounded panel about 156 wide by 142 tall over the pulp chamber (x -78 to 78, y -176 to -34), hinged on its left edge, with a tiny gold knob; bell = gold bell about 90 wide hung on a short bracket at (132, -236), pivoting from its top with a separate clapper; wire = gold strip 6 to 8 wide from the bell through the chamber and down each canal, out past the root tips; ribbon = red strip about 12 wide beside it, with small red dots drifting toward the crown (widen the canals slightly so both fit). Cold = pale blue round pellet with a snowflake cutout; EPT = slim navy probe with a cream bolt. Across the video the door opens on a red surprise, multiplies into five doors, becomes two cards of 100 teeth, is cut open to show wire and ribbon, moves to an injured front tooth whose wire snaps while the ribbon keeps flowing, spins like a coin when the tests disagree, and ends shut, waiting for a second sign.",
+ "cover_visual": "The last frame of beat 1, complete: the large paper molar with its small door swung wide open and a vital red pulp chamber glowing behind it. A frosted pale blue cotton pellet with a snowflake cutout presses on the left of the crown, a navy probe with a cream bolt waits at the right edge without touching, and the gold bell on the crown hangs still. No numbers.",
+ "hero": "A molar with a door, a bell and a bell wire. The bell is the test result, the wire is the nerve, the red ribbon beside it is the blood supply, and the door shows what is really inside. Cold and EPT can only ring the bell. RULE for the whole video: gold bell swinging = the tooth answered; bell still = no response; red behind the door = vital; dark (pdl) behind the door = necrotic. Build in K.tooth lowerMolar coordinates at about (540, 955), scale 1.1. FRONT SHEET: an uncut paper tooth in the lowerMolar outline laid over the cutaway, with one window at the chamber, so no pulp or canal color shows before the door opens. DOOR: cream rounded panel about 156 wide by 142 tall over that window (x -78 to 78, y -176 to -34), hinged on its left edge, tiny gold knob. BELL: gold, about 90 wide, on a short bracket at (132, -236), pivoting from its top with a separate clapper. WIRE: gold strip 6 to 8 wide from the bell through the chamber and down each canal, out past the root tips. RIBBON: red strip about 12 wide beside it, small red dots drifting toward the crown (widen the canals slightly so both fit). COLD: pale blue round pellet with a snowflake cutout. EPT: slim navy probe with a cream bolt. The door opens on a red surprise, multiplies into five doors, becomes two cards of 100 teeth, loses its front sheet to show wire and ribbon, moves to injured front teeth, spins like a coin when the tests disagree, and ends shut, waiting for another sign.",
  "beats": [
   {
    "id": "b1",
    "say": "This tooth didn't respond to cold. Its pulp still bled.",
    "tts": "This tooth didn't respond to cold. Its pulp still bled.",
    "headline": "Cold or EPT?",
-   "visual": "At t=0 the hero molar is already on stage, large and centered, with its paper door shut and the gold bell on its shoulder. A frosted pale blue cotton pellet with a snowflake cutout is already pressing on the crown and a ring of frost spreads from it. On 'respond' the bell hangs dead still (one tiny settle, no ring). On 'bled' the door swings open on its left hinge and the pulp chamber behind it glows vital red, throwing warm light on the door's inside face. One red paper drop rolls to the sill.",
+   "visual": "At t=0 the hero molar is already on stage, large and centered, door shut, gold bell on its crown. The frosted blue pellet is already pressing on the left of the crown and a ring of frost spreads from it. The navy probe leans in at the right edge, waiting, not touching. On 'respond' the bell hangs dead still (one tiny settle, no ring). On 'pulp' the door starts to swing on its left hinge, and by 'bled' it is wide open: the chamber glows vital red, warm light falls on the door's inside face, and one red paper drop rolls to the sill.",
    "number": null,
    "number_label": null,
    "source": "Pigg 2016, J Endod",
@@ -20,12 +20,12 @@
   },
   {
    "id": "b2",
-   "say": "In a 2016 study of planned root canals, so did about one in five silent teeth.",
-   "tts": "In a twenty sixteen study of planned root canals, so did about one in five silent teeth.",
-   "headline": "Silent to cold, still vital",
-   "visual": "The camera pulls back and the hero becomes the middle of a row of five identical small molars, each with a shut door and a still bell. On 'one in five' the doors open left to right in quick steps: four chambers are dark (necrotic), and the middle one, the hero, is red. The four dark teeth sink a little and the red one lifts forward.",
+   "say": "In a 2016 study of planned root canals, about one in five teeth like this were still vital.",
+   "tts": "In a twenty sixteen study of planned root canals, about one in five teeth like this were still vital.",
+   "headline": "No response, still vital",
+   "visual": "The camera pulls back and the hero becomes the middle of five identical molars in a row (scale about 0.48, x 150 to 930, 195 apart), each with a shut door and a still bell. From 'one' to 'five' the doors open left to right in quick steps: four chambers are dark, the middle one is red. On 'vital' the four dark teeth sink a little and the red one lifts forward.",
    "number": "1 in 5",
-   "number_label": "silent to cold, still vital",
+   "number_label": "no response to cold, still vital",
    "source": "Pigg 2016, J Endod",
    "claims": [
     "c5"
@@ -33,10 +33,10 @@
   },
   {
    "id": "b3",
-   "say": "Is the electric tester better? A 2018 meta-analysis of mostly weak studies scored them nearly even.",
-   "tts": "Is the electric tester better? A twenty eighteen meta-analysis of mostly weak studies scored them nearly even.",
+   "say": "Is EPT any better? A 2018 meta-analysis of mostly low-quality studies scored the two nearly even.",
+   "tts": "Is E P T any better? A twenty eighteen meta-analysis of mostly low-quality studies scored the two nearly even.",
    "headline": "Nearly a tie overall",
-   "visual": "The hero returns to center at a smaller size with the door shut. The cold pellet stands on its left, and on 'electric' a slim navy probe with a cream lightning bolt slides in on its right. On 'meta-analysis' a block rises under each tool from one shared zero baseline, lifting the tools like two people on boxes: cold to 84, EPT to 82, heights computed on a 0 to 100 scale. On 'nearly even' a thin gold line drops across both tops and shows the tiny step between them.",
+   "visual": "The four extra teeth slide off and the hero stays center at scale about 0.7, door shut. The pellet stands on its left at x 270. On 'EPT' the probe slides in on its right at x 810. On 'meta-analysis' a block rises under each tool from one shared zero baseline near y 1300, like two people on boxes: cold to 84, EPT to 82, heights computed at the same pixels per percent. On 'even' a thin gold line drops level with the taller block and shows how small the step is.",
    "number": "84% vs 82%",
    "number_label": "overall accuracy, cold vs EPT",
    "source": "Mainkar 2018, J Endod",
@@ -46,13 +46,13 @@
   },
   {
    "id": "b4",
-   "say": "With necrotic pulps, cold was right more often, 87% versus 72%. With vital pulps, studies disagree.",
-   "tts": "With necrotic pulps, cold was right more often, eighty-seven percent versus seventy-two percent. With vital pulps, studies disagree.",
-   "headline": "Cold misses fewer necrotic pulps",
-   "visual": "The two blocks flatten into two square cards, each printed with 100 small dark necrotic teeth (10 by 10). A snowflake icon heads the left card and a bolt heads the right. Gold means the bell rang when it should have stayed silent. On '87%' exactly 13 teeth on the left turn gold; on '72%' exactly 28 on the right turn gold. On 'vital pulps' both cards flip over to one red tooth each, and a single gold bell slides toward the bolt, back toward the snowflake, and stops halfway between them.",
+   "say": "But cold caught 87% of necrotic pulps, EPT only 72%. For vital pulps, studies disagree.",
+   "tts": "But cold caught eighty-seven percent of necrotic pulps, E P T only seventy-two percent. For vital pulps, studies disagree.",
+   "headline": "Cold caught more necrosis",
+   "visual": "The two blocks widen into two square cream cards, snowflake on the left card, bolt on the right, each printed with 100 small necrotic teeth (10 by 10) that all start gold, as if every bell were still ringing. On '87%' exactly 87 teeth on the left turn dark in a fast sweep, caught, leaving 13 gold. On '72%' exactly 72 on the right turn dark, leaving 28 gold: the necrotic teeth that still answered. On 'vital' both cards flip over to one red tooth each. On 'disagree' a single gold rosette slides toward the bolt, back toward the snowflake, and stops halfway.",
    "number": "87% vs 72%",
-   "number_label": "necrotic pulps read correctly",
-   "source": "Mainkar 2018, J Endod; Patro 2022",
+   "number_label": "necrotic pulps identified, cold vs EPT",
+   "source": "Mainkar 2018, J Endod",
    "claims": [
     "c2",
     "c14"
@@ -60,10 +60,10 @@
   },
   {
    "id": "b5",
-   "say": "Silence can't prove necrosis. Both tests ask the nerve, and neither checks blood flow.",
-   "tts": "Silence can't prove necrosis. Both tests ask the nerve, and neither checks blood flow.",
+   "say": "No response doesn't prove necrosis. Both tests ask the nerve, and neither checks blood flow.",
+   "tts": "No response doesn't prove necrosis. Both tests ask the nerve, and neither checks blood flow.",
    "headline": "They only ask the nerve",
-   "visual": "The cards slide away and the hero comes back large with its front cut open. In each canal a thin gold bell wire (the nerve) runs beside a red ribbon (the blood supply), and both leave through the root tip. On 'nerve' the pellet and the probe touch the crown together and a bright bead of light runs along the gold wire only, up to the bell. On 'blood flow' the camera pushes in on the root and small red paper dots keep drifting up the ribbon, untouched by either tool.",
+   "visual": "The cards slide apart and the hero is back, large. On 'prove' its front sheet lifts away like a page and shows the inside: in each canal a thin gold wire (the nerve) runs beside a red ribbon (the blood supply), and both leave through the root tip. On 'nerve' pellet and probe touch the crown together and a bright bead of light runs along the gold wire only. On 'blood' the camera pushes in on one root, where small red dots keep drifting up the ribbon, untouched by either tool.",
    "number": null,
    "number_label": null,
    "source": "Bourguignon 2020, IADT guideline",
@@ -74,26 +74,12 @@
   },
   {
    "id": "b6",
-   "say": "Pulse oximetry does, and scores higher, but 2023 European guidance reported no eligible dental device.",
-   "tts": "Pulse oximetry does, and scores higher, but twenty twenty-three European guidance reported no eligible dental device.",
-   "headline": "Better score, no device",
-   "visual": "The camera eases back. A cream paper clip sensor closes over the crown like a clothespin, with a small red light on one jaw. On 'oximetry' the light shines through and the red ribbon brightens in a slow pulse, and the 97% label pops on 'higher'. On 'no eligible' the clip loses its fill and becomes a dashed cut-out outline, then the empty outline drifts up and out, leaving the tooth as it was.",
-   "number": "97%",
-   "number_label": "accuracy, mostly low-quality studies",
-   "source": "Mainkar 2018; Duncan 2023, ESE guideline",
-   "claims": [
-    "c10",
-    "c11"
-   ]
-  },
-  {
-   "id": "b7",
-   "say": "After trauma, a nerve can stay silent for months with blood still flowing.",
-   "tts": "After trauma, a nerve can stay silent for months with blood still flowing.",
-   "headline": "Silent after trauma",
-   "visual": "A change of view: an upper front tooth with the same door and bell. A paper ball knocks its edge on 'trauma', the tooth rocks a few degrees, and the gold wire snaps just below the root tip, so the bell drops and hangs dead. The red ribbon keeps moving and the chamber stays red through the half-open door. On 'months' three calendar pages flip past behind it, marked month 1, 2 and 3, while the bell stays still.",
+   "say": "After trauma, that nerve can stay silent for months while blood keeps flowing.",
+   "tts": "After trauma, that nerve can stay silent for months while blood keeps flowing.",
+   "headline": "Silent for months",
+   "visual": "New view: one upper front tooth (K.tooth incisor, upper, crown down, about x 540), front sheet already off, with the same wire and ribbon and the bell hanging beside the crown in screen space. On 'trauma' a paper ball knocks the edge and the tooth rocks a few degrees. On 'silent' the gold wire fades to dull gray along its length, still in one piece, and the bell drops still. On 'months' calendar pages flip behind the tooth: day 28, then 2 months. On 'flowing' the red ribbon brightens and its dots keep moving. Do not cut the wire: the source describes a temporary loss of response, not a severed nerve.",
    "number": null,
-   "number_label": null,
+   "number_label": "one study, 17 incisors",
    "source": "Gopikrishna 2007, J Endod",
    "claims": [
     "c8",
@@ -101,38 +87,38 @@
    ]
   },
   {
-   "id": "b8",
-   "say": "But silent teeth turn necrotic more often, so retest.",
-   "tts": "But silent teeth turn necrotic more often, so retest.",
-   "headline": "Silence is still a warning",
-   "visual": "The same front tooth, camera closer. On 'necrotic' the red ribbon slows and a dark paper shade slides partway down over the red chamber, a warning and not an outcome, so it never closes fully. On 'retest' the cold pellet and the probe both come back to the crown, the gold wire reconnects with a small spark, the bell gives one clear swing and the shade lifts. No proportions are drawn, because the source gives a risk and not a count for silent teeth overall.",
+   "id": "b7",
+   "say": "Yet in two Danish cohorts, incisors silent at the first visit became necrotic more often. Keep retesting.",
+   "tts": "Yet in two Danish cohorts, incisors silent at the first visit became necrotic more often. Keep retesting.",
+   "headline": "Silence is a warning",
+   "visual": "The silent front tooth slides left and a matching injured one arrives on its right. On 'silent' the probe touches both: the right bell rings, the left one stays still. On 'necrotic' a dark paper shade slides partway down over the left tooth's red chamber and stops, because this is a raised risk and not a certain outcome; the right tooth stays red. On 'retesting' the calendar flips another page and pellet and probe come back to the left tooth. Draw no proportions: the source gives a risk, not a count, for silent teeth overall.",
    "number": null,
-   "number_label": null,
-   "source": "Lauridsen 2012, Dent Traumatol",
+   "number_label": "no response to EPT, first visit",
+   "source": "Lauridsen 2012 (two cohorts); IADT 2020",
    "claims": [
     "c15",
     "c7"
    ]
   },
   {
-   "id": "b9",
-   "say": "In a 2009 study, tests that agreed were usually right. Mixed results were nearly a coin flip.",
-   "tts": "In a two thousand nine study, tests that agreed were usually right. Mixed results were nearly a coin flip.",
+   "id": "b8",
+   "say": "In a 2009 study, three tests that agreed were usually right. Mixed results were nearly a coin flip.",
+   "tts": "In a two thousand nine study, three tests that agreed were usually right. Mixed results were nearly a coin flip.",
    "headline": "When the tests disagree",
-   "visual": "The molar's door fills the stage with three bells hung above it: two with snowflakes, one with a bolt. On 'agreed' all three ring and the door shows red, then all three hang still and the door shows dark. On 'Mixed' one bell rings and two stay still, and the door lifts off its hinge and spins like a coin, red on one face and dark on the other. On 'coin flip' it lands flat as a disc split 54 parts red and 46 parts dark, computed exactly.",
+   "visual": "The molar's door fills the stage under three bells: two with snowflakes, one with a bolt. On 'agreed' all three ring and the door shows red; on 'right' all three hang still and the door shows dark. On 'Mixed' one bell rings and two stay still, and the door lifts off its hinge and spins like a coin, red on one face, dark on the other. On 'flip' it lands flat as a disc split 54 parts red and 46 parts dark, computed exactly.",
    "number": "54% vs 46%",
-   "number_label": "vital vs necrotic when tests were mixed",
+   "number_label": "vital vs necrotic, mixed results",
    "source": "Weisleder 2009, J Am Dent Assoc",
    "claims": [
     "c4"
    ]
   },
   {
-   "id": "b10",
-   "say": "Start with cold, then add EPT. If they disagree, look for another sign before opening the tooth.",
-   "tts": "Start with cold, then add E P T. If they disagree, look for another sign before opening the tooth.",
+   "id": "b9",
+   "say": "Start with cold, then add EPT. If they disagree, look for a clinical or radiographic sign before opening the tooth.",
+   "tts": "Start with cold, then add E P T. If they disagree, look for a clinical or radiographic sign before opening the tooth.",
    "headline": "Cold first, then EPT",
-   "visual": "The disc folds back into the hero molar with its door shut. The pellet touches first on 'cold' and its small bell stays still; the probe follows on 'EPT' and its bell rings. On 'disagree' the door rattles but stays closed. On 'another sign' a dental film slides in from the right with a dark spot at a root tip and a gold magnifier settles over it. Hold on that picture: shut door, two bells that disagree, one film in view.",
+   "visual": "The disc folds back into the hero molar, door shut, and one snowflake bell drops away, leaving a snowflake bell and a bolt bell above the crown. On 'cold' the pellet touches and its bell stays still; on 'EPT' the probe touches and its bell rings. On 'disagree' the door rattles but stays shut. On 'radiographic' a dental film slides in from the right with a dark spot at one root tip, and a gold magnifier settles over it on 'sign'. Hold: shut door, two bells that disagree, one film.",
    "number": null,
    "number_label": null,
    "source": "Duncan 2023, ESE guideline; Afkhami 2026",
@@ -143,16 +129,16 @@
    ]
   }
  ],
- "ig_caption": "No response to cold doesn't prove a pulp is necrotic.\n\nIn a 2016 practice-based study of teeth already planned for root canal treatment, 81% of teeth that didn't respond to cold had non-vital pulps. About one in five still bled.\n\nCold or EPT? A 2018 meta-analysis put overall accuracy at 84% for cold and 82% for EPT. For necrotic pulps, cold was right 87% of the time and EPT 72%. For vital pulps, some studies favor EPT and others favor cold.\n\nBoth are sensibility tests: they ask whether the nerve responds. Pulse oximetry and laser Doppler look for blood flow and scored 97%, mostly in low-quality studies. In 2023 the ESE said no eligible dental pulse oximeter was available.\n\nAfter trauma, a tooth can stay silent for months with its blood supply intact. Silence is still a warning. Two Danish cohorts linked no response to EPT with more necrosis; a smaller Brazilian cohort found no link. Retest at follow-up.\n\nIn a 2009 study using two cold tests and EPT, 90% of teeth silent to all three were necrotic. When results were mixed, 54% were vital and 46% necrotic.\n\nLimits: most studies are low quality, and most teeth were already headed for treatment, so silence means less in a routine check. These tests don't separate reversible from irreversible pulpitis.\n\nRefs\nPigg, J Endod 2016\nMainkar & Kim, J Endod 2018\nPatro, Int J Environ Res Public Health 2022\nDuncan (ESE), Int Endod J 2023\nBourguignon (IADT), Dent Traumatol 2020\nGopikrishna, J Endod 2007\nLauridsen, Dent Traumatol 2012 (two papers)\nBastos, Dent Traumatol 2014\nWeisleder, J Am Dent Assoc 2009\nAfkhami, J Dent 2026\n\n#endodontics #pulptesting #dentalresident #rootcanal #dentaltrauma",
+ "ig_caption": "No response to cold doesn't prove a pulp is necrotic.\n\nIn a 2016 practice-based study of teeth already planned for root canal treatment, 81% of teeth with no response to cold had non-vital pulps. About one in five still bled.\n\nCold or EPT? A 2018 meta-analysis put overall accuracy at 84% for cold and 82% for EPT. Cold identified 87% of necrotic pulps, EPT 72%. For vital pulps, some studies favor EPT and others favor cold.\n\nBoth are sensibility tests: they ask whether the nerve responds. Pulse oximetry looks for blood flow and scored 97%, mostly in low-quality studies, but in 2023 the ESE said no eligible dental device was available.\n\nAfter trauma, the nerve can stay silent for months with the blood supply intact (one study, 17 incisors). It's still a warning. Two Danish cohorts linked no response to EPT with more necrosis; a smaller Brazilian cohort found no link. Retest at follow-up.\n\nIn a 2009 study using two cold tests and EPT, 90% of teeth silent to all three were necrotic. When results were mixed, 54% were vital and 46% necrotic.\n\nAt the chair: cold first, then EPT. If they disagree, look for a clinical or radiographic sign before opening the tooth.\n\nLimits: most studies are low quality, and most teeth were already headed for treatment, so no response means less in a routine check. Neither test separates reversible from irreversible pulpitis.\n\nRefs\nPigg, J Endod 2016\nMainkar & Kim, J Endod 2018\nDuncan (ESE), Int Endod J 2023\nBourguignon (IADT), Dent Traumatol 2020\nGopikrishna, J Endod 2007\nLauridsen, Dent Traumatol 2012 (two papers)\nBastos, Dent Traumatol 2014\nWeisleder, J Am Dent Assoc 2009\nAfkhami, J Dent 2026\n\n#endodontics #pulptesting #dentalresident #rootcanal #dentaltrauma",
  "check_before_posting": [
-  "Trauma beats (b7, b8): the AAE published new trauma guidelines in 2026 (Sigurdsson, J Endod 52:1237-1253) that could not be opened. Read their advice on pulp testing before posting.",
-  "b7 rests on one study of 17 incisors, abstract only, and all 17 kept positive oximeter readings. It shows how long a nerve can stay silent, not how often injured teeth recover. Do not add the 94% figure to the video.",
-  "b8 is contested. Two Danish cohorts (469 and 404 incisors, abstracts only) linked no response to EPT with later necrosis; a Brazilian cohort of 121 teeth found no association. The caption says so, the narration does not. It is an association, and it was tested with EPT, not cold. 'Retest' is from the IADT 2020 guideline.",
+  "Trauma beats (b6, b7): the AAE published new trauma guidelines in 2026 (Sigurdsson, J Endod 52:1237-1253) that could not be opened. Read their advice on pulp testing before posting.",
+  "b7 is contested. Two Danish cohorts (469 and 404 incisors, abstracts only) linked no response to EPT at the first examination with later necrosis; a Brazilian cohort of 121 teeth found no association. The caption says so, the narration does not. It is an association, tested with EPT, not cold. 'Keep retesting' comes from the IADT 2020 guideline, not from the cohorts.",
+  "b6 rests on one study of 17 incisors, abstract only, and all 17 kept positive oximeter readings. 14 of 17 responded again by two months and 16 by three, so 'can stay silent for months' describes the slowest teeth. It does not show how often injured teeth recover. Do not add the 94% figure.",
   "b1 and b2: 'one in five' is 100 minus the 81% predictive value (95% CI 76 to 85). Every tooth was already planned for root canal treatment and about half had non-vital pulps, so it does not apply to routine screening. The tooth in b1 is an illustration, not a reported case.",
-  "b3, b4 and b6 use the 2018 meta-analysis, abstract only. Cold and EPT were probably not compared on the same teeth, and 26 of 28 studies were rated low quality. The 2023 ESE guideline judged the studies too different to pool. 'Necrotic' stands in for the paper's 'nonvital', which included some root-filled teeth.",
+  "b3 and b4 use the 2018 meta-analysis, abstract only. Cold and EPT were probably not compared on the same teeth, and 26 of 28 studies were rated low quality. The 2023 ESE guideline judged the studies too different to pool. 'Necrotic' stands in for the paper's 'nonvital', which included some root-filled teeth.",
   "b4: most studies that ran both tests found cold better at identifying necrotic pulps, but Priya 2026 and Ghouth 2019 had EPT slightly ahead. For vital pulps, Weisleder 2009 and Ghouth 2019 favor EPT; Jespersen 2014 and Patro 2022 favor cold.",
-  "b6: 'no eligible dental device' is the ESE's 2023 statement from a European perspective. No regulatory database was searched, so check current products. The word 'eligible' matters and should stay. Laser Doppler scored the same 97% but failed in a 2019 study of children, so it is only in the caption.",
-  "b9 is one study, abstract only, and its three tests were two cold tests plus EPT. 'Usually right' is 97% when all three responded and 90% when none did. The size of the mixed group is not in the abstract.",
-  "b10: the ESE recommendation (cold, possibly supplemented by EPT) is weak, on low-certainty evidence, and written for suspected pulpitis, not trauma. 'Look for another sign' is a clinical reading supported by Afkhami 2026 (abstract only)."
+  "b8 is one study, abstract only, and its three tests were two cold tests plus EPT, so 'mixed' is any disagreement among the three. 'Usually right' is 97% when all three responded and 90% when none did. The size of the mixed group is not in the abstract.",
+  "b9: the ESE recommendation (cold, possibly supplemented by EPT) is weak, on low-certainty evidence, and written for suspected pulpitis, not trauma. Looking for a clinical or radiographic sign is supported by Afkhami 2026 (abstract only). Two silent tests can still be wrong: about one in ten were in the 2009 study.",
+  "Pulse oximetry was cut from the narration to keep the video on cold versus EPT; it is in the caption. 'No eligible dental device' is the ESE's 2023 statement from a European perspective and no regulatory database was searched, so check current products."
  ]
 }

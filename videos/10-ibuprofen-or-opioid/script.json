@@ -1,33 +1,33 @@
 {
  "slug": "10-ibuprofen-or-opioid",
- "title": "Which pill works best after a root canal?",
+ "title": "Can ibuprofen match an opioid after a root canal?",
  "cover_headline": "Ibuprofen or opioid?",
- "cover_visual": "A navy paper apothecary cabinet with two wide drawers and brass knobs, a small root-filled molar standing on top like a finial. The top drawer is pulled far out toward the viewer with a big round gold tablet standing in it. The bottom drawer is open only a crack, with a steel-blue capsule showing in the gap. It should read at thumbnail size as one pill in front and one held back. No numbers.",
- "hero": "A paper apothecary cabinet whose drawers keep re-dividing. The question is which pill comes out first, so the top drawer means first choice and the bottom drawer means backup. The front starts as 2 wide drawers, divides into 100 small ones (15 open), closes into 2 side by side for the head-to-head trial, turns into a card catalogue for the two reviews, divides into 49 (20 open), becomes 6 for the history check, and ends as the same 2 wide drawers. The molar on top shows whose evidence it is: a root-filled molar with orange canals for endodontic data, a tilted wisdom tooth with no root filling for the extraction trial, red root tips for emergency patients. Build: body = one navy2 rectangle about 700 x 520 at (190, 800) with a cornice strip on top and thick sides. A drawer = dark opening, floor trapezoid, front panel in blue2 with a gold knob. It opens by moving the front down about 90 px, scaling it to 1.08 and raising its lift, so the floor and the pill show behind it. Pills keep one shape and color throughout: ibuprofen = round gold tablet with a score line, acetaminophen = cream oval caplet, opioid = two-tone steel-blue capsule.",
+ "cover_visual": "A navy paper apothecary cabinet, front view, with two big drawers side by side pulled out to exactly the same distance. A round gold tablet stands in the left one and a two-tone steel-blue capsule in the right one, tops level. A small root-filled molar with orange canals sits on the cabinet like a finial. It should read at thumbnail size as two pills, dead even. No numbers.",
+ "hero": "One paper apothecary cabinet that keeps re-dividing its drawers to fit the evidence. It starts as 2 drawers side by side (a tie), splits into 100 (15 hold an opioid), returns to 2 for the wisdom tooth trial, becomes 1 nearly empty drawer with two thin cards for the root canal reviews, is half covered by the guideline sheet, splits into 49 (20 swap to the opioid), becomes 6 for the history, and ends as 3 stacked drawers in order of choice: ibuprofen, acetaminophen, opioid. The tooth on top always shows whose evidence it is: a root-filled molar with orange canals for root canal data, a tilted wisdom tooth with no root filling for the extraction trial, red root tips for emergency patients. Build: body = one navy2 rectangle with a cornice strip and thick sides, about x 190-890, y 800-1320, tooth above it at about y 620-800. A drawer = dark opening + floor trapezoid + blue2 front panel with a gold knob; it opens by moving the front down about 90 px, scaling it to 1.08 and raising its lift, so the pill shows standing behind it. For the 10 x 10 and 7 x 7 grids use plain square fronts with a dot knob, no floor. Pills keep one shape and color throughout: ibuprofen = round gold tablet with a score line, acetaminophen = cream oval caplet, opioid = two-tone steel-blue capsule.",
  "beats": [
   {
    "id": "b1",
-   "say": "Ibuprofen is usually the better first pill after a root canal.",
-   "tts": "Ibuprofen is usually the better first pill after a root canal.",
+   "say": "Ibuprofen may match an opioid after a root canal.",
+   "tts": "Ibuprofen may match an opioid after a root canal.",
    "headline": "Ibuprofen or opioid?",
-   "visual": "At t=0 the cabinet is already on stage, centered, both wide drawers half open and still settling. The gold tablet stands in the top drawer and the steel-blue capsule in the bottom one, equally visible. On 'Ibuprofen' the top drawer slides far out toward the viewer and the gold tablet springs up large. On 'first' the bottom drawer slides back until only a crack of capsule shows. On 'root canal' the root-filled molar on top gives a small hop and settles.",
+   "visual": "At t=0 the cabinet is already on stage, centered, with both side-by-side drawers half open and still settling. On 'Ibuprofen' the left drawer slides out and the gold tablet springs up large. On 'match' the right drawer slides out to the same distance and the steel-blue capsule springs up to exactly the same height, and a thin gold line draws itself level across both tops. On 'root canal' the root-filled molar on the cornice gives a small hop and settles. Subline: After a root canal.",
    "number": null,
    "number_label": null,
-   "source": "Zanjir 2020, J Endod",
+   "source": "Feldman 2025; Kelidari 2026",
    "claims": [
+    "c4",
     "c6",
-    "c7",
-    "c13"
+    "c7"
    ]
   },
   {
    "id": "b2",
    "say": "Yet in 2017 US data, 15% of root canal patients were prescribed an opioid.",
    "tts": "Yet in twenty seventeen U S data, fifteen percent of root canal patients were prescribed an opioid.",
-   "headline": "Where practice stood",
-   "visual": "Both drawers shut and the cabinet slides to the left of the stage. Cut lines run across the front and divide it into 100 small drawers, 10 by 10. On '15%' exactly 15 of them pop open in a scattered ripple, each with a tiny steel-blue capsule standing in it. The other 85 stay closed. The big 15% lands in the space to the right of the cabinet.",
+   "headline": "The habit in 2017",
+   "visual": "Both drawers shut and the cabinet slides to the left of the stage (about x 50-670, y 690-1310) while the molar hops down to stand at the right. Cut lines run across the front and divide it into 100 small drawers, 10 by 10. On '15%' exactly 15 of them pop open in a scattered ripple, each with a tiny steel-blue capsule. The other 85 stay closed. The big 15% lands above the molar.",
    "number": "15%",
-   "number_label": "prescribed an opioid, 2017",
+   "number_label": "prescribed an opioid",
    "source": "Mungia 2026, JADA",
    "claims": [
     "c10"
@@ -35,10 +35,10 @@
   },
   {
    "id": "b3",
-   "say": "In a 2025 trial of over 1,800 wisdom tooth patients, hydrocodone did no better than ibuprofen, each with acetaminophen.",
-   "tts": "In a twenty twenty-five trial of over eighteen hundred wisdom tooth patients, hydrocodone did no better than ibuprofen, each with acetaminophen.",
+   "say": "A 2025 randomized trial gave over 1,800 wisdom tooth patients acetaminophen with either ibuprofen or hydrocodone. The opioid did no better.",
+   "tts": "A twenty twenty-five randomized trial gave over eighteen hundred wisdom tooth patients acetaminophen with either ibuprofen or hydrocodone. The opioid did no better.",
    "headline": "The opioid didn't win",
-   "visual": "The 15 drawers snap shut and the seams heal into two equal drawers side by side. On 'wisdom tooth' the root-filled molar tips off the top and a wisdom tooth lands in its place, lying at an impacted angle, with no root filling. On 'hydrocodone' the right drawer slides out with the steel-blue capsule. On 'ibuprofen' the left one slides out with the gold tablet and stops exactly level with it. On 'acetaminophen' one cream caplet drops into each drawer. Hold the two fronts level. Do not draw pain bars or scores, because only the difference between groups is in the evidence file.",
+   "visual": "The 15 drawers snap shut, the seams heal into two equal drawers and the cabinet slides back to center. On 'wisdom tooth' a wisdom tooth with no root filling drops onto the cornice at an impacted angle, and the molar is gone. On 'acetaminophen' one cream caplet drops into each drawer. On 'ibuprofen' the gold tablet stands up in the left drawer, on 'hydrocodone' the steel-blue capsule in the right. On 'no better' the right drawer shoves forward to get past the left one, stops dead level with it and shudders. Hold them level. Do not draw pain bars or scores: only the difference between groups is in the evidence file.",
    "number": "1,815",
    "number_label": "wisdom tooth patients",
    "source": "Feldman 2025, JADA",
@@ -48,10 +48,10 @@
   },
   {
    "id": "b4",
-   "say": "After root canals, meta-analyses from 2020 and 2026 both favor NSAIDs over placebo. On opioids, they disagree.",
-   "tts": "After root canals, meta-analyses from twenty twenty and twenty twenty-six both favor N-saids over placebo. On opioids, they disagree.",
-   "headline": "Reviews split on opioids",
-   "visual": "The wisdom tooth hops off and the root-filled molar with orange canals drops back on. The two drawers now work as a card catalogue: a tall cream index card rises out of the left one on '2020' and out of the right one on '2026', each printed only with its year. On 'NSAIDs' a gold tablet stamps onto both cards at the same height. On 'opioids' a steel-blue capsule comes down onto each card. On 'disagree' the capsule on the 2026 card stays put, while the one on the 2020 card loses its grip, slides down and drops into the drawer. The two cards lean apart.",
+   "say": "Root canal evidence is thinner. Two small meta-analyses favor drugs like ibuprofen over placebo.",
+   "tts": "Root canal evidence is thinner. Two small meta-analyses favor drugs like ibuprofen over placebo.",
+   "headline": "Root canals: thinner evidence",
+   "visual": "On 'Root canal' the wisdom tooth hops off and the root-filled molar with orange canals drops back on. The two fronts merge into one wide drawer. On 'thinner' it slides open and is almost empty: just two slim cream index cards lying flat. On 'Two' they stand up side by side, one marked 2020, one marked 2026. On 'ibuprofen' a gold tablet stamps onto the top half of both cards. On 'placebo' a blank white disc lands lower down on both, clearly under the gold.",
    "number": null,
    "number_label": null,
    "source": "Zanjir 2020; Kelidari 2026",
@@ -62,49 +62,24 @@
   },
   {
    "id": "b5",
-   "say": "Ibuprofen isn't always enough. In a 2019 trial of emergency patients, about four in ten still took the backup opioid.",
-   "tts": "Ibuprofen isn't always enough. In a twenty nineteen trial of emergency patients, about four in ten still took the backup opioid.",
-   "headline": "Sometimes not enough",
-   "visual": "The cards drop back inside. The top drawer slides out with the gold tablet, but the molar's root tips glow red and keep pulsing. On 'emergency patients' the front divides into 49 drawers, 7 by 7, one for each patient on ibuprofen, all open with a small gold tablet inside. On 'four in ten' the tablets in exactly 20 of them flip over into steel-blue capsules in a wave. The other 29 stay gold.",
-   "number": "41%",
-   "number_label": "20 of 49 on ibuprofen",
-   "source": "Stamos 2019, Anesth Prog",
+   "say": "On opioids, they split: one found no clear benefit, the other found tramadol helped.",
+   "tts": "On opioids, they split. One found no clear benefit, the other found tramadol helped.",
+   "headline": "Opioids split the reviews",
+   "visual": "Camera eases in on the two cards. On 'opioids' a steel-blue capsule presses onto each card. On 'split' the cards tip apart like a V. On 'no clear benefit' the capsule on the 2020 card loses its grip, slides down and drops into the drawer. On 'tramadol' the capsule on the 2026 card gets a small tag reading tramadol, and on 'helped' it rises to sit above the white placebo disc and stays.",
+   "number": null,
+   "number_label": null,
+   "source": "Zanjir 2020; Kelidari 2026",
    "claims": [
-    "c8"
+    "c6",
+    "c7"
    ]
   },
   {
    "id": "b6",
-   "say": "And ibuprofen isn't for everyone. Ask about aspirin reactions, ulcers, bleeding, heart or kidney disease, blood thinners and pregnancy.",
-   "tts": "And ibuprofen isn't for everyone. Ask about aspirin reactions, ulcers, bleeding, heart or kidney disease, blood thinners, and pregnancy.",
-   "headline": "Who needs another plan?",
-   "visual": "The 49 drawers merge into six, three across and two down. The gold tablet rolls onto the top of the cabinet beside the molar and waits there. Each drawer slides out on its own word with one cut-paper object in it: a white tablet with raised red spots ('aspirin'), a stomach with a small red hole ('ulcers') that lets go of one red drop ('bleeding'), a heart, a kidney, a blood drop beside a small pill bottle ('blood thinners'), and a pregnant figure in profile ('pregnancy'). The tablet leans back a little further with each one and has fallen flat by the last. No text on the drawers.",
-   "number": null,
-   "number_label": null,
-   "source": "Ibuprofen US label, 2025",
-   "claims": [
-    "c12"
-   ]
-  },
-  {
-   "id": "b7",
-   "say": "When NSAIDs are out, the 2024 ADA guideline suggests acetaminophen, alone or with a brief, low-dose opioid.",
-   "tts": "When N-saids are out, the twenty twenty-four A D A guideline suggests acetaminophen, alone or with a brief, low-dose opioid.",
-   "headline": "The fallback plan",
-   "visual": "The six drawers close and heal back into the two wide ones. On 'NSAIDs are out' the flat gold tablet slides off the cabinet and out of frame. On 'acetaminophen' the top drawer comes out with a large cream caplet standing alone in it. On 'opioid' the bottom drawer opens a hand's width and one small steel-blue capsule, clearly smaller than the caplet, rises beside it, then sinks back as the drawer closes. No doses on screen.",
-   "number": null,
-   "number_label": null,
-   "source": "Carrasco-Labra 2024, JADA",
-   "claims": [
-    "c11"
-   ]
-  },
-  {
-   "id": "b8",
-   "say": "That guideline also puts nonopioids first, but it doesn't cover pain after root canals.",
-   "tts": "That guideline also puts nonopioids first, but it doesn't cover pain after root canals.",
+   "say": "The 2024 ADA guideline puts nonopioids first, but it doesn't cover pain after root canals.",
+   "tts": "The twenty twenty-four A D A guideline puts non-opioids first, but it doesn't cover pain after root canals.",
    "headline": "A gap in the guideline",
-   "visual": "A wide cream sheet, the guideline, unrolls upward from the base of the cabinet like a blind. It has two cut-out windows: an empty socket for extraction, and a sore tooth with a dark cavity for toothache. On 'nonopioids first' the gold tablet and cream caplet pop out in front of the sheet. On 'doesn't cover' the sheet reaches the cornice, strains, and stops short, so the root-filled molar on top is left standing uncovered. A thin gold outline draws itself around the molar on 'root canals' and the camera pushes in on it slightly.",
+   "visual": "The cards fold down, the drawer shuts and the camera eases back. A wide cream sheet, the guideline, unrolls upward from the base of the cabinet like a blind. It has two cut-out windows: an empty socket (extraction) and a sore tooth with a dark cavity (toothache). On 'nonopioids first' the gold tablet and the cream caplet pop out in front of the sheet. On 'doesn't cover' the sheet reaches the cornice, strains and stops short, so the root-filled molar on top stands uncovered. On 'root canals' a gold outline draws itself around the molar and the camera pushes in on it.",
    "number": null,
    "number_label": null,
    "source": "Carrasco-Labra 2024, JADA",
@@ -114,33 +89,60 @@
    ]
   },
   {
-   "id": "b9",
-   "say": "Start with an NSAID when it's safe, and hold the opioid in reserve.",
-   "tts": "Start with an N-said when it's safe, and hold the opioid in reserve.",
-   "headline": "NSAID first, opioid backup",
-   "visual": "The sheet rolls down out of sight and the camera eases back to the opening view. On 'NSAID' the top drawer slides all the way out with the gold tablet standing tall. On 'safe' the six small history objects from beat 6 line up briefly along the cornice as flat paper silhouettes and fold away. On 'reserve' the bottom drawer slides in until only a crack of the steel-blue capsule shows. Hold this frame: gold in front, blue held back, molar on top, slow sway.",
+   "id": "b7",
+   "say": "Ibuprofen isn't always enough. In one trial, about four in ten emergency patients on it took the backup opioid.",
+   "tts": "Ibuprofen isn't always enough. In one trial, about four in ten emergency patients on it took the backup opioid.",
+   "headline": "Not always enough",
+   "visual": "The sheet rolls down out of sight, the camera returns to normal and the cabinet slides to the right of the stage (about x 410-1030), leaving the left side for the number. On 'always enough' the molar's root tips glow red and keep pulsing. On 'emergency patients' the front divides into 49 drawers, 7 by 7, one for each patient on ibuprofen alone, each showing a small gold tablet. On 'took' exactly 20 of the tablets flip over into steel-blue capsules in a wave. The other 29 stay gold. The 41% lands at the left with the flip.",
+   "number": "41%",
+   "number_label": "20 of 49 on ibuprofen",
+   "source": "Stamos 2019, Anesth Prog",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "It isn't safe for everyone, either. Ask about aspirin reactions, ulcers, bleeding, heart or kidney disease, blood thinners and pregnancy.",
+   "tts": "It isn't safe for everyone, either. Ask about aspirin reactions, ulcers, bleeding, heart or kidney disease, blood thinners, and pregnancy.",
+   "headline": "Not safe for everyone",
+   "visual": "The 49 drawers merge into six, three across and two down, and the cabinet slides back to center. The gold tablet rolls onto the cornice beside the molar and stands there. Each drawer slides out on its own word with one cut-paper object: a white tablet with raised red spots ('aspirin'), a stomach with a small red hole ('ulcers') that lets go of one red drop ('bleeding'), a heart, a kidney, a blood drop beside a small pill bottle ('blood thinners'), and a pregnant figure in profile ('pregnancy'). The gold tablet leans back a little further with each one and is lying flat by the last. No text on the drawers.",
    "number": null,
    "number_label": null,
-   "source": null,
+   "source": "Ibuprofen US label, 2025",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Start with ibuprofen when it's safe, acetaminophen when it isn't, and keep the opioid in reserve.",
+   "tts": "Start with ibuprofen when it's safe, acetaminophen when it isn't, and keep the opioid in reserve.",
+   "headline": "Ibuprofen first, opioid in reserve",
+   "visual": "The six drawers close and heal into three wide ones stacked top to bottom, in order of choice. On 'ibuprofen' the top drawer slides far out and the gold tablet jumps down from the cornice and stands tall in it. On 'acetaminophen' the middle drawer slides out about half as far with the cream caplet. On 'reserve' the bottom drawer opens, shows the steel-blue capsule, then slides back until only a crack of blue shows. Hold this frame: gold in front, cream behind it, blue held back, root-filled molar on top, slow sway. No doses on screen.",
+   "number": null,
+   "number_label": null,
+   "source": "Carrasco-Labra 2024; Zanjir 2020",
    "claims": [
     "c1",
     "c6",
+    "c11",
     "c12"
    ]
   }
  ],
- "ig_caption": "Ibuprofen is usually the better first pill after a root canal, though the direct evidence is thin.\n\nHead to head: in 1,815 adults after wisdom tooth surgery, ibuprofen plus acetaminophen gave slightly less pain than hydrocodone plus acetaminophen for two days, and no more overall. The gap was too small to be clinically meaningful, and both groups could swap a dose for over-the-counter ibuprofen.\n\nAfter root canals: a 2020 network meta-analysis favored NSAIDs over placebo and found no significant benefit from opioids. A smaller 2026 one found tramadol beat placebo at 12 and 24 hours. Confidence ran from very low to moderate.\n\nAdding acetaminophen? Trials disagree. In a 2019 trial of emergency patients it made no significant difference: 41% on ibuprofen and 34% on the pair took the backup opioid. That doesn't show the opioid worked better.\n\nThe 2024 ADA guideline covers extractions, and toothache when definitive care isn't available. Using it after a root canal is extrapolation. If NSAIDs are contraindicated, it suggests acetaminophen, alone or with a low-dose opioid, rarely beyond 3 days. It says not to offer the opioid to patients on gabapentinoids, CNS-active drugs or opioids.\n\nBefore an NSAID, ask about aspirin or NSAID reactions, ulcers, GI bleeding, heart or kidney disease, anticoagulants, steroids and pregnancy. Other cautions exist.\n\nLimits: we found no endodontic trial of ibuprofen plus acetaminophen against hydrocodone or oxycodone. The 15% figure is from 2017. General evidence, not dosing advice.\n\nRefs\nStamos et al. Anesth Prog 2019\nZanjir et al. J Endod 2020\nCarrasco-Labra et al. JADA 2024\nFeldman et al. JADA 2025\nIbuprofen tablets, US label 2025\nKelidari, Samani. BMC Oral Health 2026\nMungia et al. JADA 2026\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #painmanagement",
+ "ig_caption": "Ibuprofen may match an opioid after a root canal, but the big head-to-head trial was in wisdom teeth.\n\nIn that 2025 trial of 1,815 adults, ibuprofen plus acetaminophen gave slightly less pain than hydrocodone plus acetaminophen for two days, and no more overall. The gap was too small to be clinically meaningful, and both groups could swap a dose for over-the-counter ibuprofen.\n\nRoot canal evidence is thinner. A 2020 network meta-analysis favored NSAIDs over placebo and found no significant benefit from opioids. A 2026 one, pooling only five trials, found tramadol beat placebo at 12 and 24 hours.\n\nIbuprofen isn't always enough. In a 2019 trial of emergency patients, 41% on ibuprofen and 34% on ibuprofen plus acetaminophen took the backup opioid. That doesn't show the opioid worked better.\n\nThe 2024 ADA guideline covers extractions, and toothache when definitive care isn't available. Using it after a root canal is extrapolation. When NSAIDs are contraindicated, it suggests acetaminophen, alone or with a low-dose opioid, rarely beyond 3 days. It says not to offer the opioid to patients on gabapentinoids, CNS-active drugs or opioids.\n\nBefore an NSAID, ask about aspirin or NSAID reactions, ulcers, GI bleeding, heart or kidney disease, anticoagulants, steroids and pregnancy. Other cautions exist.\n\nThe 15% figure is from 2017 and may not reflect practice today. General evidence, not dosing advice.\n\nRefs\nStamos et al. Anesth Prog 2019\nZanjir et al. J Endod 2020\nCarrasco-Labra et al. JADA 2024\nFeldman et al. JADA 2025\nIbuprofen tablets, US label 2025\nKelidari, Samani. BMC Oral Health 2026\nMungia et al. JADA 2026\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #painmanagement",
  "check_before_posting": [
-  "b1 is a clinical reading of the whole file, not the result of one trial. The endodontic meta-analyses support NSAIDs as a class against placebo, with very low to moderate confidence. No endodontic trial of ibuprofen against hydrocodone or oxycodone was found. 'Usually' has to stay.",
-  "Zanjir 2020 (b1, b4) was read as an abstract only. The full text would show which opioids it pooled and from how many trials.",
-  "b3 is third molar surgery in young adults (mean age 25.7), so the wisdom tooth on screen and the words 'wisdom tooth patients' must stay. 'No better' is about pain. People in both groups could swap a dose for over-the-counter ibuprofen, so this was not a pure opioid arm.",
-  "b4 'they disagree' is a simplification: the 2020 review looked at opioids as a class, the 2026 review at single-dose tramadol. The 2026 tramadol result at 24 hours is lost when one inconsistent trial is removed, while the 12-hour result holds. It pooled only 5 trials (347 people) and had significant inconsistency.",
-  "b5 is the ibuprofen-only group, 20 of 49, in patients who arrived in moderate to severe pain and already held the prescription. It is not the rate for all root canal patients and it does not show that the opioid worked better. In the ibuprofen plus acetaminophen group it was 18 of 53 (34%).",
-  "Whether to add acetaminophen is left to the caption. Three of the four endodontic trials found saw no significant added benefit, and one small single-dose trial (Menhinick 2004, abstract only) did.",
-  "b6 is a prompt to take a history, not a list of absolute contraindications. The label contraindicates NSAIDs after aspirin or NSAID reactions and around bypass surgery, and warns or advises caution for the rest. Heart disease and blood thinners come from the caveat text of claim c12, not its quoted passage. The pregnancy warning starts at about 20 weeks.",
-  "b7 is a conditional, low-certainty recommendation written for extraction pain and for toothache without access to definitive care. The guideline says not to offer the opioid option to people taking gabapentinoids or CNS-active medication, or already on opioids. That is in the caption, not the narration.",
+  "b1 'may match' is a reading of the whole file, not one trial's result. It rests on the wisdom tooth trial (both arms also took acetaminophen) and on the 2026 review, where the ibuprofen and tramadol estimates against placebo were about the same. No endodontic trial of ibuprofen against hydrocodone or oxycodone was found. 'May' has to stay.",
   "b2 is 2017 data from volunteer dentists in a US practice network, published in 2026. A US dental school reported 0.7% after endodontic procedures in 2013 to 2023.",
-  "Spoken statistics are 15%, over 1,800 and about four in ten. The other spoken numbers are study years.",
-  "NSAID is respelled 'N-said' in tts. Listen to beats 4, 7 and 9 and confirm it comes out as 'en-sed'."
+  "b3 is third molar surgery in young adults (mean age 25.7), so the wisdom tooth on screen and the words 'wisdom tooth patients' must stay. 'No better' is about pain. People in both groups could swap a dose for over-the-counter ibuprofen, so this was not a pure opioid arm.",
+  "b4 and b5: Zanjir 2020 was read as an abstract only, so which opioids it pooled is unknown. Confidence ran from very low to moderate. 'Drugs like ibuprofen' stands for NSAIDs as a class. 'No clear benefit' means not statistically significant, which is not proof of no effect.",
+  "b5 is a simplification: the 2020 review looked at opioids as a class, the 2026 review at single-dose tramadol. The 2026 result at 24 hours is lost when one inconsistent trial is removed, while the 12-hour result holds. It pooled 5 trials (347 people) with significant inconsistency.",
+  "b7 is the ibuprofen-only group, 20 of 49, in patients who arrived in moderate to severe pain and already held the prescription. It is not the rate for all root canal patients and it does not show that the opioid worked better. With ibuprofen plus acetaminophen it was 18 of 53 (34%).",
+  "b8 is a prompt to take a history, not a list of absolute contraindications. Heart disease and blood thinners appear only in the caveat of claim c12, not its quote. The editor re-opened the DailyMed label and it does warn about both. The pregnancy warning starts at about 20 weeks.",
+  "b9 'acetaminophen when it isn't' comes from the 2024 guideline (conditional, low certainty), written for extraction pain and toothache, so it is extrapolated to root canals. Acetaminophen has its own cautions: FDA advises asking first with liver disease and not taking two acetaminophen products together. That is not in evidence.json or the caption.",
+  "Whether to add acetaminophen to ibuprofen is not settled in the narration. Three of the four endodontic trials found saw no significant added benefit, and one small single-dose trial (Menhinick 2004, abstract only) did.",
+  "Spoken statistics are 15%, over 1,800 and about four in ten. Spoken study years are 2017, 2025 and 2024.",
+  "Listen to 'eighteen hundred' (b3), 'A D A' (b6) and 'meta-analyses' (b4). The speech check may flag the first two as mismatches even when they sound right."
  ]
 }

@@ -1,7 +1,7 @@
 {
  "question": "A previously injured front tooth has turned yellow, its canal has closed on the radiograph (pulp canal obliteration, PCO) and it does not answer the cold or electric test. With no symptoms and normal bone at the apex, should it have a root canal treatment or be watched?",
- "bottom_line": "Watch it. A canal that closes after trauma is usually laid down by a living pulp, and in the longest-followed cohorts most of these teeth never developed a periapical lesion, so routine preventive root canal treatment is not supported. The risk is real and rises over many years, so keep radiographic recall going and treat when symptoms or radiographic signs of apical periodontitis appear, not because the tooth is yellow, closed or silent to testing.",
- "tension": "Three findings that would normally point to a dead pulp (a color change, a canal you cannot see, no response to cold or electric testing) are all common in a healthy obliterated tooth. In a cohort followed for a mean of 16 years, 40% of obliterated teeth did not respond to electric testing yet were clinically and radiographically normal, while only 8.5% developed a periapical lesion. Evidence pulls the other way too: an older Scandinavian series found periapical changes in 21% of totally obliterated teeth, a Nigerian clinic series found lesions in a third of the yellow ones, and a 1988 treatment series reported root canal success of 97.9% without a preoperative lesion against 62.5% with one. That last comparison is the argument for treating early. Against it, most teeth would be treated for a lesion they never get, and a closed canal is technically risky to open. A viewer cares because the habit is to see yellow plus no cold response and reach for a bur.",
+ "bottom_line": "Watch it: a canal that closes after trauma is usually laid down by a living pulp, and in the two long follow-up series most of these teeth never developed a periapical lesion, so routine preventive root canal treatment is not supported. The risk is real and appears to rise over many years, so keep clinical and radiographic recall going and treat when symptoms of irreversible pulpitis or signs of apical periodontitis appear, not because the tooth is yellow, closed or silent to testing.",
+ "tension": "Findings that would normally point to a dead pulp (a color change, a canal you cannot see, no normal response to the electric test) are all common in obliterated teeth that are otherwise healthy. The 2021 European trauma statement contains the conflict itself: its general rule says two of three signs (discoloration, negative sensibility, growing apical radiolucency) justify root canal treatment, so a yellow tooth that does not respond already has two, yet its obliteration section says do not treat without irreversible pulpitis or apical disease (c10, c18). The strongest evidence for waiting: 20 incisors were root canal treated because their canals were closing, and under the microscope only one pulp was inflamed (c17); in a cohort followed for a mean of 16 years, 40% of obliterated teeth did not respond normally to the electric test yet looked clinically and radiographically normal, while 8.5% developed a periapical lesion (c4, c6). Evidence that pulls the other way: a 1977 series found periapical changes in 21% of totally obliterated teeth (c11); in a Nigerian clinic series every yellow tooth that did not respond to the electric test already had a periapical lesion (c12); and a 1988 treatment series reported success of 97.9% without a preoperative lesion against 62.5% with one (c13), which is the argument for treating early. Against early treatment, most of these teeth would be treated for a lesion they never get, and a closed canal is technically risky to open. A viewer cares because the habit is to see yellow plus no response and reach for a bur.",
  "claims": [
   {
    "id": "c1",
@@ -11,23 +11,23 @@
    "where": "Abstract; Results, Meta-analysis (Figure 2A)",
    "source": "s1",
    "population": "Permanent teeth after any traumatic dental injury, 18 studies of permanent teeth within a 34-study review; includes crown fractures, root fractures and avulsions, not only luxations",
-   "caveat": "Very heterogeneous: single studies range from about 1% to about 80%, the funnel plot is asymmetric, and the authors ask for caution. Table 3 lists one study (Bratteberg 2020) as 159/571 beside a rate of 2.8%, and that study's own abstract also says 2.8%, so 159 looks like an extraction error. A rough re-pooling by the researcher moved the estimate only from about 28% to about 26%, so 'roughly one in four' holds. Say 'injured teeth', not 'luxated teeth'. Certainty (our reading): low.",
+   "caveat": "Very heterogeneous: single studies range from about 1% to 86%, the funnel plot is asymmetric, and the authors ask for caution. Table 3 lists one study (Bratteberg 2020) as 159/571 beside a rate of 2.8%, and that study's own abstract also says 2.8%, so 159 looks like an extraction error. Re-pooling with the corrected count moves the estimate only from about 28% to about 26%, so 'roughly one in four' holds. Say 'injured teeth', not 'luxated teeth'. Certainty (our reading): low.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-opened PMC11441825. Quote, interval and 18 permanent-tooth studies confirmed. Corrected the study range: the highest single study is 86% (Jacobsen 1975, 44/51), not 80%. The Bratteberg error is real (its PubMed abstract says 2.8%). Independent random-effects re-pooling gave 28.3% as printed and 26.4% with 16/571, so 'roughly one in four' holds. Background only."
   },
   {
    "id": "c2",
-   "text": "In the Copenhagen cohort of 637 luxated permanent teeth, obliteration followed 45% of extrusions and 28% of lateral luxations, but only 5% of concussions.",
+   "text": "In a cohort of 637 luxated permanent incisors, obliteration followed 45% of extrusions and 28% of lateral luxations, but only 5% of concussions.",
    "number": "45%",
    "quote": "Concussion (n=9/178) Subluxation (n=23/223) Extrusion (n=24/53) Lateral luxation (n=34/122) Intrusion (n=3/61)",
    "where": "Table 3, row Andreasen et al., 1989",
    "source": "s1",
-   "population": "637 luxated permanent teeth, Copenhagen trauma unit, follow-up up to 11 years",
-   "caveat": "Percentages are arithmetic from the table: 24/53 = 45.3%, 34/122 = 27.9%, 9/178 = 5.1%, 23/223 = 10.3%. Read through the 2024 review; the primary paper (Andreasen 1987, PMID 3476298) has no abstract and was not opened. Bastos and Cortes 2018 (s7, Table 1) give the same figures except intrusion (6 of 61, not 3), so do not use the intrusion number. Teeth with open apices obliterate more often. The pooled review figure for extrusion is 38.4% (95% CI 26.9 to 50.6).",
+   "population": "637 luxated permanent incisors, followed for up to 11 years",
+   "caveat": "Percentages are arithmetic from the table: 24/53 = 45.3%, 34/122 = 27.9%, 9/178 = 5.1%, 23/223 = 10.3%. Read through the 2024 review; the full primary papers (Andreasen 1987, PMID 3476298, and 1989, PMID 2699588) were not opened. Bastos and Cortes 2018 (s7, Table 1) give the same figures except intrusion (6 of 61, not 3), so do not use the intrusion number. Teeth with incomplete roots obliterate more often. The pooled review figure for extrusion is 38.4% (95% CI 26.9 to 50.6).",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 3 row confirmed, and Bastos 2018 Table 1 gives the same four figures. The primary abstract (PMID 2699588) confirms 637 luxated permanent incisors followed up to 11 years. Removed 'Copenhagen' because none of the opened sources states it. PubMed lists a 2012 correction to the 1989 paper (Dent Traumatol 28:403) whose content could not be seen. Secondary source for the percentages."
   },
   {
    "id": "c3",
@@ -39,8 +39,8 @@
    "population": "Permanent teeth after luxation or fracture",
    "caveat": "Expert consensus guideline. 'Usually' matters: some of these pulps die later. The guideline does not give a specific treat-or-watch rule for an established obliterated tooth.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Guideline PDF re-opened. Sentence is verbatim in section 12. That section gives no treat-or-watch rule; the European statement does (c10)."
   },
   {
    "id": "c4",
@@ -50,14 +50,14 @@
    "where": "Abstract",
    "source": "s3",
    "population": "82 permanent incisors with PCO after concussion, subluxation, extrusion, lateral luxation or intrusion",
-   "caveat": "CORE. Crude proportion over uneven follow-up, so always pair it with c5. Drawn from the same Copenhagen trauma material as c2, so it is not independent of it. Periapical films, not CBCT, which may miss small lesions. No confidence interval in the abstract. Certainty (our reading): low to moderate, one cohort.",
+   "caveat": "CORE. Crude proportion over uneven follow-up, so always pair it with c5. Drawn from the same trauma material as c2, so it is not independent of it. Periapical films, not CBCT, which may miss small lesions. No confidence interval in the abstract. Certainty (our reading): low to moderate, one cohort.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract re-opened; number, denominator (7/82 = 8.5%) and follow-up confirmed. Abstract only, original paywalled. Abreu 2024 Table 2 excluded this paper as the same data as Andreasen 1989, which confirms the overlap with c2. No correction or retraction found."
   },
   {
    "id": "c5",
-   "text": "In the same cohort, estimated pulp survival at 20 years was 84%, so about one in six had lost the pulp by then. Risk appears to grow with time.",
+   "text": "In the same cohort, estimated pulp survival at 20 years was 84%, so an estimated one in six would have lost the pulp by then. Risk appears to grow with time.",
    "number": "84%",
    "quote": "Twenty-yr pulp survival rate was 84%, as determined from life-table calculations.",
    "where": "Abstract",
@@ -65,21 +65,21 @@
    "population": "Same 82 teeth",
    "caveat": "This is a life-table estimate, so it is not in conflict with 8.5%; it accounts for teeth followed for a shorter time. 'One in six' is arithmetic (16%). Few teeth reach 20 years, so precision is poor. The abstract adds that the incidence 'seems to increase over the course of time'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the abstract. 'One in six' is correct arithmetic for 16%. It is an estimate, so say 'an estimated'."
   },
   {
    "id": "c6",
-   "text": "At the final examination, 40% of the obliterated teeth did not respond to the electric pulp test but were clinically and radiographically normal; 51% responded normally.",
+   "text": "At the final examination, 51% of the obliterated teeth responded normally to the electric pulp test. Another 40% did not respond normally, yet were clinically and radiographically normal.",
    "number": "40%",
    "quote": "At final clinical examination, 51% of the observed teeth responded normally to electric pulp testing (EPT). An additional 40% of the teeth although not responding to EPT were clinically and radiographically within normal limits.",
    "where": "Abstract",
    "source": "s3",
    "population": "82 permanent incisors with PCO, mean follow-up 16 years",
-   "caveat": "CORE. The denominator is all 82 teeth, not the non-responders. Electric test only, so do not say 'cold test' for this number. Radiographically normal is not histological proof of a healthy pulp. These figures also show that 'obliterated teeth never respond' is wrong: half did.",
+   "caveat": "CORE. Say 'did not respond normally', not 'gave no response at all' (see verifier note). The denominator is all 82 teeth, not the non-responders. Electric test only, so do not say 'cold test' for this number. Radiographically normal is not histological proof of a healthy pulp. These figures also show that 'obliterated teeth never respond' is wrong: half responded normally.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote is verbatim, but the claim was reworded. Bastos 2018 (s7, Table 2) breaks down the same 82 teeth: 42 normal response, 18 response only at a raised threshold, 22 no response (27%). The abstract's 40% (33 teeth) only fits as 22 + 18 minus the 7 teeth with lesions, so it seems to include teeth that responded late. 'Did not respond normally' is true on either reading; 'gave no response' may not be."
   },
   {
    "id": "c7",
@@ -91,8 +91,8 @@
    "population": "Traumatized permanent teeth in general",
    "caveat": "The passage is about teeth after trauma in general, mainly the healing period, not obliterated teeth specifically. Still test at every visit: the guideline wants a baseline and follow-up testing to see change over time.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Guideline PDF re-opened; both sentences are verbatim in section 5.1. The European statement (s11, Table 1) says the same: 'No reaction to sensibility testing after trauma does not necessarily indicate pulp necrosis.'"
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Section 'Pulp necrosis after PCO'",
    "source": "s7",
    "population": "Permanent teeth with PCO after trauma",
-   "caveat": "Narrative review. Yellow is the expected color (it comes from extra dentin). Gray is uncommon and more worrying, but the review says the gray-lesion association was not statistically significant. A general trauma rule in Krastl 2021 (s6) accepts any two of discoloration, negative sensibility and an increasing radiolucency as grounds to treat; applied literally, that would over-treat healthy obliterated teeth (our inference, not a published statement).",
+   "caveat": "Narrative review. Yellow is the expected color and is usually attributed to extra dentin, although a 2026 review (s9) says the exact mechanism remains unclear. Gray is uncommon and more worrying, but the review says the gray-lesion association was not statistically significant. The review's rule is not absolute: see c12 for a series in which non-response did track with lesions, and c18 for the general trauma rule.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-opened; quote verbatim. The gray discoloration point (not statistically significant) is also confirmed. Stronger support now comes from the European statement (s11, Table 1): 'the decision on whether to perform root canal treatment or not should not rely on crown discoloration alone.'"
   },
   {
    "id": "c9",
@@ -117,60 +117,60 @@
    "population": "82 permanent incisors with PCO, mean follow-up 16 years",
    "caveat": "CORE. An inference from an untreated cohort. No trial has compared preventive root canal treatment with watching. Bastos and Cortes 2018 (s7) reach the same conclusion.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote verbatim in the abstract. It is the authors' inference from follow-up, not a comparison. Bastos and Cortes 2018 agree."
   },
   {
    "id": "c10",
-   "text": "The review behind the European Society of Endodontology's 2021 trauma statement says root canal treatment is not indicated in an obliterated tooth while there are no symptoms of irreversible pulpitis and no radiographic sign of apical periodontitis. Those two findings are the triggers.",
+   "text": "The European Society of Endodontology's 2021 trauma statement says root canal treatment is not indicated in an obliterated tooth without symptoms, as long as there is no evidence of irreversible pulpitis or apical periodontitis. Those two findings are the triggers.",
    "number": null,
-   "quote": "Nonetheless, as long as there are no clinical symptoms indicating an irreversible pulpitis and there is no radiological evidence for apical periodontitis, PCO should be considered as a sign of a vital pulp and therefore root canal treatment is not indicated",
-   "where": "Section 'Endodontic management of teeth with pulp canal obliteration', p.1234",
-   "source": "s6",
-   "population": "Permanent teeth with PCO after trauma",
-   "caveat": "CORE. Attribute it to the 2021 review, or to 'the review behind the European statement'. The position statement itself (doi 10.1111/iej.13543) could not be opened, so do not quote it. Expert reading of cohort data. The same section says late periapical change was reported in 7 to 27% and seems to increase with longer observation.",
+   "quote": "Pulp canal obliteration (PCO) following luxation injuries is considered a sign of a vital pulp and therefore root canal treatment is not indicated in asymptomatic teeth as long as there is no evidence for irreversible pulpitis or apical periodontitis.",
+   "where": "Section 'Endodontic management of teeth with pulp canal obliteration'; also Table 1",
+   "source": "s11",
+   "population": "Permanent teeth with PCO after luxation injuries",
+   "caveat": "CORE. Can now be attributed to the European statement by name. Read from the accepted manuscript, which may differ slightly from the typeset version. Expert consensus based on cohort data, not trials. The same section says necrosis and apical disease may develop in up to 27% in the long term, and that root canal treatment is then indicated.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "UPGRADED. The European Society of Endodontology statement itself was opened (accepted manuscript, University of Helsinki repository) and is now quoted directly instead of the background review. Table 1 repeats it: 'No endodontic intervention needed if no signs of irreversible pulpitis or apical pathology.' Krastl 2021 (s6, p.1234) has matching wording."
   },
   {
    "id": "c11",
-   "text": "Evidence that cuts the other way: in an older series examined 10 to 23 years after injury, 21% of totally obliterated teeth had periapical changes, against none of the partially obliterated teeth.",
+   "text": "Evidence that cuts the other way: in a 1977 series examined 10 to 23 years after injury, 21% of totally obliterated teeth had periapical changes, against none of the partially obliterated teeth.",
    "number": "21%",
    "quote": "Pathologic periradicular changes indicating pulp necrosis as a sequel to the total obliteration was observed in 16 teeth (21%).",
    "where": "Abstract",
    "source": "s4",
    "population": "122 traumatized permanent anterior teeth with PCO, 78 totally and 44 partially obliterated, mean 16 years after injury",
-   "caveat": "The 21% is 16 of 78 totally obliterated teeth; across all 122 it is 13%. Obliteration was judged on radiographs. Necrosis was linked to severe injury, complete root formation at injury and fast calcification. These are associations. Old series with no comparison group.",
+   "caveat": "The 21% is 16 of 78 totally obliterated teeth; across all 122 it is 13%. Obliteration was judged on radiographs. Necrosis was linked to severe injury, complete root formation at injury and fast calcification. These are associations. Old series with no uninjured comparison group.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; 16 of 78 (20.5%, reported as 21%), 44 partial with normal periradicular conditions, all confirmed. Abstract only."
   },
   {
    "id": "c12",
-   "text": "In a Nigerian series of 276 obliterated teeth, 62 of the 186 yellow teeth (33%) already had periapical lesions and no response to testing. The authors advise treating when tenderness to percussion, a periapical index score of 3 or more and a negative pulp test are present.",
+   "text": "In a Nigerian series of 276 obliterated teeth, 62 of the 186 yellow teeth (33%) already had periapical lesions, and those 62 were also the only yellow teeth that did not respond to the electric test. The authors advise treating when tenderness to percussion, a periapical index score of 3 or more and a negative pulp test are present.",
    "number": "33%",
    "quote": "Based on the findings of this study, endodontic treatment should be initiated in teeth with tenderness to percussion, PAI scores > or =3 and a negative response to sensibility testing.",
    "where": "Abstract, conclusion; the 62 of 186 (33.3%) figure is in the Abstract results",
    "source": "s5",
    "population": "276 teeth with PCO after trauma, university clinic, Ile-Ife, Nigeria",
-   "caveat": "A one-time look at teeth already in a clinic, so it probably over-represents teeth with problems and cannot give a risk over time. The 33% is of yellow teeth, not of all obliterated teeth. The wording 'and' suggests all three signs together, but in practice symptoms or a clear lesion are enough reason to work the tooth up (see c10).",
+   "caveat": "Teeth already seen in a university clinic with no follow-up reported, so it probably over-represents teeth with problems and cannot give a risk over time. The 33% is of yellow teeth, not of all obliterated teeth. 'The only yellow teeth that did not respond' is arithmetic from the abstract. Practical reading: a silent yellow tooth deserves a careful look at the apex, but silence alone is not the diagnosis (c6, c8). The wording 'and' suggests all three signs together, but symptoms or a clear lesion are enough reason to work the tooth up (see c10).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; 62/186 = 33.3% confirmed. Added the finding that matters most here: the three yellow groups (62 no response with lesions, 57 normal, 67 high normal) add up to all 186, so every non-responding yellow tooth had a lesion. This disagrees with c6 and had been left out. The test was electric. Abstract only."
   },
   {
    "id": "c13",
-   "text": "The case for treating early: a 1988 series reported 97.9% success for root canal treatment of obliterated teeth with healthy periapical tissue, against 62.5% when a lesion was already present.",
+   "text": "The case for treating early: as reported in a 2021 review, a 1988 series had 97.9% success for root canal treatment of obliterated teeth with healthy periapical tissue, against 62.5% when a lesion was already present.",
    "number": "62.5%",
    "quote": "Whilst teeth with a healthy periapical status had a success rate of 97.9%, teeth with a preoperative lesion healed only in 62.5% of cases (Akerblom & Hasselgren 1988).",
    "where": "Section 'Endodontic management of teeth with pulp canal obliteration', p.1234",
    "source": "s6",
    "population": "Obliterated teeth receiving root canal treatment; the original is Akerblom and Hasselgren, J Endod 1988;14:565-7 (PMID 3249196)",
-   "caveat": "Secondary: the original has no abstract and was not opened, and its sample size is not given here. Treatments predate the operating microscope and CBCT. It compares teeth with and without lesions, not early against delayed treatment, so it does not prove that waiting harms.",
+   "caveat": "Secondary: the original has no abstract and was not opened, and its sample size is not given here. Treatments predate the operating microscope and CBCT. It compares teeth with and without lesions, not early against delayed treatment, so it does not prove that waiting harms. For context, the same review cites a later specialist series (Kiefner 2017, 41 teeth in elderly patients) in which every canal was reached.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Seen only as reported in Krastl 2021 p.1234; the sentence is verbatim there. The original has no PubMed abstract, is paywalled, and a further search did not surface its figures or sample size. Verified as a secondary citation only, so attribute it that way or leave it off screen."
   },
   {
    "id": "c14",
@@ -180,23 +180,23 @@
    "where": "Abstract; the 20%, 80% and 50% figures are also in the Abstract",
    "source": "s8",
    "population": "54 non-vital incisors with post-traumatically narrowed canals",
-   "caveat": "Pre-microscope data, with a small lower incisor subgroup. Do not present 71% as today's risk. In a 2026 randomized trial of 30 patients (Ali, J Endod 52:688-695, PMID 41692296, abstract), freehand access failed to locate the canal in 13% and guided access located every canal. Better access today also weakens the argument that waiting makes the tooth untreatable.",
+   "caveat": "Pre-microscope data, with a small lower incisor subgroup. Do not present 71% as today's risk. In a 2026 randomized trial of 30 patients (Ali, J Endod 52:688-695, PMID 41692296, abstract), freehand access failed to locate the canal in 13% and guided access located every canal. A 2026 prospective comparison of 60 teeth (Sharma, Bioinformation, PMID 42282402, abstract) reported canal location of 96.7% guided against 73.3% freehand. A 2026 systematic review (PMID 43082385) says current evidence does not establish universal superiority over expert conventional access. Better access today also weakens the argument that waiting makes the tooth untreatable.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; all figures confirmed. Ali 2026 abstract confirmed. Added a second 2026 comparison and a 2026 systematic review that is more cautious about guided access."
   },
   {
    "id": "c15",
-   "text": "The European Society of Endodontology's November 2026 position statement on tooth discoloration says the discoloration of an obliterated tooth is not, by itself, a reason for root canal treatment.",
+   "text": "A September 2026 review, written to support the European Society of Endodontology's newest statement on tooth discoloration, says endodontic treatment is not indicated for a tooth yellowed by canal obliteration when there is no sign of apical disease. It recommends external bleaching first.",
    "number": null,
-   "quote": "Discolouration associated with pulp canal obliteration is not, in itself, an indication for root canal treatment.",
-   "where": "Quoted on the Endo Academy page about the statement (endoacademy.org, 'View from the Roof'); the statement's full text was not accessible",
+   "quote": "In the absence of signs of apical pathology, endodontic intervention is not indicated (Amir et al. 2001; McCabe and Dummer 2012). [...] External bleaching therefore represents the first-line treatment (Ahmed et al. 2022).",
+   "where": "Section 5, Clinical Management of DEO in Calcified Teeth",
    "source": "s9",
-   "population": "Teeth discolored by pulp canal obliteration",
-   "caveat": "SECONDARY QUOTE. The PubMed abstract confirms that the statement gives guidance on pulp canal-obliterated teeth but does not contain this sentence. The article is CC BY, but the publisher page refused automated access. Open doi 10.1111/iej.70306 by hand before putting this on screen. If it cannot be checked, use c10.",
-   "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "population": "Anterior teeth discolored by pulp canal obliteration after trauma",
+   "caveat": "Narrative review resting on earlier reviews, so it is current expert agreement and not new outcome data. Attribute it to the 2026 review, not to the European statement. It adds that bleaching may be slower and less reliable in these teeth.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "REPLACED. The original claim failed: the sentence presented as a quote from the 2026 European statement is the Endo Academy columnist's own summary, not marked as a quotation. The statement (doi 10.1111/iej.70306) still could not be opened, so do not quote it. This claim now uses the open-access review written to support that statement by the same authors, opened in full, with a verbatim quote."
   },
   {
    "id": "c16",
@@ -208,8 +208,34 @@
    "population": "89 luxated mature permanent teeth, 56 patients, all selected because they had transient apical breakdown",
    "caveat": "Optional nuance, relevant only in the first year or so after luxation. It does not say how many early radiolucencies are transient, because every tooth was chosen for having it. It does not apply to a new lesion around a tooth that obliterated years ago.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract re-opened; medians, ranges, 89 teeth and 56 patients confirmed. OPTIONAL: true, but off the main question, which is about long-established obliteration."
+  },
+  {
+   "id": "c17",
+   "text": "In a 1980 study, 20 upper incisors had root canal treatment because their canals were closing after trauma. Under the microscope, only one pulp was inflamed, and the authors judged that none of the other 19 had needed treatment.",
+   "number": "1 of 20",
+   "quote": "In one pulp a moderate infiltration of inflammatory cells was noted, mostly lymphocytes. With the exception of the latter tooth, tissue changes in the pulps in no case warranted endodontic treatment.",
+   "where": "Abstract",
+   "source": "s12",
+   "population": "20 traumatized permanent maxillary incisors, root canal treated because progressive hard-tissue formation was narrowing the canal",
+   "caveat": "CORE. Human histology, and the most direct evidence on preventive treatment. Small, with no comparison group. 'The other 19' is arithmetic. Treatment came about 44 months after injury (Bastos 2018, s7), so it cannot speak to late necrosis. The abstract does not report pulp tests, crown color or symptoms, so do not call these teeth yellow or non-responsive. Bastos 2018 adds that no microorganisms were found in any specimen.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier. PubMed abstract read directly (PMID 6929646) and cross-checked against the description in Bastos 2018 (full text)."
+  },
+  {
+   "id": "c18",
+   "text": "The same 2021 European statement also gives a general rule after luxation: two of three signs, discoloration, a negative sensibility test and a growing apical radiolucency, justify root canal treatment. A yellow obliterated tooth that does not respond already has two, yet the statement's own section on obliteration says treatment is not indicated without evidence of irreversible pulpitis or apical disease.",
+   "number": "2 of 3",
+   "quote": "The presence of two of the three main signs (discolouration, negative sensibility testing, increasing periapical radiolucency) justifies root canal treatment (Jacobsen 1980, Andreasen & Andreasen 2007).",
+   "where": "Text following Table 2, on follow-up after luxation injuries; compare the obliteration section quoted in c10",
+   "source": "s11",
+   "population": "Permanent teeth in follow-up after luxation injury",
+   "caveat": "The rule is a verbatim quote; pointing out the clash is our reading, and the statement does not comment on it. Do not say the guideline contradicts itself. The rule is about recognizing infected pulp necrosis, and elsewhere the companion review (s6) pairs a negative test with GRAY discoloration, not yellow. Table 2 of the statement lists obliteration during follow-up as a factor favoring pulp survival and no endodontic intervention.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier from the statement's full text. The researcher had cited this rule only from the background review, inside a caveat."
   }
  ],
  "sources": [
@@ -261,7 +287,7 @@
    "id": "s5",
    "short": "Oginni 2009, Dent Traumatol",
    "full": "Oginni AO, Adekoya-Sofowora CA, Kolawole KA. Evaluation of radiographs, clinical signs and symptoms associated with pulp canal obliteration: an aid to treatment decision. Dent Traumatol 2009;25:620-625",
-   "design": "Cross-sectional clinical series",
+   "design": "Clinical series (design not named in the abstract)",
    "n": "276 teeth",
    "followup": "None reported in the abstract",
    "pmid": "19917027",
@@ -272,7 +298,7 @@
    "id": "s6",
    "short": "Krastl 2021, Int Endod J",
    "full": "Krastl G, Weiger R, Filippi A, Van Waes H, Ebeleseder K, Ree M, Connert T, Widbiller M, Tjaderhane L, Dummer PMH, Galler K. Endodontic management of traumatized permanent teeth: a comprehensive review. Int Endod J 2021;54:1221-1245",
-   "design": "Comprehensive narrative review; evidence base for the ESE 2021 trauma position statement",
+   "design": "Comprehensive narrative review; background paper for the ESE 2021 trauma position statement (s11)",
    "n": "n/a",
    "followup": "n/a",
    "pmid": "33683731",
@@ -303,14 +329,14 @@
   },
   {
    "id": "s9",
-   "short": "ESE 2026 (Krastl), Int Endod J",
-   "full": "Krastl G, Camilleri J, Day P, Ha W, Kireilyte M, Peumans M, Widbiller M, Kahler B; European Society of Endodontology. European Society of Endodontology Position Statement: Prevention and Management of Tooth Discolouration of Endodontic Origin. Int Endod J 2026, online ahead of print 24 November 2026",
-   "design": "Expert consensus position statement",
+   "short": "Krastl 2026, Int Endod J",
+   "full": "Krastl G, Camilleri J, Day P, Ha WN, Kireilyte M, Peumans M, Widbiller M, Kahler B. Prevention and Management of Tooth Discolouration of Endodontic Origin (DEO): A State-of-the-Art Review. Int Endod J 2026, online ahead of print 16 September 2026",
+   "design": "Narrative review (open access) supporting the ESE 2026 position statement on tooth discoloration",
    "n": "n/a",
    "followup": "n/a",
-   "pmid": "43079893",
-   "doi": "10.1111/iej.70306",
-   "url": "https://doi.org/10.1111/iej.70306"
+   "pmid": "42746796",
+   "doi": "10.1111/iej.70263",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/246318/"
   },
   {
    "id": "s10",
@@ -322,16 +348,40 @@
    "pmid": "39604634",
    "doi": "10.1007/s00784-024-06058-7",
    "url": "https://pubmed.ncbi.nlm.nih.gov/39604634/"
+  },
+  {
+   "id": "s11",
+   "short": "ESE 2021 (Krastl), Int Endod J",
+   "full": "European Society of Endodontology, developed by Krastl G, Weiger R, Filippi A, Van Waes H, Ebeleseder K, Ree M, Connert T, Widbiller M, Tjaderhane L, Dummer PMH, Galler K. European Society of Endodontology position statement: endodontic management of traumatized permanent teeth. Int Endod J 2021;54:1473-1481",
+   "design": "Expert consensus position statement",
+   "n": "n/a",
+   "followup": "n/a",
+   "pmid": "33934366",
+   "doi": "10.1111/iej.13543",
+   "url": "http://hdl.handle.net/10138/347663"
+  },
+  {
+   "id": "s12",
+   "short": "Lundberg 1980, Acta Odontol Scand",
+   "full": "Lundberg M, Cvek M. A light microscopy study of pulps from traumatized permanent incisors with reduced pulpal lumen. Acta Odontol Scand 1980;38:89-94",
+   "design": "Human histology of pulps removed during root canal treatment",
+   "n": "20 teeth",
+   "followup": "n/a",
+   "pmid": "6929646",
+   "doi": "10.3109/00016358009003483",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6929646/"
   }
  ],
  "limits": [
   "No randomized trial compares preventive root canal treatment with watching for obliterated teeth. The advice rests on cohorts, clinic series and expert consensus.",
-  "The key long-term cohorts are from 1977 and 1996, are small (122 and 82 teeth) and used periapical radiographs. No newer cohort following established obliteration beyond 10 years was found in searches to December 2026.",
-  "Reported late necrosis ranges from 1% to 27.5% (Bastos 2018, s7) because studies differ in follow-up, injury severity and how teeth were found. No study predicts which individual tooth will fail.",
+  "The key long-term cohorts are from 1977 and 1996, are small (122 and 82 teeth) and used radiographs that predate CBCT. Neither the researcher nor the verifier found a newer cohort following established obliteration beyond 10 years in searches to December 2026.",
+  "Reported late necrosis ranges from 1% to 27.5% (Bastos 2018, s7), and the European statement says up to 27% (s11), because studies differ in follow-up, injury severity and how teeth were found. No study predicts which individual tooth will fail.",
   "A pulp test that used to respond and later stops is worth noting, but responses also fade as obliteration progresses, so this change alone does not prove necrosis.",
-  "No study was found that tests a specific recall interval for obliterated teeth. Krastl 2021 (s6) recommends trauma follow-up to 1 year and then annually for 5 years, yet late lesions can appear after that, so stopping at 5 years is not evidence-based reassurance.",
+  "No study was found that tests a specific recall interval for obliterated teeth. The European statement (s11) and Krastl 2021 (s6) recommend trauma follow-up to 1 year and then annually for 5 years, yet late lesions can appear after that, so stopping at 5 years is not evidence-based reassurance.",
   "This applies to an established obliterated tooth. It does not cover the first weeks after a severe injury: the 2020 IADT guideline says early endodontic treatment is typically advisable for fully developed teeth that were intruded, severely extruded or laterally luxated.",
-  "Bleaching without root canal treatment is the usual first step for color (Vinagre 2021, PMID 34833455), but that support comes from case reports."
+  "Bleaching without root canal treatment is the recommended first step for color (Krastl 2026, s9; Vinagre 2021, PMID 34833455), but that support comes from expert reviews and case reports.",
+  "The pulp test evidence conflicts. In the 16-year cohort many obliterated teeth without a normal response looked healthy (c6); in the Nigerian series every non-responding yellow tooth had a lesion (c12). The populations differ, so a silent test calls for a careful look at the apex, not for automatic treatment or automatic reassurance.",
+  "Orthodontics may change the risk: totally obliterated incisors had significantly more pulp necrosis during orthodontic intrusion than partly or non-obliterated traumatized teeth (Bauss 2008, J Endod 34:417-420, PMID 18358887, abstract), although the 1996 cohort found no higher frequency of necrosis with orthodontic treatment."
  ],
  "do_not_say": [
   "A yellow tooth is always healthy, or a closed canal never needs treatment.",
@@ -340,10 +390,13 @@
   "Skip pulp testing. The point is not to diagnose necrosis from a negative test alone.",
   "Only 8.5% ever fail. That is a crude figure at a mean of 16 years; estimated pulp survival at 20 years was 84%.",
   "A third of yellow teeth are infected. That figure comes from a clinic sample examined once.",
-  "40% of obliterated teeth fail the cold test. The study used the electric test.",
+  "40% of obliterated teeth fail the cold test, or 40% give no response at all. The study used the electric test, and the 40% seems to include teeth that responded at a raised threshold. Say 'did not respond normally'.",
   "Waiting has been proven safer than treating early. There is no trial.",
   "The European or IADT guideline bans preventive root canal treatment in every injured tooth. For severe injuries in mature teeth IADT supports early treatment.",
   "One in four luxated teeth close down. The pooled 27.6% covers all injury types, including root fractures.",
-  "Today seven in ten lower incisors fail at access. That is 1982 data from a small subgroup."
+  "Today seven in ten lower incisors fail at access. That is 1982 data from a small subgroup.",
+  "Any quotation from the European Society of Endodontology's 2026 discoloration statement. Its text was not opened, and the sentence circulating online is a columnist's summary.",
+  "The 20 incisors in the 1980 histology study were yellow or non-responsive, or were proven healthy for life. The abstract reports neither color nor testing, and the pulps were removed a few years after injury.",
+  "The European guideline contradicts itself. It has a general rule for luxated teeth and a specific section for obliterated ones."
  ]
 }

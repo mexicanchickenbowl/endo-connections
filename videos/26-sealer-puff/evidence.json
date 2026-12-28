@@ -1,7 +1,7 @@
 {
  "question": "When sealer is pushed past the apex during a root canal, does it change healing or symptoms, and when is it actually dangerous?",
- "bottom_line": "A sealer puff has not been shown to doom a root canal, but roots with a puff, especially those that started with a lesion, are less often fully healed at early recall, so it is something to follow and not something to aim for. Gutta-percha past the apex is a separate question, and any filling material in the mandibular canal or the maxillary sinus is a complication whichever sealer was used.",
- "tension": "The puff is a familiar sight on Instagram, and a 2023 review (s5, p. 102) describes a school of thought that pursues it as a measure of thorough apical cleaning. The pooled 2020 analysis links extrusion with more non-healing, while several newer cohorts report no difference in success. Much of the disagreement follows the definition of success: count 'still healing' as success and the gap disappears, require complete healing and it returns, mostly in teeth that began with a lesion. The viewer cares because the same white dot on a film can mean very little at one root and an urgent referral at another.",
+ "bottom_line": "A sealer puff has not been shown to doom a root canal, and it is not proof of a good one. In several cohorts, though not all, teeth with a puff were less often fully healed at early recall, mainly when the tooth started with a lesion, so it is something to follow and not something to aim for. Gutta-percha past the apex is a separate question, and filling material in the mandibular canal or the maxillary sinus is a complication whichever sealer was used.",
+ "tension": "The puff is a familiar sight on Instagram, and a 2023 review (s5, p. 103) describes a school of thought that pursues it as a measure of thorough apical cleaning. A pooled 2020 analysis links extrusion with more non-healing, while several newer cohorts report no difference in success. Part of the disagreement is the definition of success and the timing: in s2 and s4 the gap shows only when success means complete healing, and in s3 the puff teeth were more often still healing. That does not explain everything. One small trial cohort (s15) found a gap even when 'still healing' counted as success, and a cohort of 637 teeth with apical periodontitis (s14) found no gap even under strict criteria. The viewer cares because the same white dot on a film can mean very little at one root and an urgent referral at another.",
  "claims": [
   {
    "id": "c1",
@@ -13,21 +13,21 @@
    "population": "102 postoperative periapical radiographs found with four endodontic hashtags",
    "caveat": "Hook only. These are films people chose to post, so this is not how often puffs happen in practice. Small descriptive study with no patient follow-up.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT, hook. Full text opened. 56 of 102 is 54.9% and 17 of 102 is 16.7%. The authors also say posted films are selected and not representative."
   },
   {
    "id": "c2",
-   "text": "The one pooled analysis linked sealer extrusion with a higher risk of non-healing.",
+   "text": "A 2020 pooled analysis of six studies linked sealer extrusion with a higher risk of non-healing.",
    "number": "RR 1.32 (95% CI 1.12-1.54)",
    "quote": "There was moderate-certainty evidence that sealer extrusion can contribute to non-healing outcomes, 95% confidence interval, risk ratio 1.32 (1.12-1.54) and P < 0.05.",
    "where": "Abstract",
    "source": "s1",
    "population": "6 articles with moderate risk of bias",
-   "caveat": "Relative risk, not an absolute rate: never say '32% fail'. The authors say better research is needed to confirm causation. Which six studies and which sealers were pooled is not visible in the abstract. Published before most bioceramic sealer cohorts.",
+   "caveat": "Relative risk, not an absolute rate: never say '32% fail'. The authors say better research is needed to confirm causation. Abstract only. A published critical appraisal of the paper (UTHSCSA CAT 3406, https://cats.uthscsa.edu/found_cats_view.php?id=3406) adds that it covers 3,328 patients, mixes primary treatment and retreatment, uses four sealer types and 2D films only, and that no study reported how much sealer was extruded. Published before most bioceramic sealer cohorts.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract opened: ratio, interval, six articles and 'moderate-certainty' all match. Changed 'the one pooled analysis' because I could not prove it is the only one. Details of the six studies come from the critical appraisal, not from the paper."
   },
   {
    "id": "c3",
@@ -37,23 +37,10 @@
    "where": "Results, paragraph 2; Table 2",
    "source": "s3",
    "population": "185 teeth filled with a single cone and iRoot SP, 72 with extrusion",
-   "caveat": "'No significant difference' refers to success (healed plus healing), P = 0.679 in Table 2. The authors did not test the fully healed gap, so describe it, do not call it significant. Not adjusted: lesions were more common in the puff group (45 of 72 vs 54 of 113 from Table 2 counts).",
+   "caveat": "'No significant difference' refers to success (healed plus healing), P = 0.679 in Table 2. The authors did not test the fully healed gap, so describe it, do not call it significant. Not adjusted: lesions were more common in the puff group (45 of 72 vs 54 of 113). By recall time in Table 2, fully healed with vs without a puff was 41.4% vs 80.0% at 1 to 2 years, 93.6% vs 96.2% at 2 to 4 years, and 75.0% vs 84.2% after 4 years. These are different teeth in small groups, so this does not show that puff teeth catch up.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c4",
-   "text": "In that cohort the gap in full healing was wide at 1 to 2 years and nearly gone at 2 to 4 years.",
-   "number": "1-2 years: 41.4% vs 80.0% fully healed; 2-4 years: 93.6% vs 96.2%",
-   "quote": "1–2 32 (80.0) 7 (17.5) 1 (2.5) 39 (97.5) 12 (41.4) 16 (55.2) 1 (3.4) 28 (96.6) 1.000 | 2–4 52 (96.2) 1 (1.9) 1 (1.9) 53 (98.1) 29 (93.6) 1 (3.2) 1 (3.2) 30 (96.8) 1.000",
-   "where": "Table 2, Time to recall rows (columns: healed, healing, not healed, success without extrusion; then the same with extrusion; P for success)",
-   "source": "s3",
-   "population": "1-2 years: 40 teeth without and 29 with extrusion. 2-4 years: 54 without and 31 with",
-   "caveat": "These are different teeth seen at different recall times, not the same teeth followed. Small groups, and the authors tested success only, not full healing. Teeth with symptoms may have been more likely to return. It fits slower healing but does not prove it.",
-   "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Full text and Table 2 opened: 50 of 72 and 100 of 113 fully healed. The former c4 (gap 'nearly gone' at 2 to 4 years) was removed because it left out the row after 4 years, where the gap is back (9 of 12 vs 16 of 19). Table 2 has one misprint, mandibular teeth with extrusion '27 (100.0)' although 3 of 30 were not healed."
   },
   {
    "id": "c5",
@@ -65,8 +52,8 @@
    "population": "126 patients, posterior teeth; 138 roots with and 179 without extrusion, at least 1 year of follow-up",
    "caveat": "Abstract only, and it gives no success percentages. Retrospective. The authors read it as delayed healing rather than true failure, mainly in teeth that already had a lesion.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract opened, all three P values match. It also says longer recall was associated with better outcomes in roots with extrusion, and that extrusion had no clear adverse effect in teeth without a lesion. Full text not available to me."
   },
   {
    "id": "c6",
@@ -76,23 +63,23 @@
    "where": "Table 4, Sealer extrusion rows (loose success, loose failure, P, strict success, strict failure, P)",
    "source": "s4",
    "population": "283 teeth in 237 patients, epoxy resin or bioceramic sealer",
-   "caveat": "Mean follow-up was only 7.56 months, too short to separate slow healing from failure. Retrospective, and the operator helped read the films.",
+   "caveat": "Mean follow-up was only 7.56 months, too short to separate slow healing from failure. Retrospective, and the operator helped read the films. Extrusion also went with technique: 21.19% with cold lateral, 60.67% with continuous wave and 59.21% with sealer-based filling, so technique may explain part of the gap.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Full text and Table 4 opened, all counts and P values match."
   },
   {
    "id": "c7",
    "text": "Fills ending within 2 mm of the radiographic apex had the best pooled success and fills past the apex the lowest.",
    "number": "81% flush vs 66% long",
    "quote": "“Flush” root-fillings are associated with the highest success rates (81%) and “long” root-fillings (extruded) the lowest (66%)",
-   "where": "p. 102, Effect of apical extent of root filling",
+   "where": "p. 103, Effect of apical extent of root filling",
    "source": "s5",
    "population": "Pooled outcome studies, cited by the review to Ng 2008",
    "caveat": "Secondary: the figures are from Ng 2008 as reported in this review. 'Flush' here means within 2 mm of the radiographic apex, not exactly at it. 'Long' is about the root filling, so do not use 66% for a sealer puff. Older studies, not adjusted.",
    "level": "secondary",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT, gutta-percha and filling length only. Full text opened, quote matches. Page corrected from 102 to 103. The review takes these figures from Ng 2008, which I did not open."
   },
   {
    "id": "c8",
@@ -102,23 +89,10 @@
    "where": "Abstract, Results (two sentences)",
    "source": "s9",
    "population": "202 overfilled roots with a periapical radiolucency, zinc oxide-eugenol sealer",
-   "caveat": "Abstract only, with no healing percentages. Not every study agrees, see c9. The review in s5 also separates the two: consistent harm for gutta-percha, contradictory data for sealer.",
+   "caveat": "Abstract only, with no healing percentages. Contradicted by s10, 220 overfilled treatments with an average recall of 4.86 years: 'The type of extruded material, and its resorption or persistence did not relate to the outcome.' If this claim is used, say that studies disagree. The review in s5 separates the two: consistent harm for gutta-percha, contradictory data for sealer.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c9",
-   "text": "A longer study of overfilled canals found no link between the type of extruded material and the outcome.",
-   "number": "",
-   "quote": "The type of extruded material, and its resorption or persistence did not relate to the outcome.",
-   "where": "Abstract, Results",
-   "source": "s10",
-   "population": "220 overfilled treatments, average recall 4.86 years",
-   "caveat": "Disagrees with c8. Two operators, nine sealers, lateral condensation, and no comparison group without overfilling. Abstract only.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT. Abstracts of s9 and s10 opened, both match. The former c9 (s10) is now in this caveat so that the pair is never split."
   },
   {
    "id": "c10",
@@ -128,23 +102,23 @@
    "where": "Abstract, Results",
    "source": "s6",
    "population": "564 teeth with no or asymptomatic apical periodontitis",
-   "caveat": "One bioceramic product. Teeth were randomized to sealer, not to extrusion, so the pain link is an association. Pain differences between sealers were gone by 48 and 72 hours. Other studies disagree on which sealer extrudes more and on whether extrusion hurts.",
+   "caveat": "One bioceramic product. Teeth were randomized to sealer, not to extrusion, so the pain link is an association. Pain differences between sealers were gone by 48 and 72 hours. Other studies disagree: a 2024 meta-analysis of 15 studies (PMID 38606520) found no significant difference in extrusion between sealer types, and a 2025 randomized trial of 150 (PMID 40931202) found extrusion tied to more pain whichever sealer was used.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT. Abstract opened, numbers match. Contrary studies added to the caveat after opening their abstracts."
   },
   {
    "id": "c11",
-   "text": "Once sealer was extruded, epoxy resin or bioceramic made no difference to the outcome; lesion size did.",
-   "number": "",
-   "quote": "Treatment outcomes and sealer dissolution in cases with unintentional sealer extrusion were not influenced by the type of extruded material. The size of the periapical lesion was the only significant predictor of treatment success based on strict criteria.",
-   "where": "Abstract, Conclusion",
+   "text": "In teeth with extruded sealer, success at an average of 13 months was 55% if only complete healing counted and 98% if still healing counted too. Sealer type made no difference, lesion size did.",
+   "number": "54.87% strict vs 98.46% loose",
+   "quote": "With an average follow-up period of 13 months, the success rates were 54.87 % based on strict criteria and 98.46 % based on loose criteria. | Treatment outcomes and sealer dissolution in cases with unintentional sealer extrusion were not influenced by the type of extruded material. The size of the periapical lesion was the only significant predictor of treatment success based on strict criteria.",
+   "where": "Abstract, Results and Conclusion",
    "source": "s11",
    "population": "155 teeth with unintentional sealer extrusion, average follow-up 13 months",
-   "caveat": "No comparison group without extrusion. Not finding a difference is not proof that the sealers are equal. Abstract only.",
+   "caveat": "No comparison group without extrusion, so it cannot show what the puff did. Outcomes were scored per root. Not finding a difference is not proof that the sealers are equal. Abstract only.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT. Abstract opened, quotes match. Added the two success rates, which the first draft had missed."
   },
   {
    "id": "c12",
@@ -154,10 +128,10 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "61 patients seen at one tertiary center, 1998 through 2005; 11 had surgery",
-   "caveat": "Very small and not randomized. The 0 of 6 is counted from the quote (four partial, two none). The series covers nerve injury from root canal therapy in general, and the abstract does not say how many had sealer in the canal. Supports urgent referral when numbness or pain outlasts the anesthetic, not surgery for every patient.",
+   "caveat": "Very small and not randomized. The 0 of 6 is counted from the quote (four partial, two none). The series covers nerve injury from root canal therapy in general, and the abstract does not say how many had sealer in the canal. Of the 42 patients not operated on, only 10 percent had any resolution. Supports urgent referral when numbness or pain outlasts the anesthetic, not surgery for every patient. Compare c20, where published cases look better.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Abstract opened, counts match. Its clinical implication asks for immediate referral if sealant is seen in the canal and numbness or pain continues once the anesthetic should have worn off."
   },
   {
    "id": "c13",
@@ -169,21 +143,99 @@
    "population": "3 patients with calcium silicate sealer in the mandibular canal, none operated on",
    "caveat": "The 1 of 3 is counted from the three cases. Case reports show it can happen, not how often. One patient recovered by 9 months and one never had symptoms.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORT. Abstract opened, all three outcomes match: resolved by 9 months, persistent at 22 months, never symptomatic."
   },
   {
-   "id": "c14",
-   "text": "Patients with a fungus ball in the maxillary sinus were far more likely than controls to have a root canal treated upper back tooth or canine.",
-   "number": "89.2% vs 36.9%; OR 14.13 (95% CI 7.25-27.54)",
-   "quote": "Of 102 patients with FB who were admitted during the study period, 91 (89.2%) had had endodontic treatment compared with 113 (36.9%) of 306 controls (chi square = 83.6601, P = 0.000; OR 14.13; 95% CI 7.25-27.54).",
+   "id": "c15",
+   "text": "In the same bioceramic cohort the gap sat in the teeth that started with a lesion. Every tooth with a puff and no lesion was fully healed.",
+   "number": "With a lesion: 51.1% vs 79.6% fully healed. Without a lesion: 100% vs 96.6%",
+   "quote": "Absent 57 (96.6) 0 (0) 2 (3.4) 57 (96.6) 27 (100.0) 0 (0) 0 (0) 27 (100.0) 1.000 | Present 43 (79.6) 10 (18.5) 1 (1.9) 53 (98.1) 23 (51.1) 19 (42.2) 3 (6.7) 42 (93.3) 0.327",
+   "where": "Table 2, Lesion rows (columns: healed, healing, not healed, success without extrusion; then the same with extrusion; P for success)",
+   "source": "s3",
+   "population": "Lesion present: 45 teeth with and 54 without extrusion. Lesion absent: 27 with and 59 without",
+   "caveat": "The authors tested success only (P = 0.327 and 1.000), not full healing, so describe the gap and do not call it significant. Unadjusted. Larger lesions may both let sealer out and heal more slowly. Fits s2, but s14 did not find it.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier from Table 2. My own unadjusted Fisher test on 23 of 45 vs 43 of 54 gives P of about 0.005, but the authors did not report this, so it must not appear in the script."
+  },
+  {
+   "id": "c16",
+   "text": "A cohort of 637 teeth with apical periodontitis found no difference with or without a puff, even when only complete healing counted.",
+   "number": "Strict success at 1 year: 81.0% vs 80.5% (P = 0.886)",
+   "quote": "Extrusion Yes 404 (99.5%) 2 (0.5%) 0.268 325 (81.0%) 81 (19.0%) 0.886 | No 228 (99.2%) 3 (0.8%) 186 (80.5%) 45 (19.5%) | However, extrusion was not associated with worse outcomes.",
+   "where": "Table 5, Extrusion rows (loose success, loose failure, P, strict success, strict failure, P); Discussion",
+   "source": "s14",
+   "population": "637 teeth with symptomatic apical periodontitis, one operator, one bioceramic sealer; 406 with extrusion, 231 without",
+   "caveat": "Main evidence against the strict-criteria story, so do not leave it out. Retrospective, one operator, one sealer. Also no difference at 2, 3 and 4 years. At 5 years fewer teeth remained and the puff group did slightly better (91.6% vs 80.4%, P = 0.05), which the authors do not call significant. The tables have small errors: 325 of 406 is 80.0%, not 81.0%.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier, full text opened. The adjusted model agrees at 1 year (strict, no extrusion vs extrusion: OR 0.96, 95% CI 0.64-1.48). Quality is limited by several table inconsistencies, including 95 extrusions at 5 years in Table 9 but 186 in Table 11. If a number is spoken, 'about 80% in both groups' is safe."
+  },
+  {
+   "id": "c17",
+   "text": "In a small trial of two filling techniques, teeth with a puff did worse even when still healing counted as success.",
+   "number": "P = .049 (loose criteria)",
+   "quote": "The success rate by loose criteria in teeth with sealer extrusion was significantly lower than those in teeth without sealer extrusion (P = .049).",
    "where": "Abstract, Results",
-   "source": "s13",
-   "population": "102 hospital patients with maxillary sinus fungus ball and 306 age-matched dental clinic controls",
-   "caveat": "The exposure is root canal treatment, not proven extrusion into the sinus. Odds ratio from a case-control study, so it says nothing about how common this is. Never say '14 times the risk from a puff'.",
+   "source": "s15",
+   "population": "74 teeth, mean follow-up 17 months",
+   "caveat": "Borderline, small, and randomized to technique, not to extrusion. The abstract gives no rates by extrusion. The same cohort at 5 years (s16, 56 teeth) reported that 'No analyzed factors significantly correlated with long-term success.' That fits an early gap that fades, but with so few teeth it does not prove it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE counterexample. Added by the verifier, abstracts of s15 and s16 opened. Shows that counting 'still healing' as success does not always close the gap."
+  },
+  {
+   "id": "c18",
+   "text": "In patients with a fungal ball in one maxillary sinus, root canal filling material extending into the sinus was found only on the fungal ball side.",
+   "number": "9 of 203 (4.4%) vs 0 of 203",
+   "quote": "Prior RCT ± PAL, with filling material extruding into MS 9 (4.4%) 0 (0.0%) 0.040",
+   "where": "Table 2 (fungal ball side, other side, adjusted P)",
+   "source": "s17",
+   "population": "203 patients operated on for a one-sided maxillary sinus fungal ball, 13 centers",
+   "caveat": "Association only, and the authors say the design cannot show cause. Only 9 patients, read from sinus CT by one unblinded reviewer per center. It does not separate sealer from gutta-percha. Root fillings that stayed out of the sinus did not differ between sides (11.3% vs 7.9%, P = 0.360). It gives no risk for a patient with a puff.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier, full text opened. Replaces the former c14 (Mensi 2007, PMID 17142068, OR 14.13), whose numbers were correct but whose exposure was any root canal treatment, not extruded material."
+  },
+  {
+   "id": "c19",
+   "text": "A 2023 review of root canal outcomes calls the sealer data contradictory and still advises keeping every filling material inside the root.",
+   "number": "",
+   "quote": "The data on periapical sealer extrusion draws contradictory conclusions. | It is best to avoid extrusion of root filling materials of any type to obtain the best periapical healing outcomes.",
+   "where": "p. 103, Effect of apical extent of root filling",
+   "source": "s5",
+   "population": "Narrative review of root canal treatment and retreatment outcomes",
+   "caveat": "Expert conclusion from a narrative review, not a trial result or a guideline.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier, full text opened. Direct support for 'not something to aim for'."
+  },
+  {
+   "id": "c20",
+   "text": "In published cases of numbness after extruded filling material, most patients recovered at least partly.",
+   "number": "91% fully or partially recovered",
+   "quote": "Under the limited available data, the extracted data showed that 91% of the patients had fully or partially recovered over time.",
+   "where": "Abstract, Results",
+   "source": "s18",
+   "population": "84 patients from 28 articles, all but one of them case reports",
+   "caveat": "Lumps full and partial recovery together, and published case reports are not a fair sample. The referral series in c12 looks much worse. Never use it to reassure a numb patient or to delay referral: the abstract also says most cases without immediate treatment did not fully recover.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "SUPPORT. Added by the verifier to balance c12, abstract opened. Use both or neither."
+  },
+  {
+   "id": "c21",
+   "text": "The 2023 European guideline notes that filling material pushed into the periapical tissues, the sinus or the nerve canal has been linked with serious adverse effects.",
+   "number": "",
+   "quote": "However, sodium hypochlorite accidents, extrusion of calcium hydroxide canal medicament or root filling material into the periapical tissues, maxillary sinus or inferior dental nerve canal have been reported to be associated with serious adverse effects",
+   "where": "Early view p. 34, recommendation R2.3, Balance of benefits and harm",
+   "source": "s19",
+   "population": "Clinical practice guideline",
+   "caveat": "A background remark that cites reports, not a recommendation about sealer puffs, and it gives no rate. My keyword search of the full guideline found no recommendation on sealer extrusion.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "SUPPORT. Added by the verifier. Page number is from the early view PDF in the University of Birmingham repository. The issue version is paginated 238-295."
   }
  ],
  "sources": [
@@ -192,8 +244,8 @@
    "short": "Aminoshariae 2020, Aust Endod J",
    "full": "Aminoshariae A, Kulild JC. The impact of sealer extrusion on endodontic outcome: A systematic review with meta-analysis. Aust Endod J 2020;46(1):123-129",
    "design": "CORE. Systematic review with meta-analysis (abstract read)",
-   "n": "6 articles, moderate risk of bias",
-   "followup": "Not stated in the abstract",
+   "n": "6 articles, moderate risk of bias; 3,328 patients according to a published critical appraisal (UTHSCSA CAT 3406)",
+   "followup": "Not stated in the abstract. The same appraisal says mostly 2 to 6 years",
    "pmid": "31449355",
    "doi": "10.1111/aej.12370",
    "url": "https://doi.org/10.1111/aej.12370"
@@ -235,7 +287,7 @@
    "id": "s5",
    "short": "Gulabivala 2023, Int Endod J",
    "full": "Gulabivala K, Ng YL. Factors that affect the outcomes of root canal treatment and retreatment-A reframing of the principles. Int Endod J 2023;56 Suppl 2:82-115",
-   "design": "CORE. Narrative review; the pooled rates it gives come from Ng 2008, Int Endod J (relevant pages of the full text read)",
+   "design": "CORE. Narrative review; the pooled rates it gives come from Ng 2008, Int Endod J (section on apical extent, p. 102-103, read in full)",
    "n": "Not applicable",
    "followup": "Not applicable",
    "pmid": "36710532",
@@ -290,7 +342,7 @@
    "id": "s10",
    "short": "Goldberg 2020, Int Endod J",
    "full": "Goldberg F, Cantarini C, Alfie D, Macchi RL, Arias A. Relationship between unintentional canal overfilling and the long-term outcome of primary root canal treatments and nonsurgical retreatments: a retrospective radiographic assessment. Int Endod J 2020;53(1):19-26",
-   "design": "SUPPORT, disagrees with s9. Retrospective radiographic cohort (abstract read)",
+   "design": "SUPPORT, disagrees with s9, see the caveat of c8. Retrospective radiographic cohort (abstract read)",
    "n": "220 overfilled treatments, nine sealers",
    "followup": "Average 4.86 years, maximum 30 years",
    "pmid": "31454090",
@@ -320,26 +372,83 @@
    "url": "https://doi.org/10.1016/j.joen.2023.04.006"
   },
   {
-   "id": "s13",
-   "short": "Mensi 2007, Oral Surg Oral Med Oral Pathol Oral Radiol Endod",
-   "full": "Mensi M, Piccioni M, Marsili F, Nicolai P, Sapelli PL, Latronico N. Risk of maxillary fungus ball in patients with endodontic treatment on maxillary teeth: a case-control study. Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2007;103(3):433-436",
-   "design": "SUPPORT. Case-control study (abstract read)",
-   "n": "102 patients with fungus ball, 306 controls",
+   "id": "s14",
+   "short": "Cardinali 2026, Clin Oral Investig",
+   "full": "Cardinali F, Malvicini G, Sauro S, Cernera M, Pontoriero DIK, Grandini S, Gaeta C. Five-year clinical outcomes of root canal treatment using a calcium silicate-based sealer in teeth with apical periodontitis: a retrospective cohort study. Clin Oral Investig 2026;30(5)",
+   "design": "CORE. Retrospective cohort, one operator, CeraSeal with cold hydraulic condensation (full text read)",
+   "n": "637 teeth; 406 with sealer extrusion, 231 without",
+   "followup": "1 to 5 years, fewer teeth at each later recall",
+   "pmid": "42071113",
+   "doi": "10.1007/s00784-026-06884-x",
+   "url": "https://doi.org/10.1007/s00784-026-06884-x"
+  },
+  {
+   "id": "s15",
+   "short": "Kim 2022, J Endod",
+   "full": "Kim JH, Cho SY, Choi Y, Kim DH, Shin SJ, Jung IY. Clinical Efficacy of Sealer-based Obturation Using Calcium Silicate Sealers: A Randomized Clinical Trial. J Endod 2022;48(2):144-151",
+   "design": "CORE. Randomized trial of filling technique; extrusion compared as a secondary factor (abstract read)",
+   "n": "74 teeth",
+   "followup": "Mean 17 months, range 6 to 29",
+   "pmid": "34856212",
+   "doi": "10.1016/j.joen.2021.11.011",
+   "url": "https://doi.org/10.1016/j.joen.2021.11.011"
+  },
+  {
+   "id": "s16",
+   "short": "Seog 2025, J Endod",
+   "full": "Seog M, Kwon SK, Kim D, Shin SJ, Jung IY. Five-Year Outcomes of Root Canal Treatment Comparing Sealer-Based Obturation With Calcium Silicate-Based Sealer to Continuous Wave of Condensation: A Randomized Controlled Trial. J Endod 2025;51(5):538-546",
+   "design": "SUPPORT, five-year follow-up of the s15 cohort, see the caveat of c17 (abstract read)",
+   "n": "56 teeth evaluated of 93",
+   "followup": "Mean 62 months",
+   "pmid": "39923930",
+   "doi": "10.1016/j.joen.2025.02.001",
+   "url": "https://doi.org/10.1016/j.joen.2025.02.001"
+  },
+  {
+   "id": "s17",
+   "short": "Im 2026, Laryngoscope",
+   "full": "Im E, Donaldson L, Adelman A, et al. Clinical Features and Dental Pathologies in Maxillary Sinus Fungal Balls and Odontogenic Sinusitis. Laryngoscope 2026;136(7):2913-2924",
+   "design": "CORE. Multicenter retrospective cohort, affected side vs other side in the same patient (full text read)",
+   "n": "203 patients with a fungal ball, 13 centers",
    "followup": "Not applicable",
-   "pmid": "17142068",
-   "doi": "10.1016/j.tripleo.2006.08.014",
-   "url": "https://doi.org/10.1016/j.tripleo.2006.08.014"
+   "pmid": "41654324",
+   "doi": "10.1002/lary.70429",
+   "url": "https://doi.org/10.1002/lary.70429"
+  },
+  {
+   "id": "s18",
+   "short": "Rosen 2016, J Endod",
+   "full": "Rosen E, Goldberger T, Taschieri S, Del Fabbro M, Corbella S, Tsesis I. The Prognosis of Altered Sensation after Extrusion of Root Canal Filling Materials: A Systematic Review of the Literature. J Endod 2016;42(6):873-879",
+   "design": "SUPPORT. Systematic review, almost all case reports (abstract read)",
+   "n": "28 articles, 84 patients",
+   "followup": "Not stated in the abstract",
+   "pmid": "27133502",
+   "doi": "10.1016/j.joen.2016.03.018",
+   "url": "https://doi.org/10.1016/j.joen.2016.03.018"
+  },
+  {
+   "id": "s19",
+   "short": "ESE guideline 2023, Int Endod J",
+   "full": "Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: The European Society of Endodontology (ESE) S3-level clinical practice guideline. Int Endod J 2023;56 Suppl 3:238-295",
+   "design": "SUPPORT. Clinical practice guideline (relevant passages read, full text searched for extrusion and overfilling)",
+   "n": "Not applicable",
+   "followup": "Not applicable",
+   "pmid": "37772327",
+   "doi": "10.1111/iej.13974",
+   "url": "https://doi.org/10.1111/iej.13974"
   }
  ],
  "limits": [
   "No trial has randomized patients to a puff or no puff. All healing comparisons are observational.",
   "A lesion or an open apex can cause both the extrusion and the slower healing, so the puff may be a marker and not the cause.",
-  "Slower healing is an inference. No source here followed the same teeth and reported when each one healed.",
+  "The cohorts disagree. s2, s3 and s4 show less complete healing with a puff, s15 shows lower success, and s14, with 637 teeth, shows no difference under either definition.",
+  "Slower healing is an inference. No source here reports when each puff tooth healed. The closest is one trial cohort seen at 17 months and again at 5 years (s15, s16), where the early gap was no longer reported, but only 56 teeth were left.",
   "Most of the studies used periapical films, which can miss extruded material and residual lesions.",
   "Extruded volume is rarely measured, so there is no evidence-based safe size for a puff.",
   "Evidence on whether extrusion causes pain is mixed, and the differences seen are in the first days.",
   "Nerve and sinus injuries are known from case reports, referral series and case-control data, so how often they happen cannot be stated. Reported recovery also varies widely between papers.",
-  "Only s3, s4, s8 and the relevant pages of s5 were read in full text. The rest are abstracts."
+  "Read in full text: s3, s4, s8, s14 and s17, plus the relevant passages of s5 and s19. The rest are abstracts, including the pooled analysis (s1) and the within-tooth study (s2).",
+  "No guideline recommendation on sealer extrusion was found. The ESE 2023 guideline only mentions extruded material as a reported cause of serious adverse effects. The AAE treatment standards could not be opened."
  ],
  "do_not_say": [
   "A puff proves a clean canal, patency or a good seal.",
@@ -347,11 +456,16 @@
   "Extruded sealer causes non-healing. Say linked with or associated with.",
   "32% of teeth with a puff fail.",
   "Half of all root canals have a puff. The figure is from posts people chose to share.",
-  "The puff group caught up. Different teeth were seen at each recall.",
+  "The puff group caught up. In s3 different teeth were seen at each recall, and after 4 years the puff group was behind again.",
   "Long fills succeed 66% of the time, so puffs do too. That figure is for root fillings past the apex.",
   "Bioceramic sealer is safe near the nerve because it is biocompatible.",
   "Surgery within 48 hours guarantees recovery.",
-  "A puff in the sinus gives you a fungus ball.",
-  "Extruded sealer always dissolves. In s3 none was completely absorbed during recall."
+  "A puff in the sinus gives you a fungal ball. It is an association seen in 9 patients.",
+  "Extruded sealer always dissolves. In s3 none was completely absorbed during recall, and in s11 complete dissolution was seen in 4.17% (epoxy resin) and 11.11% (calcium silicate) of cases.",
+  "Strict criteria always bring the gap back, or loose criteria always hide it. s14 and s15 contradict that.",
+  "The puff teeth in s3 were significantly less healed. The authors did not test it.",
+  "A puff improves healing at 5 years. The s14 result is borderline, from few teeth, and the authors do not call it significant.",
+  "91% of numb patients recover. That figure mixes full and partial recovery in published case reports.",
+  "Guidelines say a puff is fine, or that guidelines forbid it."
  ]
 }

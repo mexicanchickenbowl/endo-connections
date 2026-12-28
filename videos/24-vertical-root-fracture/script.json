@@ -1,16 +1,16 @@
 {
  "slug": "24-vertical-root-fracture",
  "title": "Failed root canal or fractured root?",
- "cover_headline": "Failed or fractured?",
- "cover_visual": "The big root on its navy scan card with the dark line half peeled away, its top end curling off to the right with a clear shadow, and smooth unbroken root showing where the line was. Orange root filling, small dark lesion at the tip.",
- "hero": "One loose dark paper line. It starts as the fracture line on a scan and peels off like a sticker to show a whole root. It multiplies across two blocks of 65 teeth, lands on a root it doesn't belong to, then curls into the J-shaped lesion and becomes a hole in the bone. By the end it lies discarded at the foot of the stage. The rule that carries the argument: a scan line sits on top of the paper and casts a shadow, while a real fracture is cut through the paper and lets gold light through. Beat 7 mirrors beat 1, first a line with no fracture, then a fracture with no line. Build: one root outline (an incisor or premolar root, about 560 px tall), one jagged strip about 20 px wide that morphs from straight to a J, one bone sheet with a hole that changes shape, one navy scan card, one gum sheet, one probe, one magnifier.",
+ "cover_headline": "Fracture line. Intact root.",
+ "cover_visual": "The big root on its navy scan card, orange root filling, small dark lesion at the tip. The dark line is half peeled away: its lower end still touches the root, its top end curls off to the right with a clear shadow, and the paper where it lay is smooth and unbroken.",
+ "hero": "One loose dark paper line that everybody looks at. It starts as the 'fracture' on a scan, peels off like a sticker to show a whole root, multiplies across 65 fractured and 65 unfractured roots, lands on a root it doesn't belong to, and ends up discarded at the foot of the stage. The rule that carries the argument and must never be broken: a scan line sits ON TOP of the paper and casts a shadow; a real fracture is cut THROUGH the paper and lets gold light out. Beat 7 mirrors beat 1: first a line with no fracture, then a fracture with no line. Build list: one single-root outline about 560 px tall with an orange filling (reused at every size), one jagged navy strip about 20 px wide, one jagged slit shape for the real fracture with a gold sheet behind it, one bone sheet whose gap grows from a side tear into a J, one navy scan card, one gum sheet, one banded probe, one magnifier.",
  "beats": [
   {
    "id": "b1",
    "say": "This scan shows a fracture line. The root is intact.",
    "tts": "This scan shows a fracture line. The root is intact.",
-   "headline": "Failed or fractured?",
-   "visual": "Frame 1 is already moving. A large single root with an orange root filling and a small dark lesion at its tip fills the stage, printed in pale blues on a navy scan card. The dark line, a slightly jagged navy strip about 420 px tall, lies down the middle third of the root with its top end already loose and swaying. On 'line' it presses flat for a beat. On 'intact' it peels off from the top like a sticker, casts its own shadow and floats to the right, and the root underneath is smooth and whole.",
+   "headline": "Fracture line. Intact root.",
+   "visual": "Subline: 'Root-filled tooth on CBCT'. At t=0 the big single root (orange filling, small dark lesion at its tip) already fills the stage, printed in pale blues on a navy scan card. The dark line, a jagged navy strip about 420 px tall, lies down the middle third with its top end already curled up and swaying, so even a frozen first frame shows it's loose. On 'line' it presses flat. From 'root' to 'intact' it peels off from the top like a sticker, throws its own shadow and drifts right, and the root underneath is smooth and whole.",
    "number": null,
    "number_label": null,
    "source": "Quintero-Álvarez 2021, J Clin Exp Dent",
@@ -20,10 +20,10 @@
   },
   {
    "id": "b2",
-   "say": "In a 2021 surgical study, a line showed on 56 of 65 fractured teeth, and 56 of 65 that weren't.",
-   "tts": "In a twenty twenty-one surgical study, a line showed on fifty-six of sixty-five fractured teeth, and fifty-six of sixty-five that weren't.",
+   "say": "In one surgical study, that line showed on 56 of 65 fractured teeth, and 56 of 65 with no fracture.",
+   "tts": "In one surgical study, that line showed on fifty-six of sixty-five fractured teeth, and fifty-six of sixty-five with no fracture.",
    "headline": "Same line, no fracture",
-   "visual": "The scan card shrinks away and two blocks of 65 small paper roots stand side by side, 5 across and 13 down, tagged 'Fractured' and 'Not fractured'. The loose line multiplies. On the first '56' exactly 56 roots in the left block get a dark line. On the second '56' exactly 56 roots in the right block get one, in the same positions, so the two blocks end up looking identical. The other 9 on each side stay plain.",
+   "visual": "The scan card shrinks away and two bands of 65 small roots deal in, one above the other, each 13 across and 5 down, filling the right three quarters of the stage. The left quarter holds a big count and a tag for each band: 'Fractured' on top, 'No fracture' below. The loose line multiplies. On the first '56' exactly 56 roots in the top band get a dark line and the count lands. On the second '56' exactly 56 roots in the bottom band get one in the same positions and the same count lands, so the two bands look identical. The other 9 in each band stay plain.",
    "number": "56 of 65",
    "number_label": "in both groups",
    "source": "Quintero-Álvarez 2021, J Clin Exp Dent",
@@ -33,12 +33,12 @@
   },
   {
    "id": "b3",
-   "say": "That's an outlier. A meta-analysis puts CBCT false alarms near one in five, and misses about the same.",
-   "tts": "That's an outlier. A meta-analysis puts C B C T false alarms near one in five, and misses about the same.",
-   "headline": "CBCT errs both ways",
-   "visual": "The blocks thin out to two rows of five larger roots. Top row: five whole roots. On 'false alarms' the loose line drops onto one of them and sits there with a shadow, clearly on top of the paper. Bottom row: five roots with a real fracture cut right through the paper. On 'misses' a small scan card slides over all five, and one of the five fractures disappears behind it while four show through.",
+   "say": "A 2021 meta-analysis is kinder: CBCT misses fractures, and invents them, about one time in five.",
+   "tts": "A twenty twenty-one meta-analysis is kinder: C B C T misses fractures, and invents them, about one time in five.",
+   "headline": "Wrong both ways",
+   "visual": "The bands thin out to five larger roots on each row. Top row: five roots with a real fracture cut through the paper, gold light in each slit. On 'misses' a navy scan strip slides across the row and one of the five slits goes dark and disappears while four still show. Bottom row: five whole roots. On 'invents' the loose line drops onto one of them and sits there with a shadow, plainly on top of the paper. On 'five' the odd one out in each row lifts forward together and '1 in 5' lands between the rows.",
    "number": "1 in 5",
-   "number_label": "false alarms, and misses",
+   "number_label": "missed, and falsely flagged",
    "source": "PradeepKumar 2021, J Endod",
    "claims": [
     "c4"
@@ -46,10 +46,10 @@
   },
   {
    "id": "b4",
-   "say": "So read the bone. In 27 confirmed fractures, vertical bone loss showed in 25, the line in nine.",
-   "tts": "So read the bone. In twenty-seven confirmed fractures, vertical bone loss showed in twenty-five, the line in nine.",
+   "say": "So read the bone. One small study saw the line in a third of fractures, vertical bone loss in nearly all.",
+   "tts": "So read the bone. One small study saw the line in a third of fractures, vertical bone loss in nearly all.",
    "headline": "Read the bone",
-   "visual": "Push in to one big root standing in a cream bone sheet, now seen in side section with the facial surface on the left. On 'bone' the sheet tears open down the facial side of the root from the crest, leaving a tall dark gap. Then pull back so that root becomes the first of 27 small roots in three rows of nine. On '25' the same side gap opens in gold beside exactly 25 of them. On 'nine' the dark line appears on only the top row.",
+   "visual": "One root swells back to full size on the left half of the stage, standing in a cream bone sheet, seen in side section with the facial surface on the left. On 'bone' the sheet tears open down the facial side of the root from the crest, leaving a tall dark gap. The right half holds two blocks on one baseline, 100 percent = 560 px. On 'third' a steel block tagged 'Line' rises to 187 px (9 of 27). On 'nearly' a yellow block tagged 'Bone loss' climbs past it to 519 px (25 of 27), and the gap beside the root glows once in the same gold.",
    "number": "25 of 27",
    "number_label": "vertical bone loss",
    "source": "Zhang 2019, J Endod",
@@ -59,26 +59,25 @@
   },
   {
    "id": "b5",
-   "say": "A J-shaped lesion raises suspicion. So does a sinus tract far from the root tip, in one small study.",
-   "tts": "A J-shaped lesion raises suspicion. So does a sinus tract far from the root tip, in one small study.",
-   "headline": "Trouble up the side",
-   "visual": "Back to the big root in the same side section, facial on the left, with a gum strip along the outside of the bone. On 'J-shaped' the loose dark line drops beside the root, slides under the tip and curls into a letter J, then widens into a hole in the bone sheet that hugs the tip and climbs the facial side. On 'sinus tract' a small red bead appears on the outer face of the gum, level with the root tip. On 'far' it travels toward the crown, stops at mid-root, and a short channel opens from it through the gum to the side of the root.",
-   "number": null,
-   "number_label": null,
-   "source": "Quintero-Álvarez 2021; Kasahara 2020",
+   "say": "Look for a J, around the root tip and up one side.",
+   "tts": "Look for a J, around the root tip and up one side.",
+   "headline": "Follow the J",
+   "visual": "The blocks drop away and the same root slides to center. The tear beside it changes shape: on 'J' a gold thread outlines a letter J hugging the root. On 'tip' the dark gap spreads under the root tip and just past it on the far side. On 'side' it widens up the facial side in one sweep until the hole in the bone fills the gold J exactly. A small pale tag then settles at the lower right with the count, so the shape isn't mistaken for proof.",
+   "number": "34 vs 12",
+   "number_label": "of 65: fractured vs not",
+   "source": "Quintero-Álvarez 2021, J Clin Exp Dent",
    "claims": [
-    "c8",
-    "c9"
+    "c8"
    ]
   },
   {
    "id": "b6",
-   "say": "Then probe. In one clinic, most narrow facial or lingual pockets had fractures. Most wide ones didn't.",
-   "tts": "Then probe. In one clinic, most narrow facial or lingual pockets had fractures. Most wide ones didn't.",
+   "say": "Then probe. A deep, narrow facial or lingual pocket is more suspicious than a wide one.",
+   "tts": "Then probe. A deep, narrow facial or lingual pocket is more suspicious than a wide one.",
    "headline": "Deep and narrow",
-   "visual": "The view turns to face the facial side: a gum sheet comes forward with two teeth behind it. On 'probe' a pale paper probe with dark bands walks along the gum of the left tooth, shallow, shallow, then drops deep into a slit barely wider than itself, then comes up shallow again. On 'narrow' a gold block beside it grows to 77 percent of a 400 px scale. On 'wide' the probe moves to the right tooth, where a broad scoop lets it swing side to side, and a steel block on the same baseline grows to only about 10 percent.",
+   "visual": "New view, facing the facial side: a gum sheet comes forward with two teeth behind it. On 'probe' a pale banded probe walks along the gum of the left tooth, shallow, shallow, then on 'deep' drops far down a slit barely wider than itself, then comes up shallow again. On 'suspicious' a yellow block beside that tooth grows to 308 px (77 percent, 100 percent = 400 px). On 'wide' the probe hops to the right tooth, where a broad scoop lets it swing side to side, and a steel block on the same baseline grows to only 38 px (9.6 percent).",
    "number": "77%",
-   "number_label": "narrow facial or lingual",
+   "number_label": "narrow, vs about 10% wide",
    "source": "Lee 2023, J Endod",
    "claims": [
     "c7"
@@ -86,25 +85,39 @@
   },
   {
    "id": "b7",
-   "say": "No single sign proves it, and a missing line doesn't clear the tooth.",
-   "tts": "No single sign proves it, and a missing line doesn't clear the tooth.",
+   "say": "And a missing line doesn't clear the tooth.",
+   "tts": "And a missing line doesn't clear the tooth.",
    "headline": "No line, still fractured",
-   "visual": "The mirror image of the opening. On 'sign' the J, the red bead and the probe slide back one layer and dim. The navy scan card returns over the big root, and this time the printed root is smooth with no line at all. On 'missing' the card swings aside like a door, and the real root behind it has a jagged fracture cut right through the paper, with gold light showing through the gap.",
+   "visual": "The mirror image of the opening. The navy scan card returns over the big root at the same size and place as beat 1, and this time the printed root is smooth. On 'missing' a gold ring searches down the empty middle third and finds nothing. On 'clear' the card swings aside like a door, and the real root behind it has a jagged fracture cut right through the paper with gold light pouring from the slit.",
    "number": "70 of 112",
    "number_label": "deep pocket, no line, fractured",
    "source": "Yang 2025, BMC Oral Health",
    "claims": [
-    "c8",
-    "c10",
     "c14"
    ]
   },
   {
    "id": "b8",
+   "say": "These studies mostly enrolled suspicious teeth, so everyday odds will differ.",
+   "tts": "These studies mostly enrolled suspicious teeth, so everyday odds will differ.",
+   "headline": "Suspicious teeth only",
+   "visual": "Pull back to a wide field of small plain cream teeth, with a scattered few wearing little red paper flags. On 'suspicious' only the flagged ones lift out and gather on a navy card tagged 'Studies'. On 'everyday' the card slides back a layer and the large plain field left behind comes forward into the light. Schematic: no counts or percentages on screen.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c3",
+    "c7",
+    "c13",
+    "c14"
+   ]
+  },
+  {
+   "id": "b9",
    "say": "Confirm it by eye: inside the root, under a flap, or after extraction.",
    "tts": "Confirm it by eye: inside the root, under a flap, or after extraction.",
    "headline": "Look at the root",
-   "visual": "One paper magnifier does the traveling and the same cut fracture is what it finds each time. On 'inside' the orange filling slides up and out of the root and the lens looks down the empty canal at a thin cut in its wall. On 'flap' the gum sheet folds down like a page and the lens moves onto the facial root surface. On 'extraction' the whole root lifts out of its socket and turns slightly under the lens.",
+   "visual": "Three roots side by side, each about 300 px wide, and one paper magnifier that hops left to right. Each root carries the same gold-lit slit and it only shows once the lens arrives. On 'inside' the orange filling slides up out of the first root and the lens finds a thin slit in the empty canal wall. On 'flap' the gum in front of the second root folds down like a page and the lens finds the slit on the facial root surface. On 'extraction' the third root lifts out of its socket, turns slightly, and the lens finds the slit there.",
    "number": null,
    "number_label": null,
    "source": "Patel 2022; Lee 2023",
@@ -113,32 +126,33 @@
    ]
   },
   {
-   "id": "b9",
+   "id": "b10",
    "say": "Suspect it from the bone and the pocket. Call it a fracture once you've seen it.",
    "tts": "Suspect it from the bone and the pocket. Call it a fracture once you've seen it.",
    "headline": "See it, then call it",
-   "visual": "The root settles back into the bone sheet. On 'bone' the J-shaped gap glows once, and on 'pocket' the narrow slit beside it does the same. On 'seen' the magnifier comes to rest over the root and, inside the lens, the two halves part by a few pixels with gold light between them. The loose dark line from the opening lies curled at the foot of the stage, off the root. Hold still.",
+   "visual": "Back to the one big root in its bone sheet. On 'bone' the J-shaped gap glows once. On 'pocket' the probe slides into the narrow slit beside the root and it glows too. On 'seen' the magnifier comes to rest over the root and, inside the lens, the two halves part by a few pixels with gold light between them. The loose dark line from the opening lies curled at the foot of the stage, off the root. Hold still.",
    "number": null,
    "number_label": null,
    "source": "Patel 2022, Int Endod J",
    "claims": [
+    "c7",
     "c12",
-    "c13",
-    "c7"
+    "c13"
    ]
   }
  ],
- "ig_caption": "A line on CBCT can look like a root fracture when the root isn't fractured.\n\nIn a 2021 surgical study of 130 root-filled teeth with suspicious signs, a line showed in 56 of 65 fractured teeth and 56 of 65 without a fracture. That's the least favorable result. A 2021 meta-analysis of 8 patient studies put CBCT at 78% sensitivity and 80% specificity (GRADE low and moderate).\n\nSigns worth weighing:\n\nBone. In 27 confirmed fractures, vertical bone loss showed in 25 and the line in a third. J-shaped loss appeared in 34 of 65 fractured and 12 of 65 unfractured teeth.\n\nPocket. In 228 teeth with isolated deep pockets at one clinic, 77% of narrow facial or lingual pockets had a fracture, against about 10% of wide or furcation ones.\n\nSinus tract. In a small series, all 9 tracts with a fracture opened at mid-root or the gingival margin. Without one, 28 of 34 opened near the apex.\n\nWho gets them: about 7% to 32% of root-filled teeth sent for surgery, across four groups. Studies conflict on posts.\n\nConfirming it means seeing the fracture: inside the root under magnification, at surgery, or on the extracted root. A flap can miss mesial and distal fractures.\n\nLimits: these teeth were already suspected or referred, so the rates won't transfer directly to general practice.\n\nRefs\nQuintero-Álvarez et al., J Clin Exp Dent 2021\nPradeepKumar et al., J Endod 2021\nZhang et al., J Endod 2019\nLee et al., J Endod 2023\nKasahara et al., J Oral Sci 2020\nYang et al., BMC Oral Health 2025\nPatel et al., Int Endod J 2022\nHaupt et al., J Endod 2023\nPromchouy et al., J Endod 2026\nRan et al., J Endod 2025\nSee et al., J Formos Med Assoc 2019\nMaddalone et al., Int Endod J 2018\n\n#endodontics #rootfracture #CBCT #dentalresident #dentistry",
+ "ig_caption": "A line on CBCT can look like a root fracture when the root isn't fractured.\n\nIn a 2021 surgical study of 130 root-filled teeth with suspicious signs, a line showed in 56 of 65 fractured teeth and in 56 of 65 without a fracture. That result is an outlier. A 2021 meta-analysis of 8 clinical studies put CBCT at 78% sensitivity and 80% specificity (GRADE low and moderate).\n\nWhat to weigh:\n\nBone. In 27 confirmed fractures, the line showed in a third and vertical bone loss in 25. J-shaped loss appeared in 34 of 65 fractured teeth and 12 of 65 without a fracture, so it isn't proof.\n\nPocket. Among 228 teeth with an isolated pocket of 5 mm or more at one clinic, 77% of narrow facial or lingual pockets had a fracture, against about 10% of wide or furcation ones.\n\nSinus tract. In a small series, all 9 tracts with a fracture opened at mid-root or the gingival margin. Without one, 28 of 34 opened near the apex.\n\nNo line. Of 112 symptomatic teeth with a deep isolated pocket and no line on CBCT, 70 were fractured.\n\nConfirming it means seeing it: inside the root under magnification, at surgery, or on the extracted root. A flap can miss mesial and distal fractures.\n\nLimits: most of these teeth were already suspected, so the rates won't transfer directly to general practice.\n\nRefs\nQuintero-Álvarez et al., J Clin Exp Dent 2021\nPradeepKumar et al., J Endod 2021\nZhang et al., J Endod 2019\nLee et al., J Endod 2023\nKasahara et al., J Oral Sci 2020\nYang et al., BMC Oral Health 2025\nPatel et al., Int Endod J 2022\n\n#endodontics #rootfracture #CBCT #dentalresident #dentistry",
  "check_before_posting": [
-  "Read as abstracts only: PradeepKumar 2021 (one in five), Zhang 2019 (25 of 27, line in nine), and in the caption Haupt, Promchouy, Ran, See and Maddalone.",
-  "The opening is an illustration, not a real patient's scan. In the study, 'not fractured' means no fracture was found with a flap, dye and a microscope, and a flap can miss mesial and distal fractures.",
-  "56 of 65 in both groups comes from teeth that already had signs suggesting a fracture, read by examiners who had also done the clinical exam. The 1:1 split was planned, so it says nothing about how common fractures are. 'Outlier' refers to its 13.8% specificity against 80% pooled.",
-  "'One in five' is arithmetic from pooled specificity 80% (95% CI 63 to 91) and sensitivity 78% (64 to 88). The abstract doesn't say whether studies scored the line, the bone pattern or both, so don't label it as the line.",
-  "'Nine' is arithmetic from 33.3% of 27. Zhang 2019 had only 2 unfractured teeth, so 25 of 27 shows how often bone loss is present with a fracture, and says nothing about false alarms.",
-  "The J-shaped lesion also appeared in 12 of 65 unfractured teeth. The narration covers this with 'no single sign proves it' and the caption gives the count.",
-  "The sinus tract clue rests on 11 fractured teeth and 9 tracts. Mid-root tracts also occurred without a fracture (6 of 34).",
-  "77% (95% CI 67 to 87) is from one operator at one Tokyo clinic, among 228 teeth that all had an isolated pocket of 5 mm or more. Narrow mesial or distal pockets were much lower (12.8%). The paper's abstract misprints 288 teeth.",
+  "Read as abstracts only: PradeepKumar 2021 (one time in five) and Zhang 2019 (a third, nearly all). The other cited studies were read in full.",
+  "The opening is an illustration, not a real patient's scan. In the study, 'no fracture' means none was found with a flap, dye and a microscope, and a flap can miss mesial and distal fractures.",
+  "56 of 65 in both groups comes from teeth that already had signs suggesting a fracture, read by examiners who had also done the clinical exam. The 1:1 split was planned, so it says nothing about how common fractures are. Its 13.8% specificity is an outlier against 80% pooled. The voice only says the meta-analysis is 'kinder'; the caption says outlier.",
+  "'Misses fractures, and invents them, about one time in five' is arithmetic from pooled sensitivity 78% (95% CI 64 to 88) and specificity 80% (63 to 91). These are two separate rates: about 1 in 5 fractured teeth missed, about 1 in 5 unfractured teeth flagged. The abstract doesn't say whether studies scored the line, the bone pattern or both, so don't label it as the line.",
+  "Zhang 2019 had only 2 unfractured teeth, so 25 of 27 shows how often bone loss is present with a fracture and says nothing about false alarms. The '9 of 27' block height is arithmetic from 33.3%.",
+  "The J-shaped lesion also appeared in 12 of 65 unfractured teeth. This is on screen and in the caption but not spoken, so the '34 vs 12' tag must stay in beat 5.",
+  "77% (95% CI 67 to 87) and about 10% (9.6%, 4 to 15) are from one operator at one Tokyo clinic, among 228 teeth that all had an isolated pocket of 5 mm or more. Narrow mesial or distal pockets were much lower (12.8%). The paper's abstract misprints 288 teeth.",
   "70 of 112 were teeth with a deep isolated pocket and symptoms, and about 10% weren't root-filled. It is not the chance of a fracture after any clean scan, so the on-screen label must keep 'deep pocket'.",
+  "'Suspicious teeth' in beat 8 is a plain-language summary of who was enrolled: suspected fractures (Quintero-Álvarez, Zhang, Yang) or isolated deep pockets (Lee). The abstract of the meta-analysis doesn't describe its patients that closely.",
+  "The sinus tract clue is in the caption only. It rests on 11 fractured teeth and 9 tracts, and mid-root tracts also occurred without a fracture (6 of 34).",
   "The periodontal endoscope is a fourth way to see a fracture and is left out. No study here shows that one route to confirmation gives better outcomes.",
   "The current AAE/AAOMR and ESE CBCT statements could not be opened, so nothing here should be presented as their recommendation."
  ]

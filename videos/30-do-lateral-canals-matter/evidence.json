@@ -1,7 +1,7 @@
 {
  "question": "Do lateral canals matter, and does filling them change healing after root canal treatment?",
- "bottom_line": "Lateral canals and apical ramifications are common, and bacteria left inside them are associated with failed treatment, so they matter as a disinfection problem. When canals that looked filled on the radiograph were sectioned they were not truly obturated, and we found no controlled trial showing that filling them improves healing.",
- "tension": "The radiograph clinicians admire, with sealer in a lateral canal, shows filling material but not a clean or sealed canal; histology of the same finding showed inflamed tissue mixed with the material. The outcome evidence is mixed too: the Toronto cohort favored vertical compaction in teeth with a radiolucency, while a 2026 meta-analysis found no lasting difference between techniques and the 2023 European guideline does not pick one.",
+ "bottom_line": "Lateral canals and apical ramifications are common, and bacteria left inside them are associated with failed treatment, so they matter as a disinfection problem. When canals that looked filled on the radiograph were sectioned they were not truly obturated, and no controlled trial we could find has tested whether filling them improves healing, so a benefit is neither shown nor ruled out.",
+ "tension": "The radiograph clinicians admire, with sealer in a lateral canal, shows filling material but not a clean or sealed canal; histology of the same finding showed inflamed tissue mixed with the material. The outcome evidence is indirect and mixed. The Toronto cohort (and an earlier 2006 cohort, see c12) favored vertical compaction in teeth with a radiolucency, while the 2023 European guideline does not pick a technique and a 2026 meta-analysis found no significant difference beyond 3 years, on very thin warm vertical data. None of these studies measured whether lateral canals were filled.",
  "claims": [
   {
    "id": "c1",
@@ -10,11 +10,11 @@
    "quote": "LC/AR were observed in about 75% of the teeth.",
    "where": "Abstract, Results; also Table 1 p.5, total 493 (369, 75%)",
    "source": "s1",
-   "population": "493 extracted teeth or apices removed at surgery, mostly from one clinician's collection",
+   "population": "493 extracted teeth or apices removed at surgery, from the histologic collection of one of the authors",
    "caveat": "Convenience collection, not a population sample. The authors say it may be an undercount because some multirooted teeth had one root examined and surgical cases had only the apex (p.6).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-opened full text. Abstract and Table 1 total (369 of 493, 75%) match. Corrected the population: the series is entirely from one author's histologic collection, not 'mostly'."
   },
   {
    "id": "c2",
@@ -26,8 +26,8 @@
    "population": "1,140 cleared (transparent) adult human teeth",
    "caveat": "Abstract only. Clearing and serial histology are different methods, so 27% and 75% are not competing estimates of the same measurement.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract matches. Background only: this is a third prevalence figure, and c1 or c3 is a better choice for the script."
   },
   {
    "id": "c3",
@@ -39,60 +39,60 @@
    "population": "1,400 extracted permanent teeth, Chinese population",
    "caveat": "Abstract only. The percentage is our arithmetic (735/1,400), not printed in the abstract. The same abstract places 86.5% of accessory canals in the apical third.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract matches. 735/1,400 = 52.5% is arithmetic, not printed. Prevalence varies by tooth type: a 2026 micro-CT study (PMID 42641945, abstract) found 49% in maxillary central and 37.4% in maxillary lateral incisors, so say 'in this sample', not 'in all teeth'."
   },
   {
    "id": "c4",
-   "text": "On the final radiograph, filling material showed a ramification in only about 6% of 1,470 root canal treatments.",
+   "text": "In one Brazilian dental school, the final radiograph showed a filled ramification in only about 6% of 1,470 root canal treatments.",
    "number": "6.19% (91 of 1,470)",
    "quote": "The number of ramifications clinically found after obturation (final X-ray) (6.19%, n = 91/1,470) was lower than that found in an in vitro study of root canal systems (27.45%, n = 313/1,140).",
    "where": "Discussion p.116; component counts in Results p.114",
    "source": "s4",
    "population": "1,470 treatments by final-year dental students in Brazil, 1998 to 2000, cold lateral compaction",
-   "caveat": "Student treatment with one filling technique. Warm techniques may show more. This counts what is visible, not what is present. The paper prints 27.45% for De Deus; the De Deus abstract prints 27.4%.",
+   "caveat": "Student treatment with one filling technique (cold lateral, with the cervical gutta-percha seared and packed vertically). Other series report much higher rates, see verifier note. This counts ramifications that are visible, not those present. The paper prints 27.45% for De Deus; the De Deus abstract prints 27.4%.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-opened: 45 + 44 + 2 = 91 ramifications in 1,470 treatments. Reworded so it reads as one school's series, not a general rate. A 2026 randomized trial (PMID 42220708, 25 teeth per group) saw material in apical ramifications or lateral canals in 32% with cold lateral, 20% with warm vertical and 52% with a carrier, so 6% does not generalize."
   },
   {
    "id": "c5",
    "text": "When lateral canals looked filled on the radiograph, histology showed they were not actually obturated. Inflamed tissue was mixed with the filling material.",
    "number": "",
    "quote": "In cases in which lateral canals appeared radiographically \"filled,\" they were actually not obturated, and the remaining tissue in the ramification was inflamed and enmeshed with the filling material.",
-   "where": "Abstract, Results",
+   "where": "Abstract, Results; repeated in text p.12 to 13 and conclusion 3, p.14",
    "source": "s1",
    "population": "The root canal-treated teeth in the 493-tooth series; 38 teeth had filling material in a ramification (Table 1)",
-   "caveat": "Histology of teeth that were extracted or had surgery, read by one team. Older techniques and sealers. The paper gives no separate count of radiographically filled canals that were sectioned.",
+   "caveat": "Histology of teeth that were extracted or had surgery, read by one team. Techniques and sealers are not broken down. The paper gives no separate count of radiographically filled canals that were sectioned.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Abstract matches, and the text is stronger: 'whenever a lateral canal was revealed radiographically and histologic evaluation was made possible because of tooth loss, the lateral canal was shown to be never cleaned and filled' (p.13). Removed 'older techniques and sealers', which the paper does not state."
   },
   {
    "id": "c6",
    "text": "One mandibular premolar had a lateral canal shown by filling material. Eleven years later the radiograph looked normal, yet the sections showed the lateral canal was not filled and held inflamed tissue.",
    "number": "11 years",
    "quote": "despite radiographic normal periradicular conditions, histologic sections demonstrated that the lateral canal was actually not filled, with islands of residual tissue showing inflammation of varying degrees.",
-   "where": "Text p.12 and Figure 12 legend p.11",
+   "where": "Text p.12 and Figure 12 legend p.12",
    "source": "s1",
    "population": "One mandibular premolar with a necrotic pulp, extracted for recurrent caries",
    "caveat": "A single case, usable as an illustration only. It cuts both ways: the canal was not sealed, and the periradicular bone still looked normal.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Text p.12 matches. Corrected the figure location: the Figure 12 legend is on p.12, not p.11. The legend adds that the filled lateral canal was no longer visible on the 11-year radiograph."
   },
   {
    "id": "c7",
    "text": "In the same series, bacteria were recorded in the ramifications of 34 of 56 failed root canal treated teeth that had them, and in none of the 107 classified as successful.",
    "number": "34 of 56 (61%, calculated) versus 0 of 107",
    "quote": "This confirms that infected lateral canals and apical ramifications might be related to the failure of the endodontic treatment, regardless of the presence or not of filling material injected therein.",
-   "where": "Counts: Table 1 p.5, row \"Bacteria present\" (success column blank, failure column 34) over row \"Total\" (107 and 56 teeth with LC/AR). Quote: text p.13",
+   "where": "Counts: Table 1 p.5, row \"Bacteria present\" (success column a dash, failure column 34) over row \"Total\" (107 and 56 teeth with LC/AR). Quote: text p.13",
    "source": "s1",
    "population": "163 root canal treated teeth with lateral canals or apical ramifications",
-   "caveat": "Percentage is our arithmetic. The success cell is a dash, read here as none recorded. No statistical test, not adjusted, and bacteria in the main canal could explain failure too. Association, not proof of cause.",
+   "caveat": "Percentage is our arithmetic. No statistical test, not adjusted. The stain can miss gram-negative bacteria (authors, p.14), and bacteria in the main canal could explain failure too. Association, not proof of cause.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 1 checked on the page image. The success cell is a dash, and the row total (94 = 59 + 34 + 1) confirms it means zero. Quote is on p.13. 34/56 = 61%."
   },
   {
    "id": "c8",
@@ -102,14 +102,14 @@
    "where": "Counts: Table 1 p.5, row \"Injected with filling material\" over row \"Total\". Quote: Abstract, Conclusions",
    "source": "s1",
    "population": "163 root canal treated teeth with lateral canals or apical ramifications",
-   "caveat": "MUST BE DISCLOSED IF USED: the raw counts lean toward success in teeth with material present (our unplanned Fisher exact test gives p = 0.02, unadjusted, not in the paper). The authors did not test or discuss this. Do not use only the 71% of successes without filling material as if it settled the question.",
+   "caveat": "MUST BE DISCLOSED IF USED: the raw counts lean toward success in teeth with material present (our unplanned Fisher exact test gives p = 0.02, unadjusted, not in the paper). The authors assert no benefit without testing it. Confounding is likely: 38 of the 75 failures were surgical cases where only the apex was available. Do not use only the 71% of successes without filling material as if it settled the question.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Table 1 checked: 31 of 107 and 7 of 56. Fisher exact p = 0.0196 recomputed. Corrected the caveat: the authors do comment, saying that injecting material 'exhibited virtually no therapeutic benefit' (p.14), but they ran no test and their own counts lean the other way. Do not repeat that phrase as a finding."
   },
   {
    "id": "c9",
-   "text": "In 53 root-filled teeth from human cadavers, unfilled lateral or accessory canals showed no relationship with inflammation at the root end. About half were inflamed and half were not.",
+   "text": "In 53 block sections of root-filled teeth from human cadavers, unfilled lateral or accessory canals showed no relationship with inflammation at the root end. About half were inflamed and half were not.",
    "number": "51% inflamed, 49% uninflamed",
    "quote": "No relationship was detected between unfilled lateral or accessory canals and the status of inflammation at the periapex (51% inflamed, 49% uninflamed).",
    "where": "Abstract, last sentence",
@@ -117,34 +117,34 @@
    "population": "53 block sections of root-filled teeth from human cadavers",
    "caveat": "Abstract only, small and cross-sectional. The abstract also says all roots had accessory canals, 12 with tissue and the others empty, so there appears to be no filled group to compare against. It shows that unfilled canals often sit beside uninflamed bone. It does not show that filling makes no difference.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract matches. Changed '53 root-filled teeth' to '53 block sections of root-filled teeth'. Because every root had unfilled accessory canals, the 51/49 split is simply the overall split of the sample, so this is weak evidence and should not carry the argument."
   },
   {
    "id": "c10",
-   "text": "A 2026 meta-analysis of 84 studies found no significant difference in success between filling techniques beyond three years.",
-   "number": "84 studies, 11,965 samples; 84.9% success beyond 3 years",
+   "text": "A 2026 meta-analysis found no significant difference in success between filling techniques beyond three years, based on 10 studies of primary root canal treatment.",
+   "number": "10 studies, 1,093 teeth beyond 3 years; 84.9% success (95% CI 80.8 to 89.0)",
    "quote": "Beyond 3 years, success decreased to 84.9%, with no statistically significant differences among warm vertical compaction (WVC), warm lateral compaction (WLC), CLC, SC, and CB techniques.",
-   "where": "Abstract; Results gives 95% CI 80.8 to 89.0",
+   "where": "Abstract; study counts and 95% CI in Results; teeth and certainty in Table 3",
    "source": "s6",
-   "population": "Primary root canal treatment in permanent teeth; 10 studies contributed beyond 3 years",
-   "caveat": "Indirect: it compares techniques, not filled versus unfilled lateral canals. GRADE certainty is very low beyond 3 years. Some differences appeared at 24 months, and the abstract and Results describe those comparisons differently, so do not quote the 24-month figures.",
+   "population": "Primary root canal treatment in permanent teeth. The whole review covers 84 studies and 11,965 samples, including retreatment and apexification",
+   "caveat": "Indirect: it compares techniques, not filled versus unfilled lateral canals. GRADE certainty is very low beyond 3 years. The GRADE table prints 84.4% for the outcome the text gives as 84.9%. The abstract and Results describe the 24-month comparisons differently, so do not quote the 24-month figures. A 2026 randomized trial in 168 single-rooted teeth with apical periodontitis (PMID 42063099) also found no significant difference in 1-year success; with the same AH Plus sealer it was 35 of 42 cold lateral and 34 of 42 warm vertical.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text re-opened. The original wording credited all 84 studies with the beyond-3-year result; only 10 studies (1,093 teeth) contributed, so text and number were corrected. Weak on warm vertical: in Table 2 the only beyond-3-year study coded with it is a 67-sample trial, the Toronto cohort is absent, and Aqrabawi 2006 (a lateral versus vertical comparison) is coded as cold lateral only. It cannot be used to overturn c12."
   },
   {
    "id": "c11",
    "text": "The 2023 European guideline does not favor one technique for filling teeth with apical periodontitis. It says cold lateral, warm vertical, carrier-based or single cone may each be considered.",
    "number": "",
    "quote": "Root canal filling with Gutta-percha and sealer using any of the included techniques (cold lateral compaction, warm vertical compaction, carrier based or single cone) may be considered",
-   "where": "Recommendation R3.5, PDF p.42 (printed p.41); grade Open, strong consensus; radiographic healing at 1 year rated low certainty",
+   "where": "Recommendation R3.5, PDF p.42 (printed p.41), evidence table on printed p.42; grade Open, strong consensus; radiographic healing at 1 year rated low certainty",
    "source": "s7",
    "population": "Permanent teeth with apical periodontitis",
    "caveat": "Indirect: the recommendation is about technique. A text search of the guideline found no mention of lateral or accessory canals. Hyphenation from the PDF line breaks was normalized in the quote.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Guideline PDF re-opened; recommendation text matches. The guideline also states that non-lateral techniques 'did not improve radiographic healing compared to cold lateral compaction' (seven studies, 385 evaluable teeth, printed p.42), which is the most direct technique comparison here. Text search for lateral canal, accessory canal and ramification returned nothing."
   },
   {
    "id": "c12",
@@ -154,10 +154,75 @@
    "where": "Abstract",
    "source": "s8",
    "population": "Pooled phases 1 to 4, initial treatment, 4 to 6 years; subgroup with a preoperative radiolucency",
-   "caveat": "Abstract only. Observational, not randomized, confidence interval almost touches 1, and phase 4 examined 32% of treated teeth. The authors say it \"requires validation from randomized controlled trials.\" It did not measure whether lateral canals were filled.",
+   "caveat": "Abstract only. Observational, not randomized, and the confidence interval almost touches 1. In phase 4 only 137 of 582 treated teeth were examined for outcome. The authors say it \"requires validation from randomized controlled trials.\" It did not measure whether lateral canals were filled.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract matches. Corrected the recall statement: 137 of 582 treated teeth were examined for outcome in phase 4 (24%); the abstract's '32% recall' uses a different denominator. A second cohort points the same way: Aqrabawi 2006 (PMID 16491144, abstract, 340 teeth, 5 years) reported higher success with vertical compaction in teeth with preoperative lesions, P<0.04, and no difference overall."
+  },
+  {
+   "id": "c13",
+   "text": "In the 2010 histology series, more than half of the successful teeth still had necrotic or partially necrotic tissue in the ramification, but none had bacteria recorded there.",
+   "number": "59 of 107 (55%, calculated)",
+   "quote": "Partially necrotic — 22 35 7 5 69 | Necrotic — 79 24 37 2 142 | Bacteria present — 59 — 34 1 94",
+   "where": "Table 1, p.5, three full rows as printed (separated here by |). Columns in order: untreated vital, untreated necrotic, treated success, treated failure, extracted after chemomechanical procedures, total. The success column reads 35, 24 and a dash",
+   "source": "s1",
+   "population": "107 root canal treated teeth classified as successful that had lateral canals or apical ramifications",
+   "caveat": "35 + 24 = 59 is our arithmetic from table cells, not a sentence in the paper. Cross-sectional histology, no test. The stain can miss some bacteria. It supports infection mattering more than leftover tissue; it does not prove it.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier. Cells read on the page image; the four tissue rows for success sum to 107 (39 + 9 + 35 + 24), and the bacteria row total (59 + 34 + 1 = 94) shows the success dash means zero. These are table cells: no sentence in the paper states this, so never show it on screen as a quotation."
+  },
+  {
+   "id": "c14",
+   "text": "The most direct clinical evidence for treating them is small. In a 2026 series, six teeth had accessory canals deliberately filed and filled, and all six showed partial or complete healing.",
+   "number": "6 of 6 teeth, mean 10 months",
+   "quote": "All ACs were successfully negotiated and filled with endodontic sealer. Tomographic analysis confirmed evidence of partial or complete periradicular healing in all six cases.",
+   "where": "Abstract, Results; Table 1 (two complete, four partial)",
+   "source": "s9",
+   "population": "Six teeth with an accessory canal visible on CBCT next to bone loss, one experienced operator; four of six had partial healing",
+   "caveat": "No control group, 6 to 14 months. The main canals were treated too, and the authors say the outcomes \"cannot be directly attributed to AC instrumentation.\" Teeth were chosen because the canal could be seen on CBCT, so this does not cover canals too small to see.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier as the strongest direct evidence against the skeptical view. Full text read. Case-series level only."
+  },
+  {
+   "id": "c15",
+   "text": "A 2026 meta-analysis of five randomized trials found better healing of apical lesions when the irrigant was activated by ultrasonics or laser than with a needle alone.",
+   "number": "451 teeth; OR 2.25 (95% CI 1.29 to 3.93)",
+   "quote": "Activated irrigation significantly increased periapical healing probability compared with conventional irrigation (OR = 2.25; 95% CI: 1.29-3.93; p = 0.004)",
+   "where": "Abstract, Results; same estimate in section 3.3.1",
+   "source": "s10",
+   "population": "Adults with apical periodontitis; follow-up at least 6 months",
+   "caveat": "Contested. Only one of the five trials was significant on its own, definitions of healing differed, and the trials could include retreatment. The 2023 European guideline, on earlier data, says \"We suggest not to use adjunct therapy\" (R3.6, weak, low certainty, printed p.43). Lateral canals were not an outcome. An odds ratio of 2.25 does not mean healing is 2.25 times as likely.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier: the randomized evidence found for the disinfection side of the argument. Full text read. An earlier meta-analysis (PMID 38951661, 3 trials, 501 teeth) agrees: RR 1.10 (95% CI 1.01 to 1.21). Always pair with the guideline disagreement."
+  },
+  {
+   "id": "c16",
+   "text": "In a 2024 laboratory study of artificial lateral canals, ultrasonic or mechanical activation did not disinfect the lateral canals better than a needle.",
+   "number": "",
+   "quote": "However, in terms of lateral canal disinfection, none of the tested approaches showed significant effects when compared to the control group.",
+   "where": "Abstract; Results Table 3",
+   "source": "s11",
+   "population": "60 extracted mandibular premolars, two drilled 100 μm lateral canals each (58 analyzed)",
+   "caveat": "Laboratory study. Straight, round, drilled canals. Confidence intervals are very wide, so a real difference could have been missed. It tests bacteria, not healing.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier. Full text read. Keeps c15 honest: activation may help healing overall, but this model does not show that it works by clearing lateral canals."
+  },
+  {
+   "id": "c17",
+   "text": "Authors writing in 2026 say controlled clinical studies are still needed to show whether treating accessory canals directly changes outcomes.",
+   "number": "",
+   "quote": "Controlled clinical studies are therefore needed to determine whether intentional AC negotiation has any measurable impact on treatment outcomes beyond conventional therapy.",
+   "where": "Discussion, limitations paragraph",
+   "source": "s9",
+   "population": "",
+   "caveat": "Use this for the honest-limit beat. Our own searches (PubMed and Europe PMC, December 2026) also found no controlled comparison of filled and unfilled lateral canals, but absence from a search is not proof that none exists.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by verifier. A 2026 scoping review of 32 studies (PMID 42832888, abstract) also says well-designed clinical research is needed to clarify the clinical significance of accessory canals."
   }
  ],
  "sources": [
@@ -219,9 +284,9 @@
   {
    "id": "s6",
    "short": "Mushtaq 2026, Sci Rep",
-   "full": "Mushtaq A, Alsanafi S, Elmsmari F, González JA, Garcia-Font M, Abella Sans F, Afrashtehfar KI, Abbott PV. Effect of root canal filling techniques and materials on endodontic treatment outcomes: a systematic review and meta-analysis. Sci Rep 2026;16(1)",
+   "full": "Mushtaq A, Alsanafi S, Elmsmari F, González JA, Garcia-Font M, Abella Sans F, Afrashtehfar KI, Abbott PV. Effect of root canal filling techniques and materials on endodontic treatment outcomes: a systematic review and meta-analysis. Sci Rep 2026;16(1):9552",
    "design": "Systematic review and meta-analysis, 42 randomized trials and 42 cohort studies, PROSPERO CRD42024524608; GRADE low to very low",
-   "n": "84 studies, 11,965 samples",
+   "n": "84 studies, 11,965 samples overall; 10 studies, 1,093 teeth for primary treatment beyond 3 years",
    "followup": "6 months to more than 3 years",
    "pmid": "41872366",
    "doi": "10.1038/s41598-026-37936-7",
@@ -243,20 +308,54 @@
    "short": "de Chevigny 2008, J Endod",
    "full": "de Chevigny C, Dao TT, Basrani BR, Marquis V, Farzaneh M, Abitbol S, Friedman S. Treatment outcome in endodontics: the Toronto study--phase 4: initial treatment. J Endod 2008;34(3):258-263",
    "design": "Observational cohort, pooled phases, logistic regression",
-   "n": "510 pooled teeth",
+   "n": "510 pooled teeth (phase 4 examined 137 of 582 treated)",
    "followup": "4 to 6 years",
    "pmid": "18291271",
    "doi": "10.1016/j.joen.2007.10.017",
    "url": "https://pubmed.ncbi.nlm.nih.gov/18291271/"
+  },
+  {
+   "id": "s9",
+   "short": "Carpena 2026, Int Endod J",
+   "full": "Carpena LP, Braz GL, Vieira HT, Ferreira NS. Intentional negotiation and filling of accessory canals: a case series with three-dimensional segmentation and volumetric healing assessment. Int Endod J 2026;59(4):728-736",
+   "design": "Case series, no control group",
+   "n": "6 teeth",
+   "followup": "6 to 14 months, mean 10.16",
+   "pmid": "41340581",
+   "doi": "10.1111/iej.70079",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977934/"
+  },
+  {
+   "id": "s10",
+   "short": "Fernández-Moreno 2026, J Clin Med",
+   "full": "Fernández-Moreno P, Areal-Quecuty V, Segura-Raya C, Saúco-Márquez JJ, Sánchez-Domínguez B, Martín-Jiménez M, Segura-Egea JJ, León-López M. Prognosis of periapical lesions treated by activated disinfection (PUI, laser) without the use of systemic antibiotics: systematic review and meta-analysis. J Clin Med 2026;15(14):5397",
+   "design": "Systematic review and meta-analysis of randomized trials; authors rate certainty moderate (GRADE)",
+   "n": "5 trials, 451 teeth",
+   "followup": "At least 6 months",
+   "pmid": "42513311",
+   "doi": "10.3390/jcm15145397",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412812/"
+  },
+  {
+   "id": "s11",
+   "short": "Brisson-Suárez 2024, Sci Rep",
+   "full": "Brisson-Suárez K, Siqueira JF Jr, Alves FRF, et al. Effectiveness of supplementary antimicrobial procedures in disinfecting lateral canals as evaluated by a novel ex vivo analytical approach. Sci Rep 2024;14(1):21840",
+   "design": "Laboratory (ex vivo) study",
+   "n": "60 extracted teeth, 58 analyzed",
+   "followup": "None",
+   "pmid": "39294174",
+   "doi": "10.1038/s41598-024-72041-7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11410991/"
   }
  ],
  "limits": [
-  "We found no controlled trial comparing healing of teeth with filled and unfilled lateral canals. Studies of filling technique are only an indirect stand-in.",
+  "We found no controlled trial comparing healing of teeth with filled and unfilled lateral canals, and 2026 authors say controlled studies are still needed (c17). Studies of filling technique are only an indirect stand-in.",
   "The key histology comes from one series of extracted or surgically treated teeth, read by one research team. Teeth that healed and stayed in the mouth are underrepresented.",
   "In that series the raw counts show filling material more often in successes than in failures. This was not tested by the authors and could reflect chance, case mix or patency, but it means a benefit cannot be ruled out.",
   "Prevalence depends on the method (cleared teeth, serial sections, micro-CT, clinical radiograph) and on how much of the root was examined.",
-  "De Deus, Xu, Barthel and de Chevigny were read as abstracts only.",
-  "Vertucci 1984 (PMID 6595621) gives no ramification percentages in its abstract. The split usually credited to it was seen only secondhand in Ricucci 2010 p.1, so it is not used as a claim."
+  "De Deus, Xu, Barthel and de Chevigny were read as abstracts only, by both researcher and verifier.",
+  "Vertucci 1984 (PMID 6595621) gives no ramification percentages in its abstract. The split usually credited to it was seen only secondhand in Ricucci 2010 p.1, so it is not used as a claim.",
+  "Whether activated irrigation improves healing is disputed: a 2026 meta-analysis of five trials says yes, the 2023 European guideline suggests against adjuncts. Neither measured lateral canals."
  ],
  "do_not_say": [
   "Lateral canals don't matter.",
@@ -268,6 +367,10 @@
   "Warm vertical compaction has been shown to be better, or has been shown to be no better, as a settled point.",
   "A sealer puff proves the canal was cleaned.",
   "The cadaver study compared filled with unfilled lateral canals.",
-  "The 2010 paper was a clinical trial."
+  "The 2010 paper was a clinical trial.",
+  "Injecting material has \"virtually no therapeutic benefit.\" The 2010 authors wrote this without testing it, and their raw counts lean the other way.",
+  "Eighty-four studies showed no difference beyond three years. Ten did, with very low certainty and almost no warm vertical data.",
+  "Activated irrigation cleans out lateral canals, or doubles healing.",
+  "Six out of six healed, without saying it was a case series with no control group and that four of the six had healed only partially."
  ]
 }

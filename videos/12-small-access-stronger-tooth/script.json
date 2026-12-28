@@ -1,0 +1,147 @@
+{
+ "slug": "12-small-access-stronger-tooth",
+ "title": "Does a tiny access cavity save the tooth?",
+ "cover_headline": "Tiny access, stronger tooth?",
+ "cover_visual": "One huge upper first molar seen straight down from above, filling the width of the stage. Eight overlapping cream paper blades close over its center like a camera iris and leave a pinhole that glows gold. A dashed gold crack line runs in from the rim and stops short of the hole. A gold lever on the rim sits at the smallest of three click stops. No labels.",
+ "hero": "A camera iris set into the chewing surface of an upper first molar, seen from above. The blades are tooth and the hole is the access, so closing the iris keeps more tooth and opening it shows more canals: the whole argument in one move. BUILD: crown sheet in enamel, a rounded rhomboid about 500 wide and 540 tall centered at (540, 900), facial side up, mesial side left, with a round hole of radius 165. Behind it a separate chamber-floor sheet in dentin with four dark orifices, radius 13, placed from the center at: first mesiofacial (-66,-58), distofacial (58,-44), palatal (8,84), second mesiofacial (-54,-16). Between the two sheets, eight cream blades that each pivot at the hole's edge; rotating them together sets the opening radius. A gold lever on the rim moves between three click stops: ninja r 36, conservative r 104 (just clears all four orifices), traditional r 160. The radii are schematic. TRANSFORMATIONS: it snaps shut to a pinhole, lifts off to show the dentin at the neck, tips into a side view for the lab press, becomes a clock face, opens and closes over the canals while a strip of 60 teeth lights in step, tips again into a jaw, and finally opens only as far as the four canals push it. RULE for the whole video: a dashed gold line means not shown yet. It is used only for fracture and survival in patients and for the empty ninja stop in the healing cohort.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Ninja access saves dentin. Nobody has shown it saves teeth.",
+   "tts": "Ninja access saves dentin. Nobody has shown it saves teeth.",
+   "headline": "Tiny access, stronger tooth?",
+   "visual": "At t=0 the molar already fills the stage from above, iris wide open at r 160, chamber floor and four orifices visible, blades already moving. On 'Ninja' the lever swings to the smallest stop and the blades snap shut to a glowing pinhole, r 36. On 'dentin' the closed blades flush warm cream from the rim inward, showing the tooth that stays. On 'Nobody' a dashed gold crack line starts at the lower right rim and creeps toward the pinhole. On 'teeth' it stops about 60 px short and stays dashed. Slow push in, scale 1 to 1.08.",
+   "number": null,
+   "number_label": null,
+   "source": "Arora 2026, J Conserv Dent Endod",
+   "claims": [
+    "c6",
+    "c12"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a 2026 pilot trial, the tiny opening kept more dentin at the tooth's neck.",
+   "tts": "In a twenty twenty-six pilot trial, the tiny opening kept more dentin at the tooth's neck.",
+   "headline": "More dentin at the neck",
+   "visual": "The crown and blades lift up and toward the viewer like a lid and shrink into a small pinhole icon at top left; a wide-open twin icon appears below it. What is left is the neck of the tooth cut across, a dentin ring. On 'kept' the ring splits and unrolls into two straight dentin strips, both 700 px long, left ends at x 170, y 860 and y 1090, one beside each icon. On 'more dentin' the right ends tear off to scale: 72 px from the ninja strip (10.3%) and 194 px from the traditional strip (27.7%). The torn pieces tumble. The lost lengths are the only data in the picture.",
+   "number": "10% vs 28%",
+   "number_label": "neck dentin lost, access plus shaping",
+   "source": "Arora 2026, J Conserv Dent Endod",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "On breaking strength, a 2025 review of small lab studies favored ninja access.",
+   "tts": "On breaking strength, a twenty twenty-five review of small lab studies favored ninja access.",
+   "headline": "Harder to break?",
+   "visual": "The two strips stand up and fold into two lower molars in side view, set in navy bench blocks at x 290 and x 790. The left has a narrow shaft down to the chamber, the right a wide one, each under its iris icon. A single gold press bar spans both. On 'review' five small study cards fan out behind the bar. On 'favored' the bar comes down on both teeth, the wide-access molar cracks first, and the ninja molar holds a beat longer before a thinner crack starts. Show the order of breaking only, no value and no percentage.",
+   "number": "5",
+   "number_label": "small lab studies pooled",
+   "source": "Dioguardi 2025, Curr Oral Health Rep",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "It didn't include a 2021 lab study of closely matched molars, where the difference wasn't significant.",
+   "tts": "It didn't include a twenty twenty-one lab study of closely matched molars, where the difference wasn't significant.",
+   "headline": "Matched molars, no clear gap",
+   "visual": "On 'didn't include' the five cards close ranks and a sixth card is left standing alone at the right, face down; on '2021' it flips over and slides to the front. On 'closely matched' two fresh molars glide across each other and their outlines line up exactly, then part to x 290 and x 790. Both shafts are now plugged with a pale restoration. On 'difference' the same press bar comes down and both crack at the same moment. Two gold force columns rise between them on one zero baseline (y 1300) at 0.4 px per newton: 379 px for ninja, 361 px for traditional.",
+   "number": "949 vs 903 N",
+   "number_label": "average load to break, ninja vs traditional",
+   "source": "Silva 2021, Int Endod J",
+   "claims": [
+    "c3",
+    "c14"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "The cost is clearer. In the 2026 trial, access and shaping took about 20 minutes longer.",
+   "tts": "The cost is clearer. In the twenty twenty-six trial, access and shaping took about twenty minutes longer.",
+   "headline": "The cost in time",
+   "visual": "The broken teeth drop away and the iris molar swings back in from below, flipping once. On 'cost' the rim grows 60 small ticks and the gold lever becomes a minute hand pointing at 12: the hero is now a clock. On 'access' the blades close to the pinhole; on 'shaping' a small file threads through it and works up and down. On '20 minutes' the hand sweeps 123 degrees (20.5 minutes) and leaves a gold paper wedge behind it. Label the wedge as extra time, so nobody reads it as the total.",
+   "number": "+20 min",
+   "number_label": "extra time, one experienced operator",
+   "source": "Arora 2026, J Conserv Dent Endod",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "In extracted upper molars, ninja openings found the second mesiofacial canal in about a third. Opening wider brought that to 60%.",
+   "tts": "In extracted upper molars, ninja openings found the second mesiofacial canal in about a third. Opening wider brought that to sixty percent.",
+   "headline": "Smaller view, fewer canals",
+   "visual": "The ticks fall off and the hero moves up and shrinks (scale 0.8, center y 850). A strip of exactly 60 mini molars, 3 rows of 20, slides in below at y 1130 to 1290, all steel. Light shines through the pinhole and the chamber floor glides beneath it, so the first mesiofacial, distofacial and palatal orifices pass through the light one at a time. On 'second mesiofacial' a gold ring closes on the fourth orifice, still dark under the blade edge. On 'a third' 19 of the 60 minis turn gold. On 'wider' the lever clicks to the top stop, the blades sweep back to r 160 and the fourth orifice lights; on '60%' the gold count runs on from 19 to 36.",
+   "number": "32% vs 60%",
+   "number_label": "second mesiofacial canal found, lab",
+   "source": "Saygili 2018, BMC Oral Health",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "A slightly larger, conservative opening came close, but it depends on a microscope and ultrasonics.",
+   "tts": "A slightly larger, conservative opening came close, but it depends on a microscope and ultrasonics.",
+   "headline": "The middle ground",
+   "visual": "On 'conservative' the lever clicks to the middle stop and the blades ease in to r 104, just clearing all four orifices. In the strip, 32 minis stay solid gold and the last 4 of the 36 turn to gold outlines. On 'depends' the light dims and the second mesiofacial orifice nearly disappears. On 'microscope' the gold lens ring swings in over the opening, the light returns and that corner of the floor appears enlarged inside it. On 'ultrasonics' a slim steel tip dips in beside the orifice, a few dentin crumbs lift off, and the orifice glows gold.",
+   "number": "53%",
+   "number_label": "found with a conservative opening",
+   "source": "Saygili 2018; Ballester 2021",
+   "claims": [
+    "c8",
+    "c9"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "In a 2025 patient study, healing wasn't clearly different with smaller openings. None were ninja, and fractures weren't compared.",
+   "tts": "In a twenty twenty-five patient study, healing wasn't clearly different with smaller openings. None were ninja, and fractures weren't compared.",
+   "headline": "Healing: no clear difference",
+   "visual": "The strip slides off and the molar tips back into side view, dropping into a jaw beside a twin. One has a medium shaft and one a wide shaft, each under its iris icon, each with the same red lesion at a root tip. On 'healing' both lesions shrink at the same pace to the same small patch. On 'None were ninja' the lever dial comes forward and its smallest stop is an empty dashed gold ring. On 'fractures' the dashed crack line from the opening shot returns across both crowns and stays dashed.",
+   "number": "54",
+   "number_label": "teeth with smaller openings",
+   "source": "Ferrández 2025, Eur Endod J",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "So let the canals set the size. Save dentin, but open enough to find and clean them all.",
+   "tts": "So let the canals set the size. Save dentin, but open enough to find and clean them all.",
+   "headline": "Let the canals decide",
+   "visual": "The jaw sinks and the iris molar returns from above, full size and centered, closed to the pinhole. On 'canals' four gold glows rise under the blades, one per orifice. On 'set the size' each glow pushes its blades outward until the opening just clears all four, and the lever settles by itself at the middle of its track. On 'Save dentin' the ring of tooth outside the opening warms to cream. On 'clean' pale blue paper ribbons spiral down into the four orifices. The dashed crack line is still there at the rim, faint and unfinished. Final still held for at least 1.5 seconds.",
+   "number": null,
+   "number_label": null,
+   "source": "AAE Treatment Standards 2019",
+   "claims": [
+    "c15",
+    "c12"
+   ]
+  }
+ ],
+ "ig_caption": "Ninja access saves dentin. Nobody has shown it saves teeth.\n\nWhat it keeps: in a 2026 pilot randomized trial of 120 molars, dentin at the neck of the tooth was about 10% thinner after ninja access and canal shaping, and about 28% thinner with traditional access. That is thickness on CBCT, a stand-in for strength.\n\nIs the tooth stronger? Lab results conflict. A 2025 review pooled five small studies and favored ninja access, with a warning about possible publication bias. A 2021 study it didn't include tested 60 matched, restored molars: 949 N with ninja, 903 N with traditional (P = 0.975). Reviews also disagree on whether smaller openings help once a marginal ridge is gone.\n\nWhat it costs: access plus shaping averaged 63 minutes, against 42. In 60 extracted upper first molars, the second mesiofacial canal was found in 32% with ninja, 53% with conservative and 60% with traditional access. The same teeth were opened in that order, which favors the wider openings.\n\nIn patients: in a 2025 cohort, 53 of 54 teeth with smaller openings were healed or healing, against 221 of 235 with traditional access. That was not significant, the groups weren't comparable, and none were ninja. The search for this post located no study of fracture or tooth survival by access size.\n\nAt the chair: AAE standards ask for both, minimal removal of tooth and an opening that reveals every canal.\n\nRefs\nArora et al. J Conserv Dent Endod 2026\nDioguardi et al. Curr Oral Health Rep 2025\nSilva et al. Int Endod J 2021\nBallester et al. Clin Oral Investig 2021\nRahbani Nobar et al. Aust Endod J 2023\nSaygili et al. BMC Oral Health 2018\nFerrández et al. Eur Endod J 2025\nAAE Treatment Standards 2019\n\n#endodontics #rootcanal #accesscavity #dentalresident #dentistry",
+ "check_before_posting": [
+  "Silva 2021, Ballester 2021 and Rahbani Nobar 2023 were read as abstracts only. Open the full texts before posting if possible.",
+  "b1: 'Nobody has shown' means the search through December 2026 located no trial or cohort reporting fracture or tooth survival by access size. That is missing evidence, and it does not prove ninja access fails to help.",
+  "b1 and b2: 'saves dentin' rests on one pilot trial with one operator, measured on CBCT after access AND canal shaping. The 10% and 28% are not the effect of the access alone. A 2026 micro-CT study of 32 extracted molars (Cruz, abstract) found no difference in root dentin thickness.",
+  "b3: the review pooled five lab studies with 96 ninja teeth (the paper also gives 106), high heterogeneity, and a signal of publication bias (Egger p = 0.002). Its publisher page could not be opened; a university repository copy was read. The on-screen order of breaking shows direction only. No size of benefit is given.",
+  "b4: 949 vs 903 N had standard deviations of 406 and 348 N, so a modest difference could be missed. The teeth were loaded once until they broke. A second matched study (Lima 2021) agrees after cycling, and Plotino 2017 disagrees. 'Didn't include' comes from the verifier's full-text read of the 2025 review.",
+  "b4: fracture strength once a marginal ridge is gone is in the caption only. Ballester 2021 found no significant effect and Rahbani Nobar 2023 found a benefit for truss access in MOD molars.",
+  "b5: about 20 minutes is 62.67 minus 42.17. It covers access through canal shaping, not the whole visit, with one experienced operator who had practiced on extracted teeth for four months.",
+  "b6: 'about a third' is 31.6%. These were extracted teeth opened in sequence from smallest to largest, with canals already found carried forward, so wider openings could only do better. CBCT showed the canal in only 73.3% of the teeth, so 32% is not a miss rate of 68%. Other lab studies in other teeth found no effect of access design.",
+  "b6 and b7: the 19, 32 and 36 lit teeth are calculated from 31.6%, 53.3% and 60% of 60. The paper prints percentages.",
+  "b7: 'came close' is 53.3% vs 60% (p > 0.05), which is not proof of equality. That study used a microscope for every opening. The equipment point is a separate pooled lab finding for conservative access (Ballester 2021, abstract), so the two sources are joined in one sentence.",
+  "b8: the cohort was built to compare canal tapers. Smaller openings were used in less restored teeth, 43 of the 54 were also in the narrow taper group, and only 15 teeth failed. It cannot show equal healing, so the 98% and 94% stay out of the picture. The equal shrinking of the two lesions stands for 'no significant difference'.",
+  "b9: 'let the canals set the size' is a chairside reading of the AAE standards, which ask for minimal removal of tooth and an outline that reveals every orifice. The AAE names no access design, and this is expert consensus.",
+  "Not used: the trial reporting 92% vs 96% bacterial reduction with truss access (its figures do not add up).",
+  "Art check: the round iris, the three hole sizes and the lever are schematic. Real access outlines are not circles. Keep the second mesiofacial orifice slightly mesial to the line from the first mesiofacial orifice to the palatal orifice."
+ ]
+}

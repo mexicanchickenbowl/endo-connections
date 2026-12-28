@@ -1,7 +1,7 @@
 {
  "question": "Can a periapical radiograph or CBCT tell a periapical cyst from a granuloma, and would knowing change the first treatment?",
- "bottom_line": "Lesion size, a white border and CBCT can shift suspicion, but none of them reliably separates a cyst from a granuloma in one tooth; histology, ideally on serial sections, remains the reference standard. Because many large cyst-like lesions shrink after root canal treatment, the usual first step does not change on the image alone, and histology matters most when a lesion persists, enlarges, looks atypical or is treated surgically.",
- "tension": "Many clinicians read a large lesion with a white border as a cyst and think of surgery. Against serial sections, only 3 of 10 bordered lesions were cysts (Ricucci 2006). Cysts are larger on average (Vajpayee 2026), yet 22 of 33 lesions of 1 cm or more were granulomas (Banomyong 2023). Serial sectioning found 15% cysts (Nair 1996) while a routine pathology archive reports 47.1% (Barbosa 2026). CBCT readers scored 51% and 63% in one study (Rosenberg 2010) and moderate accuracy in another (Guo 2013). Nair's view that true cysts are less likely to resolve without surgery is opinion, and Ricucci 2020 found no significant difference between true and bay cysts. A viewer cares because the label can push a tooth toward surgery before the canal has been treated.",
+ "bottom_line": "Lesion size, a white border and CBCT can shift suspicion, but none of them reliably separates a cyst from a granuloma in one tooth; histology, ideally on serial sections, remains the reference standard. Many large lesions shrink or heal after root canal treatment, so when the canal can be treated, the image label alone is a weak reason to go straight to surgery, and histology matters most when a lesion persists, enlarges, looks atypical or is treated surgically.",
+ "tension": "Many clinicians read a large lesion with a white border as a cyst and think of surgery. Against serial sections, only 3 of 10 bordered lesions were cysts (Ricucci 2006). Cysts do tend to be larger, yet 22 of 33 lesions of 1 cm or more were granulomas (Banomyong 2023). In 35 patients who had every test, radiographs matched histology in 19 and CBCT in 23, the same score as calling every lesion a cyst (Das 2021). CBCT readers scored 51% and 63% in one study (Rosenberg 2010) and moderate accuracy in another (Guo 2013). Serial sectioning found 15% cysts (Nair 1996) while a pathology archive reports 47.1% (Barbosa 2026). Nair's view that true cysts are less likely to resolve without surgery is opinion, and Ricucci 2020 found no significant difference between true and bay cysts. Evidence on the other side is small: a 21-tooth CBCT study found a cortical border did favor a cyst (Etöz 2021), and a 70-lesion series found cysts did worst 12 months after surgery (Carrillo 2008). A viewer cares because the label can push a tooth toward surgery before the canal has been treated.",
  "claims": [
   {
    "id": "c1",
@@ -11,10 +11,10 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s1",
    "population": "60 teeth with periapical radiolucencies: 40 extracted, 20 treated surgically; one dental practice",
-   "caveat": "Only 10 lesions had a lamina and only 10 were cysts, so the percentages are imprecise. Derived from the same counts: 3 of the 10 cysts showed a lamina. Çalışkan 2016 (93 anterior teeth, PMID 26384024, doi 10.1111/iej.12554, abstract) agrees: \"there was no correlation between the presence of a radiopaque lamina and histological diagnosis of cyst\".",
+   "caveat": "Only 10 lesions had a lamina and only 10 were cysts, so the percentages are imprecise. Derived from the same counts: 3 of the 10 cysts showed a lamina. Three other studies agree. Carrillo 2008 (70 lesions from periapical surgery, PMID 18634946, doi 10.1016/j.joms.2007.11.024, abstract): \"Radiopaque lamina was observed around 9 lesions; of these, only 2 were histologically diagnosed as cysts, with the rest as granulomas.\" Çalışkan 2016 (93 anterior teeth with lesions that persisted after root canal treatment, PMID 26384024, doi 10.1111/iej.12554, abstract): \"there was no correlation between the presence of a radiopaque lamina and histological diagnosis of cyst\". Banomyong 2023, Table 2: 12 of 18 lesions with a full rim were granulomas (p = 0.149 for rim). One study disagrees. Etöz 2021 (21 teeth on CBCT, PMID 32613300, doi 10.1007/s11282-020-00459-6, abstract): \"The presence of a well-defined cortical border or partial cortical border is a distinctive criterion for cysts.\"",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote and all four counts (3 and 7 of 10, 40 and 7 of 47) found verbatim in the PubMed abstract. Added Carrillo 2008 and Banomyong as corroboration, corrected the Çalışkan population (persistent lesions), and added Etöz 2021, which disagrees but has only 21 teeth. No correction or retraction is linked in PubMed."
   },
   {
    "id": "c2",
@@ -26,12 +26,12 @@
    "population": "Lesions still attached to extracted human teeth",
    "caveat": "Extracted teeth do not represent all patients with a periapical lesion. This is a share of a specimen series, not a population prevalence.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote found verbatim in the abstract, including the 256 denominator and serial or step-serial sectioning. The paper is from 1996 and only the abstract was read."
   },
   {
    "id": "c3",
-   "text": "A routine pathology archive points the other way: cysts were the most common diagnosis among endodontic lesions, at 47.1%.",
+   "text": "A pathology archive reports a much higher share: cysts were the most common diagnosis among endodontic lesions, at 47.1%.",
    "number": "47.1%",
    "quote": "Radicular cysts were the most common diagnosis (977; 47.1%), followed by periapical granulomas (827; 39.9%)",
    "where": "Abstract, Results",
@@ -39,34 +39,21 @@
    "population": "2,073 lesions of endodontic origin submitted to one pathology laboratory",
    "caveat": "Submitted biopsies are a selected group. The abstract does not describe serial sectioning. Sampling, sectioning and diagnostic criteria may all contribute to the gap from 15%, and no study here isolates which one does.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE when paired with c2. Quote found verbatim in the abstract. 977 of 2,073 is 47.1%; residual cysts were a separate 113 (5.4%). Reworded because 'points the other way' overstated it: archive biopsies and lesions on extracted teeth are different samples."
   },
   {
    "id": "c4",
-   "text": "In 83 surgically treated teeth, 22 of the 33 lesions measuring 1 cm or more were granulomas and 11 were cysts.",
+   "text": "Among 83 surgically treated teeth with either a granuloma or a cyst on histology, 22 of the 33 lesions measuring 1 cm or more were granulomas and 11 were cysts.",
    "number": "22 of 33",
    "quote": "≥ 1 cm ( n = 33) 22 (32.4%) 11 (73.3%)",
    "where": "Table 2, size of lesion (columns: granuloma n = 68, cyst n = 15)",
    "source": "s4",
    "population": "Teeth treated with endodontic microsurgery at one university clinic, 2016 to 2021; serial-section histology",
-   "caveat": "The printed percentages are column percentages (share of granulomas, share of cysts), not the share of large lesions. Two thirds is derived from 22 of 33. Size was linked to cysts in the unadjusted analysis (p = 0.003) but not after adjustment (Table 4: relative risk ratio 3.015, 95% CI 0.612 to 14.843, p = 0.175). Involvement of multiple teeth was the only significant predictor (6.307, 95% CI 1.139 to 34.903). The Results text swaps the 81.9% and 18.1% overall shares; the abstract and tables agree with each other.",
+   "caveat": "Abscesses and scars were excluded by design, so shares apply only to granulomas plus cysts. The printed percentages are column percentages (share of granulomas, share of cysts), not the share of large lesions. Two thirds is derived from 22 of 33. Size did carry a signal: 11 of the 15 cysts were 1 cm or more (p = 0.003 unadjusted), but size was not significant after adjustment (Table 4: relative risk ratio 3.015, 95% CI 0.612 to 14.843, p = 0.175). Involvement of multiple teeth was the only significant predictor (6.307, 95% CI 1.139 to 34.903). Çalışkan 2016 agrees that cysts became more common as lesions got larger, yet \"Neither radiographic size nor presence of an associated radiopaque line alone was sufficient to determine the type of lesion.\" The Results text swaps the 81.9% and 18.1% overall shares; the abstract and tables agree with each other.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
-  },
-  {
-   "id": "c5",
-   "text": "Size does carry some signal: in a 2026 comparison of 500 lesions, cysts were larger on average than granulomas, while border cortication did not differ.",
-   "number": "500 lesions",
-   "quote": "It was found that the two entities did not differ in age (p-value: 0.114), gender (p-value: 0.532), and cortication of the radiographic margins (p-value: 0.160). However, using ImageJ software, the mean area (586.62± 26.14 mm^2^) and mean diameter (9.34± 1.67 mm) of periapical cyst were significantly greater than the mean area (175.13± 8.92 mm^2^) and mean diameter (5.14± 1.84 mm) of periapical granuloma (p-value: <0.001).",
-   "where": "Abstract, Results",
-   "source": "s5",
-   "population": "250 cysts and 250 granulomas",
-   "caveat": "Use the direction only. The reported areas and diameters are not geometrically consistent with each other. A difference between group averages does not diagnose one tooth, and the equal group sizes were set by design. The abstract states that periapical cysts \"require complete cyst removal\"; that is the authors' background assumption, not something the study tested.",
-   "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Read in full text; Table 2 and Table 4 values match. Denominator tightened, because the study enrolled only granulomas and cysts. This claim now carries the point that size is a signal but not a diagnosis (former c5 was removed)."
   },
   {
    "id": "c6",
@@ -76,10 +63,10 @@
    "where": "Abstract, Results",
    "source": "s6",
    "population": "45 patients scheduled for apical surgery",
-   "caveat": "Small study with 2 readers. Accuracy depends on the mix of lesions in the sample. The scans date from 2010 or earlier.",
+   "caveat": "Small study with 2 readers. Accuracy depends on the mix of lesions in the sample, which the abstract does not report. Readers sorted scans into 5 categories (cyst, likely cyst, likely granuloma, granuloma, other). The scans date from 2010 or earlier.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote found verbatim in the abstract. The abstract does not state how the 5 categories were converted to correct or incorrect."
   },
   {
    "id": "c7",
@@ -89,10 +76,23 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "36 periapical lesions",
-   "caveat": "An area under the curve of 0.5 is chance and 1.0 is perfect; it is not a percent correct and cannot be compared directly with the 51% and 63% in c6. Small sample.",
+   "caveat": "An area under the curve of 0.5 is chance and 1.0 is perfect; it is not a percent correct and cannot be compared directly with the 51% and 63% in c6. Small sample. The cutoff of 4 or more features was chosen on the same lesions it was tested on, which tends to flatter accuracy. Unlike Rosenberg, these readers agreed well (\"excellent (α = 0.87)\").",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING, needed for balance with c6. Quote found verbatim in the abstract. Added reader agreement, which contradicts Rosenberg, and the cutoff caution. Das 2021 applied the same cutoff to new patients (see c14)."
+  },
+  {
+   "id": "c14",
+   "text": "When 35 patients had all three tests before surgery, periapical radiographs matched histology in 19 lesions, CBCT in 23 and ultrasound in 29. Calling every lesion a cyst would also have been right 23 times.",
+   "number": "19, 23 and 29 of 35",
+   "quote": "IOPA radiographs correctly diagnosed a total of 19 lesions (17 cysts and 2 granulomas); CBCT diagnosed 23 lesions (21 cysts and 2 granulomas), whereas USG identified the nature and contents of 29 lesions (23 cysts, 5 granulomas, and 1 mixed lesion/abscess) accurately",
+   "where": "Discussion; counts match Table 1",
+   "source": "s13",
+   "population": "35 patients with lesions on anterior teeth that went to periapical surgery; histology showed 23 cysts, 9 granulomas and 3 abscesses",
+   "caveat": "The comparison with calling every lesion a cyst is derived from Table 1, not stated by the authors. Radiographs and CBCT had no abscess category, so the 3 abscesses could never be scored as right. Seven of the 9 granulomas were called cysts on both radiographs and CBCT. The radiograph rule for a cyst was the habit in question: \"Well-defined periapical radiolucency with sclerotic border measuring >1.6 cm in diameter\". Serial sectioning is not described and a few lesions were not removed whole. The authors still suggest surgery for cysts, which this study did not test. Ultrasound works mainly where the facial bone is thin.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier and read in full text. It is the only study found that puts radiographs, CBCT and ultrasound head to head in the same patients. Small, one center, high share of cysts."
   },
   {
    "id": "c8",
@@ -104,8 +104,8 @@
    "population": "Narrative review of histologic studies",
    "caveat": "Expert opinion inferred from histology, not a measured treatment outcome. The 1996 paper words it the same way (\"We are of opinion that the pocket cysts may heal after root canal therapy\"). See c9 for the study that challenges it.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING. Quote found verbatim in the abstract; the 1996 wording was confirmed too. It is opinion and must be attributed to Nair as a proposal."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s8",
    "population": "95 biopsies attached to root tips, 23 of them cysts",
-   "caveat": "Only 23 cysts, so a real difference could have been missed. It did not compare healing by cyst type.",
+   "caveat": "Only 23 cysts, so a real difference could have been missed. It did not compare healing by cyst type. A 2026 case report from the same lead author (PMID 43064233, doi 10.1016/j.joen.2026.11.008, abstract) argues the same way: \"Persistence of a residual cyst alone is insufficient to infer that a pre-existing true apical cyst was self-sustaining.\" That is one patient.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE when paired with c8. All three quoted passages found verbatim in the abstract. The comparison is of clinical, radiographic and histologic features, not of treatment outcome."
   },
   {
    "id": "c10",
@@ -128,10 +128,23 @@
    "where": "Abstract, Results",
    "source": "s9",
    "population": "54 patients, 77 maxillary anterior teeth, lesions larger than 10 mm on CBCT; single operator",
-   "caveat": "Say \"shrank or resolved\", never \"healed\". Cyst-like was a radiographic label with no histology, so the share of cysts is unknown. No comparison group. The abstract does not state the denominator: 82.2%, 8.9% and 73.3% fit 45 lesions (37, 4 and 33), not the 77 enrolled teeth, so do not say \"of 77 teeth\". Çalışkan 2004 (42 anterior teeth, 2 to 10 years, PMID 15186249, doi 10.1111/j.1365-2591.2004.00809.x, abstract) reported: \"Complete healing was observed in 73.8% and incomplete healing in a further 9.5% of cases.\"",
+   "caveat": "Say \"shrank or resolved\", never \"healed\". Cyst-like was a radiographic label with no histology, so the share of cysts is unknown. No comparison group. The abstract does not state the denominator: 82.2%, 8.9% and 73.3% fit 45 lesions (37, 4 and 33), not the 77 enrolled teeth, so do not say \"of 77 teeth\". Median volume reduction was 75%. Çalışkan 2004 (42 anterior teeth, 2 to 10 years, PMID 15186249, doi 10.1111/j.1365-2591.2004.00809.x, abstract) reported: \"Complete healing was observed in 73.8% and incomplete healing in a further 9.5% of cases.\"",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Quote found verbatim in the abstract. Success here means any reduction. The denominator problem is real and stays flagged. c15 is a larger study with a stricter healed category."
+  },
+  {
+   "id": "c15",
+   "text": "In a 2024 retrospective study of 199 teeth with large lesions, 67% of the initial root canal treatments were classified as healed and 22.5% as healing. Median follow-up was 31.5 months. A lesion of 10 mm or more was one of the variables that influenced outcome.",
+   "number": "67% healed",
+   "quote": "Clinical/radiographic analyses revealed that 67% of the initial treatment cases were classified as healed, 22.5% as healing, and 11% as diseased. [...] Variables that influenced the treatment outcome included previous abscess and antibiotic use, very large lesions (≥10 mm), and a sinus tract. The median follow-up time for treatment was 31.5 months.",
+   "where": "Abstract, Results",
+   "source": "s14",
+   "population": "199 teeth in 184 patients treated or retreated by a single operator",
+   "caveat": "The 199 teeth include retreatments, where 47% were healed, 32% healing and 21% diseased; the abstract does not give the number of initial treatments, so do not say \"67% of 199 teeth\". No histology, so the share of cysts is unknown. Retrospective, no surgical comparison group. Teeth checked with CBCT had lower healed rates. The abstract does not define \"large\".",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "CORE. Added by the verifier. Larger than the Saini cohort and separates healed from healing. It also shows that size still matters for prognosis, which c11 alone could hide."
   },
   {
    "id": "c11",
@@ -141,23 +154,23 @@
    "where": "Abstract, Results",
    "source": "s10",
    "population": "Permanent teeth with periapical lesions; small against large lesions",
-   "caveat": "32 of the 44 studies were rated poor quality and only 5 were pooled for root canal treatment. Size cutoffs varied. The long-term subgroup keeps size relevant to prognosis. Size is not the same thing as cyst status.",
+   "caveat": "32 of the 44 studies were rated poor quality and only 5 were pooled for root canal treatment. Size cutoffs varied. The abstract does not spell out the direction of the ratio; it reads as small against large lesions. The long-term subgroup, and Artaza 2024 (c15), keep size relevant to prognosis. Size is not the same thing as cyst status.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "SUPPORTING, and tangential: it is about size and prognosis, not cyst against granuloma. Quote found verbatim in the abstract. Do not use it to say size does not matter."
   },
   {
    "id": "c12",
    "text": "The 2023 European guideline does not suggest a difference in effectiveness between apical surgery and nonsurgical root canal treatment or retreatment for apical periodontitis. It says surgery may be considered when the nonsurgical route is impractical.",
    "number": "",
    "quote": "The evidence does not suggest a difference in the effectiveness of apical surgery, as compared with nonsurgical root canal treatment or retreatment, in terms of clinical, radiological and patient-related outcomes, for managing permanent teeth with apical periodontitis [...] When nonsurgical root canal treatment or retreatment is impractical, apical surgery may be considered for the management of permanent teeth with apical periodontitis",
-   "where": "Recommendation R4.1, p. 46",
+   "where": "Recommendation R4.1, page 46 of the open repository PDF (that copy is numbered from 1; the journal pages are 238 to 295)",
    "source": "s11",
    "population": "Permanent teeth with apical periodontitis",
-   "caveat": "Open recommendation, low-certainty evidence. The included studies \"did not mention clinical aspects such as the initial size of the periapical lesion\". A text search of the extracted guideline PDF found neither \"cyst\" nor \"granuloma\", so it does not appear to address choosing treatment by cyst status.",
+   "caveat": "Open recommendation. Certainty was low for every outcome, no meta-analysis was possible, and the radiographic healing studies were all at high risk of bias. The raw healing figures lean toward surgery: \"82.9% of teeth in the experimental group versus 71.7% in the control group\" at 1 year (408 patients). The included studies \"did not mention clinical aspects such as the initial size of the periapical lesion\". A text search of the full PDF finds neither \"cyst\" nor \"granuloma\", so it does not address choosing treatment by cyst status.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Checked in the full guideline PDF. Wording, open grade, 5 studies and low certainty all match, and my own text search found no use of cyst or granuloma. Added the unpooled healing figures, which favor surgery and were missing from the file."
   },
   {
    "id": "c13",
@@ -167,10 +180,10 @@
    "where": "Abstract, Results and Conclusions",
    "source": "s12",
    "population": "2,238 periapical lesions submitted to one pathology laboratory, 1956 to 2019",
-   "caveat": "Selected biopsies, so 0.2% is not the risk for an average patient with a periapical lesion.",
+   "caveat": "Selected biopsies, so 0.2% is not the risk for an average patient with a periapical lesion. In the same archive 165 lesions (7.4%) were not endodontic in origin. Kaplanoglu 2026 (236 selected histology reports, PMID 41168040, doi 10.1016/j.oooo.2025.09.017, abstract) found far more, 42.37%, and stresses \"the importance of clinical evaluation, including vitality testing, alongside imaging\". The gap shows how strongly these shares depend on which specimens are sent.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "CORE. Both quoted passages found verbatim in the abstract. The first sentence of the claim is the authors' recommendation (\"may be particularly important\"), not a measured benefit of biopsy. Added the non-endodontic share and Kaplanoglu 2026."
   }
  ],
  "sources": [
@@ -217,17 +230,6 @@
    "pmid": "36599448",
    "doi": "10.1055/s-0042-1759489",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10756824/"
-  },
-  {
-   "id": "s5",
-   "short": "Vajpayee 2026, J Stomatol Oral Maxillofac Surg",
-   "full": "Vajpayee K, Venkatesh DP, Pandiar D, Krishnan RP. Periapical cysts bear a larger radiographic area and diameter than periapical granuloma: A comparative radiographic analysis of 500 cases. J Stomatol Oral Maxillofac Surg 2026;127(6):103048",
-   "design": "Retrospective radiographic comparison of histologically diagnosed lesions",
-   "n": "500 lesions (250 cysts, 250 granulomas)",
-   "followup": "none (cross-sectional)",
-   "pmid": "42887590",
-   "doi": "10.1016/j.jormas.2026.103048",
-   "url": "https://doi.org/10.1016/j.jormas.2026.103048"
   },
   {
    "id": "s6",
@@ -305,18 +307,43 @@
    "pmid": "42693222",
    "doi": "10.1007/s00784-026-07122-0",
    "url": "https://doi.org/10.1007/s00784-026-07122-0"
+  },
+  {
+   "id": "s13",
+   "short": "Das 2021, J Conserv Dent",
+   "full": "Das S, Adhikari HD. Reliability of Ultrasonography in differentially diagnosing periapical lesions of endodontic origin in comparison with Intra-oral periapical radiography and Cone-beam computed tomography: An in vivo study. J Conserv Dent 2021;24(5):445-450",
+   "design": "Diagnostic comparison: periapical radiograph, CBCT and color Doppler ultrasound in the same patients against histology",
+   "n": "35 patients",
+   "followup": "none (cross-sectional)",
+   "pmid": "35399778",
+   "doi": "10.4103/jcd.jcd_254_21",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8989163/"
+  },
+  {
+   "id": "s14",
+   "short": "Artaza 2024, J Endod",
+   "full": "Artaza L, Campello AF, Soimu G, Alves FRF, Rôças IN, Siqueira JF. Outcome of Nonsurgical Root Canal Treatment of Teeth With Large Apical Periodontitis Lesions: A Retrospective Study. J Endod 2024;50(10):1403-1411",
+   "design": "Retrospective single-operator cohort",
+   "n": "199 teeth, 184 patients",
+   "followup": "more than 1 to 8 years; median 31.5 months for treatment, 32 months for retreatment",
+   "pmid": "39151889",
+   "doi": "10.1016/j.joen.2024.08.003",
+   "url": "https://doi.org/10.1016/j.joen.2024.08.003"
   }
  ],
  "limits": [
   "Histology comes only from teeth that were extracted or operated on. Lesions that healed after root canal treatment were never biopsied, so nobody knows how many of them were cysts.",
-  "No trial was found that chose treatment by cyst status or compared healing of proven true and pocket cysts.",
-  "Samples are small: 10 cysts in Ricucci 2006, 15 in Banomyong 2023 and 23 in Ricucci 2020.",
+  "No trial was found that chose treatment by cyst status or compared healing of proven true and pocket cysts. The advice to treat the canal first is an inference from outcome studies, not a tested strategy.",
+  "Cyst status may still matter after surgery. In one series of 70 lesions, of which 8.6% were cysts (about 6), \"Cysts had the worst evolution at 12 months after surgery\" (Carrillo 2008, PMID 18634947, doi 10.1016/j.joms.2007.12.014, abstract). Larger lesions also did worse, and with so few cysts the two effects cannot be separated.",
+  "Samples are small: 10 cysts in Ricucci 2006, 15 in Banomyong 2023, 23 in Ricucci 2020 and 23 in Das 2021.",
   "The cyst share depends on how lesions were sampled, whether they were sectioned serially and how a cyst was defined, so 15% and 47.1% are not two estimates of the same thing.",
-  "No systematic review of CBCT for this question was found. The CBCT accuracy studies are small and date from 2010 and 2013. A 2026 radiomics study (Lee, J Endod, PMID 42546873, doi 10.1016/j.joen.2026.07.019) states that further validation is required before clinical use.",
-  "Ultrasound and MRI have looked more accurate than CBCT in small studies, but the ultrasound review (Rios Osorio 2025, PMID 40143569, doi 10.14744/eej.2024.84755) raised risk of bias concerns in 12 of 13 studies and drew mainly on anterior teeth.",
-  "In the CBCT outcome cohort most lesions had shrunk rather than resolved at 24 months, so longer follow-up is needed to call them healed.",
-  "Most sources here were read as abstracts only. Full text was read for Banomyong 2023 and, in part, for the ESE guideline.",
-  "The 2025 AAE and AAOMR CBCT position statement could not be opened in full. Its press release says CBCT should be used selectively and does not mention cysts."
+  "No systematic review of CBCT for this question was found, though the search was not exhaustive. The CBCT accuracy studies are small. Gray values did not help in AlMadi 2020 (57 patients, area under the curve 0.44, PMID 32614972, doi 10.1111/iej.13355, abstract) or in Etöz 2021.",
+  "Software reading of CBCT is not ready. Çetin 2026 (98 lesions, PMID 42196794, doi 10.3390/diagnostics16101428, full text) headlines 90% accuracy, but that came from a test set of 10 lesions; its 10-fold cross-validation gave \"An average accuracy of 60%\". Lee 2026 (140 patients, best area under the curve 0.78, PMID 42546873, doi 10.1016/j.joen.2026.07.019, abstract) calls for further validation.",
+  "Ultrasound and MRI have looked more accurate than CBCT in small studies, mostly on anterior teeth. The ultrasound review (Rios Osorio 2025, PMID 40143569, doi 10.14744/eej.2024.84755) raised bias concerns in 12 of 13 studies, and its table lists Jaswal 2022 as 100% sensitive and specific while that paper reports 60% and 75% for cysts (PMID 36381877, doi 10.7759/cureus.30070, Table 5). Do not quote its pooled accuracy.",
+  "In the Saini CBCT cohort most lesions had shrunk rather than resolved at 24 months, so longer follow-up is needed to call them healed.",
+  "A 2026 comparison of 500 lesions (Vajpayee, PMID 42887590, doi 10.1016/j.jormas.2026.103048, abstract) also reports larger cysts and no difference in border cortication. It was removed as a claim because its mean areas and diameters cannot both be right: a circle 9.34 mm across covers about 69 square mm, not 586.",
+  "Full text was read for Banomyong 2023, Das 2021 and the guideline section on surgery (R4.1). Every other source behind a claim was read as an abstract only.",
+  "The AAE and AAOMR CBCT position statement, 2025 update (J Endod 2026;52(1):4-13, PMID 41412684, doi 10.1016/j.joen.2025.09.008) could not be opened in full, and its abstract lists no recommendations. Whether it comments on cyst against granuloma is unknown. Its press release says CBCT should be used selectively."
  ],
  "do_not_say": [
   "A white border means it is a cyst.",
@@ -329,7 +356,12 @@
   "Root canal treatment cured the cysts. The lesions were cyst-like on imaging, with no histology.",
   "Only 15% of patients with a periapical lesion have a cyst. The figure is for lesions attached to extracted teeth.",
   "Size does not matter. Cysts are larger on average, and small lesions did better in long-term follow-up.",
-  "The guideline says to treat cysts with root canal treatment first. It does not appear to mention cysts.",
-  "Biopsy is never needed, or every periapical lesion might be cancer."
+  "The guideline says to treat cysts with root canal treatment first. It never mentions cysts.",
+  "Biopsy is never needed, or every periapical lesion might be cancer.",
+  "Every study agrees the border is useless. A 21-tooth CBCT study found that a cortical border favored a cyst.",
+  "67% of 199 teeth healed. The 67% is for initial treatments only, and the abstract does not give that denominator.",
+  "Artificial intelligence reads these scans with 90% accuracy. That figure came from 10 test lesions, and cross-validation gave 60%.",
+  "CBCT is no better than guessing. It matched the score of calling everything a cyst in one sample made up mostly of cysts.",
+  "The guideline proves root canal treatment and surgery work equally well. The evidence was low certainty and could not be pooled."
  ]
 }

@@ -2,133 +2,160 @@
  "slug": "06-craze-crack-or-split",
  "title": "Craze line, cracked tooth or split tooth?",
  "cover_headline": "Craze, crack or split?",
- "cover_visual": "One big paper molar crown, seen from its neighbor's side, lit like a lantern from the left. The left half glows warm gold, a thin jagged line runs straight down the middle, and the right half is dark navy. A small gold lamp sits at the left edge with its beam touching the crown.",
- "hero": "The lantern molar. One large layered paper molar in proximal view (facial cusp left, lingual cusp right, one broad root), built from the kit's premolar outline widened about 1.4 times, so a front-to-back crack correctly shows as a vertical line over the marginal ridge. It is a stack: cream enamel sheet, dentin sheet, thin pulp, and it is cut in advance into a left and a right half that meet on one jagged line. A gold lamp on the left lights it. As the argument moves, the light stops at the line, the enamel sheet peels off and takes a craze line with it, the line comes back in the dentin and runs down behind a torn strip that hides its end, a wedge swings the two halves apart, they close again and the canal is filled, a probe sinks beside it, and at the end lamp, wedge and probe each act on it once.",
+ "cover_visual": "One big paper molar seen from its neighbor's side, lit like a lantern from the left. The left half glows warm gold, one jagged line runs straight down the middle, and the right half is dark navy. The gold lamp sits at the left edge with its beam touching the crown.",
+ "hero": "The lantern molar: one large paper molar in proximal view (facial cusp left, lingual cusp right, one broad tapering root), crown about x 330 to 750 and y 640 to 930, root tip near y 1300. A front-to-back (mesiodistal) crack therefore shows as a vertical line down the center of the front face. It is a stack of simple sheets: a cream enamel cap, a dentin sheet, a thin pulp, all pre-cut into a left and a right half that meet on one jagged line at x 540. Gum and bone sheets sit in front of the root with one narrow slot cut directly under the crack. That slot is where the probe goes, never beside the root on the facial or lingual side. It transforms as the argument moves: light stops at the line; the enamel cap lifts off and takes the craze line with it; the line comes back torn into dentin and runs behind a strip that hides its end; a wedge swings the halves apart; they close and the canal is filled; a probe sinks under the crack; at the end lamp, wedge and probe each act on it once.",
  "beats": [
   {
    "id": "b1",
-   "say": "The light stops here. Craze, crack or split?",
-   "tts": "The light stops here. Craze, crack, or split?",
+   "say": "Blocked light doesn't prove a cracked tooth.",
+   "tts": "Blocked light doesn't prove a cracked tooth.",
    "headline": "Craze, crack or split?",
-   "visual": "Frame 1 is already moving. The lantern molar fills the stage, crown about y 650 to 1040, root running down behind gum and bone. A gold beam sweeps in from the lamp at the left edge, fills the left half with warm light and stops dead at the jagged center line on 'stops'. The right half stays navy. On 'craze', 'crack' and 'split' the line pulses three times, each pulse a little longer and a little wider.",
+   "visual": "At t=0 the lantern molar already fills the stage and the lamp is already sliding in from the left edge. On 'Blocked' its gold beam crosses the left half and stops dead at the jagged center line; the right half stays navy. From 'prove' to 'tooth' the line flickers through three states in place: a short scratch in the enamel, a long line into the root, then a gap about 24 px wide. It snaps back to a plain line, so the picture asks which one it is.",
    "number": null,
    "number_label": null,
    "source": null,
-   "claims": ["c14"]
+   "claims": [
+    "c14",
+    "c4"
+   ]
   },
   {
    "id": "b2",
-   "say": "Light can't settle it. In a 2025 lab study, it called a dentin crack nearly half the time there wasn't one.",
-   "tts": "Light can't settle it. In a twenty twenty-five lab study, it called a dentin crack nearly half the time there wasn't one.",
+   "say": "In a small 2025 lab study, the light test misread intact dentin as cracked nearly half the time.",
+   "tts": "In a small twenty twenty-five lab study, the light test misread intact dentin as cracked nearly half the time.",
    "headline": "Light isn't proof",
-   "visual": "The big molar shrinks back and becomes one of 100 small paper molars in a 10 by 10 grid, all plain and uncracked. The same gold beam sweeps across the grid from left to right. On 'nearly half' exactly 47 of them flash gold with a thin false line, and the other 53 stay blue. A small tag reads 'lab study'.",
+   "visual": "The camera pulls back and the molar shrinks into the top left cell of a 10 by 10 grid of 100 small plain molars, none with a crack. On 'light' the same gold beam sweeps across the grid from left to right. From 'misread' to 'half' exactly 47 of them flash gold, each with a thin false line drawn on it; the other 53 stay steel blue.",
    "number": "47 in 100",
    "number_label": "false alarms, lab study",
    "source": "Kindaro 2025, Clin Exp Dent Res",
-   "claims": ["c4", "c14"]
+   "claims": [
+    "c4"
+   ]
   },
   {
    "id": "b3",
-   "say": "A craze line stays in enamel. Looks aside, leave it alone.",
-   "tts": "A craze line stays in enamel. Looks aside, leave it alone.",
+   "say": "Craze lines can block light too, but they're enamel only. Looks aside, leave them alone.",
+   "tts": "Craze lines can block light too, but they're enamel only. Looks aside, leave them alone.",
    "headline": "Craze line: enamel only",
-   "visual": "The camera pushes back in on the big molar. On 'enamel' the cream enamel sheet peels forward and swings to the right like a page, and the line goes with it, printed only on that sheet. The dentin sheet underneath is smooth and unbroken. On 'leave it alone' the sheet swings back and lies flat, the line now thin and quiet.",
+   "visual": "Push back in on the big molar with the beam stopped at the line. On 'enamel' the cream enamel sheet lifts off and swings to the right like a page, and the line goes with it because it is printed only on that sheet. The dentin sheet underneath is smooth, and the moment the enamel is off the gold light floods across the whole of it. On 'leave' the enamel sheet swings back and lies flat, with the line now thin and pale.",
    "number": null,
    "number_label": null,
    "source": "AAE Glossary 2020; ESE 2025, Int Endod J",
-   "claims": ["c1", "c15"]
+   "claims": [
+    "c1",
+    "c14",
+    "c15"
+   ]
   },
   {
    "id": "b4",
-   "say": "A cracked tooth goes into dentin. How deep? The AAE's definition says unknown.",
-   "tts": "A cracked tooth goes into dentin. How deep? The A A E's definition says unknown.",
+   "say": "A cracked tooth reaches dentin. Its depth, by AAE definition, is unknown.",
+   "tts": "A cracked tooth reaches dentin. Its depth, by A A E definition, is unknown.",
    "headline": "Cracked tooth: depth unknown",
-   "visual": "The enamel sheet peels again, and this time the line is still there. On 'dentin' it tears down through the dentin sheet, glowing gold in the cut. A strip of torn navy paper lies across the root, and the crack runs down behind it. On 'How deep' a cream paper ruler slides down beside the crack and disappears behind the same strip. On 'unknown' a single gold question mark lands on the strip. Neither the crack nor the ruler ever shows an end.",
+   "visual": "The enamel sheet lifts again, and this time the line is still there. On 'dentin' it tears down through the dentin sheet from the marginal ridge toward the root, with a dark cut edge. A torn strip of navy paper lies across the root at about y 1080, and the crack runs down behind it. On 'depth' a cream paper ruler slides down beside the crack and disappears behind the same strip. On 'unknown' one gold question mark lands on the strip. Neither the crack nor the ruler ever shows an end.",
    "number": null,
    "number_label": null,
    "source": "AAE Glossary of Endodontic Terms 2020",
-   "claims": ["c2"]
+   "claims": [
+    "c2"
+   ]
   },
   {
    "id": "b5",
-   "say": "Wedge it gently. If the pieces move apart, think split tooth, with a poor prognosis.",
-   "tts": "Wedge it gently. If the pieces move apart, think split tooth, with a poor prognosis.",
-   "headline": "Split tooth: pieces separate",
-   "visual": "The torn strip slides away. On 'Wedge' a gold paper wedge lowers from the top and settles into the central groove with one soft tap. On 'move apart' the left and right halves hinge outward about 8 degrees each, and the gap opens the whole way down the root with dark socket behind it. On 'poor prognosis' the lamp dims and one half sinks and leans in the bone.",
+   "say": "Wedge gently. If the halves separate, think split tooth, with a poor prognosis.",
+   "tts": "Wedge gently. If the halves separate, think split tooth, with a poor prognosis.",
+   "headline": "Split tooth: halves separate",
+   "visual": "The torn strip slides away. On 'Wedge' a gold paper wedge lowers from the top and settles into the groove between the two cusps with one soft tap. On 'separate' the facial and lingual halves hinge outward about 8 degrees each and the gap opens all the way down the root, well below the gum, with dark socket behind it. On 'poor' the lamp dims and the lingual half sinks and leans in the bone.",
    "number": null,
    "number_label": null,
    "source": "AAE 2008, Colleagues; ESE 2025, Int Endod J",
-   "claims": ["c13", "c3"]
+   "claims": [
+    "c13",
+    "c3"
+   ]
   },
   {
    "id": "b6",
-   "say": "Cracked doesn't mean hopeless. The newest meta-analysis puts five-year survival after root canal treatment near four in five, with very low certainty.",
-   "tts": "Cracked doesn't mean hopeless. The newest meta-analysis puts five-year survival after root canal treatment near four in five, with very low certainty.",
-   "headline": "Cracked isn't hopeless",
-   "visual": "The lamp warms up on a molar whose halves hold together. The crack stays visible as a hairline. On 'root canal' orange gutta-percha fills the canal down to the root tip. The camera pulls back and it becomes one of five molars standing in a row of bone. On 'four in five' four light up and the fifth tips out and leaves an empty socket. On 'very low certainty' a sheet of pale tracing paper slides over the whole row and blurs it slightly.",
-   "number": "4 in 5",
+   "say": "Cracked doesn't mean hopeless. A meta-analysis found about eight in ten root-filled ones survived four to five years, at very low certainty.",
+   "tts": "Cracked doesn't mean hopeless. A meta-analysis found about eight in ten root-filled ones survived four to five years, at very low certainty.",
+   "headline": "Cracked, not hopeless",
+   "visual": "The lamp warms up again on a molar whose halves hold together, the crack still visible as a hairline. On 'root-filled' orange gutta-percha fills the canal down to the root tip. The camera pulls back and it becomes one of ten identical root-filled molars standing in two rows of five, each row in its own strip of bone. On 'eight' eight glow warm while the last two in the lower row tip out and leave empty dark sockets. On 'low' a sheet of pale tracing paper slides over the whole set and softens it.",
+   "number": "8 in 10",
    "number_label": "root-filled, 4 to 5 years",
    "source": "Ruan 2027, J Endod (meta-analysis)",
-   "claims": ["c6"]
+   "claims": [
+    "c6"
+   ]
   },
   {
    "id": "b7",
-   "say": "A deep pocket changes minds. In a 2019 survey, most endodontists who answered switched to extraction.",
-   "tts": "A deep pocket changes minds. In a twenty nineteen survey, most endodontists who answered switched to extraction.",
+   "say": "Add a deep pocket, and most endodontists answering a 2019 survey chose extraction.",
+   "tts": "Add a deep pocket, and most endodontists answering a twenty nineteen survey chose extraction.",
    "headline": "Then the probe drops",
-   "visual": "The cracked molar sits at the left, about x 270. On 'deep' a cream probe with dark bands slides down beside the crack and sinks band by band into a narrow slot between root and bone. On the right is a 10 by 10 grid of small paper tags, 93 blue for treat and 7 gold for extract. On 'switched' the tags flip in a wave until exactly 80 are gold and 20 are blue.",
+   "visual": "The big molar slides to the left of the stage, about x 290. On 'deep' a cream probe with dark bands slides straight down the crack on the front face of the tooth and sinks, band by band, into a narrow slot in the gum and bone directly under the crack. On the right stand two stacks of paper ballots on one baseline, 4 px for each percent: blue 'treat' at 372 px (93) and gold 'extract' at 28 px (7). On 'chose' ballots fly from the blue stack to the gold one until they stand at 80 px (20) and 320 px (80).",
    "number": "80%",
    "number_label": "of responders, at 6 mm",
    "source": "Abulhamael 2019, J Contemp Dent Pract",
-   "claims": ["c9"]
+   "claims": [
+    "c9"
+   ]
   },
   {
    "id": "b8",
-   "say": "A 2026 cohort backs the worry, with about triple the extraction hazard.",
-   "tts": "A twenty twenty-six cohort backs the worry, with about triple the extraction hazard.",
-   "headline": "Triple the extraction hazard",
-   "visual": "The probe stays and the tags fall away. Two paper blocks rise from one shared baseline beside it. The steel block, labeled 'under 4 mm', stops at 150 px. On 'triple' the gold block, labeled '6 mm or more', climbs to 480 px, which matches the hazard ratio of 3.19. The probe slides over and stands against the taller block.",
+   "say": "A 2026 cohort backs the worry: deep pockets had about triple the extraction hazard.",
+   "tts": "A twenty twenty-six cohort backs the worry: deep pockets had about triple the extraction hazard.",
+   "headline": "Triple the hazard",
+   "visual": "The ballots fall away and the molar splits into two small copies standing side by side, each with its own probe: the left probe rests in the shallow bands, the right one sinks deep under the crack. Behind each tooth a paper block rises from one shared zero baseline. The steel block behind the shallow tooth stops at 150 px. On 'triple' the gold block behind the deep tooth climbs to 478 px, which is the hazard ratio of 3.19 to scale.",
    "number": "3x",
    "number_label": "6 mm+ vs under 4 mm",
    "source": "Chan 2026, J Endod",
-   "claims": ["c8"]
+   "claims": [
+    "c8"
+   ]
   },
   {
    "id": "b9",
-   "say": "But a small 2019 cohort found no clear effect.",
-   "tts": "But a small twenty nineteen cohort found no clear effect.",
+   "say": "A smaller cohort didn't confirm it. The pocket is a warning, not a verdict.",
+   "tts": "A smaller cohort didn't confirm it. The pocket is a warning, not a verdict.",
    "headline": "Not every study agrees",
-   "visual": "The two blocks fold down into a paper sheet marked 2026 with 204 tiny dots, which drops into the left pan of a paper balance and tips it hard. On 'small' a smaller sheet marked 2019 with 59 dots lands in the right pan. The beam swings back partway and keeps rocking, still leaning toward 2026. No equal bars are drawn, because the smaller study did not show the effect was zero.",
+   "visual": "The two blocks fold down into a paper sheet printed with 204 tiny dots, which drops into the left pan of a paper balance and tips it hard. On 'smaller' a sheet with 59 dots lands in the right pan. The beam swings back partway and keeps rocking, still leaning toward the larger study. On 'warning' a small gold paper flag springs up on the balance post. On 'verdict' the one red 'extract' ballot left from the survey flips face down. Draw no equal bars, because the smaller study did not show that the effect was zero.",
    "number": "59 teeth",
    "number_label": "pockets up to 7 mm",
    "source": "Davis 2019, J Endod",
-   "claims": ["c11"]
+   "claims": [
+    "c11",
+    "c8"
+   ]
   },
   {
    "id": "b10",
-   "say": "Light finds the line. A wedge finds the split. The probe tells you how worried to be.",
-   "tts": "Light finds the line. A wedge finds the split. The probe tells you how worried to be.",
+   "say": "Light finds lines, a wedge finds splits, and the probe tells you how worried to be.",
+   "tts": "Light finds lines, a wedge finds splits, and the probe tells you how worried to be.",
    "headline": "Three tools, three jobs",
-   "visual": "The balance folds away and the big lantern molar returns to its opening position. On 'line' the gold beam sweeps in from the left and the center line lights up. On 'split' the wedge lowers into the groove and a hairline gap opens and closes. On 'probe' the banded probe slides down the right side and sinks into the narrow slot, and a soft gold glow rises around it. Hold on all three tools around the half-lit tooth.",
+   "visual": "The balance folds away and the lantern molar returns to its opening position. On 'lines' the gold beam sweeps in from the left and the center line lights up. On 'splits' the wedge lowers into the groove and a hairline gap opens and closes. On 'probe' the banded probe slides down the crack on the front face and sinks into the narrow slot, and on 'worried' a soft gold glow rises around it. Hold on all three tools around the half-lit tooth for the last second.",
    "number": null,
    "number_label": null,
    "source": "ESE 2025, Int Endod J; Chan 2026, J Endod",
-   "claims": ["c4", "c13", "c8"]
+   "claims": [
+    "c4",
+    "c13",
+    "c8"
+   ]
   }
  ],
- "ig_caption": "The light stops at a line on a molar. Craze line, cracked tooth or split tooth?\n\nCraze line: enamel only. It needs no treatment except for looks.\n\nCracked tooth: the AAE glossary describes a thin surface disruption of enamel and dentin, and possibly cementum, of unknown depth or extension.\n\nSplit tooth: the pieces are separated, or separate under pressure. Prognosis is unfavorable, and the ESE advises considering timely extraction. A fractured cusp can move too, so movement alone isn't proof.\n\nTransillumination finds lines but doesn't prove depth. In a 2025 lab study of 30 extracted teeth, its specificity was about 54%.\n\nRoot-filled cracked teeth: pooled survival was 82% at 4 to 5 years (95% CI 68 to 91), very low certainty. In a 2026 cohort of 204 teeth it was 66% at 10 years.\n\nDeep probing: in a 2019 survey, 80% of responders chose extraction once a 6 mm probing was added to a distal marginal ridge crack, against about 7% without it. Only 11% replied, and the case was hypothetical. In the 2026 cohort, the extraction hazard was about 3 times higher at 6 mm or more than under 4 mm. A small 2019 cohort found no significant difference for pockets up to 7 mm, with very few failures.\n\nLimits: survival means still present, not healed. These are teeth someone chose to treat, and the probing link is an association.\n\nRefs\nAAE Glossary, 10th ed., 2020\nRivera and Walton, AAE Colleagues for Excellence 2008\nPatel et al., Int Endod J 2025 (ESE)\nKindaro et al., Clin Exp Dent Res 2025\nRuan and Wang, J Endod 2027\nChan et al., J Endod 2026\nAbulhamael et al., J Contemp Dent Pract 2019\nDavis and Shariff, J Endod 2019\n\n#endodontics #crackedtooth #dentalresident #endodontist #dentistry",
+ "ig_caption": "Blocked light doesn't prove a cracked tooth.\n\nThe classic rule (AAE, 2008): a craze line lets the whole tooth light up, a crack blocks the light. The ESE's 2025 statement lists craze lines as blocking light too. In a 2025 lab study of 30 extracted teeth, transillumination's specificity was about 54%, though only six teeth had intact dentin.\n\nCraze line: enamel only. No treatment, except for looks.\n\nCracked tooth: enamel and dentin, possibly cementum, of unknown depth or extension.\n\nSplit tooth: the pieces separate. Prognosis is unfavorable, and the ESE advises considering timely extraction. A fractured cusp can move too, so movement alone isn't proof.\n\nRoot-filled cracked teeth: 82% survival at 4 to 5 years (95% CI 68 to 91), very low certainty. One cohort of 204 teeth had 66% at 10 years.\n\nDeep probing: given a hypothetical molar with a marginal ridge crack, 80% of surveyed endodontists chose extraction at 6 mm and about 7% without the pocket. Only 11% replied. In the 204-tooth cohort, the extraction hazard was about 3 times higher at 6 mm or more than under 4 mm. A 59-tooth cohort found no significant difference for pockets up to 7 mm, but few teeth failed.\n\nLimits: survival means still present, not healed. These were teeth someone chose to treat, and the probing link is an association.\n\nRefs\nAAE Glossary, 10th ed., 2020\nRivera, Walton, AAE Colleagues for Excellence 2008\nPatel et al., Int Endod J 2025 (ESE)\nKindaro et al., Clin Exp Dent Res 2025\nRuan, Wang, J Endod 2027\nChan et al., J Endod 2026\nAbulhamael et al., J Contemp Dent Pract 2019\nDavis, Shariff, J Endod 2019\n\n#endodontics #crackedtooth #dentalresident #endodontist #dentistry",
  "check_before_posting": [
-  "Read as abstracts only: Ruan 2027 (4 in 5), Chan 2026 (triple hazard, 66% at 10 years) and Davis 2019 (no clear effect).",
-  "The narration says 'five-year survival'. The pooled estimate is for 4 to 5 years (82.2%, 95% CI 67.7 to 91.1), and the on-screen label says so. It applies only to cracked teeth that were root-filled.",
-  "Ruan 2027 was online in October 2026 and its issue is dated January 2027. 'The newest meta-analysis' will go out of date, so recheck if posting is delayed.",
-  "The 2019 survey had an 11% response (395 of 3,500) and used one hypothetical necrotic lower first molar. The narration says 'who answered' but doesn't say the case was hypothetical. The caption gives both.",
-  "'Triple' is an adjusted hazard ratio of 3.19 (95% CI 1.56 to 6.54) for 6 mm or more against under 4 mm. It is an association and does not mean three times as many teeth were lost. The rise already starts at 4 to 5 mm (2.48).",
-  "'No clear effect' in Davis 2019 means no significant difference in a one-operator cohort with 59 teeth analyzed for survival and very few failures. It could have missed a real effect.",
-  "The lab result (47 in 100) rests on only 6 extracted teeth without a crack past the enamel, read by 4 dentists, so the interval is wide (specificity 34% to 73%). 47 is the authors' own figure; Table 1's specificity of 53.6% works out to 46.",
-  "The wedge line comes from the AAE's 2008 newsletter and has no accuracy study behind it. A fractured cusp can also move, which is in the caption and not the narration.",
-  "'Split tooth' is not an entry in the current AAE glossary (its term is 'split root'), so the poor prognosis is credited to the ESE 2025 statement. Do not present it as the AAE's definition.",
+  "Read as abstracts only: Ruan 2027 (8 in 10), Chan 2026 (triple hazard, 66% at 10 years) and Davis 2019 (no significant difference). The editor re-read all three on PubMed and the numbers match.",
+  "The lab result (47 in 100) rests on only 6 extracted teeth without a crack past the enamel, read by 4 dentists, so the interval is wide (specificity 53.6%, 34% to 73%). 'Nearly half the time' refers to readings. 47 is the authors' own figure; their Table 1 specificity works out to 46.",
+  "Whether craze lines block light is contested. The ESE 2025 table says they do; the AAE's 2008 newsletter says the whole tooth lights up. The narration says 'can', and the caption gives both.",
+  "'Eight in ten' is a pooled 82.2% (95% CI 67.7 to 91.1) at 4 to 5 years, only for cracked teeth that were root-filled. Survival falls later (66% and 54% at 10 years in two cohorts); the caption gives 66%, the narration doesn't mention the decline.",
+  "The 2019 survey had an 11% response (395 of 3,500) and one hypothetical necrotic lower first molar with two answer options. The narration says 'answering a survey' but doesn't say the case was hypothetical. The caption does.",
+  "'Deep' is spoken without a number. It means 6 mm in the survey and 6 mm or more against under 4 mm in the 2026 cohort, and both are on screen.",
+  "'Triple' is an adjusted hazard ratio of 3.19 (95% CI 1.56 to 6.54). It is an association and does not mean three times as many teeth were lost. Risk already rises at 4 to 5 mm (2.48).",
+  "'Didn't confirm it' (Davis 2019) is a non-significant result from one operator, 59 teeth, up to 4 years and very few failures. It could have missed a real effect.",
+  "The wedge test is expert teaching (AAE 2008, ESE 2025) with no accuracy study behind it. A fractured cusp can also move, which is in the caption and not the narration.",
+  "'Split tooth' is not an entry in the current AAE glossary (its term is 'split root'). The poor prognosis is the ESE's 'unfavourable prognosis'. Do not present it as the AAE's definition.",
   "A 2026 single-practice series kept many bonded split teeth in place, so the script says 'poor prognosis' and never says a split tooth must come out.",
-  "The opening shows light stopping at the line without saying what that means, because the AAE's 2008 newsletter and the ESE's 2025 table disagree on whether craze lines block light.",
-  "Art: the molar is a schematic proximal view, not to scale. The crack must stay visible after root canal treatment, since treatment does not heal it."
+  "Art: the molar is a schematic proximal view, not to scale. The probe must enter directly under the crack on the front face. The crack must stay visible after root canal treatment, since treatment does not heal it."
  ]
 }
