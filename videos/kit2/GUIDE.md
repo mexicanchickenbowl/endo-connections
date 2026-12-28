@@ -22,11 +22,12 @@ Data colours: `green` `yellow` `orange` `red` for a real good-to-bad scale only.
 Structure: `night` `navy` `navy2` `blue` `blue2` `sky` `pale` `gold` `gold2` `cream` `enamel` `purple` (size 10 file). Any hex works. Navy text on light, cream on dark.
 
 ## The frame (1080 x 1920, origin top left)
-- y 0-600: header. Two-line headline ends near y 560; a subline near 600. One-line headlines end near 440, so art may rise to y 480.
+- y 0-600: header. Two-line headline ends near y 560; a subline near 600. One-line headlines end near 440, but keep art below y 610 anyway.
 - **Stage: x 40-1040, y 610-1325.** Put the picture here and fill it. One big subject, at least 450 px tall. Art may bleed off the left and right edges
   (the jaw should) and may tuck behind the header or the ground, but nothing that must be read goes outside the stage.
 - y 1330-1920: citation line, captions, ground. Keep clear.
-- If art runs up behind the headline (upper jaws), set `S.opts.scrim=true`.
+- With `house`, `hills`, `waves`, `sky` and `panel`, anything above y 610 melts into the backdrop so the headline stays readable, which means nothing up there can be the point.
+  With `cavern`, `stage`, `rays` and `strata` set `S.opts.scrim=true` if art goes up there. When the camera pushes in, keep the point of interest near y 970.
 - Text you add: at least 34 px, few words. Numbers that matter: 90 px or more.
 
 ## scene.js
@@ -73,3 +74,27 @@ Outlines in `D`: lowerMolar, upperMolar, premolar, incisor, implant, heart, flam
 7. **Few words on stage.** Labels of one to three words. Say facial, not buccal; caries, not decay. No "save this", no hype, no emoji.
 8. **End on the take-home picture**: the hero in its final state, held still enough to read, no logo card.
 Vary it: choose the world, hero and composition that fit this topic, not the same centred tooth each time.
+
+## Worked example (idioms that work well)
+```js
+module.exports=(S,{K,G,D})=>{
+ S.world('house');S.dust();
+ S.headline('b1',{sub:'What the trials found'});
+ // hero is already on stage at t=0 and still settling
+ const j=K.jaw(S,{y:985,s:1.1,pulp:'pdl'}).from(-.5,{y:'+=140'},.9,'soft'),tooth=j.parts.tooth;
+ // lesion at the root tip: goes into the jaw group right after the bone, so it sits behind the roots
+ const les=S.paper(G.blob(-105,344,62,56,{seed:3}),{color:'red',to:'pdl',lift:2,rim:0}).sway({rot:3,period:4});
+ j.add(les);j.kids.splice(1,0,j.kids.pop());
+ les.from(S.at('b1','infection'),{s:0},1,'spring');S.sfx(S.at('b1','infection'),'pop',.6);
+ // file down the canal, in tooth coordinates (tip at the end of the mesial canal)
+ const f=K.file(S,{x:-106,y:300,s:.62,rot:4});tooth.add(f);f.from(S.B.b2.t0,{y:'-=700'},.9,'out').to(S.B.b2.t0+1,{y:'-=30'},.35,'sine').to(S.B.b2.t0+1.4,{y:'+=30'},.35,'sine').exit(S.B.b2.t1,{y:'-=800'},.5);
+ // obturation: the pulp shape again in gutta-percha, filling from the tips up
+ const gp=S.paper(D.lowerMolarPulp,{color:'orange',lift:0,thick:0,rim:0,dir:'up'});tooth.add(gp);gp.set(-1,{wipe:0}).to(S.at('b3','filled'),{wipe:1},1.2,'io');
+ // camera: push in on the apex, then come back for the data
+ S.cam.to(S.B.b1.t1-.4,{s:1.3,x:-90,y:200},1.6).to(S.B.b4.t0-.3,{s:1,x:0,y:0},1);
+ // result blocks to scale on one baseline: 100% = 400 px
+ [['yellow','One visit',84],['steel','Two visits',81]].forEach(([c,l,v],i)=>K.stat(S,{x:390+i*300,y:1312,w:250,h:v*4,color:c,label:l,value:v+'%'}).from(S.at('b4',String(v)+'%')-.1,{wipe:0},.7,'out').sfx(S.at('b4',String(v)+'%')-.1,'slide',.6));
+ S.coverAt=S.B.b1.t1-.6;
+};
+```
+Child of a group: `group.add(node)`; its x,y are then in the group's own coordinates. Inside a group, z and order are ignored: children draw in list order.

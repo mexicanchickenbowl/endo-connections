@@ -31,8 +31,10 @@ s=np.zeros(N+SR*2);last={}
 for e in sorted(ev['events'],key=lambda e:e['t']):
     if e['t']<0 or e['t']-last.get(e['name'],-9)<.05:continue
     last[e['name']]=e['t'];x=fx(e['name']);x=x/max(1e-6,np.max(np.abs(x)))*.16*e.get('g',1)*R.uniform(.85,1.1);i=int(e['t']*SR);s[i:i+len(x)]+=x
-m=pyln.Meter(SR);v=v*10**((-15.0-m.integrated_loudness(v))/20);x=v+s[:N]
-x=np.tanh(x*1.02/.86)*.86 if np.max(np.abs(x))>.84 else x
-# keep true peak under -1.2 dBTP after AAC
-pk=np.max(np.abs(resample_poly(x,4,1)));x=x*min(1,.84/pk);r=.006*np.sin(np.linspace(0,np.pi,N))*0
-sf.write(d+'/out/.mix.wav',(x+r),SR);print('loudness',round(m.integrated_loudness(x),1),'LUFS')
+m=pyln.Meter(SR)
+def limit(x,c=.80):  # look-ahead peak limiter, 4 ms
+    from scipy.ndimage import maximum_filter1d,uniform_filter1d
+    p=maximum_filter1d(np.abs(x),385);g=np.minimum(1,c/np.maximum(p,1e-6));return x*uniform_filter1d(g,385)
+x=v*10**((-14.6-m.integrated_loudness(v))/20)+s[:N]
+for _ in range(3):x=limit(x*10**((-14.0-m.integrated_loudness(x))/20))
+sf.write(d+'/out/.mix.wav',x,SR);print('loudness',round(m.integrated_loudness(x),1),'LUFS')

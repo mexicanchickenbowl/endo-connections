@@ -53,7 +53,17 @@ def main():
     m=ChatterboxTurboTTS.from_local('/opt/tts/turbo','cpu');m.prepare_conditionals('/opt/tts/ref_fenrir.wav')
     wm=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=TH)
     import librosa
-    for d in dirs:
+    def queue():
+        if '--watch' not in sys.argv:yield from dirs;return
+        # --watch <root> <list file>: record each folder named in the list file as it is added; stop at the line END
+        root,lf=dirs;done=set()
+        while True:
+            L=[l.strip() for l in open(lf)] if os.path.exists(lf) else []
+            new=[l for l in L if l and l!='END' and l not in done]
+            if new:done.add(new[0]);yield root+'/'+new[0].split()[0]
+            elif 'END' in L:return
+            else:time.sleep(5)
+    for d in queue():
         d=os.path.abspath(d);sc=json.load(open(d+'/script.json'));cache=d+'/out/voice';os.makedirs(cache,exist_ok=True);t0=time.time();out=[np.zeros(int(LEAD*SR),np.float32)];pos=LEAD;beats=[];bad=[]
         for b in sc['beats']:
             txt=(b.get('tts') or b['say']).strip();say=b['say'].split();h=hashlib.md5(txt.encode()).hexdigest()[:10];f=f'{cache}/{h}.wav'
