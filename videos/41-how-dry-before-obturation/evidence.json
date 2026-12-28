@@ -1,0 +1,251 @@
+{
+ "question": "How dry should a root canal be before it is filled, and how can you tell?",
+ "bottom_line": "Dry with matched paper points at working length until one comes out dry, then stop. In a small randomized trial in living premolars that held for a bioceramic sealer too: leaving the canal damp on purpose left far more voids and wasn't needed for the sealer to react. Dryness has not been tied to healing in any trial we found.",
+ "tension": "Bioceramic sealers set with water, and well-known laboratory bond tests (Nagas 2012; Pelozo 2023) did best with slightly moist canals, so some clinicians leave the canal damp. A 2024 randomized trial in teeth due for extraction found the opposite for voids. The laboratory measures push-out bond strength, the trial measured empty space.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "In a laboratory push-out study all four sealers bonded best in slightly moist canals and worst in flooded ones.",
+   "number": "",
+   "quote": "The sealers displayed their highest and lowest bond strengths under moist (3) and wet (4) conditions, respectively. ... For the tested sealers, it may be advantageous to leave canals slightly moist before filling.",
+   "where": "Abstract",
+   "source": "s1",
+   "population": "80 root canals of extracted teeth; AH Plus, iRoot SP, MTA Fillapex, Epiphany",
+   "caveat": "Laboratory bond strength. Moist = low vacuum 5 s then one paper point for 1 s; wet = totally flooded.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c2",
+   "text": "The makers of a common bioceramic sealer say its setting depends on moisture in the dentin, that this water arrives through the dentinal tubules, and that no moisture needs to be added.",
+   "number": "",
+   "quote": "The setting time of EndoSequence BC Sealer/BC Sealer HiFlow is dependent upon the presence of moisture in the dentin. ... The amount of moisture required for the setting reaction to occur, reaches the root canal by means of the dentinal tubules. Therefore, it is not necessary to add moisture in the root canal prior to placing the material. ... 2. Dry the canal as you normally would using paper points.",
+   "where": "Instructions for use, Interactions; Directions for use",
+   "source": "s2",
+   "population": "",
+   "caveat": "Manufacturer statement. The same leaflet says setting can take more than 10 hours in very dry canals.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c3",
+   "text": "A 2024 randomized, blinded trial compared standard and partial drying in upper premolars of volunteers whose teeth were to be extracted for orthodontic reasons. Teeth were removed one month after filling.",
+   "number": "24 teeth, 6 per group (void analysis)",
+   "quote": "volunteer dental graduates undergoing orthodontic treatment, and whose orthodontic treatment plan required extraction of one or more maxillary premolar ... Teeth were extracted after one month of clinical service and examined for intracanal voids by micro-CT",
+   "where": "Eligibility criteria; Abstract",
+   "source": "s3",
+   "population": "Healthy young adults, straight premolar canals (curvature 20 degrees or less), no apical lesion",
+   "caveat": "Very small, premolars only.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c4",
+   "text": "With EndoSequence BC Sealer and a single matched cone, canals dried with one paper point for 5 seconds had 13.14% voids by volume; canals dried until a point came out completely dry had 2.26%.",
+   "number": "13.14 +/- 1.75% vs 2.26 +/- 0.36%",
+   "quote": "SC-ES-SD 2.26 ± 0.36 ... SC-ES-PD 13.14 ± 1.75 (Table 2). Post-hoc pairwise comparisons revealed that the SC-ES-PD group obtained significantly higher values than all other groups (p < 0.001). Voids Vol % = Total volume − Filling volume × 100/Total volume.",
+   "where": "Table 2; Methods",
+   "source": "s3",
+   "population": "6 teeth per group",
+   "caveat": "Voids are a share of the whole canal volume. AH Plus with lateral compaction after standard drying had 0.95%.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c5",
+   "text": "In the standard dryness groups of that trial the third paper point was always the last one.",
+   "number": "3",
+   "quote": "root canals of teeth assigned to the standard dryness groups were dried by inserting paper points of matching size to the WL till a paper point came out completely dry. In all samples, the 3rd paper point was the final paper point. In groups assigned to partial dryness, canals were dried with only one single matching-size paper point that was inserted to the WL for 5 s",
+   "where": "Methods, Root canal drying protocols",
+   "source": "s3",
+   "population": "Premolars prepared to F3 (size 30)",
+   "caveat": "Describes that trial. It is not a rule that three points are always enough.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c6",
+   "text": "Both bioceramic sealers reacted with water after either drying protocol.",
+   "number": "",
+   "quote": "Both tested dryness protocols allowed the hydration of HCSBS and the formation of hydration products, thus standard dryness is recommended to reduce the incidence of intracanal voids.",
+   "where": "Abstract, Conclusions",
+   "source": "s3",
+   "population": "Second phase, 24 more teeth, EndoSequence BC and CeraSeal",
+   "caveat": "Hydration products were seen at the interface; setting time was not measured. More hydration products formed with partial drying.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c7",
+   "text": "In one laboratory study, drying with ethanol gave an epoxy resin sealer a stronger bond than paper points did, and gave a bioceramic sealer a weaker one.",
+   "number": "",
+   "quote": "In the use of AH26 sealer, the mean PBS in drying with ethanol was significantly higher than all other methods (p < .05). ... In the use of Sure-Seal, the mean PBS in drying with a paper point was significantly higher than other methods (p < .05).",
+   "where": "Abstract, Results",
+   "source": "s4",
+   "population": "160 extracted mandibular premolars",
+   "caveat": "Laboratory bond strength. With MTA Fillapex and Endoseal MTA the drying method made no difference.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c8",
+   "text": "The AAE Treatment Standards say canals should in general be filled only when the canal can be dried.",
+   "number": "",
+   "quote": "In general, canals should only be filled when the canal can be dried.",
+   "where": "White paper, obturation section",
+   "source": "s5",
+   "population": "",
+   "caveat": "Professional standard, expert opinion. The ESE 2006 quality guidelines say the same.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c9",
+   "text": "Two reported cases of persistently wet canals had complex infection inside the apical root and on its outer surface.",
+   "number": "2 cases",
+   "quote": "This article describes 2 cases that showed persistent intracanal exudation (wet canal) even after several visits of antimicrobial endodontic treatment. ... Both cases showed complex bacterial infection in the apical root, affecting both the intraradicular space and the outer root surface.",
+   "where": "Abstract",
+   "source": "s6",
+   "population": "2 teeth with apical periodontitis",
+   "caveat": "Case reports. Other causes of a wet canal exist.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c10",
+   "text": "With Bio-C sealer the strongest laboratory bond was in slightly moist canals; with AH Plus it was in dried canals.",
+   "number": "",
+   "quote": "The AHP-filled roots had the highest bond strength when the canal was dried (P < .05). ... For BCS, the highest bond strength was found in the slightly moist canals (P < .05).",
+   "where": "Abstract, Results",
+   "source": "s7",
+   "population": "96 upper canine roots",
+   "caveat": "Laboratory bond strength.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": ""
+  },
+  {
+   "id": "c11",
+   "text": "In a micro-CT study of extracted premolars, drying until the last paper point was dry gave fewer voids with iRoot SP than two paper points or a wet canal.",
+   "number": "",
+   "quote": "paper point normal drying and ROEKO drying displayed the lowest voids in terms of volume, number and score (P < 0.05) after filling with iRoot SP single-cone technique",
+   "where": "Abstract, Results",
+   "source": "s8",
+   "population": "84 extracted single-rooted premolars",
+   "caveat": "Laboratory study.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": ""
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "short": "Nagas 2012, J Endod (lab)",
+   "full": "Nagas E, Uyanik MO, Eymirli A, et al. Dentin moisture conditions affect the adhesion of root canal sealers. J Endod 2012;38(2):240-4",
+   "design": "Laboratory",
+   "n": "80 canals",
+   "followup": "",
+   "pmid": "22244645",
+   "doi": "10.1016/j.joen.2011.09.027",
+   "url": ""
+  },
+  {
+   "id": "s2",
+   "short": "EndoSequence BC, instructions for use",
+   "full": "EndoSequence BC Sealer and BC Sealer HiFlow, Instructions for Use, Brasseler USA",
+   "design": "Manufacturer instructions",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "id": "s3",
+   "short": "Nawar 2024, Clin Oral Investig",
+   "full": "Nawar NN, Elashiry MM, El Banna A, Saber SM, Schafer E. Ex-vivo evaluation of clinically-set hydraulic sealers used with different canal dryness protocols and obturation techniques: a randomized clinical trial. Clin Oral Investig 2024;28",
+   "design": "Randomized, blinded trial in teeth due for extraction",
+   "n": "48 teeth in two phases",
+   "followup": "1 month",
+   "pmid": "39463194",
+   "doi": "10.1007/s00784-024-06006-5",
+   "url": ""
+  },
+  {
+   "id": "s4",
+   "short": "Sarrafan 2023, Clin Exp Dent Res (lab)",
+   "full": "Sarrafan A, Soleymani A, Bagheri Chenari T, Seyedmajidi S. Comparison of push-out bond strength of endodontic sealers after root canal drying with different techniques. Clin Exp Dent Res 2023;9(2)",
+   "design": "Laboratory",
+   "n": "160 premolars",
+   "followup": "",
+   "pmid": "36806655",
+   "doi": "10.1002/cre2.720",
+   "url": ""
+  },
+  {
+   "id": "s5",
+   "short": "AAE 2020, Treatment Standards",
+   "full": "American Association of Endodontists. AAE White Paper: Treatment Standards. Copyright 2020",
+   "design": "Professional white paper",
+   "n": "",
+   "followup": "",
+   "pmid": "",
+   "doi": "",
+   "url": "https://www.aae.org/specialty/wp-content/uploads/sites/2/2018/04/TreatmentStandards_WhitePaper_v1.pdf"
+  },
+  {
+   "id": "s6",
+   "short": "Ricucci 2016, J Endod",
+   "full": "Ricucci D, et al. Complex Apical Intraradicular Infection and Extraradicular Mineralized Biofilms as the Cause of Wet Canals and Treatment Failure: Report of 2 Cases. J Endod 2016",
+   "design": "Case reports",
+   "n": "2",
+   "followup": "",
+   "pmid": "26831049",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "id": "s7",
+   "short": "Pelozo 2023, J Endod (lab)",
+   "full": "Pelozo LL, et al. Canal Drying Protocols to Use with Calcium Silicate-based Sealer: Effect on Bond Strength and Adhesive Interface. J Endod 2023",
+   "design": "Laboratory",
+   "n": "96 roots",
+   "followup": "",
+   "pmid": "37516237",
+   "doi": "10.1016/j.joen.2023.07.015",
+   "url": ""
+  },
+  {
+   "id": "s8",
+   "short": "Yang 2025, Front Dent Med (lab)",
+   "full": "Yang et al. The effect of moisture conditions and canal morphologies on the filling quality of iRoot SP with single-cone technique in root canals: an ex-vivo study. Front Dent Med 2025",
+   "design": "Laboratory, micro-CT",
+   "n": "84 premolars",
+   "followup": "",
+   "pmid": "40051969",
+   "doi": "",
+   "url": ""
+  }
+ ],
+ "limits": [
+  "The void comparison had 6 teeth per group, one sealer, straight upper premolar canals and one month in the mouth.",
+  "Voids and bond strength are not healing. No trial linking canal dryness to healing was found.",
+  "Laboratory studies disagree on the best moisture for bioceramic sealers."
+ ],
+ "do_not_say": [
+  "Three paper points are always enough",
+  "A dry canal heals better",
+  "Bioceramic sealer needs a wet canal",
+  "Alcohol is harmful"
+ ]
+}

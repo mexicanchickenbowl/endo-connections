@@ -58,6 +58,19 @@ The rich layered backdrop is on for every video: gold relief behind the headline
 It picks one of six designs per zone from the video's number. `S.opts.backdrop=[header,middle,ground]` (each 0-5) chooses by hand, `S.opts.glowAt=[x,y]` moves the pool of light behind the subject,
 `S.opts.frame=false` drops the dark edge shapes (do that when your art runs edge to edge). So spend your effort on the stage, not on the header or the caption ground.
 The header ends in a crisp cut-paper edge near y 620 (y 480 under a one-line headline): art may run up underneath it.
-On now: richer `K.tooth`, `K.jaw`, `K.file`, `K.syringe`, `K.clock`, `K.calendar`, `K.balance`, `K.magnifier`, `K.pill` (same names, sizes and landmarks). At about 20:57 UTC come the final versions, more
-instruments, people and new close-ups (apex, canal wall with tubules, pulp tree, occlusal view, root section, sinus floor, bone block); their list will then be here. Read this section again
-if you are still working at that time. Draw the hero of your topic yourself with the tools above, or build on these.
+**All of these are on now** (options with their defaults; every one also takes `x,y,s,z`; moving parts sit in the returned `.parts` or on the returned object). Close-ups are about 900 wide at `s:1`
+and fill the stage. Look at one before you use it: `node kit2/render.js <your slug> --at t`. **Every option, part and landmark is in kit2/PARTS.md** (final versions, switched on 20:59 UTC: calmer jaw bone, narrower foramen, layered sealer puff, better people).
+
+Teeth and jaw, richer, same names, sizes and landmarks as before: `K.tooth{kind,pulp,cut,upper}` `K.jaw{pulp,neighbours,upper,gap,bone,middle}` (parts teeth, sockets, bone, gum, tooth).
+Close-ups of anatomy:
+- `K.apex{curve:.35,laterals:0,pulp:'pulp',fill:null,lesion:0,lesionKind:'granuloma'}` root tip in bone, foramen beside the tip; parts bone, root, canal, lesion, puff, fill
+- `K.canalWall{fluid:'sky',film:'cream',depth:.55,filmDepth:.3,open:true}` block of dentin seen from the canal: open tubules on top, tubules running down the broken face; parts wall, tags, film, plugs, fluid
+- `K.rootSection{canals:2,pulp}` root cut across, with isthmus; `K.occlusal{upper,canals,access:true}` chewing surface and orifices; `K.pulpTree{body:true,red:false}` pulp with body, vein, artery, nerve to wipe in
+- `K.boneBlock{w,h,cell:88,cortex:true,marrow:true}` spongy bone with real openings; `K.sinus{pulp,neighbours,swell:0}` upper molars under the sinus floor; `K.lesion{r:200,kind:'granuloma'|'cyst'|'abscess'}`
+Instruments (working tip at 0,0 pointing down; put them where they act): `K.file` `K.syringe` `K.paperPoint{len,wet:0,bent:0,size}` with `.soak(t,share,d)` `K.paperPoints` (cell pack) `K.gpCone{sealer:0}` with `.coat(t,share,d)`
+`K.mirror` `K.explorer` `K.handpiece{bur}` `K.ultrasonicTip` with `.buzz(t0,t1)` `K.needle{stop,bend}` with `.flow(t0,t1)` `K.sealerSyringe` `K.plugger{hot}` `K.vacuumTip` `K.apexLocator{reading}` with `.read(t,value,d)`
+`K.microscope{beam}` `K.clampDam{access,orifices}`
+Pictures and records: `K.scan{lesion,filled,healed}` periapical film, `K.cbct{lesion,filled}` slice on a screen (parts cross, lesion), `K.study` `K.film` `K.sign{text,sub}` `K.calendar` `K.clock` `K.hourglass` with `.run(t0,t1)`
+People and things: `K.person{role:'patient'|'dentist',skin,hair,hairColor,mood:'calm'|'pain',pose}` with `.mood` `.pose` `.nod` (waist at 0,0, head top y -590; skin light, tan, brown, deep; poses rest, cheek, open, point, down) `K.pillBottle{label,sub}` `K.icePack` `K.balance` `K.magnifier` `K.pill`
+
+They are a starting point, not the picture: combine them, crop them, light them, put your own detail and setting around them. The hero of your topic should be something only this video has.
