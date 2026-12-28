@@ -1,8 +1,8 @@
 node_modules
-out/stills
-out/voice
-out/*.mp4
-out/sheet.jpg
-out/strip.jpg
-out/at-*.jpg
-out/.*
+**/out/stills
+**/out/voice
+**/out/*.mp4
+**/out/sheet.jpg
+**/out/strip.jpg
+**/out/at-*.jpg
+**/out/.*
