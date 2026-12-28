@@ -103,5 +103,5 @@ Child of a group: `group.add(node)`; its x,y are then in the group's own coordin
 
 - `ART.md`: the picture rules, with the owner's notes. `REVIEW.md`: open and fixed picture problems per video. `PARTS.md`: every ready-made part of the kit.
 - `../POSTING.md`: posting order, captions and which videos are ready, written by `posting.py` from `status.json`.
-- **Hard words:** give a beat a `tts` line in `script.json` next to `say`. The voice reads `tts`, the captions show `say` (example: "tram-a-doll" for tramadol in 10). Only the changed line is recorded again.
+- **Hard words:** give a beat a `tts` line in `script.json` next to `say`. The voice reads `tts`, the captions show `say`. Examples: "tram-a-doll" for tramadol in 10, and the full name for the AAE, because every short spelling came out as "A-E". Only the changed line is recorded again.
 - **A finished file is only valid when the render ends without an error:** the frame count is checked at the end, because a helper process that runs out of memory used to leave a video that was too short.

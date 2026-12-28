@@ -22,8 +22,8 @@
   },
   {
    "id": "b2",
-   "say": "In 2002, a lab study predicted it would halve the strength of sheep teeth in about a year.",
-   "tts": "In two thousand two, a lab study predicted it would halve the strength of sheep teeth in about a year.",
+   "say": "In 2002, a lab study predicted it would cut the strength of sheep teeth in half in about a year.",
+   "tts": "In two thousand two, a lab study predicted it would cut the strength of sheep teeth in half in about a year.",
    "headline": "Half gone in a year?",
    "visual": "Camera pulls back and the hourglass slides right to x 780. On 'sheep' a cream paper sheep's head leans in from the left edge. A gold strength block (240 wide, 400 tall, baseline y 1312) stands between them. The block is up from the start of the beat; on 'halve' it folds down along its exact midline to 200 tall, and the missing top half stays as a dashed outline because this is a prediction. No force values.",
    "number": "½",
