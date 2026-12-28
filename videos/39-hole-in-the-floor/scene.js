@@ -2,7 +2,7 @@
 // Red grains = disease and leakage. Pale plug = the repair. Gold frame = time (14 year marks on the right post).
 module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const B=S.B,at=S.at.bind(S),CX=540,CY=964;
- S.world('house');S.dust({n:9,color:'tan'});
+ S.world('house');{const k=S.nodes.length;S.dust({n:10,color:'tan'});S.nodes.slice(k).forEach(q=>q.o.order=-60)} // specks stay behind the art
  S.headline('b1',{text:'Through the floor.\nTooth lost?',sub:'What repair studies found, out to 14 years'});
 
  // ---------- outlines, origin at the middle of the chamber floor (the neck of the hourglass) ----------
@@ -41,10 +41,11 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   p.bone=add(S.paper(BONE,{color:'bone',to:mix('bone','marrow',.4),lift:6,thick:4,rough:.8,paint:spots(4,190,600,310,-300,30)}));
   p.pdl=add(S.paper([G.offset(G.svg(OUT),7)[0].map(([a,b])=>[a,Math.max(b,28)])],{color:'pdl',lift:0,thick:0,rim:0,rough:.5,shadow:0}));
   p.hollow=add(S.paper(HOL,{color:'#3a1518',to:'#1f0c12',lift:0,thick:0,rim:-1.4,shadow:0,rough:2.2,px:0,py:44}));
-  p.pile=add(pileDyn(st,1,9.5));
+  p.alarm=add(S.glow({x:0,y:150,r:190,color:'#ff3a30',a:0}));p.pile=add(pileDyn(st,1,9.5));
   const nb=spots(9,90,250,220,-125,40,.8);
   p.newL=add(S.paper('M4 36 L4 262 C-40 262 -84 256 -122 240 C-130 206 -126 172 -108 126 C-90 84 -52 42 4 36Z',{color:'#f3dfb0',to:'#e6c88f',lift:2,thick:0,rim:.35,rough:1.2,paint:nb}));
   p.newR=add(S.paper('M-4 36 L-4 262 C40 262 84 256 122 240 C130 206 126 172 108 126 C90 84 52 42 -4 36Z',{color:'#f3dfb0',to:'#e6c88f',lift:2,thick:0,rim:.35,rough:1.2,paint:nb}));
+  p.newF=add(S.paper('M0 34 C54 38 92 84 109 126 C127 172 131 206 122 241 C70 268 -70 268 -122 241 C-131 206 -127 172 -109 126 C-92 84 -54 38 0 34Z',{color:'#f3dfb0',to:'#e6c88f',lift:0,thick:0,rim:.35,shadow:0,rough:1.2,paint:nb}));p.newF.set(-1,{a:0});
   p.pocket=add(S.paper('M-112 -84 L-204 -60 C-202 -10 -214 30 -196 96 C-186 118 -178 100 -174 70 C-160 20 -122 -10 -112 -84Z',{color:'#3a1518',to:'#1f0c12',lift:0,thick:0,rim:-1,shadow:0,a:0}));
   p.gumL=add(S.paper(GUML,{color:'gum',to:mix('gum','pulp',.3),lift:7,thick:4,px:-216,py:52}));p.gumR=add(S.paper(GUMR,{color:'gum',to:mix('gum','pulp',.3),lift:7,thick:4,px:216,py:52}));
   p.outer=add(S.paper(OUT,{color:'enamel',to:mix('enamel','dentin',.25),lift:14,thick:4,paint:rootTint(1)}));
@@ -69,7 +70,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   const plate=(y,d)=>{const q=S.group({y});q.add(S.paper(G.rrect(-352,d<0?6:-22,704,16,6),{color:'#c98a24',to:'#9c6317',lift:6,thick:2,rough:.3}),S.paper(G.rrect(-376,d<0?-28:-10,752,36,13),{color:'#f5c852',to:'#d3922a',lift:16,thick:5,rough:.4}));g.add(q);return q};
   p.top=plate(-300,-1);p.bot=plate(328,1);
   st.set(-1,{level:.8,pile:0,flow:0,lx:0,jw:13,rev:0,lit:0});p.newL.set(-1,{a:0,x:-100});p.newR.set(-1,{a:0,x:100});p.plug.set(-1,{a:0});
-  p.halves=(t,open,d=.5)=>{if(open){p.newL.to(t,{x:-104},d,'io').to(t+d*.7,{a:0},d*.3);p.newR.to(t,{x:104},d,'io').to(t+d*.7,{a:0},d*.3)}else{p.newL.set(t,{x:-104,a:1}).to(t,{x:0},d,'soft');p.newR.set(t,{x:104,a:1}).to(t,{x:0},d,'soft')}};
+  p.halves=(t,open,d=.5)=>{if(open){p.newF.to(t,{a:0},.1);p.newL.to(t,{x:-104},d,'io').to(t+d*.7,{a:0},d*.3);p.newR.to(t,{x:104},d,'io').to(t+d*.7,{a:0},d*.3)}else{p.newL.set(t,{x:-104,a:1}).to(t,{x:0},d,'soft');p.newR.set(t,{x:104,a:1}).to(t,{x:0},d,'soft');p.newF.to(t+d*.7,{a:1},.3)}};
   p.casing=[p.glass,p.bone,p.pdl,p.gumL,p.gumR,p.glint,p.postL,p.postR,p.marks,p.top,p.bot];
   return p};
  const NY=n=>288-(n-1)*42.6; // year mark n, bottom to top
@@ -90,7 +91,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  A.hole.set(-1,{a:0}).to(thr,{a:1},.05);A.hollow.set(-1,{s:0}).to(thr+.04,{s:.84},.3,'soft').to(flo+.2,{s:1},1.2,'io');
  A.g.to(thr,{rot:3.2,y:'+=12'},.1,'out').to(thr+.1,{rot:0,y:CY},.6,'spring');S.sfx(thr,'thud',.9);S.sfx(thr+.05,'tear',.6);
  for(const[i,[w,x,r]]of[[22,-34,-160],[16,30,130],[12,4,220]].entries()){const q=S.paper(G.poly([[-w,-8],[-w*.2,-14],[w,-5],[w*.6,10],[-w*.5,12]]),{x:0,y:40,color:'dentin',to:'marrow',lift:8,thick:3,rough:1});A.front.add(q);q.show(thr+.02).to(thr+.02,{y:194-i*7,rot:r},.42,'in').to(thr+.02,{x},.42,'out').to(flo+.5,{a:0},.3)}
- st.to(thr+.12,{flow:.95},.12).to(thr+.1,{level:.42},B.b1.t1-thr+.4,'lin').to(flo+.05,{pile:.5},B.b1.t1-flo+.3,'sine');S.sfx(flo,'drop',.6);
+ st.set(-.9,{cut:36}).to(flo+.3,{cut:0},.9,'io').to(thr+.12,{flow:.95},.12).to(thr+.1,{level:.42},B.b1.t1-thr+.4,'lin').to(flo+.05,{pile:.5},B.b1.t1-flo+.3,'sine');S.sfx(flo,'drop',.6);
  // forceps beaks: extraction is waiting at the edge of the stage
  const beak=d=>{const g=S.group({x:CX+d*560,y:880,z:50}),m=q=>G.tf(G.svg(q),{sx:-d,sy:1});
   g.add(S.paper(m('M4 40 C2 8 -18 -30 -62 -52 C-118 -80 -196 -66 -276 -84 C-360 -102 -450 -148 -560 -160 L-560 -30 C-470 -22 -400 -6 -318 2 C-240 10 -180 -10 -128 4 C-92 14 -62 34 -40 62 C-28 78 6 70 4 40Z'),{color:'#e6ecf3',to:'#7f8fa8',lift:26,thick:7,rough:.4,px:0,py:0}),
@@ -172,7 +173,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  A.crack.to(sA+.1,{reveal:.6},sB-sA,'io').to(sC,{reveal:1},.4);S.sfx(sA+.2,'tear',.4);
  A.halves(sB-.42,true,.46);
  st.set(sB-.3,{lx:22,jw:3}).to(sB-.3,{flow:.12},.1).to(sB,{pile:.06},.28,'out').to(sC-.45,{flow:.32,jw:5},.2).to(sC,{pile:.3},.4,'out').to(dis-.1,{flow:.8,jw:7},.25).to(n62-.3,{pile:.62},.5,'io').to(n62+.4,{flow:.3},.5);
- A.plug.to(dis-.1,{rot:-7,x:-4},.3,'back');S.sfx(dis-.05,'tear',.7);S.sfx(n62-.1,'thud',.8);
+ A.plug.to(dis-.1,{rot:-7,x:-4},.3,'back');S.sfx(dis-.05,'tear',.7);A.alarm.to(dis-.05,{a:.55},.25,'out').to(dis+.25,{a:.12},.5,'sine').to(dis+.8,{a:.5},.3,'out').to(dis+1.1,{a:.12},.4,'sine').to(n62-.1,{a:.7},.2,'out').to(n62+.3,{a:0},.9,'sine');S.sfx(n62-.1,'thud',.8);
  const RX=802,mk=(n,v,s,t)=>{const y=CY+NY(n)*FS,g=S.group({x:RX,y,z:30});g.add(S.dyn((c,tt)=>{const p=E.out(clamp((tt-t)/.3));c.strokeStyle='#f4c14e';c.lineWidth=4;c.lineCap='round';c.beginPath();c.moveTo(-26,0);c.lineTo(-26+22*p,0);c.stroke()}),S.text(v,{size:74,color:'enamel',x:10,y:0,align:'left'}),S.text(s,{size:36,weight:600,ls:-.01,color:'enamel',x:12,y:58,align:'left',lift:4}));g.from(t,{x:'+=60',a:0},.4,'soft').exit(B.b6.t0-.3,{x:'+=320'},.3);return g};
  mk(5,'6%','at 5 years',sB-.02);mk(10,'30%','at 10 years',sC-.02);
  const g62=S.group({x:RX,y:CY+NY(14)*FS,z:32});{const a=S.text('62%',{size:116,color:'yellow',x:10,y:6,align:'left'}),l=[['by 14 years',84],['disease again,',496],['not tooth loss',539]].map(([q,y])=>S.text(q,{size:38,weight:y>100?700:600,ls:-.01,color:y>100?'yellow':'enamel',x:10,y,align:'left',lift:4}));g62.add(a,...l);a.from(n62-.1,{s:.3,a:0},.45,'back');l.forEach((q,i)=>q.from(n62+.25+i*.14,{x:'+=30',a:0},.3,'soft'));g62.exit(B.b6.t0-.3,{x:'+=320'},.3)}
@@ -227,7 +228,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const rod=(w,h=620)=>S.group({}).add(S.paper(`M${-w} 0 L${w} 0 L${w*.72} -120 L${w*.8} -${h} L${-w*.8} -${h} L${-w*.72} -120Z`,{color:'#e6ecf3',to:'#8c9bb2',lift:24,thick:6,rough:.3,px:0,py:0,paint:c=>{c.fillStyle='rgba(255,255,255,.55)';c.fillRect(-w*.42,-h,w*.22,h-14);c.fillStyle='rgba(50,66,96,.32)';for(const y of[-150,-172,-194])c.fillRect(-w,y,w*2,8)}}));
  const cot=S.group({x:0,y:-60}),ro1=rod(38);ro1.k.y=undefined;delete ro1.k.y;ro1.set(-1,{y:-70});
  const puff=S.paper(G.blob(0,0,104,92,{seed:6,amp:.09,lobes:7}),{color:'#fffdf6',to:'#e4dccb',lift:14,thick:5,rough:3,px:0,py:0,paint:c=>{const r=rng(4);c.lineCap='round';for(let i=0;i<46;i++){const a=r()*6.283,q=r()*78;c.strokeStyle=i%2?'rgba(170,158,134,.4)':'rgba(255,255,255,.95)';c.lineWidth=3.5;c.beginPath();c.arc(Math.cos(a)*q,Math.sin(a)*q,12+r()*24,a,a+1.4+r());c.stroke()}}});
- const stain=S.paper('M-78 40 C-60 24 -34 46 0 34 C36 24 60 44 80 34 C74 70 38 92 0 92 C-40 92 -72 72 -78 40Z',{color:'#dd5257',to:'#b8343c',lift:0,thick:0,rim:0,shadow:0,rough:4,px:0,py:92});
+ const stain=S.paper('M-99 14 C-84 -8 -70 26 -50 8 C-36 -6 -22 34 -2 18 C14 2 30 38 52 12 C70 -10 84 20 100 2 C102 52 62 91 0 92 C-60 91 -98 56 -99 14Z',{color:'#dd5257',to:'#b8343c',lift:0,thick:0,rim:0,shadow:0,rough:4,px:0,py:92});
  cot.add(ro1,puff,stain);m(cot);stain.set(-1,{a:0,sy:.15}).to(ble-.02,{a:1},.08).to(ble-.02,{sy:1},.6,'out');
  cot.show(sto-.2).set(sto-.21,{y:-560}).to(sto-.2,{y:-190},.45,'soft').to(ble-.22,{y:-18},.3,'io').to(ble+.1,{y:-6},.14,'out').to(ble+.26,{y:-16},.2,'sine').to(sea-.2,{y:-640},.36,'in');cot.t1=sea+.2;puff.to(ble-.1,{sx:.86,sy:1.12},.2,'out');stain.to(ble-.1,{sx:.86},.2,'out');
  sm.to(ble-.05,{flow:0},.12);S.sfx(sto-.1,'whoosh',.4);S.sfx(ble,'thud',.5);
@@ -238,7 +239,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  mt.set(-1,{wipe:0}).to(m1+.16,{wipe:.4},.18,'out').to(m2+.16,{wipe:.74},.18,'out').to(m3+.2,{wipe:1},.16,'out');
  [[m1,40],[m2,-60],[m3,-140]].forEach(([u,y],i)=>{const q=S.paper(G.blob(0,0,56,40,{seed:i+11,amp:.16}),{x:(i-1)*10,y:-330,color:'#fbf7ec',to:'#cfd3da',lift:14,thick:5,rough:2.4,px:0,py:0,paint:mtaPaint(2,i+3)});m(q);q.show(u-.16).to(u-.16,{y,rot:40},.32,'in');q.t1=u+.2;S.sfx(u+.14,'tap',.6)});
  p2.show(m1-.1).set(m1-.11,{y:-620}).to(m1+.02,{y:28},.2,'in').to(m1+.24,{y:-300},.2,'out').to(m2+.02,{y:-68},.2,'in').to(m2+.24,{y:-330},.2,'out').to(m3+.04,{y:-124},.2,'in').to(m3+.24,{y:-132},.1,'out').to(m3+.34,{y:-124},.14,'in').to(m3+.62,{y:-700},.35,'in');p2.t1=m3+1;
- const ml=S.text('MTA',{size:62,x:0,y:36,color:'navy',lift:2,thick:0,rim:0});m(ml);ml.from(m3+.26,{s:.4,a:0},.35,'back');S.sfx(m3+.28,'pop',.5);m(p2);
+ const ml=S.text('MTA',{size:76,x:0,y:34,color:'navy',lift:2,thick:0,rim:0});m(ml);ml.from(m3+.26,{s:.4,a:0},.35,'back');S.sfx(m3+.28,'pop',.5);m(p2);
  pit.to(m3,{s:.94},.4);
 
  // ========== b8: what the case for speed is standing on ==========
@@ -258,7 +259,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  T8(at('b8','but'),-1.3,.4,'sine');T8(at('b8','case'),1.2,.5,'sine');T8(spe-.05,3.4,.5,'back');S.sfx(spe,'slide',.5);
  // dog studies carry the weight
  const DOG='M122 -58 C126 -50 122 -40 108 -38 C98 -34 88 -30 80 -30 C74 -18 70 -4 66 10 C62 24 58 30 56 44 C54 60 56 74 58 84 C62 88 66 92 64 96 L38 96 C36 80 36 62 34 44 C32 36 28 32 20 30 C-6 32 -30 30 -48 22 C-54 34 -66 40 -68 50 C-68 64 -64 76 -62 86 C-58 90 -56 94 -58 96 L-84 96 C-86 80 -90 66 -92 52 C-94 36 -98 20 -98 2 C-100 -8 -98 -18 -94 -24 C-106 -36 -118 -56 -120 -80 C-120 -88 -112 -90 -110 -82 C-106 -62 -96 -46 -82 -38 C-50 -44 -10 -42 24 -44 C36 -50 42 -62 46 -72 C44 -82 48 -92 58 -92 C64 -98 76 -98 84 -92 C92 -86 94 -78 96 -72 C104 -70 116 -68 122 -58Z';
- const db=S.group({x:PX,y:1322,z:-5});db.add(S.paper(G.rrect(-128,-202,256,202,12),{color:'cream',to:'#d9c69b',lift:16,thick:7}),S.paper(G.tf(G.svg('M40 30 L22 28 C26 50 20 70 14 84 L10 96 L32 96 C38 80 44 60 48 40Z'),{s:.86,x:-2,y:-118}),{color:'#54381f',lift:2,thick:0,rim:0}),S.paper(G.tf(G.svg('M-52 24 C-50 44 -44 60 -44 80 L-46 96 L-24 96 C-22 76 -26 56 -30 26Z'),{s:.86,x:-2,y:-118}),{color:'#54381f',lift:2,thick:0,rim:0}),S.paper(G.tf(G.svg(DOG),{s:.86,x:-2,y:-118}),{color:'#8b5a2b',to:'#6e431d',lift:5,thick:3,rough:.7,paint:c=>{c.fillStyle='#4a2d12';c.beginPath();c.ellipse(-2+.86*56,-118-.86*66,10,21,.35,0,7);c.fill();c.fillStyle='#fff6e0';c.beginPath();c.arc(-2+.86*88,-118-.86*70,3.4,0,7);c.fill();c.fillStyle='#231405';c.beginPath();c.arc(-2+.86*119,-118-.86*55,6,0,7);c.fill()}}));
+ const db=S.group({x:PX,y:1322,z:-5});db.add(S.paper(G.rrect(-128,-202,256,202,12),{color:'cream',to:'#d9c69b',lift:16,thick:7}),S.paper(G.tf(G.svg('M40 30 L22 28 C26 50 20 70 14 84 L10 96 L32 96 C38 80 44 60 48 40Z'),{s:.76,x:-6,y:-102}),{color:'#54381f',lift:2,thick:0,rim:0}),S.paper(G.tf(G.svg('M-52 24 C-50 44 -44 60 -44 80 L-46 96 L-24 96 C-22 76 -26 56 -30 26Z'),{s:.76,x:-6,y:-102}),{color:'#54381f',lift:2,thick:0,rim:0}),S.paper(G.tf(G.svg(DOG),{s:.76,x:-6,y:-102}),{color:'#8b5a2b',to:'#6e431d',lift:5,thick:3,rough:.7,paint:c=>{c.fillStyle='#4a2d12';c.beginPath();c.ellipse(-6+.76*56,-102-.76*66,9,19,.35,0,7);c.fill();c.fillStyle='#fff6e0';c.beginPath();c.arc(-6+.76*88,-102-.76*70,3.2,0,7);c.fill();c.fillStyle='#231405';c.beginPath();c.arc(-6+.76*119,-102-.76*55,5.4,0,7);c.fill()}}));
  db.from(dog-.24,{y:'+=260'},.42,'soft').sfx(dog-.02,'thud',.8);T8(dog-.08,0,.4,'back');
  // human trials: only an outline
  const hb=S.dyn((c,t)=>{const p=clamp((t-(hum-.15))/.55);if(p<=0)return;c.strokeStyle='#f6efdd';c.lineWidth=5;c.lineCap='round';c.setLineDash([16,15]);c.globalAlpha*=p;c.beginPath();c.roundRect(-128,-184,256,186,12);c.stroke();c.setLineDash([11,11]);c.lineWidth=4.5;c.beginPath();c.arc(0,-128,23,0,7);c.stroke();c.beginPath();c.moveTo(-56,-44);c.bezierCurveTo(-56,-80,-36,-96,0,-96);c.bezierCurveTo(36,-96,56,-80,56,-44);c.closePath();c.stroke()},{x:862,y:1322,z:-7});
@@ -276,5 +277,5 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  A.g.to(chk-.12,{rot:360},1.15,'io').to(chk-.12,{s:.84},.5,'io').to(chk+.45,{s:1},.6,'back');S.sfx(chk-.05,'whoosh',.8);S.sfx(chk+1,'thud',.7);
  const ny=Math.max(y9-.05,chk+.75);st.to(ny,{lit:14},.95,'lin');for(let k=0;k<7;k++)S.sfx(ny+k*.135,'tick',.5);
 
- S.coverAt=los-.62;S.coverCam={s:1.12,x:0,y:40};
+ S.coverAt=los+.42;S.coverCam={s:1.12,x:0,y:40};
 };

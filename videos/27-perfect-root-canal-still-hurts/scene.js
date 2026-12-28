@@ -321,7 +321,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng})=>{
   const block=(x,t)=>{const w=300,h=250,g=S.group({x,y:1244,order:28}),d=S.dyn((c,t)=>{c.setLineDash([22,16]);c.lineWidth=7;c.lineCap='round';c.strokeStyle='rgba(8,12,28,.5)';c.beginPath();c.roundRect(-w/2,-h+4,w,h,18);c.stroke();c.strokeStyle=PAL.cream;c.beginPath();c.roundRect(-w/2,-h,w,h,18);c.stroke();c.setLineDash([])});g.add(d);g.from(t,{y:'-=420',a:0},.5,'bounce').sfx(t+.18,'tap',.6);g.exit(end,{a:0},.25);return g};
   const tte=A('b9','tested');block(198,tte-.05);block(882,tte+.12);
   const tg=(s,x,t)=>{const n=S.tag(s,{x,y:1284,size:40,color:'cream',order:32});n.from(t,{s:.5,a:0},.35,'back');n.exit(end,{a:0},.25)};tg('Retreat',198,tr+.15);tg('Wait',882,tw+.12);
-  const f=K.file(S,{x:308,y:952,s:.46,rot:-68});f.o.order=33;f.from(tr-.05,{x:'-=460',y:'-=60'},.5,'soft').sfx(tr-.05,'slide',.5);f.exit(end,{a:0},.25);
+  const f=K.file(S,{x:322,y:966,s:.46,rot:-89});f.o.order=33;f.from(tr-.05,{x:'-=460',y:'-=60'},.5,'soft').sfx(tr-.05,'slide',.5);f.exit(end,{a:0},.25);
   const cl=K.calendar(S,{x:882,y:900,s:.33,label:'?',sub:'MONTHS'});cl.o.order=33;cl.from(tw-.1,{x:'+=420'},.5,'soft').sfx(tw-.1,'slide',.5);cl.exit(end,{a:0},.25);
   // the needle swings from one to the other and never settles
   needle.to(tn,{rot:1440-90},.5,'io');let t=tn+.5,k=0;for(;t<end-.1;k++){const d=.62+k*.08;needle.to(t,{rot:1440+(k%2?-90:90)*(1-k*.05)},d,'sine');t+=d}

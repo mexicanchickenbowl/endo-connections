@@ -223,12 +223,12 @@ for(const g of alarm)g.set(-1,{a:0}).to(t7.link-.08,{a:.35},.3,'out').to(t7.ser-
 const b8=B.b8.t0,t8={numb:at('b8','numbness'),out:at('b8','outlasts'),an:at('b8','anesthetic,'),ref:at('b8','refer'),day:at('b8','day.'),one:at('b8','one'),ser:at('b8','series,'),five:at('b8','five'),op:at('b8','operated'),wi:at('b8','within'),h48:at('b8','48'),ful:at('b8','fully'),rec:at('b8','recovered.')};
 const tb=b8-.2;S.cam.to(tb-.1,{s:1,x:0,y:0},.7,'io');for(const q of[...alarm,...spots])q.exit(tb-.12,{a:0},.2);up.to(tb-.05,{y:'-=900'},.5,'in');up.t1=tb+.45;jaw.to(tb-.05,{y:'+=800'},.5,'in');jaw.t1=tb+.45;
 const SK='#c98f68',SK2='#a76c49',FX=452,FY=962,FS=1.09,face=S.group({x:FX,y:FY,s:FS,z:-6});face.set(-1,{numb:0,heal:0});
-const jawLine=G.svg('M-338 -400 C-342 -210 -334 -70 -296 62 C-250 196 -150 312 0 316 C150 312 250 196 296 62 C334 -70 342 -210 338 -400Z')[0];
+const jawLine=G.svg('M-330 -600 C-338 -520 -339 -440 -338 -400 C-342 -210 -334 -70 -296 62 C-250 196 -150 312 0 316 C150 312 250 196 296 62 C334 -70 342 -210 338 -400 C339 -440 338 -520 330 -600Z')[0];
 const FORA=[-122,118],WINP=G.smooth([[-300,-92],[-206,-118],[-116,-64],[-74,40],[-84,150],[-150,196],[-226,132],[-276,30]])[0];
 {const neck=S.dyn(c=>{const g=c.createLinearGradient(0,250,0,436);g.addColorStop(0,mix(SK2,'night',.3));g.addColorStop(1,'rgba(74,48,42,0)');poly(c,[[-186,150],[186,150],[206,300],[232,440],[-232,440],[-206,300]]);c.fillStyle=g;c.fill()}),ears=P(G.add(G.ellipse(-346,-270,34,70),G.ellipse(346,-270,34,70)),{color:SK2,to:mix(SK2,'night',.15),lift:10}),
  head=P([jawLine],{color:SK,to:SK2,lift:24,thick:7,paint:c=>{const q=(x,y,r,a,w)=>{const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${w},${a})`);g.addColorStop(1,`rgba(${w},0)`);c.fillStyle=g;c.fillRect(-500,-500,1000,1000)};q(0,150,150,.26,'255,214,176');q(-210,-150,170,.2,'226,120,92');q(210,-150,170,.2,'226,120,92');
    c.lineCap='round';c.strokeStyle='rgba(96,48,28,.5)';c.lineWidth=7;c.beginPath();c.moveTo(-60,42);c.quadraticCurveTo(0,68,60,42);c.stroke();c.lineWidth=5;c.strokeStyle='rgba(96,48,28,.26)';c.beginPath();c.moveTo(-16,-196);c.quadraticCurveTo(-13,-166,-20,-148);c.moveTo(16,-196);c.quadraticCurveTo(13,-166,20,-148);c.stroke();c.beginPath();c.moveTo(-112,-214);c.quadraticCurveTo(-160,-156,-166,-96);c.moveTo(112,-214);c.quadraticCurveTo(160,-156,166,-96);c.stroke()}}),
- nose=P('M-34 -380 C-40 -300 -56 -276 -72 -246 C-84 -216 -52 -204 -34 -216 C-18 -200 18 -200 34 -216 C52 -204 84 -216 72 -246 C56 -276 40 -300 34 -380Z',{color:mix(SK,'white',.1),to:SK2,lift:9,thick:3,paint:c=>{c.fillStyle='rgba(70,30,20,.62)';for(const s of[-1,1]){c.beginPath();c.ellipse(s*36,-222,15,8,s*-.3,0,7);c.fill()}}}),
+ nose=P('M-30 -580 C-34 -500 -34 -440 -36 -380 C-40 -300 -56 -276 -72 -246 C-84 -216 -52 -204 -34 -216 C-18 -200 18 -200 34 -216 C52 -204 84 -216 72 -246 C56 -276 40 -300 36 -380 C34 -440 34 -500 30 -580Z',{color:mix(SK,'white',.1),to:SK2,lift:9,thick:3,paint:c=>{c.fillStyle='rgba(70,30,20,.62)';for(const s of[-1,1]){c.beginPath();c.ellipse(s*36,-222,15,8,s*-.3,0,7);c.fill()}}}),
  ul=P('M-136 -92 C-98 -116 -46 -152 -20 -146 C-10 -143 -5 -136 0 -136 C5 -136 10 -143 20 -146 C46 -152 98 -116 136 -92 C92 -84 42 -88 0 -82 C-42 -88 -92 -84 -136 -92Z',{color:'#ad5f55',to:'#944c46',lift:6,thick:3}),
  ll=P('M-134 -90 C-88 -76 -42 -80 0 -76 C42 -80 88 -76 134 -90 C106 -28 54 -4 0 -4 C-54 -4 -106 -28 -134 -90Z',{color:'#c37a6b',to:'#a55c52',lift:8,thick:4,paint:c=>{c.fillStyle='rgba(255,220,210,.26)';c.beginPath();c.ellipse(0,-50,66,11,0,0,7);c.fill()}});
  // window in the skin: bone, canal, nerve, root tip
@@ -268,13 +268,13 @@ const PS=.4,five=ppl(5,92,460,t8.five-.12,PS),later=ppl(6,592,996,t8.op-.05,PS*.
 const lit=t8.ful-.05;five.forEach((p,i)=>{const q=p.mk(GOLD);q.k.z=[{t:-1e9,d:0,a:22,b:22,e:E.lin}];q.from(lit+i*.11,{s:PS*.4},.35,'back');S.sfx(lit+i*.11,'tick',.35)});
 // the face stands over the later-surgery group, so it stays numb
 face.to(t8.h48+.1,{numb:1.24},.25,'out').to(t8.h48+.35,{numb:1.12},.5,'sine');
-const big=(s,x,c,t)=>S.text(s,{x,y:1192,size:98,color:c,z:30,lift:8}).from(t,{a:0,y:'+=28'},.35,'out'),sm=(s,x,t,y=1306)=>S.text(s,{x,y,size:37,color:'enamel',weight:600,z:30,lift:5}).from(t,{a:0,y:'+=18'},.35,'out');
-const n8=[big('5 of 5',276,'yellow',t8.five+.25),sm('fully recovered',276,t8.ful,1262),sm('surgery within 48 h',276,t8.op-.05),big('0 of 6',794,'steel',t8.h48+.1),sm('fully recovered',794,t8.ful+.1,1262),sm('surgery later',794,t8.op+.25)];
+const big=(s,x,c,t)=>S.text(s,{x,y:1186,size:98,color:c,z:30,lift:8}).from(t,{a:0,y:'+=28'},.35,'out'),sm=(s,x,t,y=1293)=>S.text(s,{x,y,size:37,color:'enamel',weight:600,z:30,lift:5}).from(t,{a:0,y:'+=18'},.35,'out');
+const n8=[big('5 of 5',276,'yellow',t8.five+.25),sm('fully recovered',276,t8.ful,1251),sm('surgery within 48 h',276,t8.op-.05),big('0 of 6',794,'steel',t8.h48+.1),sm('fully recovered',794,t8.ful+.1,1251),sm('surgery later',794,t8.op+.25)];
 
 // ================= b9: take-home =================
 const b9=B.b9.t0,t9={aim:at('b9','aim'),puff:at('b9','puff.'),get:at('b9','get'),chk:at('b9','check'),land:at('b9','landed,'),fol:at('b9','follow'),heal:at('b9','healing.')},tn=b9-.22,ZX=330,ZY=930;
-for(const q of[...n8,face,dial])q.exit(tn-.12,{a:0,y:'+=40'},.2);
-S.nodes.filter(n=>n.shape&&n.k.y&&n.k.y[0].b===1080).forEach(n=>n.exit(tn-.12,{a:0},.2));
+for(const q of[...n8,face,dial])q.exit(tn-.15,{a:0,y:'+=40'},.17);
+S.nodes.filter(n=>n.shape&&n.k.y&&n.k.y[0].b===1080).forEach(n=>n.exit(tn-.15,{a:0},.17));
 // close-up in bone: same root, same place as in the badge
 const deep=S.group({x:0,y:0,z:-20});{const r=rng(21),holes=[];for(let i=0;i<150;i++)holes.push([r()*1500-200,560+r()*860,16+r()*30,12+r()*22,r()*3,r()]);
  deep.add(S.paper(G.rect(-220,520,1520,960),{color:'#e8ca94',to:'#c9a263',lift:10,thick:0,res:1,paint:c=>{for(const[x,y,a,b,q,k]of holes){c.fillStyle='rgba(120,78,38,.55)';c.beginPath();c.ellipse(x,y,a,b,q,0,7);c.fill();c.fillStyle=k>.5?'#a8743f':'#9a6838';c.beginPath();c.ellipse(x+3,y+4,a*.86,b*.82,q,0,7);c.fill()}}}));

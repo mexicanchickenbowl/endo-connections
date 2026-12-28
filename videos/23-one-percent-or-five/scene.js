@@ -20,6 +20,8 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   n.inner=[];n.put=(...q)=>{for(const k of q.flat())n.inner.push(take(k));return n};return n.put(kids)};
  // the part of a shape on one side of a vertical cut
  const cutX=(shape,x0,d)=>(typeof shape==='string'?G.svg(shape):shape).map(p=>{const o=[],n=p.length,inn=q=>d<0?q[0]<=x0:q[0]>=x0;for(let i=0;i<n;i++){const a=p[i],b=p[(i+1)%n],A=inn(a),C=inn(b);if(A)o.push(a);if(A!==C)o.push([x0,a[1]+(b[1]-a[1])*(x0-a[0])/(b[0]-a[0])])}return o}).filter(p=>p.length>2);
+ // the part of a shape above (d<0) or below (d>0) a level line
+ const cutY=(s,y0,d)=>{const sw=q=>q.map(p=>p.map(([x,y])=>[y,x]));return sw(cutX(sw(s),y0,d))};
  // coin flip between two faces
  const flip=(a,b,t,d=.56,dir=1)=>{if(a){for(const n of[a].flat()){n.to(t,{flip:88*dir},d/2,'in');n.t1=t+d/2}}if(b)b.from(t+d/2,{flip:-88*dir},d/2,'out');S.sfx(t+d*.3,'flip',.5)};
  const outline=(c,p)=>{c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath()};
@@ -68,22 +70,23 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   g.add(S.dyn((c,t)=>{const q=rng(11+i*7);for(let k=0;k<15;k++){const x=s.d*(60+q()*300),sp=46+q()*60,r0=4+q()*9,y=330-((t*sp+q()*660)%660);if(x*x+y*y>345*345)continue;c.globalAlpha=clamp((330-y)/90)*clamp((y+330)/90)*.75;c.strokeStyle='#fffdf0';c.lineWidth=3;c.beginPath();c.arc(x+6*Math.sin(t*1.8+k),y,r0,0,7);c.stroke();c.beginPath();c.arc(x+6*Math.sin(t*1.8+k),y,r0*.6,-2.6,-1.4);c.stroke()}}));
   g.num=S.text(i?'5%':'1%',{x:s.d*253,y:-58,size:142,color:'navy',lift:7,thick:3});g.add(g.num);
   const T=molar({y:HY-DY,s:HS,lift:20,cut:s.d}),L=lesion(i?117:-105,342,64);T.add(L);T.kids.unshift(T.kids.pop());
-  g.fill=S.paper(cutX(wetIn,5,s.d),{color:s.c,to:mix(s.c,s.c2,.7),lift:0,thick:0,rim:-.8,rough:.3,dir:'down'});T.add(g.fill);
+  // fluid runs down the canal first, then the level comes up in the access
+  const wh=cutX(wetIn,5,s.d);g.fill=S.paper(cutY(wh,-126,1),{color:s.c,to:mix(s.c,s.c2,.7),lift:0,thick:0,rim:-.8,rough:.3,dir:'down'});g.lvl=S.paper(cutY(cutY(wh,-120,-1),-172,1),{color:mix(s.c,'#ffffff',.3),to:s.c,lift:0,thick:0,rim:.6,rough:.3,dir:'up'});T.add(g.lvl,g.fill);
   g.add(T);g.T=T;g.L=L;return g});
  const syr=side.map((s,i)=>{const g=K.syringe(S,{x:540+s.d*17,y:HY-146*HS,s:.78,rot:s.d*49,fluid:s.c,z:30});g.parts.barrel.o.color='#eef4fc';g.parts.fluid.o.to=s.c2;return g});
- {const t0=-.62,tS=at('b1','stronger'),tY=at('b1','hypochlorite'),tR=at('b1','heals'),tT=at('b1','teeth'),tX=B.b2.t0-.26;
+ {const t0=-.46,tS=at('b1','stronger'),tY=at('b1','hypochlorite'),tR=at('b1','heals'),tT=at('b1','teeth'),tX=B.b2.t0-.26;
   half.forEach((g,i)=>{const d=side[i].d;
    // the two halves close on each other like a book and click shut
-   g.from(t0,{x:`+=${d*210}`,y:'+=60',rot:d*13},1.0,'soft');g.sway({y:3,period:5.2});
+   g.from(t0,{x:`+=${d*230}`,y:'+=50',rot:d*14},1.0,'soft');g.sway({y:3,period:5.2});
    g.num.from(t0+.25,{s:.4},.7,'back').sway({rot:1.4,period:3.6,phase:i*.4});
    syr[i].from(t0+.18+i*.08,{x:`+=${d*300}`,y:'-=260'},.95,'out').sway({y:3,rot:.5,period:4,phase:i*.5});
    syr[i].parts.plunger.to(tS-.45,{y:'+=80'},1.9,'sine');syr[i].parts.fluid.to(tS-.45,{wipe:.68},1.9,'sine');
    const dr=S.paper(G.tf(G.svg(D.drop),{s:.17}),{x:540+d*24,y:HY-128*HS,color:side[i].c,to:side[i].c2,lift:8,thick:1,z:32});
    dr.from(tS-.12,{s:.2,y:'-=16'},.22,'out').to(tS+.12,{y:'+=56'},.24,'in');dr.t1=tS+.36;
-   g.fill.set(-1,{wipe:0}).to(tS+.3,{wipe:1},.9,'io')});
+   g.fill.set(-1,{wipe:0}).to(tS+.28,{wipe:1},.9,'io');g.lvl.set(-1,{wipe:0}).to(tS+.85,{wipe:1},.5,'io')});
   S.sfx(.18,'thud',.4);S.sfx(tS+.24,'drop',.7);S.sfx(tR,'pop',.4);
   // the strong side swells as if it will win, then settles back level
-  half[1].to(tY-.06,{s:1.07},.35,'back').to(tR-.22,{s:1},.42,'io');half[1].num.to(tY-.06,{s:1.16},.3,'back').to(tR-.2,{s:1},.4,'io');
+  half[1].to(tY-.06,{s:1.045},.3,'back').to(tY+.34,{s:1},.42,'io');half[1].num.to(tY-.06,{s:1.14},.3,'back').to(tY+.4,{s:1},.4,'io');
   // "heals more": both lesions beat together and stay the same size
   half.forEach(g=>{g.L.to(tR-.05,{s:1.32},.2,'out').to(tR+.17,{s:1},.45,'soft').to(tT-.05,{s:1.32},.2,'out').to(tT+.17,{s:1},.45,'soft')});
   // the tooth comes apart along the cut
@@ -121,7 +124,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   face2.forEach((g,i)=>{const u=S.tX+.36+i*.09;g.from(u,{flip:-88,y:'-=110'},.4,'out');
    g.beef.from(u+.34,{y:'-=620',rot:side[i].d*-34},.46,'bounce').sfx(u+.6,'thud',.45);
    g.pool.from(tso-.12,{s:.3,a:0},.6,'out');g.film.to(tso+.1,{a:.24},.5)});
-  const lab=S.tag('LAB',{x:535,y:676,size:48,color:'navy',z:40}).from(t0+.35,{y:'-=150',rot:-14},.55,'back');lab.sway({rot:2.4,period:4}).exit(t9-.05,{y:'-=180'},.35,'in');
+  const lab=S.tag('LAB',{x:535,y:676,size:48,color:'navy',z:40}).from(t0+.35,{y:'-=150',rot:-14},.55,'back');lab.sway({rot:2.4,period:4}).exit(t9-.3,{y:'-=180'},.3,'in');
   btl.forEach((g,i)=>g.from(tst-.42+i*.14,{x:`+=${side[i].d*430}`,rot:side[i].d*16},.62,'back'));S.sfx(tst-.2,'slide',.5);S.sfx(tso,'drop',.5);
   // dissolving: strong eats most of the slice, weak only nibbles (schematic)
   face2[1].beef.to(td-.05,{m:1},2.0,'sine');face2[0].beef.to(td-.05,{m:.2},2.0,'sine');S.sfx(td,'drop',.4);
@@ -132,9 +135,9 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   leaves(face2[0]).concat(leaves(btl[0])).forEach(n=>{if(n.bake&&n!==face2[0].film)n.to(tw-.05,{shade:.3},.5)});face2[0].beef.to(tw-.05,{a:.8},.5);
   btl[1].to(tw-.1,{y:'-=34',s:1.17},.22,'out').to(tw+.12,{y:'+=26'},.4,'bounce').to(tb-.04,{rot:-6},.2,'out').to(tb+.16,{rot:5},.24,'sine').to(tb+.4,{rot:0},.4,'soft');btl[0].to(tw-.05,{s:1.0,y:'-=8'},.5);
   face2[1].to(tw-.08,{s:1.05},.5,'back');face2[0].to(tw-.08,{s:.95},.6,'io');S.sfx(tw,'pop',.5);
-  const ro=rosette({x:92,y:-96,s:.84,rot:9});btl[1].add(ro);ro.from(tb-.05,{y:'-=330',rot:-60,s:1.5},.42,'in').to(tb+.37,{s:.72},.08,'out').to(tb+.45,{s:.84},.35,'spring').sway({rot:4,period:2.4});S.sfx(tb+.36,'tap',.6);
+  const ro=rosette({x:66,y:-138,s:.72,rot:8});btl[1].add(ro);ro.from(tb-.05,{y:'-=330',rot:-60,s:1.4},.42,'in').to(tb+.37,{s:.62},.08,'out').to(tb+.45,{s:.72},.35,'spring').sway({rot:4,period:2.4});S.sfx(tb+.36,'tap',.6);
   btl[1].to(tl-.05,{y:'-=22'},.18,'out').to(tl+.13,{y:'+=22'},.35,'bounce');
-  btl.forEach((g,i)=>g.exit(t9-.18+i*.05,{y:'+=640',rot:side[i].d*9},.45,'in'));
+  btl.forEach((g,i)=>g.exit(t9-.3+i*.05,{x:`+=${side[i].d*560}`,rot:side[i].d*22},.38,'in'));
  }
  S.cam.to(at('b2','dissolve')-.4,{s:1.05,y:18},1.6,'sine').to(at('b2','strongest')-.3,{s:1.05,x:26,y:-6},1.0,'io').to(B.b3.t0-.3,{s:1,x:0,y:0},.8,'io');
 
@@ -170,9 +173,18 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const s3=slice(P3[0],P3[1]),q3=seat(1,(P3[0]+P3[1])/2);
  const MID={x:540,y:900};
  {const tr=at('b3','randomized'),tn=at('b3','necrotic'),ty=at('b3','year'),th=at('b3','healing'),t9=at('b3','nine'),t5=at('b3','5%'),t1=at('b3','1%');
-  [1,0].forEach((i,k)=>{const u=tr-.12+k*.16,x0=C[i].x+side[i].d*2;face2[i].to(u,{x:x0,y:C[i].y+62,sy:.95,s:.95},.3,'in');flip(face2[i],ring[i],u,.62);
+  [1,0].forEach((i,k)=>{const u=B.b3.t0-.1+k*.14,x0=C[i].x+side[i].d*2;face2[i].to(u,{x:x0,y:C[i].y+62,sy:.95,s:.95},.3,'in');flip(face2[i],ring[i],u,.62);
    tags[i].set(-1,{x:x0,y:C[i].y+62+(RO+8)*1.09,s:.66}).from(u+.31,{flip:-88},.31,'out').to(th-.55,{x:C[i].x,y:C[i].y+RO+8,s:.52},.6,'io');
    ring[i].set(-1,{x:x0,y:C[i].y+62,s:1.09}).to(th-.55,{x:C[i].x,y:C[i].y,s:1},.6,'io')});
+  // randomized: necrotic molars drop in at the top and are dealt left and right in no order, the same number to each side
+  {const deal=[1,0,0,1,0,1,1,0,1,1,0,0,1,0],n=deal.length,ta=Math.max(B.b3.t0+.32,tr-.75),dt=clamp((ty-.75-ta)/n,.06,.15),Q=.17;
+   const pO=take(S.paper(D.lowerMolar,{color:'enamel',to:'dentin',lift:14,thick:8,px:0,py:0,res:.5})),pP=take(S.paper(D.lowerMolarPulp,{color:'pdl',to:'#2c1711',lift:0,thick:0,rim:0,px:0,py:0,res:.5}));
+   const chute=S.group({x:540,y:716,z:52});chute.add(S.paper('M0 -58 C16 -20 62 30 104 52 L-104 52 C-62 30 -16 -20 0 -58Z',{color:'blue2',to:'navy2',lift:16,thick:5}));chute.from(B.b3.t0+.1,{y:'-=190'},.45,'back').exit(ta+n*dt+.28,{y:'-=190'},.3,'in');
+   const r=rng(77);deal.forEach((i,k)=>{const u=ta+k*dt,d=side[i].d,x1=C[i].x+d*2,g=S.group({x:540+(r()-.5)*24,y:640,z:50,s:Q});g.add(share(pO,S.paper(D.lowerMolar,{...pO.o})),share(pP,S.paper(D.lowerMolarPulp,{...pP.o})));
+    g.show(u).set(u-.001,{y:470}).to(u,{y:634},.2,'in').to(u+.2,{x:x1+(r()-.5)*60},.46,'lin').to(u+.2,{y:612-r()*30},.14,'out').to(u+.34,{y:C[i].y+50},.32,'in').to(u,{rot:d*(200+r()*160)},.66,'sine').to(u+.5,{s:Q*.5,a:0},.16,'in');g.t1=u+.67;
+    if(k%2===0)S.sfx(u+.2,'tap',.25)});
+   // each window takes its teeth in with a small bounce
+   deal.forEach((i,k)=>{const u=ta+k*dt+.6;w3[i].to(u,{s:1.05},.05,'out').to(u+.05,{s:1},.1,'sine')})}
   w3.forEach((w,i)=>{const j=w.j;
    // the canals go dark on "necrotic", then the window dives to the root tip
    const vital=S.paper(D.lowerMolarPulp,{color:'pulp',to:mix('pulp','pdl',.25),lift:0,thick:0,rim:-1,dir:'up'});j.tooth.add(vital);vital.to(tn-.1,{wipe:0},.7,'io');
@@ -245,7 +257,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  // =====================================================================================================
  // b6  pain on the scales: the molar is the fulcrum, and the heavier side changes with the pulp
  // =====================================================================================================
- const BY=672,AL=372,PY6=1016,TH=8,DYP=AL*Math.sin(TH*R),PXX=[540-AL,540+AL];
+ const BY=672,AL=372,PY6=1062,TH=8,DYP=AL*Math.sin(TH*R),PXX=[540-AL,540+AL];
  {const t0=B.b6.t0,tsp=at('b6','split'),tw=at('b6','weaker'),th=at('b6','hurt'),tl=at('b6','less'),tn=at('b6','necrotic'),tm=at('b6','more'),ti=at('b6','irreversible'),t9=B.b7.t0;
   ring.forEach((g,i)=>{const u=t0-.16+i*.07;g.exit(u,{x:`+=${side[i].d*560}`,rot:side[i].d*50},.45,'in');S.ntags[i].exit(u,{x:`+=${side[i].d*560}`},.42,'in')});S.sfx(t0-.1,'whoosh',.4);
   const T=K.tooth(S,{x:540,y:984,s:.97,z:20,pulp:'pulp'});T.from(t0-.02,{y:'+=760',rot:7},.8,'soft');S.sfx(t0+.1,'slide',.5);
@@ -261,30 +273,30 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   // pans hang from the beam ends
   const bowl='M-140 -6 L140 -6 C138 46 70 74 0 74 C-70 74 -138 46 -140 -6Z';
   const pan=side.map((s,i)=>{const g=S.group({x:PXX[i],y:PY6,z:30});
-   g.b=bottle(s.c,s.c2,{x:-54,y:-6-150*.6,s:.6,py:150,cap:i?'blue':'blue2'});
+   g.b=bottle(s.c,s.c2,{x:-62,y:-8-150*.7,s:.7,py:150,cap:i?'blue':'blue2'});
    g.bowl=S.paper(bowl,{color:'blue2',to:'navy2',lift:18,thick:6});g.lip=S.paper(G.rrect(-146,-16,292,20,10),{color:'sky',to:'blue2',lift:5,thick:2});
-   g.bolt=S.group({x:62,y:-112,rot:7});{const b=G.svg(D.bolt);g.bolt.add(S.paper(G.offset(b,17),{color:'#fff3e2',lift:16,thick:4,rough:.6}),S.paper(b,{color:'#f0454a',to:'#b3202d',lift:3,thick:3}));g.bolt.k.s=[{t:-1e9,d:0,a:.62,b:.62,e:E.lin}]}
+   g.bolt=S.group({x:74,y:-126,rot:7});{const b=G.svg(D.bolt);g.bolt.add(S.paper(G.offset(b,17),{color:'#fff3e2',lift:16,thick:4,rough:.6}),S.paper(b,{color:'#f0454a',to:'#b3202d',lift:3,thick:3}));g.bolt.k.s=[{t:-1e9,d:0,a:.7,b:.7,e:E.lin}]}
    g.t=S.tag(i?'Stronger':'Weaker',{x:0,y:32,size:42,color:i?'gold':PS,lift:7,thick:2});
    g.m=S.tag('More pain',{x:0,y:114,size:42,color:'#c9303a',ink:'enamel',lift:14,thick:3});
    g.add(g.b,g.bolt,g.bowl,g.lip,g.t,g.m);return g});
-  const rope=S.dyn((c,t)=>{const p=clamp((t-t0-.35)/.3);if(p<=0||t>=t9)return;const a=beam.get('rot',t)*R,by=beam.get('y',t);pan.forEach((g,i)=>{const x0=540+side[i].d*AL*Math.cos(a),y0=by+side[i].d*AL*Math.sin(a),x=g.get('x',t),y=g.get('y',t)-10;for(const[o,q]of[[5,'rgba(3,9,32,.35)'],[0,'#cfdff5']]){c.strokeStyle=q;c.lineWidth=5;c.lineCap='round';for(const e of[-1,1]){c.beginPath();c.moveTo(x0+o,y0+o);c.lineTo(x+e*132+o,y+o);c.stroke()}}})},{z:25});
+  const rope=S.dyn((c,t)=>{const p=clamp((t-t0-.35)/.3);if(p<=0||t>=t9)return;const a=beam.get('rot',t)*R,by=beam.get('y',t);pan.forEach((g,i)=>{if(t<g.t0)return;const x0=540+side[i].d*AL*Math.cos(a),y0=by+side[i].d*AL*Math.sin(a),x=g.get('x',t),y=g.get('y',t)-10;for(const[o,q]of[[5,'rgba(3,9,32,.35)'],[0,'#cfdff5']]){c.strokeStyle=q;c.lineWidth=5;c.lineCap='round';for(const e of[-1,1]){c.beginPath();c.moveTo(x0+o,y0+o);c.lineTo(x+e*132+o,y+o);c.stroke()}}})},{z:25});
   pan.forEach((g,i)=>{g.from(t0+.42+i*.1,{y:'-=520'},.6,'back')});
   const tilt=(t,a,d=.9,e='spring')=>{beam.to(t,{rot:a},d,e);pan.forEach((g,i)=>g.to(t,{y:PY6+side[i].d*AL*Math.sin(a*R)},d,e))};
   // "split": the scales hesitate both ways
   tilt(tsp-.05,3,.3,'sine');tilt(tsp+.25,-2.4,.32,'sine');tilt(tsp+.57,0,.3,'sine');
-  pan[0].b.to(tw-.06,{s:.68},.2,'out').to(tw+.16,{s:.6},.4,'soft');pan[0].t.to(tw-.06,{s:1.12},.2,'out').to(tw+.16,{s:1},.4,'soft');
+  pan[0].b.to(tw-.06,{s:.8},.2,'out').to(tw+.16,{s:.7},.4,'soft');pan[0].t.to(tw-.06,{s:1.12},.2,'out').to(tw+.16,{s:1},.4,'soft');
   // necrotic: the pain lands on the stronger side, so the weaker side rides high
   const l1=Math.max(th+.3,tl+.02),l2=Math.max(tm+.1,l1+1.1),lv=l2-.62;
-  pan[1].bolt.from(l1-.36,{y:'-=640',rot:-50,s:1.1},.36,'in').to(l1,{s:.52},.07,'out').to(l1+.07,{s:.62},.4,'spring');tilt(l1,TH);S.sfx(l1-.02,'thud',.8);
+  pan[1].bolt.from(l1-.36,{y:'-=640',rot:-50,s:1.1},.36,'in').to(l1,{s:.58},.07,'out').to(l1+.07,{s:.7},.4,'spring');tilt(l1,TH);S.sfx(l1-.02,'thud',.8);
   pan[1].m.from(l1+.08,{y:'-=40',s:.3,a:0},.4,'back').exit(lv,{s:.3,a:0},.22,'in');
   // pulpitis: the same pain leaps over the crown and lands on the weaker side
-  pan[1].bolt.t1=lv;const fly=S.group({x:PXX[1]+62,y:PY6+DYP-112,z:60,rot:7});{const b=G.svg(D.bolt);fly.add(S.paper(G.offset(b,17),{color:'#fff3e2',lift:26,thick:4,rough:.6}),S.paper(b,{color:'#f0454a',to:'#b3202d',lift:3,thick:3}));fly.k.s=[{t:-1e9,d:0,a:.62,b:.62,e:E.lin}]}
-  const fd=l2-lv;fly.show(lv).to(lv,{x:PXX[0]+62},fd,'lin').to(lv,{rot:-353},fd,'sine').to(lv,{s:.86},fd*.5,'out').to(lv+fd*.5,{s:.62},fd*.5,'in').to(lv,{y:690},fd*.5,'out').to(lv+fd*.5,{y:PY6-DYP*.55-112},fd*.5,'in');fly.t1=l2;S.sfx(lv,'whoosh',.5);
-  tilt(lv+.04,0,fd-.08,'io');pan[0].bolt.show(l2);pan[0].bolt.to(l2,{s:.52},.07,'out').to(l2+.07,{s:.62},.4,'spring');fly.k.y[fly.k.y.length-1].b=PY6-112;tilt(l2,-TH);S.sfx(l2-.02,'thud',.8);
+  pan[1].bolt.t1=lv;const fly=S.group({x:PXX[1]+74,y:PY6+DYP-126,z:60,rot:7});{const b=G.svg(D.bolt);fly.add(S.paper(G.offset(b,17),{color:'#fff3e2',lift:26,thick:4,rough:.6}),S.paper(b,{color:'#f0454a',to:'#b3202d',lift:3,thick:3}));fly.k.s=[{t:-1e9,d:0,a:.7,b:.7,e:E.lin}]}
+  const fd=l2-lv;fly.show(lv).to(lv,{x:PXX[0]+74},fd,'lin').to(lv,{rot:-353},fd,'sine').to(lv,{s:.95},fd*.5,'out').to(lv+fd*.5,{s:.7},fd*.5,'in').to(lv,{y:690},fd*.5,'out').to(lv+fd*.5,{y:PY6-DYP*.55-126},fd*.5,'in');fly.t1=l2;S.sfx(lv,'whoosh',.5);
+  tilt(lv+.04,0,fd-.08,'io');pan[0].bolt.show(l2);pan[0].bolt.to(l2,{s:.58},.07,'out').to(l2+.07,{s:.7},.4,'spring');fly.k.y[fly.k.y.length-1].b=PY6-126;tilt(l2,-TH);S.sfx(l2-.02,'thud',.8);
   pan[0].m.from(l2+.08,{y:'-=40',s:.3,a:0},.4,'back');
   pan.forEach((g,i)=>g.sway({rot:1.6,period:2.2,phase:i*.35}));
   // the pulp's state, worn as a plate on the crown
-  const p1=S.tag('Necrotic',{x:540,y:786,size:46,color:'pdl',z:40,lift:12,thick:3}).from(tn-.1,{flip:-88,s:1.3},.36,'back'),p2=S.tag('Pulpitis',{x:540,y:786,size:46,color:'#c9303a',ink:'enamel',z:40,lift:12,thick:3}).from(ti-.05,{flip:-88,s:1.3},.36,'back');
+  const p1=S.tag('Necrotic',{x:540,y:778,size:43,color:'pdl',z:40,lift:12,thick:3}).from(tn-.1,{flip:-88,s:1.3},.36,'back'),p2=S.tag('Pulpitis',{x:540,y:778,size:43,color:'#c9303a',ink:'enamel',z:40,lift:12,thick:3}).from(ti-.05,{flip:-88,s:1.3},.36,'back');
   p1.to(ti-.2,{flip:88},.15,'in');p1.t1=ti-.05;S.sfx(tn-.1,'tap',.4);S.sfx(ti,'flip',.4);
   T.sway({rot:.5,y:2,period:5});
   // clear the scales and dive into the canal
@@ -296,30 +308,30 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  // b7  inside the canal: the cut runs on down the middle, weaker left, stronger right, the same rinse for both
  // =====================================================================================================
  const MY=980,cw=y=>lerp(306,196,(y+440)/940)+9*Math.sin(y/74)+4*Math.sin(y/31);
- const canalP=(q=0)=>{const a=[],b=[];for(let y=-440;y<=520;y+=20){a.push([cw(y)+q,y]);b.unshift([-cw(y+37)-q,y])}return[[...a,...b]]};
+ const canalP=(q=0)=>{const a=[],b=[];for(let y=-560;y<=520;y+=20){a.push([cw(y)+q,y]);b.unshift([-cw(y+37)-q,y])}return[[...a,...b]]};
  const mac=S.group({x:540,y:MY,z:0});
  {const r=rng(31);
-  mac.add(S.paper(G.rect(-640,-440,1280,960),{color:'dentin',to:mix('dentin','marrow',.45),shadow:0,thick:0,rim:0,rough:0,paint:c=>{c.lineCap='round';for(let y=-440;y<520;y+=11)for(const d of[-1,1]){const x0=d*(cw(y+(d<0?37:0))+20),yy=y+r()*6;c.strokeStyle=`rgba(138,92,46,${(.18+r()*.24).toFixed(2)})`;c.lineWidth=2+r()*2.2;c.beginPath();c.moveTo(x0,yy);c.quadraticCurveTo(x0+d*110,yy-5+r()*6,x0+d*(200+r()*140),yy+18+r()*12);c.stroke()}}}),
+  mac.add(S.paper(G.rect(-640,-560,1280,1080),{color:'dentin',to:mix('dentin','marrow',.45),shadow:0,thick:0,rim:0,rough:0,paint:c=>{c.lineCap='round';for(let y=-560;y<520;y+=11)for(const d of[-1,1]){const x0=d*(cw(y+(d<0?37:0))+20),yy=y+r()*6;c.strokeStyle=`rgba(138,92,46,${(.18+r()*.24).toFixed(2)})`;c.lineWidth=2+r()*2.2;c.beginPath();c.moveTo(x0,yy);c.quadraticCurveTo(x0+d*110,yy-5+r()*6,x0+d*(200+r()*140),yy+18+r()*12);c.stroke()}}}),
    S.paper(canalP(20),{color:'#f6e0b2',to:'#dcb67c',lift:0,thick:0,rim:0,shadow:0}),
    S.paper(canalP(),{color:'#43271f',to:'#22130f',lift:0,thick:0,rim:-2,shadow:0}));
  }
- const SPOT=[[-226,-250,38,20],[-92,-196,34,-35],[-232,-96,36,80],[-150,6,34,-15],[-206,122,37,65],[-74,132,33,30],[-168,226,35,-50],[-66,268,31,10]]; // weaker side; the stronger side mirrors it
+ const SPOT=[[-232,-256,38,20],[-84,-214,34,-35],[-238,-112,36,80],[-128,8,34,-15],[-212,104,36,65],[-62,122,33,30],[-150,214,35,-40],[-54,268,31,10]]; // weaker side; the stronger side mirrors it
  const lane=side.map((s,i)=>{const d=s.d,g=clip(cutX(canalP(-1),0,d));mac.add(g);
   g.fill=S.paper(cutX(canalP(),0,d),{color:s.c,to:s.c2,lift:0,thick:0,rim:0,shadow:0,dir:'down'});g.put(g.fill);
   // fresh irrigant: broad curved sheets that come up from below the needle and run out over the top
-  g.wave=[0,1,2].map(k=>{const p=[];for(let x=-10;x<=330;x+=10)p.push([d*x,54*Math.cos((x-150)/330*3.4)*-1+10*Math.sin(x/19+k*2)]);const w=S.paper([[...p,[d*330,1050],[d*-10,1050]]],{color:mix(s.c,'#ffffff',[.5,.12,.5][k]),to:mix(s.c,s.c2,[.1,.5,.1][k]),lift:22,thick:10,rim:1.8,y:560,px:0,py:0});g.put(w);return w});
+  g.wave=[0,1,2].map(k=>{const p=[];for(let x=-10;x<=330;x+=10)p.push([d*x,54*Math.cos((x-150)/330*3.4)*-1+10*Math.sin(x/19+k*2)]);const w=S.paper([[...p,[d*330,1250],[d*-10,1250]]],{color:mix(s.c,'#ffffff',[.5,.12,.5][k]),to:mix(s.c,s.c2,[.1,.5,.1][k]),lift:22,thick:10,rim:1.8,y:560,px:0,py:0});g.put(w);return w});
   // the stream itself, out of the side vent and up along the wall
-  g.jet=S.dyn((c,t)=>{const p=g.pow(t);if(p<=0)return;const a=[[d*150,g.tip(t)-46],[d*196,g.tip(t)-6],[d*(cw(60)-34),20],[d*(cw(-120)-30),-140],[d*(cw(-300)-34),-470]],q=G.smooth(a,false)[0];c.lineCap='round';c.lineJoin='round';for(const[o,w,al,ds,sp]of[[0,26,.30,[],0],[-10,8,.75,[46,58],520],[12,6,.6,[28,74],430]]){c.beginPath();q.forEach(([x,y],k)=>k?c.lineTo(x+d*o,y):c.moveTo(x+d*o,y));c.globalAlpha=al*p;c.strokeStyle='#fffdf0';c.lineWidth=w*(.6+.4*p);c.setLineDash(ds);c.lineDashOffset=-t*sp;c.stroke()}});g.put(g.jet);
+  g.jet=S.dyn((c,t)=>{const p=g.pow(t);if(p<=0)return;const a=[[d*150,g.tip(t)-46],[d*196,g.tip(t)-6],[d*(cw(60)-34),20],[d*(cw(-120)-30),-140],[d*(cw(-300)-34),-590]],q=G.smooth(a,false)[0];c.lineCap='round';c.lineJoin='round';for(const[o,w,al,ds,sp]of[[0,26,.30,[],0],[-10,8,.75,[46,58],520],[12,6,.6,[28,74],430]]){c.beginPath();q.forEach(([x,y],k)=>k?c.lineTo(x+d*o,y):c.moveTo(x+d*o,y));c.globalAlpha=al*p;c.strokeStyle='#fffdf0';c.lineWidth=w*(.6+.4*p);c.setLineDash(ds);c.lineDashOffset=-t*sp;c.stroke()}});g.put(g.jet);
   g.bub=S.dyn((c,t)=>{const q=rng(5+i);for(let k=0;k<18;k++){const x=d*(20+q()*220),sp=80+q()*110,r0=5+q()*9,y=400-((t*sp+q()*860)%860),f=clamp((t-g.tf)/.5);if(f<=0)continue;c.strokeStyle=`rgba(255,255,255,${(.62*f).toFixed(2)})`;c.lineWidth=3;c.beginPath();c.arc(x+8*Math.sin(t*2+k),y,r0,0,7);c.stroke()}});g.put(g.bub);
   // irrigation needle: closed tip, side vent facing the wall
   g.nd=S.group({x:d*142,y:-74});g.nd.add(S.paper('M-24 -620 L24 -620 L24 -20 C24 22 -24 22 -24 -20Z',{color:'#f2f6fc',to:'#9fb3d1',lift:16,thick:5,rough:.2,paint:c=>{c.fillStyle='rgba(255,255,255,.7)';c.fillRect(-15,-620,7,590);c.fillStyle='#22314f';c.beginPath();c.roundRect(d>0?2:-18,-92,16,60,8);c.fill()}}));g.put(g.nd);
   // eight pairs of cocci
   g.mic=SPOT.map(([x,y,q,rot],n)=>{const m=S.group({x:d<0?x:-x,y});const b=[-1,1].map(e=>G.blob(e*q*.72,0,q*.86,q*.86,{seed:n+4+e,amp:.07})),one=(e,k)=>S.paper(b[k],{color:'#9676f4',to:'#4e31b5',lift:11,thick:6,rim:1.2,paint:c=>{c.fillStyle='rgba(255,255,255,.34)';c.beginPath();c.ellipse(e*q*.72-q*.26,-q*.34,q*.24,q*.14,-.5,0,7);c.fill()}});m.add(one(-1,0),one(1,1));m.rot0=d<0?rot:-rot;m.set(-1,{rot:m.rot0});m.sway({rot:9,x:4,y:5,period:2.1+(n%4)*.4,phase:n*.17+i*.1});g.put(m);return m});
   return g});
- const rail=S.paper(G.rect(-8,-440,16,960),{color:GLASS,to:'sky',lift:12,thick:4,rough:.5});mac.add(rail);
+ const rail=S.paper(G.rect(-8,-560,16,1080),{color:GLASS,to:'sky',lift:12,thick:4,rough:.5});mac.add(rail);
  {const t0=B.b7.t0,tw=at('b7','weak'),ts=at('b7','strong'),tc=at('b7','cut'),tb=at('b7','similarly'),tg=at('b7','generous'),tf=at('b7','frequent'),tr=at('b7','rinsing'),t9=B.b8.t0;
   mac.set(-1,{a:0,s:.42}).to(t0+.02,{a:1},.2,'sine').to(t0,{s:1},.6,'out');mac.show(t0);S.sfx(t0-.1,'whoosh',.5);
-  const RD=.95,run=(m,y,tt)=>{const u=tt+(560-y)/1160*RD,d=(y+600)/1160*RD;m.to(u,{y:-600},d,'lin').to(u,{rot:'+=260'},d,'lin');m.t1=u+d};
+  const RD=.95,run=(m,y,tt)=>{const u=tt+(560-y)/1280*RD,d=(y+720)/1280*RD;m.to(u,{y:-720},d,'lin').to(u,{rot:'+=260'},d,'lin');m.t1=u+d};
   lane.forEach((g,i)=>{const q=(i?ts:tw)-.1;g.tf=q+.4;
    g.mic.forEach((m,k)=>m.from(t0+.28+k*.05,{s:0},.4,'back'));
    g.nd.from(q-.4,{y:'-=460'},.5,'out').to(tg-.12,{y:'+=44'},.35,'io').to(tf-.12,{y:'-=40'},.35,'io').to(tr,{y:'+=34'},.4,'io').to(t9-.42,{y:'-=560'},.36,'in');
@@ -328,7 +340,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
    // the kill: three pairs burst, at the same pace, on both sides
    [1,4,6].forEach((k,n)=>{const m=g.mic[k],t=lerp(tc,tb,.2+n*.4);m.to(t,{s:1.3},.12,'out').to(t+.12,{s:0,rot:'+=120'},.3,'in');m.t1=t+.44});
    // two rinses carry the same number off each time, one stays
-   g.wave.forEach((w,k)=>w.to([tg,tf,tr+.04][k]-.14,{y:-600},RD,'lin'));
+   g.wave.forEach((w,k)=>w.to([tg,tf,tr+.04][k]-.14,{y:-720},RD,'lin'));
    run(g.mic[0],SPOT[0][1],tg-.14);run(g.mic[3],SPOT[3][1],tg-.14);run(g.mic[2],SPOT[2][1],tf-.14);run(g.mic[5],SPOT[5][1],tf-.14)});
   // a burst ring where each pair goes
   mac.add(S.dyn((c,t)=>{[1,4,6].forEach((k,n)=>{const u=(t-lerp(tc,tb,.2+n*.4)-.1)/.5;if(u<0||u>1)return;for(const d of[-1,1]){const x=-d*SPOT[k][0],y=SPOT[k][1];c.strokeStyle=`rgba(255,255,255,${(.9*(1-u)).toFixed(3)})`;c.lineWidth=9*(1-u)+1;for(let a=0;a<8;a++){const q=a*Math.PI/4+.3,r0=26+60*E.out(u),r1=r0+20*(1-u);c.beginPath();c.moveTo(x+Math.cos(q)*r0,y+Math.sin(q)*r0);c.lineTo(x+Math.cos(q)*r1,y+Math.sin(q)*r1);c.stroke()}}})}));
@@ -349,17 +361,17 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  {const t0=B.b8.t0,ty=at('b8','2023'),tg=at('b8','guideline'),tc=at('b8','accepts'),t1=at('b8','1%'),t5=at('b8','5%'),tf=at('b8','favors'),tn=at('b8','no'),ts=at('b8','single'),te=at('b8','strength'),t9=B.b9.t0;
   page.from(t0-.1,{y:'+=860',rot:9},.75,'soft').exit(t9-.1,{y:'+=900',rot:-10},.6,'in');S.sfx(ty-.2,'slide',.6);
   // the two columns of fluid settle into the two ends of the range
-  side.forEach((s,i)=>{const d=s.d,m=S.morph(cutX(canalP().map(p=>p.map(([x,y])=>[x,clamp(y,-330,380)])),0,d),G.rect(d<0?-BL/2-46:0,Y8-MY-BH/2,BL/2+46,BH),{x:540,y:MY,z:16,color:i?mix(PS,GO,.8):mix(PS,GO,.12),to:i?GO:mix(PS,GO,.3),lift:18,thick:8,px:0,py:0,steps:16,res:.8});
+  side.forEach((s,i)=>{const d=s.d,m=S.morph(G.rrect(d<0?-262:0,-330,262,700,70),G.rrect(d<0?-BL/2-46:0,Y8-MY-BH/2,BL/2+46,BH,12),{x:540,y:MY,z:16,color:i?mix(PS,GO,.8):mix(PS,GO,.12),to:i?GO:mix(PS,GO,.3),lift:18,thick:8,px:0,py:0,steps:16,res:.8});
    m.show(t0-.28).set(-1,{a:0}).to(t0-.28,{a:1},.22,'sine').to(t0+.02,{m:1},.75,'io');m.t1=Math.max(t5+.1,t1+.9)});S.sfx(tg,'thud',.6);
   lit.set(-1,{wipe:0}).to(tc-.05,{wipe:1},Math.max(.8,t5-tc+.1),'sine');S.sfx(tc-.05,'slide',.6);
   // five bottles stand up along the range, one by one, and each one is passed
-  const row=[1,2.0625,3.125,4.1875,5.25].map((v,k)=>{const f=k/4,c=mix(PS,GO,f),g=bottle(c,mix(PS2,GO2,f),{x:px8(v),y:Y8-BH/2-150*.62+4,z:26,s:.62,py:150}),t=lerp(t1-.1,t5+.05,f);
+  const row=[1,2.0625,3.125,4.1875,5.25].map((v,k)=>{const f=k/4,c=mix(PS,GO,f),g=bottle(c,mix(PS2,GO2,f),{x:px8(v),y:Y8-BH/2-150*.62+4,z:26,s:.62,py:150}),t=lerp(tc-.05,t5+.05,f);
    g.from(t,{s:.08},.5,'back');S.sfx(t,'tap',.3);
    const ck=S.paper(D.check,{x:0,y:22,s:.62,color:'#3fa65a',to:'#2a7d45',lift:5,thick:4,px:0,py:0,z:0});g.add(ck);g.lab.o.paint=undefined;ck.from(t+.24,{s:.05,rot:-40},.38,'back');return g});
   const e1=S.text('1%',{x:BX0-46,y:Y8+100,size:88,align:'left',color:'navy',z:24,lift:4,thick:2}),e2=S.text('5.25%',{x:BX1+46,y:Y8+100,size:88,align:'right',color:'navy',z:24,lift:4,thick:2});
   e1.from(t1-.1,{y:'+=46',a:0},.4,'back');e2.from(t5-.1,{y:'+=46',a:0},.4,'back');S.sfx(t5,'pop',.5);[e1,e2].forEach(q=>q.exit(t9-.12,{y:'+=60',a:0},.25));
   // the lab's rosette tries the strongest, tries the weakest, and leaves with no one
-  const ro=rosette({x:px8(5.25),y:806,z:60,s:.74});const hop=(t,v,d)=>{ro.to(t,{x:px8(v)},d,'sine').to(t,{y:716,rot:v<3?-16:16},d*.45,'out').to(t+d*.45,{y:806,rot:0},d*.55,'in');S.sfx(t+d-.03,'tap',.4);const g=row[Math.round((v-1)/4.25*4)];g.to(t+d-.02,{s:.58},.08,'out').to(t+d+.06,{s:.62},.35,'spring')};
+  const ro=rosette({x:px8(5.25),y:806,z:60,s:.74});const hop=(t,v,d)=>{ro.to(t,{x:px8(v)},d,'sine').to(t,{y:736,rot:v<3?-16:16},d*.45,'out').to(t+d*.45,{y:806,rot:0},d*.55,'in');S.sfx(t+d-.03,'tap',.4);const g=row[Math.round((v-1)/4.25*4)];g.to(t+d-.02,{s:.58},.08,'out').to(t+d+.06,{s:.62},.35,'spring')};
   ro.from(tf-.42,{y:'-=420',rot:50},.42,'in');S.sfx(tf-.03,'tap',.5);row[4].to(tf-.02,{s:.58},.08,'out').to(tf+.06,{s:.62},.35,'spring');
   const span=Math.max(.7,ts-tf-.2);hop(tf+.18,1,span*.62);hop(tf+.18+span*.66,3.125,span*.42);
   ro.exit(Math.max(ts+.1,tf+.3+span*1.08),{y:'-=560',rot:70},.5,'in');

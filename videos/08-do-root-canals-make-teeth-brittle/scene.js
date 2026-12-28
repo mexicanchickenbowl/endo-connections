@@ -202,7 +202,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,noise1,createCanvas,font,h
  S.dyn((c,t)=>{const u=E.out(clamp((t-wb+.15)/.6));if(u<=0)return;const y=Y0-GV[0]*U;dash(c,[[GX[0]-150,y],[lerp(GX[0]-150,GX[1]+150,u),y]],'gold',5,{d:[16,12]})},{z:35}).exit(tdis-.15,{a:0},.25);
 
  // ===== 4. The other side: beams cut from the root, same load, the treated one snaps first =====
- const t5=B.b5.t0,tn=at('b4','2019')-.15,ttr=at('b4','treated'),tts=at('b4','tested'),twk=at('b4','weaker'),rows=[800,1118],BX=648,HL=262,BT=62;
+ const t5=B.b5.t0,tn=Math.min(at('b4','2019')-.15,at('b4','disagrees')+.72),ttr=at('b4','treated'),tts=at('b4','tested'),twk=at('b4','weaker'),rows=[800,1118],BX=648,HL=262,BT=62;
  {const L=S.group({});S.nodes.pop();L.to(tts-.1,{m:.8},twk-tts+.12,'io').to(twk+.1,{m:1},Math.max(.6,at('b4','controls')-twk),'sine');const bow=t=>46*L.get('m',t);
   const rg=S.group({z:12});
   rows.forEach((Y,i)=>{ // supports and tooth lying on its side, root to the right
@@ -276,12 +276,12 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,noise1,createCanvas,font,h
    const gum=S.paper('M-350 700 L-350 330 C-350 190 -300 60 -212 6 C-196 -6 -178 -6 -168 10 C-60 -26 60 -26 172 10 C182 -6 200 -6 216 6 C304 60 352 190 352 330 L352 700Z',{color:'gum',to:mix('gum','pulp',.3),lift:20,thick:6,res:1}),bn=S.paper('M-310 700 L-310 350 C-310 220 -268 122 -200 84 C-184 74 -170 74 -160 88 L164 88 C174 74 190 74 204 84 C270 122 312 220 312 350 L312 700Z',{color:'bone',to:mix('bone','marrow',.4),lift:4,thick:0,res:1,paint:c=>{const n=noise1(5+i);for(let k=0;k<150;k++){const x=n(k*1.7)*330,y=390+n(k*2.3+9)*330,r=6+Math.abs(n(k*3.1))*14;c.fillStyle=k%2?'rgba(176,132,74,.7)':'rgba(140,98,50,.35)';c.beginPath();c.ellipse(x,y,r,r*.7,k,0,7);c.fill()}}});
    const sock=S.paper([base(4).out.filter(p=>p[1]>=30).map(([x,y])=>[x+(x>0?22:-22),y+10])],{color:'pdl',lift:0,thick:0,rim:0,shadow:0});
    const tt=premolar({x:0,y:0,s:1,init:i?{front:1,back:0,hw:80,amal:1,cw:.6}:{hw:80,amal:1}});g.add(gum,bn,sock,tt);
-   g.from(tc-.28+i*.12,{y:'+=760'},.7,'soft').exit(t8-.2,{y:'+=800'},.5,'in');return tt};
+   g.from(tc-.28+i*.12,{y:'+=760'},.7,'soft').exit(t8-.36,{y:'+=800'},.42,'in');return tt};
   const A=ridge(326,0),Q=ridge(816,1);
   A.to(br-.22,{crack:1},.22,'in');A.set(br,{brk:.02}).to(br+.01,{brk:.5},.7,'bounce');
   Q.to(mo-.1,{crack:.55},.7,'out');
   S.sfx(tc-.2,'slide',.5).sfx(br-.2,'tear',.7).sfx(br,'snip',.8).sfx(mo-.1,'tear',.4);
-  S.tag('MOD',{x:326,y:664,size:46,color:'gold',z:50}).from(mod-.1,{s:.4,a:0},.4,'back').exit(t8-.2,{a:0},.25);S.tag('MO or DO',{x:816,y:664,size:46,color:'cream',z:50}).from(mo-.1,{s:.4,a:0},.4,'back').exit(t8-.2,{a:0},.25)}
+  S.tag('MOD',{x:326,y:664,size:46,color:'gold',z:50}).from(mod-.1,{s:.4,a:0},.4,'back').exit(t8-.36,{a:0},.22);S.tag('MO or DO',{x:816,y:664,size:46,color:'cream',z:50}).from(mo-.1,{s:.4,a:0},.4,'back').exit(t8-.36,{a:0},.22)}
 
  // ===== 8. Count the walls, find the gap, bring the lid =====
  const t9=B.b9.t0,t10=B.b10.t0,h8=premolar({x:540,y:1150,s:1.05,init:{back:1,hw:80,dc:1}});block(h8);

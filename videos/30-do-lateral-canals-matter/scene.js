@@ -72,7 +72,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  const home=mkHome(1);home.to(leave,{y:980},.75,'in').hide(leave+.76);
  const hero=root({x:HX,y:HY,br:[HB],order:14});const hc=crumbs(hero,hero.br[0],CR);
  // the film
- const film=S.group({x:HX,y:HY,order:22,px:0,py:-360}),FW=640,FT=742,sheetF=S.paper(G.rrect(-FW/2,-FT+22,FW,FT,30),{color:XR.bg,lift:20,thick:4,rough:.5,rim:1.4,tex:.4,paint:c=>{xray(c,{x:-FW/2-10,y:-FT,w:FW+20,h:FT+40,roots:[{x:0,y:0,s:1,top:900,fill:true}]});c.strokeStyle='rgba(207,223,245,.75)';c.lineWidth=9;path(c,G.rrect(-FW/2+3,-FT+25,FW-6,FT-6,28));c.stroke();c.fillStyle='rgba(207,223,245,.8)';c.beginPath();c.arc(-FW/2+44,-22,11,0,7);c.fill()}});
+ const film=S.group({x:HX,y:HY,order:29,px:0,py:-360}),FW=640,FT=742,sheetF=S.paper(G.rrect(-FW/2,-FT+22,FW,FT,30),{color:XR.bg,lift:20,thick:4,rough:.5,rim:1.4,tex:.4,paint:c=>{xray(c,{x:-FW/2-10,y:-FT,w:FW+20,h:FT+40,roots:[{x:0,y:0,s:1,top:900,fill:true}]});c.strokeStyle='rgba(207,223,245,.75)';c.lineWidth=9;path(c,G.rrect(-FW/2+3,-FT+25,FW-6,FT-6,28));c.stroke();c.fillStyle='rgba(207,223,245,.8)';c.beginPath();c.arc(-FW/2+44,-22,11,0,7);c.fill()}});
  const q0=hero.br[0].q,spurP=[on(q0,0),on(q0,.2,-6),on(q0,.4,-3),on(q0,.6,3),on(q0,.8,-3),on(q0,.96,3)],spur=S.paper(G.strip(spurP,u=>30+6*Math.sin(u*19)-u*5),{color:'#ffffff',lift:0,shadow:0,thick:0,rim:0,lit:.2,rough:1.6,along:spurP,alongW:90});
  const spurDim=S.paper(G.strip(spurP,u=>38+6*Math.sin(u*19)-u*5),{color:'#5f79a8',lift:0,thick:0,rim:0,shadow:0,rough:1.6});
  const glow=S.glow({x:128,y:-262,r:200,color:'#cfe4ff',a:0});
@@ -218,11 +218,11 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  AX.forEach((X,k)=>{const g=S.group({x:X,y:968,order:19});g.add(S.paper(G.rrect(-238,-356,476,712,34),{color:'#22365e',to:'#182748',lift:24,thick:4,rough:.5,rim:1.3}));
   g.from(land-.32+k*.08,{y:'+=800',rot:k?5:-5},.6,'soft').exit(merge+.05,{x:X+(k?620:-620),rot:k?14:-14},.5,'in')});
  const arms=AX.map((X,k)=>{const r=root({x:X,y:1106,s:.56,top:850,ck:1.2,br:[{d:270,side:1,drop:34,w:62}],order:24,tissue:false,lift:14}),v=r.br[0];
-  if(!k){const o=S.paper(G.tf(G.strip(v.q,brW(62,-3)),{s:.56}),{color:C.gp,to:C.gp2,lift:1,thick:0,rim:1,shadow:0,rough:.6});r.add(o)}
+  {const o=S.paper(G.tf(G.strip(v.q,brW(62,k?-1:-3)),{s:.56}),{color:k?'#e9edf2':C.gp,to:k?'#c3cedd':C.gp2,lift:1,thick:0,rim:1,shadow:0,rough:.6});r.add(o)}
   r.from(land-.16+k*.08,{s:.3,a:0,rot:k?20:-20},.6,'back');S.sfx(land+k*.08,'thud',.5);
   const e=on(v.q,.7);S.callout(k?'Unfilled':'Filled',{x:X+148,y:816,tx:X+e[0]*.56,ty:1106+e[1]*.56,r:26,size:36,color:k?'pale':'orange',t0:at('b8','2026')-.1+k*.25,t1:merge-.1,order:34,z:34});return r});
  AX.forEach((X,k)=>{const g=S.group({x:X,y:1228,order:28}),t=cards+k*.14;g.add(S.paper(G.rrect(-190,-74,380,148,18),{color:'#101a30',to:'#152240',lift:12,thick:3,rough:.4}),S.dyn((c,tt)=>{c.strokeStyle='#f6efdd';c.lineWidth=5;c.setLineDash([16,12]);c.lineDashOffset=-tt*16;path(c,G.rrect(-176,-60,352,120,12));c.stroke();c.setLineDash([]);c.fillStyle='#f6efdd';c.font=font(40,600);c.textAlign='center';c.textBaseline='alphabetic';c.fillText('Healed',-62,14);c.globalAlpha*=.75+.25*Math.sin(tt*4+k);c.lineWidth=6;c.lineCap='round';c.beginPath();c.moveTo(38,18);c.lineTo(128,18);c.strokeStyle=PAL.yellow;c.stroke()}));
-  g.from(t,{y:'-=300',rot:k?10:-10,a:0},.7,'bounce').sway({rot:1.2,y:3,period:3,phase:k*.3}).exit(merge,{y:'+=420',a:0},.35,'in');S.sfx(t+.25,'tap',.6)});
+  g.from(t,{y:'+=90',s:.55,rot:k?12:-12,a:0},.55,'spring').sway({rot:1.2,y:3,period:3,phase:k*.3}).exit(merge,{y:'+=420',a:0},.35,'in');S.sfx(t+.25,'tap',.6)});
  // before the cards: dashed arrows look for a result
  AX.forEach((X,k)=>S.dyn((c,t)=>{const p=clamp((t-at('b8','researchers')+.05-k*.12)/.5);c.strokeStyle='#f6efdd';c.lineWidth=6;c.lineCap='round';c.setLineDash([3,14]);c.globalAlpha*=.8;c.beginPath();c.moveTo(X,1126);c.lineTo(X,lerp(1126,1290,E.io(p)));c.stroke();c.setLineDash([])},{order:26}).show(at('b8','researchers')-.05+k*.12).exit(cards+.3,{a:0},.2));
 
@@ -236,10 +236,10 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  spur.set(merge-.2,{reveal:0,s:1}).to(at('b9','line')+.12,{reveal:1},1,'io');glow.set(merge-.2,{a:0}).to(at('b9','line')+.1,{a:.95},.7,'out').to(at('b9','went')-.1,{a:.4},.6,'sine');S.sfx(at('b9','line')+.1,'tick',.5);
  spurDim.set(merge-.2,{a:0});
  sheetF.to(tCan-.05,{a:.2},1.1,'io');glow.to(tCan,{a:.0},.6);
- const rg=S.glow({x:HX+118,y:HY-262,r:230,color:'red',a:0,order:23});rg.show(tCan).to(tCan+.4,{a:.4},.6,'out').to(tCl-.05,{a:.75},.3,'out').to(tCl+.4,{a:.3},.4,'sine').hide(b10+.1);
- S.cam.to(at('b9','It')-.2,{s:1.42,x:150,y:46},1.5,'io').to(b10,{s:1,x:0,y:0},.8,'io');
+ const rg=S.glow({x:HX+118,y:HY-262,r:230,color:'red',a:0,order:29.5});rg.show(tCan).to(tCan+.4,{a:.4},.6,'out').to(tCl-.05,{a:.75},.3,'out').to(tCl+.4,{a:.3},.4,'sine').hide(b10+.1);
+ S.cam.to(at('b9','It')-.2,{s:1.42,x:150,y:46},1.5,'io').to(b10,{s:1.07,x:0,y:50},.85,'io');
  S.callout('Still inflamed',{x:770,y:1142,tx:HX+138,ty:HY-243,r:0,size:29,color:'#ff9c96',t0:at('b9','canal')+.02,t1:b10-.05,z:40});
- film.to(b10-.1,{x:-460,y:HY+420,rot:-24},.6,'in').hide(b10+.6);
+ film.to(b10-.2,{a:0},.22,'sine').hide(b10+.03);
 
  // ================================================================== picture 7: four root tips in the jaw, all irrigated (b10)
  const JS=.44,JY=1246,JT=1560,JCK=1.45,J=S.group({order:2}),ap=[[0,0]];
@@ -253,6 +253,8 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  const tBac=at('b10','bacteria'),tIr=at('b10','Irrigate'),tEv=at('b10','every'),tWh=at('b10','whatever');
  // bacteria sit in the branches; the one nearest the canal is washed out, the rest stay
  jr.forEach((r,i)=>r.br.forEach((v,j)=>{const w=j?[.55,.86]:[.22,.5,.83];w.forEach((u,k)=>{const[a,b]=on(v.q,u,k%2?6:-6),m=microbe(a*JS,b*JS,j?9:11.5,i*3+k);r.add(m);m.from(tBac-.1+i*.1+k*.08+j*.1,{s:0},.35,'back');if(!k&&!j)m.exit(tIr+1.05+i*.1,{x:cx(v.b.d)*JS,y:-(v.b.d+130)*JS,a:0,rot:200},.9,'out')});if(!j)S.sfx(tBac+i*.12,'pop',.45)}));
+ // "matter": every branch flushes red
+ jr.forEach((r,i)=>r.br.forEach((v,j)=>{const e=on(v.q,.55),t=at('b10','matter')+i*.1+j*.05,g=S.glow({x:e[0]*JS,y:e[1]*JS,r:96,color:'red',a:0});r.add(g);g.to(t,{a:.95},.2,'out').to(t+.25,{a:.0},.7,'sine');v.tis.to(t,{s:1.16},.18,'out').to(t+.18,{s:1},.5,'spring')}));
  // irrigant: a moving pale blue stream down every canal, a swirl at each mouth, a short way into the branch
  const stream=(r,i)=>{const cs=canalShape(JT,JCK,-2,40),L=JT-40;return S.dyn((c,t)=>{const p=E.io(clamp((t-tIr+.05)/1.0));if(p<=0)return;c.scale(JS,JS);c.save();path(c,cs);c.clip();const y1=-JT+L*p+20,g=c.createLinearGradient(0,-700,0,0);g.addColorStop(0,'#8fcdf2');g.addColorStop(1,'#c5e8fb');c.fillStyle=g;c.fillRect(-90,-JT-20,180,y1+JT+20);
    c.lineCap='round';for(let k=0;k<26;k++){const d=((k*71+t*330*(k%2?1:.8))%1100),y=-1100+d;if(y>y1-10)continue;const X=cx(-y)+Math.sin(k*2.4)*cw(-y)*JCK*.55;c.strokeStyle=k%3?'rgba(255,255,255,.75)':'rgba(58,128,190,.55)';c.lineWidth=6;c.beginPath();c.moveTo(X,y);c.quadraticCurveTo(X+7*Math.sin(k+t*5),y+18,X,y+38);c.stroke()}c.restore();
@@ -271,5 +273,5 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  sw.show(tWh-.12).to(tWh-.1,{x:540},dur*.42,'out').to(tWh-.1+dur*.42,{x:'+=0'},.01).to(tWh+dur*.66,{x:x1},.62,'in').hide(tWh+dur*.66+.63);S.sfx(tWh,'slide',.8);S.sfx(tWh+dur*.66,'whoosh',.6);
  sw.add(S.paper(G.rrect(-SW/2,ST,SW,SHH,28),{color:'#1a2a4b',lift:28,thick:5,rough:.4}));
  sw.add(S.dyn((c,t)=>{const X=sw.get('x',t);c.save();path(c,G.rrect(-SW/2,ST,SW,SHH,28));c.clip();c.drawImage(pic(),-X,560);c.strokeStyle='rgba(207,223,245,.8)';c.lineWidth=16;path(c,G.rrect(-SW/2,ST,SW,SHH,28));c.stroke();c.fillStyle='rgba(207,223,245,.85)';c.beginPath();c.arc(-SW/2+40,ST+SHH-40,10,0,7);c.fill();c.restore()}));
- S.cam.to(b10+1.2,{s:1.03,y:10},2.4,'sine').to(tWh+dur*.66+.1,{s:1.1,y:40},1.5,'io');
+ S.cam.to(tWh+dur*.66+.1,{s:1.085,y:74},1.6,'io');
 };

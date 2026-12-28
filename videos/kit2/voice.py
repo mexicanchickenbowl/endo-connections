@@ -97,8 +97,14 @@ def main():
     from chatterbox.tts_turbo import ChatterboxTurboTTS
     from faster_whisper import WhisperModel
     m=ChatterboxTurboTTS.from_local('/opt/tts/turbo','cpu');m.prepare_conditionals('/opt/tts/ref_fenrir.wav')
-    if os.environ.get('VBF16')=='1': # token model in bf16: less memory, no faster here
-        tf=m.t3.tfmr.to(torch.bfloat16);fw=tf.forward
+    if os.environ.get('VBF16','1')=='1': # token model as plain linear layers in bf16: 40% faster on this processor, half the memory, same output (KL .0005)
+        from transformers.pytorch_utils import Conv1D
+        def swap(mod):
+            for n,c in list(mod.named_children()):
+                if isinstance(c,Conv1D):
+                    l=torch.nn.Linear(c.weight.shape[0],c.weight.shape[1]);l.weight=torch.nn.Parameter(c.weight.data.t().contiguous(),requires_grad=False);l.bias=torch.nn.Parameter(c.bias.data,requires_grad=False);setattr(mod,n,l)
+                else:swap(c)
+        swap(m.t3.tfmr);tf=m.t3.tfmr.to(torch.bfloat16);fw=tf.forward
         def fwd(*a,inputs_embeds=None,**k):
             r=fw(*a,inputs_embeds=inputs_embeds.to(torch.bfloat16),**k);r.last_hidden_state=r.last_hidden_state.float();return r
         tf.forward=fwd

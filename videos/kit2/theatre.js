@@ -1,6 +1,7 @@
 // Stage sets, dental props, captions, headlines and source tabs built on paper.js. See GUIDE.md.
 const P=require('./paper.js'),{Scene,G,E,PAL,mix,lerp,clamp,measure,wrap,font,rng,noise1}=P,W=1080,H=1920;
 // Backdrop: the account's blurred gold to navy gradient. Layers: [top colour, bottom colour] pairs from near and dark to far and light.
+const ART=f=>{const p=require('path').join(__dirname,f);return(process.env.KIT_ART||'').split(',').includes(f)||(require('fs').existsSync(p+'.on'))?require(p):null},BACK=ART('backdrop.js'),ANAT=ART('anatomy.js');
 const housePaint=(gx=900,gy=430)=>q=>{let g=q.createLinearGradient(0,-60,160,H+60);for(const[o,c]of[[0,'#8a5820'],[.16,'#a5702f'],[.33,'#7d552c'],[.46,'#41352f'],[.58,'#262b3b'],[.78,'#273a5d'],[1,'#31517f']])g.addColorStop(o,c);q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800);
  g=q.createRadialGradient(gx,gy,0,gx,gy,640);g.addColorStop(0,'rgba(226,168,58,.78)');g.addColorStop(.45,'rgba(214,150,48,.36)');g.addColorStop(1,'rgba(214,150,48,0)');q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800);
  g=q.createRadialGradient(120,1050,0,120,1050,760);g.addColorStop(0,'rgba(20,24,40,.42)');g.addColorStop(1,'rgba(20,24,40,0)');q.fillStyle=g;q.fillRect(-400,-400,W+800,H+800)};
@@ -11,6 +12,7 @@ Object.assign(Scene.prototype,{
  // Stage sets. Each returns its layers so you can animate them. All sit behind z=-60.
  world(kind='house',o={}){const S=this,sd=o.seed||S.seed||3;S._world=kind;const cx=o.x??540,cy=o.y??940,out=[],full=G.rect(-260,-260,W+520,H+520),tone=o.tone||'house';
   out.push(S.paper(full,{color:'#7d552c',z:-640,s:1.36,shadow:0,rim:0,thick:0,rough:0,lit:0,tex:.5,paint:housePaint(o.gx,o.gy)}));
+  if(BACK&&BACK.behind)BACK.behind(S,kind,out,o); // rich layers between the backdrop sheet and the art
   const navy=n=>[...Array(n)].map((_,i)=>mix('#131d35',o.light||'#4672ad',n===1?0:i/(n-1)));
   if(kind==='cavern'){const n=o.n||5;for(let i=n-1;i>=0;i--){const k=i/(n-1);out.push(S.paper(G.add(full,G.blob(cx,cy,lerp(600,300,k)*(o.rx||1),lerp(760,340,k)*(o.ry||1),{seed:sd+i,amp:o.amp??.13,lobes:4})),{...sheet(k*.95,tone),z:-90-i*80,lift:40}).sway({x:5+i*2,y:3,period:11+i,phase:i*.17}))}}
   else if(kind==='hills'){const n=o.n||4,c=navy(n);if(o.sun!==false)out.sun=S.paper(G.ellipse(0,0,o.sunR||150),{x:o.sunX??790,y:o.sunY??760,color:'#f0c053',to:'#dba038',z:-600,lift:20});for(let i=n-1;i>=0;i--)out.push(S.paper(G.hill((o.top||860)+(n-1-i)*(o.gap||130),{amp:66-i*6,seed:sd+i*2,waves:1.3+i*.5,tilt:(i%2?-1:1)*70}),{color:c[i],z:-140-i*85,lift:36}).sway({x:6+3*(n-i),period:12+i*2,phase:i*.2}))}
@@ -24,7 +26,8 @@ Object.assign(Scene.prototype,{
 
  // Fixed parts, matched to the account's posts: dark pill, two-tone Inter headline on the left, subline, handle and citation, captions. The renderer calls this.
  furniture(){const S=this,X0=90,LS=-.03,ink='rgba(12,10,14,.45)';
-  if(S.opts?.ground!==false){S._g=[S.paper(G.hill(1404,{amp:24,seed:S.seed+4,waves:1.5}),{color:'#1a2742',to:'#294468',z:0,hud:true,order:46,lift:34}),S.paper(G.hill(1690,{amp:32,seed:S.seed+9,waves:2}),{color:'#24406a',to:'#31517f',z:0,hud:true,order:160,lift:26})];S._g[0].sway({x:7,period:12}).sub=true;S._g[1].sway({x:9,period:10,phase:.3}).sub=true}
+  if(BACK&&BACK.front)BACK.front(S); // foreground framing and the ground under the captions
+  if(S.opts?.ground!==false&&!(BACK&&BACK.ground)){S._g=[S.paper(G.hill(1404,{amp:24,seed:S.seed+4,waves:1.5}),{color:'#1a2742',to:'#294468',z:0,hud:true,order:46,lift:34}),S.paper(G.hill(1690,{amp:32,seed:S.seed+9,waves:2}),{color:'#24406a',to:'#31517f',z:0,hud:true,order:160,lift:26})];S._g[0].sway({x:7,period:12}).sub=true;S._g[1].sway({x:9,period:10,phase:.3}).sub=true}
   // art that rises behind the header melts into the backdrop, so the headline always reads
   // (deeper while a two-line headline or a subline is up)
   const deep=[];if(S.opts.scrim??['house','hills','waves','sky','panel'].includes(S._world)){const mk=(a,b)=>{const m=P.createCanvas(W,700),q=m.getContext('2d');housePaint()(q);q.globalCompositeOperation='destination-in';const g=q.createLinearGradient(0,a,0,b);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');q.fillStyle=g;q.fillRect(0,0,W,700);return m},m1=mk(470,625),m2=mk(548,652);S.dyn((x,t)=>{x.drawImage(m1,0,0);let p=0;for(const d of deep)p=Math.max(p,clamp((t-d.t0)/.35)*clamp((d.t1+.2-t)/.35));if(p>0){x.globalAlpha=p;x.drawImage(m2,0,0)}},{hud:true,order:190})}
@@ -134,4 +137,5 @@ const K={
   a.light=(t,n,d=1,from=0)=>{for(let k=from;k<from+n;k++){const q=a.on[k],u=t+(k-from)/Math.max(1,n)*d;q.t0=u;q.to(u-.001,{s:s*.2},0).to(u,{s:s},.35,'back');a[k].t1=u+.2}return a};a.enter=(t,d=.8)=>{a.forEach((q,k)=>q.from(t+k/a.length*d,{s:0,rot:-40},.35,'back'));return a};return a},
  microbe(S,{x=540,y=900,r=40,z=10,color='gold',seed=2,kind='cocci'}={}){return S.paper(kind==='rod'?G.rrect(-r*1.5,-r*.6,r*3,r*1.2,r*.6):G.blob(0,0,r,r,{seed,amp:.08}),{x,y,z,color,to:mix(color,'amber',.5),lift:10,thick:4,px:0,py:0}).sway({rot:9,x:5,y:6,period:2.5+seed%5*.4,phase:seed*.17})},
 };
-module.exports={...P,D,K,ramp};
+module.exports={...P,D,K,ramp,housePaint};
+if(ANAT)ANAT(module.exports); // richer anatomy replaces or extends D and K

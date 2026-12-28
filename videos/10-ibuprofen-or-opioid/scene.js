@@ -71,7 +71,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const w2=(X1-X0-12)/2,x2=[X0+w2/2,X1-w2/2],PT=890; // PT = the height both pill tops reach in the trial beat
  const LOW=72,PB=806,RT=178,RC=102; // b1: cabinet sits lower, pills are bigger. PB = pill tops, in cabinet coordinates
  C.set(-1,{y:LOW});
- wall(-1,B.b6.t0-.1,792).to(B.b2.t0-.1,{a:.42,y:'+=12'},.6,'sine');
+ const far=wall(-1,undefined,792).to(B.b2.t0-.1,{a:.42,y:804},.6,'sine').to(B.b6.t0-.1,{a:0},.4,'sine').to(at('b7','in')+.1,{a:.42},.6,'sine').to(B.b8.t0-.05,{a:0},.35,'sine').to(B.b9.t0+.15,{a:1,y:812},.6,'sine');
  const L2=layout(),a1=drawer(L2,{x:x2[0],w:w2,knob:0,seed:1,D:208}),b1=drawer(L2,{x:x2[1],w:w2,knob:0,seed:2,D:208});
  a1.open(-1,.7,.01,'lin',0).open(-.2,1,.9,'soft',.6);b1.open(-1,.8,.01,'lin',0).open(-.34,1,.9,'soft',0);
  const p1=tabletSheet(RT,{y:PB-FY+RT}),o1=capsuleSheet(RC*2,430,{y:PB-FY+215,sp:-.1});a1.in.add(p1);b1.in.add(o1);
@@ -175,18 +175,22 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  w1.g.from(t4+.32,{sx:.5,a:0},.34,'soft');L2b.hide(t4+.75);S.sfx(t4+.34,'thud',.6);
  const m4=molar(540);m4.from(at('b4','root')-.1+.12,{y:'-=280'},.55,'bounce');S.sfx(at('b4','root')+.3,'tap',.5);
  const tTh=at('b4','thinner')-.12,tTwo=at('b4','two')-.1,tIb=at('b4','ibuprofen')-.08,tPl=at('b4','placebo')-.08,tOps=at('b5','opioids')-.08,tSp=at('b5','split')-.06,tNoB=at('b5','clear')-.08,tTr=at('b5','tramadol')-.08,tHe=at('b5','helped')-.06;
- w1.open(tTh,1,.75,'soft',.7);
+ const tEv=at('b4','evidence')-.05;w1.open(tEv,.3,.5,'soft',.5).open(tTh,1,.75,'soft',.7);S.cam.to(tEv,{s:1.03,y:6},1.2,'sine');
  // review cards. local origin: middle of the bottom edge. The dashed line is the placebo level
  const CW=430,CH=566,LN=-198,UP=-342,cols=[-141,0,141];
  const tFv=at('b4','favor')-.1,tSm=at('b4','small')-.05;
+ const slip=S.paper(G.rect(-35,-45,70,90),{color:'#ffffff',to:'#dfe6f2',lift:9,thick:3,rough:.5,px:0,py:0,paint:c=>{c.fillStyle='#2a54a0';c.fillRect(-26,-35,34,9);c.fillStyle='rgba(42,84,160,.32)';for(let q=0;q<5;q++)c.fillRect(-26,-17+q*11,[52,48,52,40,30][q],5)}});S.nodes.pop();
  const cards=[['2020','11 trials'],['2026','5 trials']].map(([yr,n],i)=>{const g=S.group({x:i?222:-222,y:226});w1.in.add(g);
   put(g,G.rrect(-CW/2,-CH,CW,CH,16),{color:'#fbf5e6',to:'#eadfc4',lift:20,thick:5,rough:.6,paint:c=>{c.fillStyle='#2a54a0';c.fillRect(-CW/2-4,-CH-4,CW+8,122);c.fillStyle=PAL.enamel;c.textBaseline='alphabetic';c.font=font(76,700);c.textAlign='left';c.fillText(yr,-CW/2+30,-CH+88);
   }});
   const zn=put(g,G.rect(-CW/2+3,-CH+118,CW-6,LN+CH-116),{color:'#dbe9c8',to:'#cfe3bd',lift:0,thick:0,rim:0,shadow:0,rough:.3,dir:'up',paint:c=>{c.strokeStyle='#4f648c';c.lineWidth=9;c.setLineDash([16,12]);c.beginPath();c.moveTo(-CW/2+16,LN);c.lineTo(CW/2-16,LN);c.stroke();c.setLineDash([])}});zn.from(tFv+i*.1,{wipe:0},.5,'out');
   const ax=S.group({x:-CW/2+30,y:-420});g.add(ax);put(ax,'M0 14 L0 -2 L-12 -2 L6 -22 L24 -2 L12 -2 L12 14Z',{color:'#3d8f4d',lift:0,thick:0,shadow:0,rim:0,rough:.2});word(ax,'less pain',{x:36,y:-3,size:34,align:'left',weight:700,color:'#2f7a40'});ax.from(tFv+.25+i*.1,{y:'+=26',a:0},.35,'soft');
   const bd=S.group({x:CW/2-24-(measure(n,38,700)+30)/2,y:-CH+59,rot:i?3:-3}),bwd=measure(n,38,700)+30;g.add(bd);put(bd,G.rrect(-bwd/2,-30,bwd,60,12),{color:'gold',to:'#dda32f',lift:7,thick:3,rough:.4});word(bd,n,{size:38,y:1});bd.from(tSm+i*.12,{s:.2,a:0},.4,'back');
+  const N=[11,5][i],rows=[[4,4,3],[3,2]][i],mt=at('b4','meta-analyses')-.02;let k=0;rows.forEach((m,r)=>{for(let j=0;j<m;j++,k++){const sx=(j-(m-1)/2)*92,sy=-246+(r-(rows.length-1)/2)*112+(i?0:0),rr=((k*37)%9-4)*.9,tN0=tSm+.04+i*.08+k*.032,tG0=Math.max(tFv-.22+k*.012,tN0+.36);
+   const sl=like(slip,S.paper(G.rect(-1,-1,2,2),{x:sx,y:sy,rot:rr,px:0,py:0,lift:9}));g.add(sl);sl.from(tN0,{y:'-=46',s:.3,rot:rr+24,a:0},.36,'back').to(mt+k*.02,{y:'-=9'},.14,'out').to(mt+k*.02+.14,{y:sy},.26,'bounce');sl.to(tG0,{x:bd.o.x,y:bd.o.y,s:.12,rot:rr+40},.34,'in');sl.t1=tG0+.33}});
+  bd.to(tFv+.1,{s:1.2},.14,'out').to(tFv+.24,{s:1},.35,'spring');g.kids.push(g.kids.splice(g.kids.indexOf(bd),1)[0]);
   // lying flat, then up
-  const f=put(w1.in,i?[[[22,120],[298,120],[334,204],[24,204]]]:[[[-298,120],[-22,120],[-24,204],[-334,204]]],{color:'#fbf5e6',to:'#e6dabb',lift:4,thick:3,rough:.5,paint:c=>{c.fillStyle='#2a54a0';c.fillRect(-400,116,800,20);c.fillStyle='rgba(42,84,160,.22)';for(let k=0;k<3;k++)c.fillRect(i?46+k:-316+k*4,150+k*16,i?250+k*8:250+k*4,6)}});f.show(tTh);f.t1=tTwo+i*.13+.05;w1.in.kids.splice(0,0,w1.in.kids.pop());
+  const f=put(w1.in,i?[[[22,120],[298,120],[334,204],[24,204]]]:[[[-298,120],[-22,120],[-24,204],[-334,204]]],{color:'#fbf5e6',to:'#e6dabb',lift:4,thick:3,rough:.5,paint:c=>{c.fillStyle='#2a54a0';c.fillRect(-400,116,800,20);c.fillStyle='rgba(42,84,160,.22)';for(let k=0;k<3;k++)c.fillRect(i?46+k:-316+k*4,150+k*16,i?250+k*8:250+k*4,6)}});f.show(tEv);f.t1=tTwo+i*.13+.05;w1.in.kids.splice(0,0,w1.in.kids.pop());
   g.set(-1,{sy:.12,y:206,s:.8}).to(tTwo+i*.13,{sy:1,y:330,s:1},.7,'spring');g.t0=tTwo+i*.13;S.sfx(tTwo+i*.13,'flip',.6);return g});
  m4.exit(tTwo-.12,{y:'-=60',s:.02},.3);
  const chev=X=>[-258,-228].map(Y=>[[X-27,Y+12],[X,Y-12],[X+27,Y+12],[X+27,Y+26],[X,Y+2],[X-27,Y+26]]);
@@ -214,7 +218,6 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const GX=-398,sock=[S.paper('M-112 -50 C-70 -34 -34 -30 0 -30 C34 -30 72 -34 112 -52 C124 -20 132 30 138 78 L-138 78 C-134 30 -126 -20 -112 -50Z',{x:GX,px:0,py:0,color:'#4a1a18',to:'pdl',lift:0,thick:0,rim:-1.5,shadow:0}),S.paper('M-106 -14 C-70 0 -46 -16 -8 -12 C34 -18 66 2 106 -16 C120 40 134 130 128 200 C126 240 122 276 114 296 C104 290 98 262 92 226 C80 160 44 58 0 58 C-44 58 -78 160 -90 226 C-96 262 -102 288 -112 296 C-120 276 -126 236 -128 200 C-134 130 -120 40 -106 -14Z',{x:GX,px:0,py:0,color:'#b3303a',to:'#6d1a22',lift:0,thick:0,rim:-1.2,shadow:0,rough:2.6})];J.add(...sock);
  // right: deep caries into an inflamed pulp
  const rt=J.parts.teeth[2];rt.add(S.paper(D.lowerMolarPulp,{color:'red',to:'#b8262f',lift:0,thick:0,rim:-1}),S.paper('M-186 -236 C-176 -262 -150 -300 -112 -304 C-84 -300 -62 -280 -50 -266 C-56 -232 -62 -200 -58 -168 C-60 -140 -74 -128 -92 -142 C-116 -160 -150 -196 -186 -236Z',{color:'#3a2015',to:'#6b3f22',lift:0,thick:0,rim:-1.5,rough:4}));
- const ache=S.glow({x:0,y:-110,r:170,color:'#ff4038',blend:'source-over',a:.0});rt.add(ache);
  J.from(t6+.2,{y:'+=820'},.85,'soft');S.sfx(t6+.35,'whoosh',.6);
  // the sheet: three panels of one guideline
  const tGl=at('b6','2024')+.1,tNn=at('b6','nonopioids')-.08,tFi=at('b6','first')-.08,tDo=at('b6',"doesn't")-.06,tCo=at('b6','cover')-.06,tRo=at('b6','root')-.08;
@@ -230,6 +233,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
   a.from(tNn+u,{s:0,rot:-90},.45,'back');b.from(tNn+.14+u,{s:0,rot:-90},.45,'back');
   const ar=put(g,G.svg('M-10 -22 L4 -22 L20 0 L4 22 L-10 22 L6 0Z'),{x:o+54,y:688,px:0,py:0,color:'#8a97b4',lift:0,thick:0,shadow:0});ar.from(tFi+u,{x:'-=20',a:0},.25,'soft');z.from(tFi+.08+u,{x:'-=40',a:0},.35,'soft')});
  S.sfx(tNn,'pop',.6);S.sfx(tNn+.14,'pop',.4);
+ [[-398,30,250],[398,-60,270]].forEach(([X,Y,r],i)=>{const h=S.glow({x:X,y:Y,r,color:'#ff3b34',a:0,blend:'screen'});J.add(h);let u=t6+.75+i*.12;for(;u<tNn+i*.1-.1;u+=.62)h.to(u,{a:.85},.2,'out').to(u+.2,{a:.38},.4,'sine');h.to(Math.max(u-.02,tNn+i*.1+.1),{a:0},.7,'sine')});
  // the middle comes away, right above the root-filled molar
  shake(PLN[1],tDo,'rot',2.4,4,.06);S.sfx(tCo-.05,'tear',.8);
  PLN[1].to(tCo,{rot:-13,y:'+=30'},.22,'out').to(tCo+.22,{y:'+=1050',rot:-62,x:'-=120'},.75,'in');PLN[1].t1=tCo+.98;
@@ -308,14 +312,16 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  // the tablet itself, up front, shaking its head, before the questions
  const t8b=at('b8',"isn't")-.12,tAsk=at('b8','ask')-.1,bt=tabletSheet(176,{x:540,y:1000,lift:30,z:4});bt.from(t8b-.1,{x:'-=760',rot:-300},.75,'soft');S.sfx(t8b,'whoosh',.5);
  {const u=at('b8','safe')-.05;bt.to(u,{rot:-14},.16,'out').to(u+.16,{rot:13},.22,'sine').to(u+.38,{rot:-10},.22,'sine').to(u+.6,{rot:7},.2,'sine').to(u+.8,{rot:0},.2,'sine');S.sfx(u,'tap',.4);const w=at('b8','either')-.05;if(w>u+1.02)bt.to(w,{rot:-9},.14,'out').to(w+.14,{rot:8},.2,'sine').to(w+.34,{rot:0},.2,'sine')}
+ // something knocks inside every drawer before the questions start
+ bins.forEach((q,i)=>shake(q.g,at('b8','everyone')-.05+[0,4,2,5,1,3][i]*.07,'x',6,5,.05));S.sfx(at('b8','everyone')-.05,'tap',.5);S.sfx(at('b8','everyone')+.2,'tap',.4);
  bt.exit(tAsk-.05,{x:'+=860',rot:'+=330'},.55);
 
  // =====================================================================================================
  // b9  the order of choice
  // =====================================================================================================
  const t9=B.b9.t0-.06,L3=layout(),W9=[344,280,212],LOW9=34,d9=W9.map((w,i)=>drawer(L3,{x:X0+W9.slice(0,i).reduce((p,c)=>p+c,0)+w/2,w,knob:0,seed:7+i,D:[202,205,205][i]}));
- C.to(t9,{y:LOW9},.6,'io');newFronts(d9,t9+.12,.09);bins.forEach((q,i)=>q.shut(t9-.04+(i%3)*.03));L6.to(t9+.36,{a:0},.24,'lin').hide(t9+.62);S.sfx(t9+.12,'thud',.5);S.sfx(t9+.3,'thud',.4);
- wall(t9+.2,undefined,812);const m9=molar(606,{s:.4,y:TB+LOW9});m9.from(t9+.4,{y:'-=340'},.6,'bounce');
+ C.to(t9,{y:LOW9},.6,'io');newFronts(d9,t9+.2,.08);bins.forEach((q,i)=>q.shut(t9-.04+(i%3)*.03));L6.hide(t9+.68);S.sfx(t9+.12,'thud',.5);S.sfx(t9+.3,'thud',.4);
+ const m9=molar(606,{s:.4,y:TB+LOW9});m9.from(t9+.4,{y:'-=340'},.6,'bounce');
  const uI=at('b9','ibuprofen')-.12,uS=at('b9','safe')-.1,uA=at('b9','acetaminophen')-.12,uN=at('b9',"isn't")-.1,uO=at('b9','opioid')-.12,uR=at('b9','reserve')-.1;
  const sub9=(p,t)=>p.w[1].from(t,{y:'+=20',a:0},.3,'soft');
  d9[0].open(uI,1);d9[0].stand(tabletSheet(166,{y:-64+166}),uI+.05,320).sway({rot:1.5,period:3.8});sub9(d9[0].plate(uI+.12,['ibuprofen','if safe'],48,42).hold(),uS);S.sfx(uI+.1,'pop',.6);

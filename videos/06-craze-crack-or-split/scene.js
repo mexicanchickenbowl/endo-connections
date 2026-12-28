@@ -47,7 +47,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,noise1})=>{
  const lit=(c,sh,k,reach=470)=>{if(k<=.01)return;c.save();trace(c,sh);c.clip();const a=c.globalAlpha;c.globalAlpha=a*k;c.globalCompositeOperation='multiply';let g=c.createRadialGradient(-215,-190,10,-215,-190,reach);g.addColorStop(0,'#ffd257');g.addColorStop(.5,'#ffbe3e');g.addColorStop(.74,'#ffd27c');g.addColorStop(1,'#fff');c.fillStyle=g;c.fillRect(-260,-380,520,760);c.globalCompositeOperation='screen';g=c.createRadialGradient(-215,-190,0,-215,-190,reach*.62);g.addColorStop(0,'rgba(255,240,180,.75)');g.addColorStop(.45,'rgba(255,196,70,.30)');g.addColorStop(1,'rgba(255,180,50,0)');c.fillStyle=g;c.fillRect(-260,-380,520,760);c.restore()};
  const dark=(c,sh,k)=>{if(k<=.01)return;c.save();trace(c,sh);c.clip();c.globalAlpha*=k;const g=c.createLinearGradient(0,-360,0,345);g.addColorStop(0,'rgba(26,37,82,.80)');g.addColorStop(.55,'rgba(24,34,76,.74)');g.addColorStop(1,'rgba(22,28,60,.52)');c.fillStyle=g;c.fillRect(-260,-380,520,760);c.restore()};
  // light piling up where it is stopped
- const rimLight=(c,k,y0=-280,y1=60)=>{if(k<=.01)return;c.save();c.globalCompositeOperation='screen';c.lineJoin='round';const m=midPts(y0,y1).map(([x,y])=>[x-9,y]);for(const[w,a]of[[34,.16],[18,.26],[7,.6]]){c.lineWidth=w;c.strokeStyle=`rgba(255,226,130,${a*k})`;line(c,m)}c.restore()};
+ const rimLight=(c,k,y0=-280,y1=150)=>{if(k<=.01)return;c.save();c.globalCompositeOperation='screen';c.lineJoin='round';const m=midPts(y0,y1).map(([x,y])=>[x-7,y]);for(const[w,a]of[[60,.05],[48,.06],[37,.07],[28,.09],[20,.12],[13,.18],[7,.34],[3.5,.6]]){const g=c.createLinearGradient(0,y0,0,y1);g.addColorStop(0,`rgba(255,222,120,${a*k})`);g.addColorStop(.5,`rgba(255,222,120,${a*k})`);g.addColorStop(1,'rgba(255,200,90,0)');c.lineWidth=w;c.strokeStyle=g;line(c,m)}c.restore()};
  const P=(n,p,t)=>n.get(p,t);
 
  // ---------- the hero ----------
@@ -123,7 +123,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,noise1})=>{
  const H=hero(),g=H.g,HOME={x:540,y:985,s:.97};
  // beam between lamp and crown, drawn behind the lamp and in front of the tooth
  const L=lamp({x:-268,y:-205,rot:5});
- const beam=S.dyn((c,t)=>{const k=P(beam,'m',t),X=P(L,'x',t);if(k<=.01||X<-600)return;c.globalCompositeOperation='screen';let q=c.createLinearGradient(X,0,-150,0);q.addColorStop(0,`rgba(255,226,130,${.85*k})`);q.addColorStop(1,`rgba(255,205,90,${.12*k})`);c.fillStyle=q;c.beginPath();c.moveTo(X,-220);c.lineTo(-150,-292);c.lineTo(-150,-92);c.lineTo(X,-190);c.fill();q=c.createRadialGradient(X+6,-204,0,X+6,-204,150);q.addColorStop(0,`rgba(255,236,170,${.9*k})`);q.addColorStop(.3,`rgba(255,205,90,${.34*k})`);q.addColorStop(1,'rgba(255,190,70,0)');c.fillStyle=q;c.fillRect(X-152,-360,320,320)},{m:0});
+ const beam=S.dyn((c,t)=>{const k=P(beam,'m',t),X=P(L,'x',t);if(k<=.01||X<-600)return;c.globalCompositeOperation='screen';let q=c.createLinearGradient(X,0,-150,0);q.addColorStop(0,`rgba(255,226,130,${.85*k})`);q.addColorStop(.62,`rgba(255,205,90,${.20*k})`);q.addColorStop(1,'rgba(255,205,90,0)');c.fillStyle=q;c.beginPath();c.moveTo(X,-220);c.lineTo(-150,-292);c.lineTo(-150,-92);c.lineTo(X,-190);c.fill();q=c.createRadialGradient(X+6,-204,0,X+6,-204,150);q.addColorStop(0,`rgba(255,236,170,${.9*k})`);q.addColorStop(.3,`rgba(255,205,90,${.34*k})`);q.addColorStop(1,'rgba(255,190,70,0)');c.fillStyle=q;c.fillRect(X-152,-360,320,320)},{m:0});
  const stopGlow=S.dyn((c,t)=>rimLight(c,P(stopGlow,'m',t),P(stopGlow,'v',t)),{m:0});stopGlow.set(-9,{v:-280});
  // scratch: the enamel-only version of the line, for the opening flicker
  const scratch=S.paper(rib(-284,-186,13,3),{color:'#5a3216',lift:0,thick:0,rim:0,shadow:0,rough:.2,a:0});H.cap.add(scratch);
@@ -278,7 +278,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,noise1})=>{
   S.text('Treat',{x:XT,y:1298,size:46,color:'enamel',z:20}).from(T,{a:0},.3).exit(out,{a:0},.2);S.text('Extract',{x:XE,y:1298,size:46,color:'enamel',z:20}).from(T,{a:0},.3).exit(out,{a:0},.2)}
 
  // ================= b8: the hazard, to scale from one zero line =================
- {const T=B.b8.t0,co=at('b8','cohort'),wo=at('b8','worry'),de=at('b8','deep')-.1,tr=at('b8','triple')-.08,out=B.b9.t0-.34,BY=1238,U=90,LX=296,RX=764,W1=356,K8=.47;
+ {const T=B.b8.t0,co=at('b8','cohort'),wo=at('b8','worry'),de=at('b8','deep')-.1,tr=at('b8','triple')-.08,out=B.b9.t0-.42,BY=1238,U=90,LX=296,RX=764,W1=356,K8=.47;
   const block='M-240 300 C-250 180 -236 90 -198 40 C-170 14 -90 4 0 8 C90 4 170 12 200 42 C236 90 252 180 244 300 Z',
    GB='M-194 -38 C-182 -62 -166 -80 -142 -76 C-96 -56 -50 -36 0 -36 C50 -36 96 -56 142 -76 C166 -80 184 -62 196 -36 C222 6 244 50 254 100 C190 116 90 94 0 98 C-90 102 -186 112 -254 96 C-244 46 -222 4 -194 -38Z',top=[SIL[0].filter(q=>q[1]<150)];
   const vig=(mm)=>{const v=S.group({s:K8,z:14}),d=-34+mm*MM,sl=slot(d+14),p=probe({x:3,y:d,rot:3});v.add(S.paper(top,{color:'dentin',edge:'#8d6f45',lift:12,thick:6,paint:flat(1)}),S.paper(block,{color:'bone',to:mix('bone','marrow',.4),lift:14,thick:7,res:1,paint:spots(17,190)}),S.paper(GB,{color:'gum',to:mix('gum','pulp',.25),lift:8,thick:5}),sl,p);v.sl=sl;v.pr=p;v.d=d;return v};
@@ -296,17 +296,17 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,noise1})=>{
   v1.to(bk,{y:Y0-U},.5,'out');v2.to(tr,{y:Y0-h2},.9,'out').to(tr+.9,{rot:-2.2},.16,'out').to(tr+1.06,{rot:0},.7,'spring');S.sfx(bk,'slide',.5);S.sfx(tr,'whoosh',.7);S.sfx(tr+.85,'thud',.6);S.sfx(bk+.4,'tap',.5);
   const l=[zero,b1,b2,S.text('pocket under 4 mm',{x:LX,y:1280,size:41,weight:600,color:'enamel',z:18}).from(co,{a:0,y:'+=24'},.35),S.text('pocket 6 mm or more',{x:RX,y:1280,size:41,weight:600,color:'enamel',z:18}).from(de,{a:0,y:'+=24'},.35),
    S.text('1x',{x:LX,y:BY-U/2-2,size:78,color:'night',z:18,lift:2,sh:.2}).from(bk+.25,{a:0,s:.6},.3,'back'),S.text('3x',{x:RX,y:BY-h2/2-26,size:178,color:'night',z:18,lift:2,sh:.2}).from(tr+.55,{a:0,s:.5},.4,'back'),S.text('extraction hazard',{x:RX,y:BY-48,size:40,weight:600,color:'night',z:18,lift:1,sh:.1}).from(tr+.35,{a:0},.3)];
-  for(const q of l)q.exit(out,{a:0},.22);v1.exit(out,{x:'-=620'},.34,'in');v2.exit(out,{x:'+=620'},.34,'in')}
+  for(const q of l)q.exit(out,{a:0},.22);v1.exit(out,{x:'-=620'},.27,'in');v2.exit(out,{x:'+=620'},.27,'in')}
 
  // ================= b9: a smaller study on the other pan =================
  {const T=B.b9.t0,sm=at('b9','smaller')-.05,po=at('b9','pocket')-.1,wa=at('b9','warning')-.08,ve=at('b9','verdict')-.12,out=B.b10.t0-.36,q=K.balance(S,{x:540,y:992,s:1.12,z:10}),p=q.parts;
-  q.from(T-.3,{y:'+=720'},.6,'soft').exit(out,{y:'+=760'},.36);S.sfx(T-.28,'whoosh',.6);
+  q.from(T-.22,{y:'+=720'},.5,'soft').exit(out,{y:'+=760'},.36);S.sfx(T-.28,'whoosh',.6);
   // sheets carry one dot per tooth, same spacing on both, so paper area is study size
   const sheet=(cols,n)=>{const d=14.5,rows=Math.ceil(n/cols),w=cols*d+22,h=rows*d+22;return S.paper(G.rect(-w/2,-h,w,h),{color:'cream',lift:10,thick:3,rough:.7,y:212,paint:c=>{c.fillStyle=PAL.blue;for(let i=0;i<n;i++){c.beginPath();c.arc(-w/2+11+d/2+(i%cols)*d,-h+11+d/2+Math.floor(i/cols)*d,4.7,0,7);c.fill()}}})};
   const big=sheet(17,204),sml=sheet(10,59);
   const put=(pan,s)=>{pan.add(s);const k=pan.kids;k.pop();k.splice(1,0,s)};put(p.left,big);put(p.right,sml);
-  for(const[pan,t]of[[p.left,'204 teeth'],[p.right,'59 teeth']])pan.add(S.text(t,{x:0,y:236,size:46,color:'enamel',lift:2,sh:.3}));
-  q.tilt(-1,-11,.01,'lin');big.from(T-.2,{y:'-=260',rot:-8},.45,'in');S.sfx(T+.2,'thud',.7);
+  for(const[pan,t,u]of[[p.left,'204 teeth',T],[p.right,'59 teeth',sm+.25]]){const n=S.text(t,{x:0,y:236,size:46,color:'enamel',lift:2,sh:.3});pan.add(n);n.from(u,{a:0,s:.7},.3,'back')}
+  q.tilt(-1,-11,.01,'lin');big.from(T-.05,{y:'-=300',rot:-8,a:0},.36,'in');S.sfx(T+.29,'thud',.7);
   sml.from(sm,{y:'-=420',rot:14,a:0},.42,'in');q.tilt(sm+.4,-4.5,1.5,'spring');S.sfx(sm+.4,'thud',.6);
   const cf=at('b9','confirm');q.tilt(cf+.75,-6.2,.7,'sine');q.tilt(po+.1,-4.2,.9,'sine');q.tilt(wa+.2,-5.6,1,'sine');q.tilt(ve+.1,-4.6,.9,'sine');
   // verdict card and warning sign on the post
@@ -314,7 +314,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,noise1})=>{
   const card=S.group({x:540,y:1140,z:24,px:0,py:-72});card.add(S.paper(G.rrect(-132,-72,264,144,16),{color:'red',to:mix('red','pulp',.5),lift:18,thick:5}),S.text('Extract',{x:0,y:2,size:64,color:'enamel',lift:3}));
   card.from(po,{y:'+=440',rot:10},.55,'back');S.sfx(po,'slide',.5);
   const rt=(r)=>{const v=[[0,-128],[128,96],[-128,96]],o=[];v.forEach((q,i)=>{const a=v[(i+2)%3],b=v[(i+1)%3],u=(z)=>{const L=Math.hypot(z[0]-q[0],z[1]-q[1]);return[q[0]+(z[0]-q[0])/L*r,q[1]+(z[1]-q[1])/L*r]},A=u(a),C=u(b);for(let k=0;k<=8;k++){const t=k/8;o.push([(1-t)**2*A[0]+2*t*(1-t)*q[0]+t*t*C[0],(1-t)**2*A[1]+2*t*(1-t)*q[1]+t*t*C[1]])}});return[o]};
-  const tri=S.group({x:540,y:920,z:30,py:96});tri.add(S.paper(rt(44),{color:'yellow',to:'gold2',lift:22,thick:7}),S.paper(G.rrect(-13,-56,26,88,13),{color:'night',lift:1,thick:0}),S.paper(G.ellipse(0,60,16),{color:'night',lift:1,thick:0}));
+  const tri=S.group({x:540,y:920,z:30,py:96});tri.add(S.paper(rt(44),{color:'#ffd65e',to:'yellow',edge:'#a86f12',lift:22,thick:8,paint:c=>{trace(c,G.tf(rt(44),{s:.83,y:1}));c.strokeStyle=PAL.night;c.lineWidth=8;c.stroke()}}),S.paper(G.rrect(-12,-50,24,76,12),{color:'night',lift:1,thick:0}),S.paper(G.ellipse(0,50,15),{color:'night',lift:1,thick:0}));
   tri.from(wa,{s:.1,rot:-18},.6,'spring');S.sfx(wa,'pop',.8);tri.sway({rot:1.5,period:2.6});
   // not a verdict: the card flips blank and drops away, the warning sign stays
   card.to(ve,{fold:88},.15,'in').set(ve+.15,{a:0});S.sfx(ve,'flip',.8);

@@ -68,6 +68,7 @@ add(S.paper(off(nose,8),{color:'#0d1026',to:'#1a1b36',...flat}));
 for(const h of[sinL,sinR])add(S.paper(G.add(off(h,8),off(h,-20)),{color:'#24427a',to:'#1b3266',lift:8,thick:3}));
 const fills=cloud(sinR,[930,868,806,754,714,null],1000);add(...fills.slice().reverse());
 const drops=[...Array(13)].map((_,i)=>add(S.paper(G.blob(0,0,8+i%4*4,8+i%3*5,{seed:i+2,amp:.16}),{x:858,y:972,color:CLOUD[1+i%3],to:'#c98f2f',lift:9,thick:3})));
+const bubs=[0,1,2].map(i=>add(S.paper(G.ellipse(0,0,13+i*4),{x:812+i*24,y:972,a:0,color:'#f6dc8c',to:'#d8a849',lift:8,thick:3})));
 for(const h of[sinL,sinR])add(S.paper(G.add(off(h,8),off(h,-7)),{color:'#dd8f98',to:'#b7606c',lift:4,thick:2}));
 // septum and turbinates
 add(S.paper(sym([[549,628],[547,760],[552,880],[550,1006]]),{color:'gum',to:'#b7606c',lift:8,thick:3}));
@@ -101,18 +102,20 @@ const tInf=at('b1','infect')-.1,tSin=at('b1','sinus')-.15;
 face.from(-.6,{y:'+=60',s:.95},1.1,'soft');
 // wide at first, in on the tooth, then back out to the pair of windows
 S.cam.set(-9,{s:.93,x:0,y:-30}).to(-.1,{s:1.23,x:196,y:26},1.5,'sine');
-les.glow.set(-2,{a:.9});les.set(-2,{s:.6}).to(-.1,{s:.78},.3,'sine').to(.2,{s:.62},.32,'sine').to(.55,{s:.84},.3,'sine').to(.86,{s:.66},.3,'sine').to(1.18,{s:.9},.3,'sine').to(1.5,{s:.72},Math.max(.1,tInf-1.55),'sine').to(tInf,{s:1.16,y:1006},.5,'spring').to(tInf+.6,{s:1},.4,'sine');
+les.glow.set(-2,{a:.9});les.set(-2,{s:.74}).to(-.1,{s:.92},.3,'sine').to(.2,{s:.76},.32,'sine').to(.55,{s:.96},.3,'sine').to(.86,{s:.78},.3,'sine').to(1.18,{s:1},.3,'sine').to(1.5,{s:.8},Math.max(.1,tInf-1.55),'sine').to(tInf,{s:1.16,y:1006},.5,'spring').to(tInf+.6,{s:1},.4,'sine');
 les.glow.to(tInf+.8,{a:.5},.6);
 // droplets thrown up into the window as the floor gives way
 drops.forEach((d,i)=>{const u=tInf+.02+i*.035,k=i/(drops.length-1),px=lerp(-150,40,(i*5%drops.length)/(drops.length-1)),h=110+95*Math.sin(i*2.4+1)+60*k;d.show(u);d.to(u,{x:'+='+px},.95,'lin').to(u,{y:'-='+h,rot:200},.42,'out').to(u+.42,{y:'+='+(h+30)},.55,'in');d.hide(u+.98)});
 const tTo1=at('b1','tooth')-.12;tR.to(tTo1,{s:.57},.2,'out').to(tTo1+.2,{s:.5},.45,'spring');ring(face,806,1240,tTo1+.05,{r0:70,r1:170,w:12});S.sfx(tTo1,'pop',.5);
 ring(face,860,1010,tInf+.02,{color:'#ff8a5c',r0:30,r1:150});S.sfx(tInf,'tear',.8);
 fills.forEach(f=>f.set(-2,{sy:0}));
-fills[0].to(tInf+.12,{sy:1},.7,'soft');
+// a first pool already lies on the floor of the sick side, bubbling, before the floor gives way
+fills[0].set(-2,{sy:.42}).to(.1,{sy:.56},.55,'sine').to(.7,{sy:.48},.5,'sine').to(1.25,{sy:.6},Math.max(.2,tInf-1.3),'sine').to(tInf+.12,{sy:1},.7,'soft');
+bubs.forEach((b,i)=>{for(let k=0;k<2;k++){const u=-.35+i*.42+k*1.05;if(u+.9>tInf+.3)continue;b.set(u,{y:972,s:.3,a:1}).to(u,{y:846-i*26,s:1},.85,'out').to(u+.62,{a:0,s:1.35},.23,'in')}b.hide(tInf+.3)});
 [1,2,3,4].forEach((k,i)=>{fills[k].to(tSin-.25+i*.17,{sy:1},.7,'soft');S.sfx(tSin-.25+i*.17,'slide',.35+.05*i)});
 fills.forEach((f,i)=>f.sway({x:2.5,y:2,period:3.6+i*.5,phase:i*.21}));
 S.cam.to(tSin+.42,{s:.95,x:0,y:-24},1.05,'io');
-S.coverAt=B.b1.t1+.16;S.coverCam={s:1.1,x:0,y:96};
+S.coverAt=B.b1.t1+.05;S.coverCam={s:1.1,x:0,y:96};
 
 // ========== b2: that packed sinus becomes a to-scale stack of causes ==========
 const tCom=at('b2','completely')-.1,tOp=at('b2','opaque')-.12,t45=Math.max(at('b2','45%')-.1,tOp+.55),tDen=at('b2','dental')-.1,tTum=at('b2','tumors')-.1;
@@ -184,7 +187,7 @@ const ribs=[curl(790,-90,40,0),curl(816,10,44,.5),curl(838,100,38,.2)].map((p,i)
 // pus leaves the ostium and beads in the middle meatus
 const bead=S.group({x:617,y:814}),beadG=S.glow({x:0,y:0,r:110,color:'yellow',a:.0});bead.add(beadG,S.paper('M8 -46 C22 -34 22 -8 24 8 C26 30 10 40 -4 38 C-20 36 -24 18 -18 4 C-12 -10 -12 -34 8 -46Z',{color:'#f7dc7c',to:'#dba038',lift:8,thick:3}));
 const ooze=S.paper(off(ostR,-1),{color:'#f1cf68',to:'#dba038',lift:0,thick:0,dir:'left'});add(ooze,bead);ooze.set(-2,{wipe:0}).to(tPus-.25,{wipe:1},.35,'io');bead.set(-2,{s:0}).to(tPus,{s:.84},.5,'spring');S.sfx(tPus,'pop',.5);
-const sc4=scope({x:566,y:900,z:80,order:44,rot:27});sc4.from(tEnd,{x:'-=330',y:'+=560'},.75,'soft').exit(B.b5.t0-.5,{x:'-=360',y:'+=640'},.42,'in');sc4.parts.beam.set(-1,{a:0}).to(tEnd+.55,{a:1},.25);S.sfx(tEnd,'slide',.7);
+const sc4=scope({x:566,y:900,z:80,order:44,rot:27});sc4.from(tEnd,{x:'-=330',y:'+=560'},.75,'soft').exit(B.b5.t0-.5,{x:'-=360',y:'+=640'},.42,'in');sc4.parts.beam.set(-1,{a:0}).to(tEnd+.55,{a:1},.25).to(B.b5.t0-.52,{a:0},.1);S.sfx(tEnd,'slide',.7);
 beadG.to(tEnd+.7,{a:.9},.3);
 const cal=S.callout('Middle\nmeatus',{x:452,y:752,tx:617,ty:814,r:38,t0:tEnd+.66,t1:tHit-.1,size:34});
 // and the trail runs back to the root
@@ -251,12 +254,14 @@ side.to(t6,{s:.055,x:gx(5)-540,y:gy(3)-960},.55,'in').set(t6+.56,{a:0});S.sfx(t6
 {const tSy=at('b6','symptoms')-.1;cells.forEach((g,k)=>{const u=tSy+(k%12+Math.floor(k/12))*.022;if(u+.3<tRes)g.to(u,{y:'-=12',s:1.1},.12,'sine').to(u+.12,{y:'+=12',s:1},.18,'sine')});const tSt=at('b6','study')-.1;cells.forEach((g,k)=>{const u=tSt+(11-k%12)*.022;if(u+.3<tSy)g.to(u,{s:1.1},.1,'sine').to(u+.1,{s:1},.16,'sine')})}
 const N=74,tw=Math.max(.8,t77-tRes+.35);
 for(let k=0;k<96;k++){const g=cells[k];if(k<N){const u=tRes+k/N*tw;g.f.to(u,{sy:0},.35,'io');g.cl.show(u+.22);g.fr.hide(u+.24);g.to(u+.1,{s:1.1},.12,'sine').to(u+.24,{s:1},.2,'sine')}else g.to(tRes+tw+.1+(k-N)*.012,{s:1.07,lift:20},.3,'back')}S.sfx(tRes,'slide',.7);S.sfx(tRes+tw,'pop',.6);
-const n77=S.counter({x:886,y:694,size:150,suffix:'%',color:'white',z:50,ls:-.04});n77.from(tRes,{a:0,y:'+=40'},.3,'out').to(tRes,{v:77},tw,'lin');
-const n77s=S.text('full relief',{x:884,y:792,size:52,color:'enamel',z:50});n77s.from(tRes+tw*.6,{a:0,y:'+=24'},.35,'out');
+const n77=S.counter({x:886,y:708,size:150,suffix:'%',color:'white',z:50,ls:-.04});n77.from(tRes,{a:0,y:'+=40'},.3,'out').to(tRes,{v:77},tw,'lin');
+const n77s=S.text('full relief',{x:884,y:798,size:50,color:'enamel',z:50});n77s.from(tRes+tw*.6,{a:0,y:'+=24'},.35,'out');
 // the tooth comes out
 const exX=884,exY=1096,exS=.62,blk=S.group({x:exX,y:exY,px:0,py:0,s:1.1});{const s=S.paper(G.add(G.rrect(-126,-240,252,204,22)),{color:'bone',to:mix('bone','marrow',.4),lift:16,thick:5,paint:bonePaint(8,60,-120,120,-260,-40)});blk.add(s,socket(T2,0,0,exS,-40),S.paper(G.smooth([[-126,-64],[-60,-54],[0,-60],[60,-54],[126,-64],[128,-14],[100,8],[0,-4],[-100,8],[-128,-14]]),{color:'gum',to:mix('gum','pulp',.3),lift:8,thick:4}))}
 const exT=tooth(T2,{x:0,y:0,s:exS,pulp:'pdl'});blk.add(exT);blk.from(at('b6','prospective')-.1,{x:'+=360',rot:12},.6,'soft');S.sfx(at('b6','prospective')-.1,'slide',.5);
-exT.to(tExt-.34,{rot:-6},.13,'sine').to(tExt-.2,{rot:6},.13,'sine').to(tExt-.06,{y:84,rot:12,x:4},.5,'bounce').sway({rot:.8,period:3});S.sfx(tExt,'snip',.8);S.sfx(tExt+.3,'thud',.6);
+// cause before effect: the tooth comes out first, then the windows drain; the empty socket is named on 'extraction'
+const tPull=Math.min(at('b6','symptoms')-.05,tRes-.7);exT.to(tPull-.3,{rot:-6},.13,'sine').to(tPull-.16,{rot:6},.13,'sine').to(tPull,{y:72,rot:12,x:4},.5,'bounce').sway({rot:.8,period:3});S.sfx(tPull,'snip',.8);S.sfx(tPull+.3,'thud',.6);
+ring(blk,0,-150,tExt+.02,{r0:70,r1:190,w:14});exT.to(tExt,{y:'-=14',rot:7},.14,'out').to(tExt+.14,{y:'+=14',rot:12},.4,'bounce');S.sfx(tExt,'tap',.6);
 
 // ========== b7: one that stayed packed. Tooth first, surgery waits ==========
 const t7=B.b7.t0-.3,tFil=at('b7','treat')-.1,tGP=at('b7','first,')-.05,tSur=at('b7','surgery')-.3,tPer=at('b7','persist.')-.1,BX=430,BY=1088,BS=.74,pick=7*12+6;
@@ -281,7 +286,7 @@ les7.to(tGP+.6,{s:.72},.9,'sine');
 const bdg=(n,x,y,c)=>{const g=S.group({x,y,z:84});g.add(S.paper(G.ellipse(0,0,52),{color:c,to:mix(c,'night',.14),lift:16,thick:5}),S.text(n,{x:0,y:-1,size:68,color:'night',lift:0,thick:0,shadow:0}));return g};
 const b1=bdg('1',182,1190,'yellow');b1.from(tFil+.05,{s:0},.45,'spring');S.sfx(tFil+.05,'pop',.5);
 const sc7=scope({x:836,y:756,z:78,rot:-52,s:1.12,len:225});sc7.from(tSur,{x:'+=520',y:'+=420'},.8,'soft').to(tPer,{x:'-=26',y:'-=6'},.5,'sine').sway({x:5,rot:.8,period:2.6});sc7.parts.beam.set(-1,{a:.35});S.sfx(tSur,'slide',.7);
-const b2=bdg('2',868,1010,'steel');b2.from(tSur+.35,{s:0},.45,'spring');
+const b2=bdg('2',868,1010,'steel');b2.from(tSur+.35,{s:0},.45,'spring');b2.to(at('b7','cases'),{s:1.16},.16,'sine').to(at('b7','cases')+.18,{s:1},.3,'back');bf.forEach((f,i)=>f.to(at('b7','cases')-.05+i*.05,{sy:1.06},.18,'sine').to(at('b7','cases')+.16+i*.05,{sy:1},.25,'sine'));
 ring(null,430,732,tPer+.05,{r0:120,r1:330,w:14});bf.forEach((f,i)=>f.to(tPer+i*.05,{sy:1.05},.2,'sine').to(tPer+.3+i*.05,{sy:1},.3,'sine'));
 
 // ========== b8: two studies, two tilts. The sinus floor is the plank ==========
@@ -307,19 +312,19 @@ sTo.to(tDe,{s:TS*1.09,y:'-='+219*TS*.09},.4,'back').to(tOt,{s:TS,y:'+='+219*TS*.
 saw.to(tDe-.1,{rot:-DEG},.75,'spring');ball.to(tDe,{x:386,rot:-190},.55,'in');S.sfx(tDe+.45,'thud',.7);
 saw.to(tOt,{rot:0},.5,'io');ball.to(tOt+.05,{x:540,rot:0},.5,'io');
 saw.to(tSu-.1,{rot:DEG},.75,'spring');ball.to(tSu,{x:634,rot:120},.5,'in');S.sfx(tSu+.42,'thud',.7);
-const yr=(txt,x,t,t0,t1)=>{const a=S.tag(txt,{x,y:1276,size:58,color:'steel',z:40}),b=S.tag(txt,{x,y:1276,size:58,color:'yellow',z:41});a.from(t,{y:'+=160'},.45,'soft');b.show(t0).hide(t1);b.to(t0,{s:1.12},.16,'sine').to(t0+.18,{s:1},.25,'sine');return[a,b]};
+const yr=(txt,x,t,t0,t1)=>{const a=S.tag(txt,{x,y:1264,size:58,color:'steel',z:40}),b=S.tag(txt,{x,y:1264,size:58,color:'yellow',z:41});a.from(t,{y:'+=160'},.45,'soft');b.show(t0).hide(t1);b.to(t0,{s:1.12},.16,'sine').to(t0+.18,{s:1},.25,'sine');return[a,b]};
 const tLev=at('b9','Neither')-.15,ys=[...yr('2021',214,at('b8','one')-.1,tDe+.1,tOt+.1),...yr('2024',866,tOt+.02,tSu+.1,tLev+.1)];
 
 // ========== b9: level again. No coin toss, and two treatments counted as one ==========
 const tRan=at('b9','randomized')-.1,tBo=at('b9','both')-.12,tRC=at('b9','root')-.05,tEx=at('b9','with')-.05;
 saw.to(tLev,{rot:0},.9,'spring');ball.to(tLev,{x:540,rot:0},.55,'io');
-const coin=S.group({x:540,y:800,z:60,order:44});coin.add(S.paper(G.ellipse(0,0,116),{color:'yellow',to:'gold2',lift:26,thick:9}),S.paper(G.ellipse(0,0,95),{color:'gold2',to:'yellow',lift:1,thick:0,rim:-1}));
+const coin=S.group({x:500,y:806,z:60,order:44});coin.add(S.paper(G.ellipse(0,0,116),{color:'yellow',to:'gold2',lift:26,thick:9}),S.paper(G.ellipse(0,0,95),{color:'gold2',to:'yellow',lift:1,thick:0,rim:-1}));
 // tooth on one face, sinus on the other: which side shows depends on the spin
 {const face1=tooth(T2,{x:0,y:20,s:.25,pulp:'orange'}),face2=S.group({sy:-1}),h=G.tf(sinR,{x:-820*.36,y:-842*.36,s:.36});face2.add(S.paper(off(h,2),{color:'#0a1128',to:'#13234a',...flat}),S.paper(G.add(off(h,12),h),{color:'bone',to:'marrow',lift:5,thick:3}));coin.add(face1,face2);const up=t=>Math.cos(coin.get('fold',t)*Math.PI/180)>=0;for(const[g,w]of[[face1,true],[face2,false]]){const get=g.get.bind(g);g.get=(p,t)=>p==='a'?(up(t)===w?1:0):get(p,t)}}
 coin.from(tLev+.1,{y:'+=190',s:.3,fold:-360},.6,'out').to(tLev+.7,{fold:360},Math.max(.3,tRan-tLev-.62),'lin');
 const xx=S.paper(G.poly([[-96,-78],[-78,-96],[96,78],[78,96]]),{color:'red',to:'pulp',lift:18,thick:6,dir:'right'});coin.add(xx);xx.from(tRan,{wipe:0},.2,'out');S.sfx(tRan+.18,'thud',.8);coin.to(tRan+.2,{rot:-9},.3,'spring');
 const down=(n,t)=>n.exit(t,{y:'+=1000'},.5,'in');
-const noC=S.tag('No coin toss',{x:540,y:654,size:42,color:'night',z:62});noC.from(tRan+.12,{s:.5,a:0},.3,'back').exit(tBo-.1,{a:0,s:.8},.2);
+const noC=S.tag('No coin toss',{x:500,y:660,size:42,color:'night',z:62});noC.from(tRan+.12,{s:.5,a:0},.3,'back').exit(tBo-.1,{a:0,s:.8},.2);
 coin.exit(tBo-.08,{y:'+=1100',rot:60},.55,'in');down(saw,tBo);down(wedge,tBo+.03);ys.forEach(n=>{if(n.t1>tBo)down(n,tBo)});ball.hide(tBo+.5);
 const US=.8,UY=1072,unit=(x)=>{const g=S.group({x,y:UY});g.add(S.paper(G.rrect(-205,-446,410,408,34),{color:'bone',to:mix('bone','marrow',.4),lift:20,thick:6,paint:bonePaint(x,190,-200,200,-440,-40)}),socket(T2,0,0,US,-40),S.paper(G.smooth([[-212,-78],[-110,-86],[0,-78],[110,-86],[212,-78],[216,-26],[180,6],[118,-6],[0,-14],[-118,-6],[-180,6],[-216,-26]]),{color:'gum',to:mix('gum','pulp',.3),lift:10,thick:4}));return g};
 const uL=unit(286),uR=unit(794),uT=tooth(T2,{s:US,pulp:'pdl'}),uX=tooth(T2,{s:US,pulp:'pdl'});uL.add(uT);uR.add(uX);
@@ -340,7 +345,7 @@ ring(face,820,840,Math.max(tClo,t10+.55),{r0:120,r1:230,w:14});
 les.set(B.b5.t0+.6,{s:.62});
 const sw2=swab({x:806,y:1244,z:78,order:44,rot:-28});sw2.from(tTe-.42,{x:'+=380',y:'+=360'},.42,'out').to(tTe,{s:.86},.08,'out').to(tTe+.1,{s:1},.2,'back').exit(tTe+.62,{x:'+=420',y:'+=420'},.4,'in');S.sfx(tTe,'tap',.8);
 les.to(tTe+.1,{s:1.25},.4,'spring').to(tTe+.7,{s:1},.3,'sine');ring(face,860,1010,tTe+.15,{color:'#ff8a5c',r0:40,r1:160});
-const sc10=scope({x:566,y:900,z:82,order:44,rot:27});sc10.from(tENT,{x:'-=330',y:'+=560'},.65,'soft').exit(tCon-.05,{x:'-=360',y:'+=640'},.42,'in');S.sfx(tENT,'slide',.7);
+const sc10=scope({x:566,y:900,z:82,order:44,rot:27});sc10.from(tENT,{x:'-=330',y:'+=560'},.65,'soft').exit(tCon-.05,{x:'-=360',y:'+=640'},.42,'in');sc10.parts.beam.set(-1,{a:0}).to(tENT+.45,{a:1},.2).to(tCon-.08,{a:0},.1);S.sfx(tENT,'slide',.7);
 // both are treated: canals filled, lesion fades, the sheets slip out
 tR.fill(tENT+.35,.8);
 const mag=K.magnifier(S,{x:826,y:842,r:182,z:84,rot:-32});mag.o.order=44;mag.from(tCon,{x:'+=520',y:'+=160',rot:20},.6,'soft').exit(tCl+.62,{x:'+=560',y:'+=220',rot:20},.45,'in');S.sfx(tCon,'slide',.7);

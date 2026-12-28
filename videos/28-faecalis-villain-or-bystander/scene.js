@@ -203,7 +203,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  const T1=tile(288,false),T2=tile(792,true);T1.from(t5-.02,{x:'-=560',rot:-10},.7,'soft');T2.from(t5+.1,{x:'+=560',rot:10},.7,'soft');S.sfx(t5+.05,'slide',.7);
  const tg1=S.tag('no lesion',{x:-128,y:166,size:36,color:'night',z:3}),tg2=S.tag('lesion',{x:150,y:166,size:36,color:'red',ink:'enamel',z:3});T1.add(tg1);T2.add(tg2);tg1.from(at('b5','2006')-.1,{s:.5,a:0},.35,'back');tg2.from(at('b5','2006')+.08,{s:.5,a:0},.35,'back');
  const tFd=at('b5','found')-.12;
- [T1,T2].forEach((T,k)=>{T.r.parts.beam.to(tFd-.3+k*.1,{v:1},.45,'io');const p=pair({x:4,y:44,s:.86});T.r.parts.mid.add(p);p.from(tFd+.12+k*.1,{s:0},.6,'spring').sway({rot:2,y:3,period:2.6+k*.3,phase:k*.3});if(k)T.pm=p});S.sfx(tFd-.25,'slide',.5).sfx(tFd+.15,'pop',.8);
+ [T1,T2].forEach((T,k)=>{T.r.parts.beam.to(tFd-.3+k*.1,{v:1},.45,'io');const p=pair({x:4,y:44,s:.86});T.r.parts.mid.add(p);p.from(tFd+.12+k*.1,{s:0},.6,'spring').sway({rot:2,y:3,period:2.6+k*.3,phase:k*.3});T.pp=p});S.sfx(tFd-.25,'slide',.5).sfx(tFd+.15,'pop',.8);
  const MF=mask({x:794,y:788,s:.4,z:30});MF.from(at('b5','just')-.2,{x:'+=120',y:'-=330',rot:30,s:.8},.5,'in').sway({rot:2,y:1.5,period:2.9,phase:.3});S.sfx(at('b5','just')+.28,'tap',.8);
  // one round slot per tooth: a gold pair sits in it when the PCR was positive
  const slot=(o)=>inst('slot',G.ellipse(0,0,22),{color:'#101a33',to:'#1c2a4d',lift:5,thick:2,rough:.4,paint:c=>{c.strokeStyle='rgba(201,211,222,.75)';c.lineWidth=5;c.beginPath();c.arc(0,0,20,0,7);c.stroke()}},o),SL=[],mkSlots=(cx,rows,pos,tIn,tOn,d)=>{const tot=rows.reduce((a,c)=>a+c,0),off=new Set();const r=rng(pos*3+1);while(off.size<tot-pos)off.add(Math.floor(r()*tot));let i=0,k=0;rows.forEach((n,j)=>{for(let a=0;a<n;a++,i++){const g=S.group({x:cx+(a-(n-1)/2)*49,y:1020+j*49,z:6});g.add(slot({}));if(!off.has(i)){const t=tiny({s:.235});g.add(t);t.from(tOn+k/pos*d,{s:0},.35,'back');k++}g.from(tIn+i*.012,{s:0},.35,'back');SL.push(g)}});return k};
@@ -211,6 +211,9 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  mkSlots(288,[9,9,9],22,at('b5','2006')+.05,tW,.55);mkSlots(792,[8,8,7],18,at('b5','2006')+.2,tL,.45);S.sfx(at('b5','2006')+.1,'flip',.6).sfx(tW,'pop',.6).sfx(tW+.25,'pop',.5).sfx(tL,'pop',.6).sfx(tL+.2,'pop',.5);
  const pct=(x,v,s,tt,z=20)=>{const a=S.text(v,{x,y:1204,size:112,color:'yellow',z}),b=label(s,{x,y:1290,size:38,z});a.from(tt,{s:.4,a:0},.45,'back');b.from(tt+.12,{y:'+=20',a:0},.35,'soft');return[a,b]};
  const pc=[...pct(288,'81.5%','22 of 27 teeth',tW+.3),...pct(792,'78%','18 of 23 teeth',tL+.15)];S.sfx(tW+.3,'tap',.6).sfx(tL+.15,'tap',.6);
+ // the group sizes hold the space until each count is given, then the root fillings answer their word
+ [[288,'27 teeth',tW,.08],[792,'23 teeth',tL,.2]].forEach(([x,v,tt,d])=>{const q=label(v,{x,y:1206,size:52,z:20});q.from(at('b5','found')+d,{y:'+=22',a:0},.35,'soft').exit(tt+.02,{a:0,y:'-=18'},.22,'in')});
+ const tRF=at('b5','root-filled')-.05;[T1,T2].forEach((T,k)=>{T.r.parts.stub.to(tRF+k*.14,{s:1.16,y:-33},.18,'out').to(tRF+.2+k*.14,{s:1,y:0},.6,'spring');T.pp.to(tRF+k*.14,{y:8},.2,'out').to(tRF+.22+k*.14,{y:44},.5,'bounce')});MF.to(tRF+.14,{y:771},.2,'out').to(tRF+.36,{y:788},.5,'bounce');S.sfx(tRF,'tap',.6).sfx(tRF+.14,'tap',.5);
  const tM=at('b5','one')-.02;MF.to(tM,{rot:26,y:'+=14'},.16,'out').to(tM+.17,{y:1500,rot:150,x:'-=40'},.62,'in').hide(tM+.8);S.sfx(tM,'tick',.8).sfx(tM+.3,'whoosh',.35);
  // =============== b6: root slices, treated against primary (genus level) ===============
  const t6=B.b6.t0;
@@ -236,7 +239,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font})=>{
  {const q=rng(14),got=[];for(let k=0;k<9000;k++){const a=q()*6.283,d=Math.sqrt(q())*(L6-20),x=Math.cos(a)*d,y=Math.sin(a)*d;if(y<-72+Math.abs(x)*.16||got.some(g=>Math.hypot((g[0]-x)*.6,(g[1]-y)*1.06)<30))continue;got.push([x,y])}got.sort((a,b)=>b[1]-a[1]);got.forEach(([x,y],i)=>{const o={x,y,s:.5,rot:(q()-.5)*50},n=i===7||i===19?beads({...o,s:.52},3):tiny(o,'tinyL');BD.add(n);n.from(t6s+.3+i*.017,{s:0},.35,'back').sway({rot:4,x:1.5,y:1.5,period:2.3+i%4*.3,phase:i*.19})})}
  BD.show(t6s).to(t6s,{x:540,y:846,s:.93},.62,'soft').sway({rot:1,y:2,period:3.8});S.sfx(t6s,'whoosh',.7).sfx(t6s+.5,'pop',.5).sfx(t6s+.75,'pop',.4);
  DS.flat().forEach((g,i)=>g.to(t6s+.05,{a:.42},.4,'io'));
- const M6=mask({x:470,y:682,s:.86,rot:-24,z:44});M6.from(t6d-.12,{x:180,y:470,rot:-120,s:.5},.42,'in').to(t6d+.3,{rot:-34},.16,'out').to(t6d+.46,{rot:-24},.6,'spring').sway({rot:2.4,period:2.4});S.sfx(t6d+.28,'tap',.8);
+ const M6=mask({x:446,y:722,s:.84,rot:-22,z:44});M6.from(t6d-.12,{x:180,y:470,rot:-120,s:.5},.42,'in').to(t6d+.3,{rot:-32},.16,'out').to(t6d+.46,{rot:-22},.6,'spring').sway({rot:2.4,period:2.4});S.sfx(t6d+.28,'tap',.8);
 
  // =============== b7: the tug of war, then the snapshots ===============
  const t7=B.b7.t0;

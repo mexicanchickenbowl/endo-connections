@@ -104,6 +104,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
    const cr=svg(DENT)[0];c.save();c.beginPath();c.rect(-200,0,400,300);c.clip();tr(c,[cr]);c.fillStyle='#b6c0cc';c.fill();c.restore();c.restore()}});
 
  // ================================================================== b1  yellow, closed, probably alive
+ S.script.cover_headline='Yellow. \u2009Closed. Probably alive.'; // same words, a hair more room between the first two
  S.headline('b1',{text:'Yellow. \u2009Closed.\nProbably alive.',sub:'Treat it or watch it?'});
  const HX=300,HY=1012,HS=1.05,SL={x:748,y:902,s:.705};
  const tA=at('b1','closed'),tL=at('b1','alive');
@@ -173,7 +174,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  {const bx=X3+116,by=Y3+196*S3,ball=S.group({x:bx+92,y:by+10,order:26,s:.98});ball.add(S.paper(G.ellipse(0,0,100),{color:'#e08a3c',to:'#a9521f',lift:26,thick:6,res:1.4,paint:c=>{c.strokeStyle='#4a2412';c.lineWidth=6;c.beginPath();c.moveTo(-104,0);c.quadraticCurveTo(0,22,104,0);c.moveTo(0,-104);c.quadraticCurveTo(-20,0,0,104);c.moveTo(-74,-74);c.quadraticCurveTo(4,-20,-62,80);c.moveTo(74,-74);c.quadraticCurveTo(0,-10,70,76);c.stroke();const r=rng(3);c.fillStyle='rgba(60,24,8,.22)';for(let i=0;i<240;i++){c.beginPath();c.arc(r()*200-100,r()*200-100,1.8,0,7);c.fill()}c.fillStyle='rgba(255,226,180,.25)';c.beginPath();c.ellipse(-36,-46,30,18,-.7,0,7);c.fill()}}));
   ball.from(tT-.5,{x:'+=520',y:'+=60',rot:-160},.5,'in');ball.to(tT+.02,{x:'+=560',rot:240},.95,'out').to(tT+.02,{y:'-=90'},.36,'out').to(tT+.38,{y:'+=330'},.57,'in');ball.t1=tT+1;
   const st=S.paper(G.star(0,0,44,104,9),{x:bx+6,y:by-4,order:25,color:'#ffe08a',to:'#f2a33a',lift:10,rot:8});st.from(tT,{s:.2,rot:-30},.2,'out').exit(tT+.26,{s:1.35,a:0},.25,'out');S.sfx(tT,'thud',.9)}
- S.cam.to(tAd-.3,{s:1.07,x:0,y:6},1.6,'io').to(tSh+.5,{s:1,x:0,y:0},1,'io');
+ S.cam.to(tAd-.3,{s:1.04,x:0,y:-4},1.6,'io').to(tSh+.5,{s:1,x:0,y:0},1,'io');
 
  // ================================================================== b4  twenty rings, twenty years
  const t4=B.b4.t0,tCo=at('b4','cohort'),t84=at('b4','84%'),tYr=at('b4','twenty'),tIn=at('b4','in'),end4=B.b5.t0-.12,CX=540,CY=986;
@@ -209,7 +210,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
   else{const F=S.group({x:fx(f),y:1098,order:12+f*.1,s:1});g.to(t40-.05+f*.05,{x:fx(f),y:1098,s:.8},.65,'back');
    // the weak answer: a dull spark at the edge that never climbs
    
-   for(const T of[at('b5','respond')+f*.1,at('b5','normally')+.35+f*.1])g.add(S.dyn((c,t)=>{const u=(t-T)/.75;if(u<0||u>1)return;const y=lerp(262,96,E.out(u)),k=(1-u)*.85;c.globalCompositeOperation='screen';for(const[r0,a]of[[74,.16],[46,.26],[22,.5]]){c.fillStyle=`rgba(255,246,210,${a*k})`;c.beginPath();c.ellipse(0,y,r0,r0*.55,0,0,7);c.fill()}c.globalCompositeOperation='source-over'}));
+   for(const T of[at('b5','respond')+f*.1,at('b5','normally')+.35+f*.1])g.add(S.dyn((c,t)=>{const u=(t-T)/.75;if(u<0||u>1)return;const y=lerp(262,96,E.out(u)),k=(1-u)*.85;c.globalCompositeOperation='screen';c.save();c.translate(0,y);c.scale(1,.55);const gr=c.createRadialGradient(0,0,0,0,0,84);gr.addColorStop(0,`rgba(255,250,220,${k})`);gr.addColorStop(.45,`rgba(255,240,190,${.4*k})`);gr.addColorStop(1,'rgba(255,240,190,0)');c.fillStyle=gr;c.fillRect(-84,-84,168,168);c.restore();c.globalCompositeOperation='source-over'}));
    const badge=S.group({x:62,y:176,s:1.25});badge.add(S.paper(G.ellipse(0,0,38),{color:'#9aa7b8',to:'#71809a',lift:8,thick:3}),S.paper(G.tf(svg(D.bolt),{s:.165}),{color:'#39455c',lift:1,thick:0,rough:.2,res:2.5}));badge.add(S.dyn((c,t)=>{const u=t-(t40+.7+f*.12);if(u<0)return;const fl=clamp(u/.15)*(.55+.45*Math.sin(t*29+f*2)*Math.sin(t*11));c.globalAlpha*=clamp(fl);c.strokeStyle='#cfd8e4';c.lineWidth=5;c.lineCap='round';for(let a=0;a<6;a++){const q=(a*60+15)*Math.PI/180;c.beginPath();c.moveTo(Math.cos(q)*46,Math.sin(q)*46);c.lineTo(Math.cos(q)*56,Math.sin(q)*56);c.stroke()}}));g.add(badge);badge.from(t40+.45+f*.1,{s:0,rot:-40},.4,'back');
    const tf=tHe-.12+f*.09;n.to(tf,{flip:88},.2,'in');n.t1=tf+.2;badge.exit(tf,{s:0},.18,'in');g.exit(tf+.2,{a:.99},.02);
    const q=share(S.paper(G.rrect(-FW/2,-FH/2,FW,FH,22),{lift:16,px:0,py:0}),film);q.from(tf+.2,{flip:-88},.28,'out');F.add(q);const ck=S.group({x:70,y:-196});ck.add(S.paper(G.ellipse(0,0,40),{color:'green',to:'#4fae5d',lift:9,thick:3,res:1.6}),S.paper(G.tf(svg(D.check),{x:3,y:3,s:.2}),{color:'#fffdf6',lift:2,thick:1,rough:.2,res:2.5}));F.add(ck);ck.from(tf+.5,{s:0,rot:-60},.4,'back');F.show(tf+.2);S.sfx(tf+.15,'flip',.4);
@@ -252,7 +253,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  S.headline('b8',{text:'Two \u2009reasons\nto treat'});
  const t8=B.b8.t0,tTh=at('b8','teeth'),tSt=at('b8','statement'),tRs=at('b8','reserves'),tTm=at('b8','treatment'),tIr=at('b8','irreversible'),tPu=at('b8','pulpitis'),tA8=at('b8','apical'),tPe=at('b8','periodontitis'),end8=B.b9.t0-.15,X8=540,Y8=1010,S8=.75,GP=342/S8,ED=Y8+264*S8;
  const hh={m:1,res:1.3},j8=jaw({x:X8,y:Y8,s:S8,order:2,seed:21,pap:34,ext:760,teeth:[[CI,0,1,1,hh],[CI,-GP,1,1,hh],[CI,GP,1,1,hh]]}),[m8,l8,r8]=j8.parts.teeth;j8.from(t8-.3,{y:'-=800'},.7,'soft');
- m8.parts.auraA=t=>.5+.4*beat(t);l8.parts.auraA=t=>t<tIr?.5+.4*beat(t):1.5+1.1*Math.max(beat(t*2.1),0);r8.parts.auraA=t=>(.5+.4*beat(t))*clamp((tA8+.2-t)/.4);
+ m8.parts.auraA=t=>1.2+.7*beat(t);l8.parts.auraA=t=>t<tIr?1.2+.7*beat(t):1.5+1.1*Math.max(beat(t*2.1),0);r8.parts.auraA=t=>(1.2+.7*beat(t))*clamp((tA8+.2-t)/.4);
  l8.parts.hot.to(tIr,{a:1},.35,'out');l8.parts.dentin.to(tIr,{m:.8},.5,'back');
  const lg=pulse(S.glow({x:0,y:-150,r:250,color:'#ff4a2c',a:.62}),.5,'a',t=>beat(t*2.1));l8.add(lg);lg.from(tIr,{a:0},.4);S.sfx(tIr,'pop',.6);
  r8.parts.dead.to(tA8,{a:1},.45,'out');r8.parts.dentin.to(tA8,{m:.9},.4,'out');
@@ -283,8 +284,8 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,font,createCanvas})=>{
  for(let i=0;i<5;i++){const g=S.group({x:752+(i-2)*7,y:912-(i-2)*5,rot:(i-2)*2.2,order:26-i*.1,s:1.06}),n=share(S.paper(G.rrect(-FW/2,-FH/2,FW,FH,22),{lift:16,px:0,py:0}),film);g.add(n);g.from(tKe-.1+i*.05,{x:'+=560',rot:30},.5,'soft');const t=tRe+.02+i*.2;g.exit(t,{y:'-=70',fold:88,x:'+=40'},.3,'in');S.sfx(t,'flip',.45)}
  // gold light leaves the crown, climbs the root and rings the tip
  h9.add(S.dyn((c,t)=>{const u=E.io(clamp((t-tA9+.45)/.6));if(u<=0)return;const k=1-clamp((t-tA9-.15)/.4);if(k>0&&u<1.01){const y=lerp(60,-322,u);c.globalCompositeOperation='screen';for(const[r,a]of[[60,.14],[36,.25],[18,.6]]){c.fillStyle=`rgba(255,206,92,${a*k})`;c.beginPath();c.arc(4*u,y,r,0,7);c.fill()}c.globalCompositeOperation='source-over'}
-  const v=clamp((t-tA9-.05)/.45);if(v>0){const r=lerp(110,58,E.out(v))+2.5*Math.sin(t*3);c.globalAlpha=v;c.strokeStyle='rgba(255,214,102,.35)';c.lineWidth=17;c.beginPath();c.arc(4,-300,r,0,7);c.stroke();c.strokeStyle='#ffd766';c.lineWidth=8;c.beginPath();c.arc(4,-300,r,0,7);c.stroke()}}));S.sfx(tA9,'pop',.7);
- q9.yellow.to(tC9,{shade:.06},.7,'io');
+  const v=clamp((t-tA9-.05)/.45);if(v>0){const z=(t-tC9)/.5,r=lerp(110,51,E.out(v))+2*Math.sin(t*3)+(z>0&&z<1?16*Math.sin(z*Math.PI):0);c.globalAlpha=v;c.strokeStyle='rgba(255,214,102,.35)';c.lineWidth=17;c.beginPath();c.arc(4,-290,r,0,7);c.stroke();c.strokeStyle='#ffd766';c.lineWidth=8;c.beginPath();c.arc(4,-290,r,0,7);c.stroke()}}));S.sfx(tA9,'pop',.7);
+ q9.yellow.to(tC9,{shade:.06},.7,'io');S.sfx(tC9,'tick',.5);S.cam.to(tC9-.2,{s:1.03,x:-14,y:0},2,'io');
 
  S.coverAt=B.b1.t1-.12;S.coverCam={s:1.03,x:0,y:60};
 };

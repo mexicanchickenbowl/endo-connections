@@ -129,7 +129,7 @@ const f1=mkFilm(true),tS=at('b1','short'),tP=B.b1.words[3].t1+.02,tA=at('b1','al
 hero.set(-1,{theta:90,tip:40,hot:.9}).to(-.35,{tip:T84},.7,'out').to(.1,{hot:.25},.5);for(const q of sheets)q.set(-1,{sx:1});
 f1.set(-1,{s:1.06,x:-130,y:1130,rot:-19}).to(-.4,{x:540,y:1216},.92,'io').to(-.25,{rot:3.4},.8,'io').to(.55,{rot:1.6},.5,'soft').to(.52,{s:1.03},.14,'out').to(.66,{s:1.06},.3,'soft');f1.frame.set(-1,{lift:60}).to(.05,{lift:20},.47,'in');S.sfx(.02,'whoosh',.6);S.sfx(.5,'thud',.7);
 f1.to(at('b1','looks')-.02,{gap:1},.42,'back');S.sfx(at('b1','looks'),'tick',.8);f1.to(tS+.02,{rot:-1.4},.16,'out').to(tS+.18,{rot:.6},.2,'sine');
-f1.to(tP,{x:270,s:1,y:1200},.85,'soft').to(tP,{rot:-9},.3,'out').to(tP+.32,{rot:0},.6,'soft').to(tP,{flip:-48},.28,'out').to(tP+.28,{flip:0},.55,'soft');f1.frame.to(tP,{lift:58},.25,'out').to(tP+.35,{lift:26},.5);S.sfx(tP,'flip',.9);
+f1.to(tP,{x:278,s:1,y:1200},.85,'soft').to(tP,{rot:-9},.3,'out').to(tP+.32,{rot:0},.6,'soft').to(tP,{flip:-48},.28,'out').to(tP+.28,{flip:0},.55,'soft');f1.frame.to(tP,{lift:58},.25,'out').to(tP+.35,{lift:26},.5);S.sfx(tP,'flip',.9);
 for(const g of[hero,site])g.to(tP,{x:760},.85,'soft');
 S.sfx(tP+.25,'whoosh',.5);
 hero.to(tA,{hot:.6},.25,'out').to(tA+.25,{hot:.15},.4).to(tF-.05,{hot:1},.18,'out').to(tF+.15,{hot:.25},.6);
@@ -147,7 +147,7 @@ const pOff=mini(false),pOn=mini(true),grid=S.group({x:GC,z:4,order:21,px:GX,py:G
 const clone=(p,x,y)=>{const n=S.paper(p.shape,{x,y,px:0,py:0,lift:8});n.bake=()=>p.bake();return n};
 const tH=at('b2','half'),tFs=at('b2','films'),off=[],on=[];
 // pull back from the one film to a hundred: film and grid share one move, so the film becomes the first card
-const tB=1.4,FS=.118;f1.to(t2,{x:GX+GC,y:GY+231*FS*.74,s:FS,sy:.74,rot:0},tB,'io').to(t2,{gap:0},.3);grid.set(t2-.01,{x:270-GX,y:969-GY,s:1/FS}).to(t2,{x:GC,y:0,s:1},tB,'io');grid.show(t2);hero.to(t2,{x:1460,rot:5},.55,'in');S.sfx(t2,'whoosh',.6);
+const tB=1.4,FS=.118;f1.to(t2,{x:GX+GC,y:GY+231*FS*.74,s:FS,sy:.74,rot:0},tB,'io').to(t2,{gap:0},.3);grid.set(t2-.01,{x:278-GX,y:969-GY,s:1/FS}).to(t2,{x:GC,y:0,s:1},tB,'io');grid.show(t2);hero.to(t2,{x:1460,rot:5},.55,'in');S.sfx(t2,'whoosh',.6);
 for(let j=0;j<10;j++)for(let i=0;i<10;i++){const k=j*10+i,q=clone(pOff,GX+i*DX,GY+j*DY);if(k)q.from(t2-.02+(i+j)*.035,{s:0,rot:-14},.42,'back');const r=tFs-.04+(i+j)*.024;q.to(r,{s:1.17},.12,'out').to(r+.12,{s:1},.22,'soft');off.push(q);grid.add(q)}
 S.sfx(t2+.5,'slide',.5);S.sfx(tFs,'tick',.5);
 for(let k=0;k<51;k++){const u=tH-.14+k/51*.8,q=clone(pOn,GX+k%10*DX,GY+Math.floor(k/10)*DY);off[k].to(u,{flip:88,s:1.12},.12,'in').hide(u+.12);q.from(u+.12,{flip:-88,s:1.3},.3,'back');on.push(q);grid.add(q)}
@@ -159,7 +159,7 @@ const key=[[pOn,'through',1144],[pOff,'inside',1236]].map(([p,w,y],i)=>{const g=
 const t3=B.b3.t0-.06;for(const q of[n51,l51,...key])q.exit(t3-.05,{a:0,x:'-=60'},.28);
 
 // ================= b3  the side exit, and why a flat film hides it =================
-grid.to(t3,{s:3.4,a:0},.42,'in').hide(t3+.42);
+grid.to(t3-.04,{s:5},.4,'in').to(t3+.04,{a:0},.26,'lin').hide(t3+.32);
 hero.t1=1e9;const vis=[[-1e9,t2+.56]];const show=(a,b)=>vis.push([a,b]);{const g=hero.get.bind(hero);hero.get=(p,t)=>p==='a'?(vis.some(([a,b])=>t>=a&&t<b)?g('a',t):0):g(p,t)}
 const H3={x:410,y:1262,s:1.42};hero.set(t3-.02,{tip:-1200,hot:0,x:GX,y:GY+20,s:MS,rot:0}).to(t3,H3,.62,'soft');S.sfx(t3,'whoosh',.7);
 const tE=at('b3','exits'),tBe=at('b3','beside'),tT=at('b3','tip'),tFl=at('b3','flat'),tFi=at('b3','film'),tHi=at('b3','hide');
@@ -249,7 +249,7 @@ const ptr=S.dyn((c,t)=>{const y=RY-hp('mm',t)*MM,x0=HX+7*1.3;c.lineCap='round';f
 const num=(v,x,y,t)=>{const g=S.group({x,y,z:20}),w=measure(v,106,700,-2.97);g.add(S.text(v,{x:0,y:0,size:106,color:'yellow',align:'left'}),S.text('mm',{x:w+12,y:20,size:52,color:'yellow',align:'left'}));g.from(t,{a:0,s:.6},.4,'back');return g};
 const nA=num('0.08',694,1240,tAl-.06),nB=num('2.63',694,752,tTw+.02);S.sfx(tAl-.05,'pop',.6);S.sfx(tTw-.4,'whoosh',.6);S.sfx(tTw+.05,'pop',.7);
 const lAB=S.text('constriction\nto root tip,\nmolars',{x:698,y:908,size:46,color:'enamel',align:'left',z:20,lh:1.12}).from(at('b7','constriction')+.1,{a:0,y:'+=20'},.4);
-const tab7=S.tag('1 mm',{x:842,y:RY-MM,size:58,color:'#fffaf0',z:40}).from(tAw-.16,{x:1300},.42,'back'),arm7=S.paper(`M-8 -9 L140 -9 L140 9 L-8 9Z`,{x:RX+48,y:RY-MM,color:'#fffaf0',lift:8,thick:3,z:38}).from(tAw-.16,{x:1100},.42,'back');S.sfx(tAw,'tap',.8);
+const tab7=S.tag('1 mm',{x:842,y:RY-MM,size:58,color:'#fffaf0',z:40}).from(tAw-.16,{x:1300},.42,'back'),arm7=S.paper(`M-8 -9 L120 -9 L120 9 L-8 9Z`,{x:RX+74,y:RY-MM,color:'#fffaf0',lift:8,thick:3,z:38}).from(tAw-.16,{x:1100},.42,'back');S.sfx(tAw,'tap',.8);
 S.cam.to(t7+.8,{s:1.03,x:-6},2,'sine').to(B.b8.t0-.2,{s:1,x:0},.5,'io');
 
 // ================= b8  the locator =================
@@ -263,7 +263,7 @@ dev.add(S.paper(G.rrect(-222,-282,444,564,48),{color:'#30497a',to:'#1c2d50',lift
  S.paper(G.rrect(-192,-250,384,302,26),{color:'#f6efdd',to:'#dfd2b2',lift:0,thick:0,rim:-1,rough:.3,px:0,py:0,paint:c=>{const arc=(a,b,k)=>{c.strokeStyle=k;c.lineWidth=44;c.beginPath();c.arc(0,10,DR,NR(a),NR(b));c.stroke()};arc(-82,18,'#7d93b5');arc(18,42,PAL.yellow);arc(42,82,'#dd4a45');c.strokeStyle='rgba(20,33,63,.75)';for(let a=-80;a<=80;a+=10){c.lineWidth=a%20?2.5:5;c.beginPath();c.arc(0,10,1,0,.01);c.moveTo(Math.cos(NR(a))*(DR-22),10+Math.sin(NR(a))*(DR-22));c.lineTo(Math.cos(NR(a))*(DR-(a%20?34:42)),10+Math.sin(NR(a))*(DR-(a%20?34:42)));c.stroke()}}}));
 const lamp=S.dyn((c,t)=>{const v=lamp.get('m',t);if(v<=.01)return;const a=NR(30),x=Math.cos(a)*DR,y=10+Math.sin(a)*DR,g=c.createRadialGradient(x,y,0,x,y,90);g.addColorStop(0,`rgba(255,226,120,${.95*v})`);g.addColorStop(1,'rgba(255,214,96,0)');c.globalCompositeOperation='screen';c.fillStyle=g;c.fillRect(x-90,y-90,180,180);c.globalCompositeOperation='source-over'});
 const ndl=S.paper('M-9 26 L9 26 L4 -138 L0 -152 L-4 -138Z',{x:0,y:10,color:'#14213f',lift:8,thick:3,px:0,py:0,rough:.2}),hub=S.paper(G.ellipse(0,10,24),{color:'#d8574c',to:'#8f2a28',lift:6,thick:3});
-{const g=ndl.get.bind(ndl);ndl.get=(p,t)=>{if(p!=='rot')return g(p,t);const d=hp('tip',t),a=d<0?lerp(30,-72,clamp(-d/420)):lerp(30,72,clamp(d/130));return a+Math.sin(t*17)*.8+hp('hunt',t)*(Math.sin(t*9.5)*9+Math.sin(t*15.3)*5)}}
+{const g=ndl.get.bind(ndl);ndl.get=(p,t)=>{if(p!=='rot')return g(p,t);const d=hp('tip',t),a=d<0?lerp(30,-72,clamp(-d/420)):lerp(30,72,clamp(d/130));return a+Math.sin(t*17)*.8+hp('hunt',t)*(Math.sin(t*7.5)*17+Math.sin(t*12.7)*8)}}
 const btn=[-120,0,120].map((x,i)=>S.paper(G.ellipse(x,128,i===1?36:28),{color:i===1?'yellow':'#8fa3c0',to:i===1?'gold2':'#64799c',lift:8,thick:4}));
 dev.add(lamp,ndl,hub,...btn);dev.from(t8+.28,{flip:-88},.42,'soft');lamp.set(-1,{m:0});
 hero.set(-1,{hunt:0,r8:0,r9:-140});
@@ -274,9 +274,14 @@ const clip=follow(S.group({z:26}),t=>clipXY(t));clip.add(S.paper('M-44 -24 L52 -
 hero.to(tLo-.05,{tip:-250},.4,'io').to(tFn-1.0,{tip:0},.98,'io');S.sfx(tFn-.95,'slide',.5);
 const ring8=mkRing('r8',50,13).from(tFn-.08,{s:2.3,a:0},.4,'back');lamp.to(tFn-.04,{m:1},.2,'out').to(tFn+.5,{m:.7},.4).to(tCn-.35,{m:0},.3);S.sfx(tFn-.04,'pop',.9);ring8.to(tFn+.34,{s:1.12},.18,'out').to(tFn+.52,{s:1},.3,'soft');
 // loose dashed ring that never settles on the waist
-const loose=S.dyn((c,t)=>{const j=[Math.sin(t*5.1)*20+Math.sin(t*8.7)*9,Math.cos(t*4.3)*17+Math.sin(t*7.9)*9],[x,y]=pt(path(1),-140);c.save();c.translate(x+j[0],y+j[1]);c.rotate(t*.9);c.setLineDash([17,14]);for(const[w,k]of[[13,'rgba(8,12,28,.5)'],[7,'#f4ecdc']]){c.lineWidth=w;c.strokeStyle=k;c.beginPath();c.ellipse(0,0,50+Math.sin(t*3.7)*6,48,0,0,7);c.stroke()}c.restore()});hero.add(loose);
+const loose=S.dyn((c,t)=>{const j=[Math.sin(t*5.1)*20+Math.sin(t*8.7)*9,Math.cos(t*4.3)*17+Math.sin(t*7.9)*9],[x,y]=pt(path(1),-140);c.save();c.translate(x+j[0],y+j[1]);c.rotate(t*.9);c.setLineDash([21,15]);for(const[w,k]of[[18,'#14213f'],[10,'#fffaf0']]){c.lineWidth=w;c.strokeStyle=k;c.beginPath();c.ellipse(0,0,60+Math.sin(t*3.7)*7,57,0,0,7);c.stroke()}c.restore()});hero.add(loose);
 loose.from(tCn-.3,{a:0},.3).to(tOv-.35,{a:0},.3).hide(tOv);hero.to(tCn-.55,{tip:-132},.5,'io').to(tCn-.2,{hunt:1},.3).to(tOv-.5,{hunt:0},.25);S.sfx(tCn-.1,'tick',.7);
 hero.to(tOv-.2,{tip:158},.42,'out').to(tOv,{hot:.9},.2,'out').to(tOv+.3,{hot:.25},.5);S.sfx(tOv-.08,'whoosh',.8);S.sfx(tOv+.1,'thud',.5);
+
+const bdg=(mk,t0,t1)=>{const g=S.group({x:200,y:-262});g.add(S.paper(G.ellipse(0,0,56),{color:'navy',lift:14,thick:5}),mk);g.from(t0,{flip:-88,s:1.25},.34,'back');if(t1)g.to(t1-.12,{flip:88},.12,'in').hide(t1);dev.add(g);return g};
+bdg(S.paper(G.tf(G.svg(D.check),{s:.28,x:-1,y:3}),{color:'yellow',lift:3,thick:2}),tFn+.02,tCn-.2);
+bdg(S.text('?',{x:0,y:-2,size:84,color:'#fffaf0',lift:3}),tCn-.2,tOv-.02);
+bdg(S.paper(G.tf(G.svg(D.cross),{s:.27}),{color:'#f0574f',lift:3,thick:2}),tOv-.02);S.sfx(tCn-.18,'flip',.5);
 
 // ================= b9  extracted teeth, then back in the mouth with a check film =================
 const t9=B.b9.t0-.06,tEx=at('b9','extracted'),tPt=at('b9','patients'),tTk=at('b9','take'),tRa=at('b9','radiograph'),tEr=at('b9','errors');
@@ -304,7 +309,8 @@ const lv9=level(f1,tEr+.05);
 
 // ================= b10  find the foramen, stop just inside =================
 const tS2=at('b10','subtract'),tFm=at('b10','film'),tFd=at('b10','find'),tFr=at('b10','foramen'),tSt=at('b10','stop'),tIs=at('b10','inside');
-const tab10=S.tag('\u22121 mm',{x:268,y:1012,size:62,color:'#fffaf0',z:46}).from(tS2-.3,{s:.3,a:0,rot:-14},.42,'back').to(tFm-.02,{rot:16},.3,'out').exit(tFm+.25,{y:1760,rot:70},.6,'in');S.sfx(tS2-.25,'tap',.7);S.sfx(tFm+.25,'drop',.7);
+const tab10=S.group({x:264,y:1012,z:46}),strike=S.paper(G.rrect(-140,-6,280,12,6),{color:'#e8443f',to:'#b32428',lift:5,thick:3,dir:'right',px:0,py:0,rot:-17});tab10.add(S.tag('\u22121 mm',{x:0,y:0,size:64,color:'#fffaf0'}),strike);strike.set(-1,{wipe:0}).to(tS2+.12,{wipe:1},.26,'out');
+tab10.from(B.b10.words[0].t0-.1,{s:.3,a:0,rot:-14},.42,'back').to(tS2+.14,{s:1.08},.1,'out').to(tS2+.24,{s:1},.3,'soft').to(tFm-.02,{rot:16},.3,'out').exit(tFm+.25,{y:1760,rot:70},.6,'in');S.sfx(tS2+.12,'tear',.6);S.sfx(B.b10.words[0].t0-.05,'tap',.7);S.sfx(tFm+.25,'drop',.7);
 hero.to(tFd-.05,{tip:0},Math.max(.7,tFr-tFd+.15),'io');S.sfx(tFd,'slide',.6);hero.set(-1,{r10:0});
 const ring10=mkRing('r10',72,14).from(tFr-.08,{s:2.3,a:0},.42,'back');S.sfx(tFr-.05,'pop',.9);
 hero.to(tIs-.3,{tip:-27},.5,'io');S.sfx(tIs,'tick',.8);ring10.to(tIs,{s:1.14},.2,'out').to(tIs+.2,{s:1},.4,'soft');

@@ -13,7 +13,7 @@ try{fs.writeFileSync('/proc/self/oom_score_adj','700')}catch{}
 // cores 0 and 1 belong to the narrators while KIT2 narration is running
 if(fs.existsSync('/tmp/kit2-narrating'))spawnSync('taskset',['-acp','2,3',''+process.pid]);
 const preview=['--sheet','--at','--strip','--cover'].some(a=>process.argv.includes(a));
-if(preview){const sd=path.join(require('os').tmpdir(),'kit2-slots');fs.mkdirSync(sd,{recursive:true});const nap=ms=>Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,ms),t0=Date.now();let slot;
+if(preview&&!process.env.KIT_PRI){const sd=path.join(require('os').tmpdir(),'kit2-slots');fs.mkdirSync(sd,{recursive:true});const nap=ms=>Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,ms),t0=Date.now();let slot;
  while(!slot&&Date.now()-t0<90000){for(let i=0;i<4&&!slot;i++){const f=path.join(sd,''+i);try{fs.writeFileSync(f,''+process.pid,{flag:'wx'});slot=f}catch{try{const p=+fs.readFileSync(f,'utf8');if(p)process.kill(p,0)}catch(e){if(e.code==='ESRCH')fs.rmSync(f,{force:true})}}}if(!slot)nap(120+Math.random()*120)}
  if(slot)process.on('exit',()=>fs.rmSync(slot,{force:true}))}
 function load(cover){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f)));const script=J('script.json');let timing;const tf=path.join(dir,'timing.json');

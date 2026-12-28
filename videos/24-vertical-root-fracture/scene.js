@@ -194,14 +194,14 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,noise1,font})=>{
 
  // ================= b5 : follow the J =================
  {const b=B.b5,t=b.t0,j=at('b5','j'),tip=at('b5','tip'),sd=at('b5','side'),pts=jline(35);
-  SEC.to(t-.2,{x:636,y:924,s:1},.85,'io');
+  SEC.to(t-.2,{x:646,y:930,s:.95},.85,'io');
   S.cam.to(t+.2,{s:1.03,y:4},1.4,'sine').to(b.end-.5,{s:1,y:0},.7);
   VOID.to(tip-.3,{m:2},.6,'back').to(at('b5','up')-.05,{m:3},sd-at('b5','up')+.25,'io');S.sfx(tip-.3,'tear',.5);S.sfx(at('b5','up'),'tear',.6);
   S.JT=S.paper(G.strip(pts,[23,23]),{color:'gold',to:'#ffdf8e',lift:12,thick:4,along:pts,alongW:70,cap:'round'});SEC.add(S.JT);
   S.JT.set(-1,{reveal:0}).to(j-.12,{reveal:1},1.05,'io');S.sfx(j-.1,'slide',.7);
   pulse(vglow,tip-.1,.7,.7);pulse(vglow,sd-.02,1,.9);
   // the count, so the shape is not taken for proof
-  const g=S.group({x:194,y:1096,z:30}),W=290,H=436;g.add(S.paper(G.rrect(-W/2,-H/2,W,H,32),{color:'#1b2030',to:'#17223a',lift:24,thick:4,rough:.4,paint:c=>{c.textBaseline='alphabetic';c.textAlign='left';const row=(y,v,col,l)=>{c.fillStyle=PAL[col];c.font=font(100,700);c.fillText(v,-W/2+26,y);const w=measure(v,100,700);c.font=font(38,600);c.fillStyle=PAL.enamel;c.fillText('of 65',-W/2+40+w,y);c.font=font(36,600);c.fillText(l,-W/2+28,y+44)};c.fillStyle=PAL.enamel;c.font=font(38,700);c.fillText('J shape seen',-W/2+28,-H/2+58);row(-50,'34','yellow','fractured');row(118,'12','steel','not fractured');c.fillStyle='rgba(143,166,203,.35)';c.fillRect(-W/2+26,14,W-52,3)}}));
+  const g=S.group({x:206,y:1094,z:30}),W=290,H=436;g.add(S.paper(G.rrect(-W/2,-H/2,W,H,32),{color:'#1b2030',to:'#17223a',lift:24,thick:4,rough:.4,paint:c=>{c.textBaseline='alphabetic';c.textAlign='left';const row=(y,v,col,l)=>{c.fillStyle=PAL[col];c.font=font(100,700);c.fillText(v,-W/2+26,y);const w=measure(v,100,700);c.font=font(38,600);c.fillStyle=PAL.enamel;c.fillText('of 65',-W/2+40+w,y);c.font=font(36,600);c.fillText(l,-W/2+28,y+44)};c.fillStyle=PAL.enamel;c.font=font(38,700);c.fillText('J shape seen',-W/2+28,-H/2+58);row(-50,'34','yellow','fractured');row(118,'12','steel','not fractured');c.fillStyle='rgba(143,166,203,.35)';c.fillRect(-W/2+26,14,W-52,3)}}));
   g.from(at('b5','the')-.1,{x:'-=340',rot:-7},.6,'soft').exit(b.end-.25,{x:'-=340'},.4);S.sfx(at('b5','the')-.1,'slide',.5);
   SEC.to(b.end-.28,{y:'+=900'},.5,'in').set(b.end+.24,{a:0});
  }
@@ -275,10 +275,10 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,noise1,font})=>{
   card.from(su-.5,{y:'+=700',rot:-6},.6,'soft');S.sfx(su-.45,'slide',.6);
   fl.forEach((g,i)=>{const cx=-216+(i%4)*144,cy=-14+Math.floor(i/4)*142;g.to(su-.1+i*.05,{x:SX+cx,y:SY+cy,s:1.12},.55,'soft');
    const k=.46,nx=812,ny=1224;g.to(ev-.34,{x:nx+cx*k,y:ny+cy*k,s:1.12*k},.6,'io').exit(out,{y:'+=700'},.4,'in')});S.sfx(su,'pop',.6);
-  plain.forEach(([n,x,y])=>{n.to(su-.4,{shade:.5},.4);const d=Math.hypot(x-150,y-700)/1100;n.to(ev-.08+d*.5,{shade:0,s:1.22},.25,'out').to(ev+.17+d*.5,{s:1.04},.4,'soft');n.exit(out+r()*.15,{y:'+=700',rot:r()*60-30},.42,'in')});
+  plain.forEach(([n,x,y])=>{n.to(su-.4,{shade:.5},.4);const d=Math.hypot(x-150,y-700)/1100;n.to(ev-.08+d*.5,{shade:0,s:1.22},.25,'out').to(ev+.17+d*.5,{s:1.04},.4,'soft');n.exit(out-.12+r()*.12,{y:'+=700',rot:r()*60-30},.34,'in')});
   tg.to(ev-.34,{s:1.5,y:-166},.6,'io');card.to(ev-.34,{x:812,y:1212,s:.46},.6,'io').exit(out,{y:'+=700'},.4,'in');S.sfx(ev-.3,'whoosh',.5);
   const lg=S.glow({x:330,y:880,r:620,color:'gold',a:0,z:-20});lg.to(ev,{a:.55},.7).exit(out,{a:0},.3);
-  S.tag('Everyday',{x:222,y:1212,size:64,color:'gold',z:60}).from(ev+.04,{s:.4,a:0},.4,'back').exit(out,{y:'+=700'},.4,'in');
+  S.tag('Everyday',{x:222,y:1212,size:64,color:'gold',z:60}).from(ev+.04,{s:.4,a:0},.4,'back').exit(out-.06,{x:'-=460'},.32,'in');
  }
 
  // ================= lens =================
@@ -319,7 +319,7 @@ module.exports=(S,{K,G,D,E,PAL,mix,lerp,clamp,measure,rng,noise1,font})=>{
   const R=88,L=lens(R,{x:CX[0]+30,y:640,z:60}),face=(paint,a,z)=>{const q=S.paper(G.ellipse(0,0,R+4),{color:'dentin',to:'#cfa566',lift:0,thick:0,shadow:0,rim:0,res:1.6,paint});q.show(a).hide(z);const k=lensCut(R,1.3,4,46,{P:CP,w:.85,glow:.7});k.set(-1,{o:0}).show(a).hide(z);L.disc.add(q,k);return k};
   const wall=c=>{c.fillStyle='#6a3f1f';c.fillRect(-60,-120,120,240);c.fillStyle='rgba(40,18,8,.4)';c.fillRect(-60,-120,26,240)},surf=c=>{c.fillStyle='#dcb878';c.fillRect(-120,-120,240,240);c.strokeStyle='rgba(150,104,50,.28)';c.lineWidth=5;for(let i=0;i<7;i++){c.beginPath();c.moveTo(-96+i*32,-120);c.quadraticCurveTo(-88+i*32,0,-98+i*32,120);c.stroke()}};
   const c1=face(wall,-1,un),c2=face(surf,un,af+.02),c3=face(surf,af+.02,1e9);
-  L.from(t+.1,{x:'-=460',y:'+=200',rot:-30},.65,'soft').to(at('b9','eye')-.2,{y:'+=120',x:'-=20'},.5,'io').to(tin-.02,{x:CX[0]+2,y:1000},.4,'soft').to(un+.02,{x:CX[1]+60,y:820},.3,'io').to(tfl-.16,{x:CX[1]+2,y:1000},.32,'soft').to(af,{x:CX[2]-120,y:830},.3,'io').to(tex-.12,{x:CX[2]+6,y:916},.4,'soft').exit(out,{y:'+=900'},.45,'in');
+  L.from(t+.1,{x:'-=460',y:'+=200',rot:-30},.65,'soft').to(at('b9','eye')-.2,{y:'+=120',x:'-=20'},.5,'io').to(tin-.02,{x:CX[0]+2,y:1000},.4,'soft').to(un+.02,{x:CX[1]+60,y:820},.3,'io').to(tfl-.16,{x:CX[1]+2,y:1000},.32,'soft').to(af,{x:CX[2]-120,y:830},.3,'io').to(tex-.12,{x:CX[2]+6,y:916},.4,'soft').exit(out-.04,{x:'+=460',y:'-=40'},.34,'in');
   c1.to(tin+.3,{o:1.1},.35,'back');c2.to(tfl-.02,{o:1.1},.35,'back');c3.to(tex+.08,{o:1.1},.35,'back');S.sfx(tin+.3,'tick',.7);S.sfx(tfl,'tick',.7);S.sfx(tex+.1,'tick',.7);
  }
 

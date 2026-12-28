@@ -190,11 +190,11 @@ const jawTo=(t,x,y,s,d,e,set)=>{const f=set?((n,p)=>n.set(t,p)):((n,p)=>n.to(t,p
 // ---------- b6: podiums, 4 px per percent, one baseline ----------
 const FL=1268;
 {const t0=B.b6.t0,te=B.b7.t0,xl=290,xr=770,w=330;floor(t0-.25,FL,.6);
- H.to(t0-.25,{x:xl,rot:0,s:.6,y:FL-165*.6,dev:0,L:165},.8,'io');T2.to(t0-.2,{x:xr,rot:0,s:.6,y:FL-300*.6,dev:.72,L:300},.8,'io');S.sfx(t0+.4,'thud',.5);
+ const sb=.8;H.to(t0-.25,{x:xl,rot:360,s:sb,y:FL-165*sb,dev:0,L:165},.8,'io').set(t0+.6,{rot:0});T2.to(t0-.2,{x:xr,rot:0,s:sb,y:FL-300*sb,dev:.72,L:300},.8,'io');S.sfx(t0+.4,'thud',.5);
  const pod=(x,v,c,lab,size,t)=>{const h=v*4,p=S.paper(G.rrect(-w/2,-h,w,h+6,10),{x,y:FL,px:0,py:0,order:20,color:c,to:mix(c,'night',.12),lift:16,thick:5,rough:.5,dir:'up',paint:q=>{q.fillStyle=PAL.night;q.textAlign='center';q.textBaseline='alphabetic';q.font=font(size,700);q.fillText(v+'%',0,-h+(h>200?size*.92:h/2+size*.36))}});p.from(t,{wipe:0},.75,'out').sfx(t,'slide',.7);
   const l=S.text(lab,{x,y:1301,size:42,color:'cream',order:47,lift:3});l.from(t0+.45,{a:0},.35,'out');return{p,l,h}};
  const ta=at('b6','77%')-.15,tb=at('b6','far')-.15,a=pod(xl,77,'red','least developed',132,ta),b=pod(xr,28,'yellow','most developed',100,tb);
- H.to(ta,{y:'-='+a.h},.75,'out');T2.to(tb,{y:'-='+b.h},.75,'out');
+ H.to(ta,{y:FL-165*.6-a.h,s:.6},.75,'out');T2.to(ta,{y:FL-300*.6,s:.6},.75,'out').to(tb,{y:'-='+b.h},.75,'out');
  H.to(at('b6','least')-.1,{lit:1},.3,'out').to(ta-.05,{lit:0},.4);T2.to(at('b6','most')-.1,{lit:1},.3,'out').to(tb,{lit:0},.5);
  const tf=at('b6','fractured')-.12;H.to(tf,{snap:1},.22,'out').to(tf+.2,{brk:1},.5,'back');S.sfx(tf,'snip',.8);
  const e=te-.15;for(const q of[a,b]){q.p.exit(e,{wipe:0},.5,'io');q.l.exit(e,{a:0},.2)}H.to(e,{y:'+='+a.h},.5,'io');T2.to(e,{y:'+='+b.h},.5,'io')}
@@ -216,8 +216,8 @@ const FL=1268;
 // ---------- b8: short dressings, two studies that lean apart, and an empty frame ----------
 const G3=hourglass({x:540,y:stand(.65),s:.65,ghost:true,order:21});
 {const t0=B.b8.t0,s=.65;floor(t0-.15,1316,.6);
- H.to(t0-.1,{x:290,s,y:stand(s),L:325,dev:.3,lit:0,lvl:wk(.3),snap:0,brk:0,crk:0,bandR:0},.7,'io');T2.to(t0-.1,{x:790,s,y:stand(s),L:325,dev:.3,lvl:wk(.3)},.7,'io');H.frameOn(t0+.15,.55);T2.frameOn(t0+.25,.55);S.sfx(t0+.55,'thud',.5);
- const ts=at('b8','shorter')-.1,td=at('b8','disagree')-.15,tn=at('b8','no')-.12;
+ H.to(t0-.1,{x:290,s,y:stand(s),L:325,dev:.3,lit:0,snap:0,brk:0,crk:0},.7,'io').to(t0-.1,{lvl:wk(.15)},.5,'io').set(t0-.1,{bandR:0});T2.to(t0-.1,{x:790,s,y:stand(s),L:325,dev:.3},.7,'io').to(t0-.1,{lvl:wk(.15)},.5,'io');H.frameOn(t0+.15,.55);T2.frameOn(t0+.25,.55);S.sfx(t0+.55,'thud',.5);
+ const ts=Math.max(at('b8','shorter')-.1,t0+.5),td=at('b8','disagree')-.15,tn=at('b8','no')-.12;
  for(const q of[H,T2])q.to(ts,{flow:1,res:.9},.35).to(ts+.1,{lvl:wk(2)},Math.max(.8,td-ts-.3),'lin').to(td-.1,{flow:0,res:0},.3).to(ts+.1,{band:2},Math.max(.8,td-ts-.3),'lin');
  H.to(td,{x:240,tip:-9},.5,'back').to(td+.12,{crk:1},.5,'out');T2.to(td,{x:838,tip:9},.5,'back');S.sfx(td+.1,'tear',.6);
  const ga=S.tag('weaker',{x:190,y:720,size:42,color:'orange',order:30}).from(td+.1,{s:.4,a:0},.4,'back').sway({rot:2,period:3}),gb=S.tag('no difference',{x:880,y:720,size:42,color:'cream',order:30}).from(td+.3,{s:.4,a:0},.4,'back').sway({rot:-2,period:3.3});S.sfx(td+.3,'pop',.5);
@@ -230,7 +230,7 @@ const G3=hourglass({x:540,y:stand(.65),s:.65,ghost:true,order:21});
  T2.to(t0-.2,{x:430,s:sA,y:stand(sA),tip:0},.75,'io').to(t0+.35,{flow:1,res:.8},.3).to(t0+.35,{lvl:wk(2.6)},Math.max(.3,tw-t0-.25),'lin').to(t0+.2,{band:4},.7,'out');
  T2.to(tw,{tip:90},.95,'bounce').to(tw,{x:540-591*sB,s:sB,y:stand(sB)},.7,'io').to(tw+.1,{flow:0,res:0},.35);S.sfx(tw+.3,'thud',.9);
  T2.to(at('b9','months')-.15,{dim:1},.4);S.sfx(at('b9','months')-.1,'tick',.5);
- const g=S.tag('up to 1 month',{x:540,y:690,size:52,color:'gold',order:30,sub:'injured mature teeth, 2020 guideline'}).from(at('b9','not')-.1,{y:'-=60',a:0},.45,'back');
+ const g=S.tag('up to 1 month',{x:540,y:690,size:52,color:'gold',order:30,sub:'injured mature teeth, 2020 guideline'}).from(at('b9','months')-.12,{y:'-=60',a:0},.45,'back');
  T2.to(at('b9','thin')-.15,{dev:0,lit:1},.8,'io').sfx(at('b9','thin')-.1,'slide',.5);
  S.cam.to(at('b9','thin')-.2,{s:1.03,x:0,y:-4},2.4,'io')}
 S.coverAt=B.b1.t1+.05;S.coverCam={s:1.0,x:0,y:0};
