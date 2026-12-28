@@ -160,7 +160,7 @@ const fg1=cogN(262,30,{x:-26,y:1452,z:86,order:-2}),fg1b=cogN(200,24,{x:1168,y:1
  // the filled canals light up from the orifices to the tips
  const GPL='M-81 -46 C-92 -26 -96 -10 -100 6 C-110 58 -118 110 -119 164 C-118 220 -112 268 -106 300 C-104 268 -104 220 -99 166 C-95 112 -83 62 -68 14 C-62 -10 -56 -28 -50 -44 C-60 -40 -72 -40 -81 -46Z',GPR='M83 -46 C92 -26 97 -14 102 6 C114 58 124 110 125 164 C126 220 122 268 119 298 C115 268 113 220 106 166 C100 112 86 62 70 14 C64 -12 58 -28 52 -44 C62 -40 74 -40 83 -46Z';
  tooth.add(S.dyn((c,t)=>{const u=clamp((t-rt+.15)/.75),v=clamp((t-cn-.05)/.5);if(u<=0)return;c.save();c.globalCompositeOperation='screen';for(const p of[GPL,GPR]){path(c,p);c.save();c.clip();const y=lerp(-60,330,E.sine(u));c.fillStyle=lin(c,0,y-190,0,y+30,'rgba(255,170,60,0)',[.75,'rgba(255,214,120,.85)'],[1,'rgba(255,170,60,0)']);c.fillRect(-140,-60,280,390);c.globalAlpha=v*(.6+.16*Math.sin(t*7));c.fillStyle='#ffb14a';c.fillRect(-140,-60,280,390);c.restore();if(v>0){c.save();c.globalAlpha=v*.95;c.shadowColor='rgba(255,150,40,1)';c.shadowBlur=34;c.strokeStyle='rgba(255,196,110,.9)';c.lineWidth=4;path(c,p);c.stroke();c.restore()}}c.restore()},{}));
- S.coverAt=af-.12;S.coverCam={s:1.05,x:0,y:22};}
+ S.coverAt=af-.12;S.coverCam={s:1.04,x:0,y:78};}
 
 // ---------- b2: the cabinet. Two jars on one brass rule: 1 unit = 146 px, 8 teeth to 27 = 1 to 3.38 ----------
 const T2=B.b2.t0,U=146,FL=1192; // height of one unit, and the floor of both jars
@@ -376,7 +376,7 @@ g4.add(birds,inner4,cliffL,cliffR,pines,floor4,low,...pile4,tagN,gateB,deckB,...
  cell(wk[3],T4+.2,3);
  // three do not
  const fall=(n,t,i,sp)=>{const x=DX(i)+34;n.to(t-.3,{x},.3,'sine').to(t-.3,{y:yb(x)-34},.15,'out').to(t-.15,{y:yb(x)+20},.17,'in').to(t+.02,{y:1420},.62,'in').to(t-.05,{rot:sp,s:.3},.7,'in').to(t+.1,{shade:.6},.5);n.t1=t+.64;S.sfx(t,'snip',.5);S.sfx(t+.5,'drop',.5)};
- cell(wk[2],T4+.3,3);fall(wk[2],lo+.02,4,210);cell(wk[3],nv,5);fall(wk[3],du+.12,6,-190);cell(wk[4],T4+.1,0);cell(wk[4],co,1);fall(wk[4],wa+.02,2,240);cell(wk[5],co+.4,0);cell(wk[5],re,1);
+ cell(wk[2],T4+.3,3);fall(wk[2],lo+.02,4,210);cell(wk[3],nv,5);fall(wk[3],du+.12,6,-190);cell(wk[4],T4+.1,0);cell(wk[4],co,1);fall(wk[4],wa+.02,2,240);cell(wk[5],co+.4,0);cell(wk[5],wa+.3,1);cell(wk[5],at('b4','so')+.12,3);cell(wk[5],re-.02,5);cell(wk[5],at('b4','could'),7);
  // the pile nobody counted
  pile4.forEach((n,i)=>n.to(co-.15+i*.03,{shade:.02},.5,'sine'));low.to(co-.15,{a:.5},.5);tagN.from(co-.1,{y:'+=190',rot:16},.36,'back');S.sfx(co+.05,'pop',.7);tagN.to(lo+.6,{rot:-4},.1,'out').to(lo+.7,{rot:0},.7,'spring').to(wa+.6,{rot:3},.1,'out').to(wa+.7,{rot:0},.7,'spring');
  bigF.t0=lo-.12;bigF.t1=lo+1;bigF.set(-1,{x:560,y:360,rot:-30}).to(lo-.12,{y:1700,rot:130,x:440},.95,'in');S.sfx(lo-.05,'whoosh',.5);
@@ -410,10 +410,10 @@ const stumpOut=c=>{const s=sh(STMP),LY=k=>s.map(p=>p.map(([x,y])=>[x*(1-k*.135),
  gild(c,'M-122 -66 C-60 -52 60 -52 122 -66 L126 -48 C60 -32 -60 -32 -126 -48Z',{color:'#fff8e6',to:'#cfa264',lift:4,sc:'70,30,8',hc:'255,255,246',lc:'120,74,26',w:1.4})};
 const CRK=[[26,-300],[20,-250],[12,-226],[30,-200],[7,-170],[22,-138],[-5,-104],[11,-70],[-9,-36],[5,4],[0,60],[0,420]];
 const half5=d=>free([-300,-590,300,770],c=>{c.save();c.scale(Q,Q);c.save();path(c,[[...CRK,[d*160,420],[d*160,-300]]]);c.clip();rootOut(c,0,1);stumpOut(c);c.restore();
-  const e=CRK.slice(1,10);lines(c,[e.map(([x,y])=>[x+d*2.4,y])],{color:d<0?'#7a4416':'#fff6de',w:3.4,a:.85});lines(c,[e.map(([x,y])=>[x+d*.6,y])],{color:'#2c1006',w:1.8,a:.9});
+  const e=[[17,-237],...CRK.slice(2,10)];lines(c,[e.map(([x,y])=>[x+d*2.4,y])],{color:d<0?'#7a4416':'#fff6de',w:3.4,a:.85});lines(c,[e.map(([x,y])=>[x+d*.6,y])],{color:'#2c1006',w:1.8,a:.9});
   // side cracks run off it
   lines(c,d<0?[[[7,-170],[-10,-160],[-22,-140],[-26,-118]],[[-5,-104],[-20,-92],[-34,-90]]]:[[[30,-200],[44,-190],[52,-168]],[[22,-138],[38,-124],[44,-100],[42,-84]]],{color:'#3a1608',w:2.2,a:.8,taper:.8});c.restore()},{px:0,py:60*Q,lift:18,res:1.15,tex:.05});
-const t5=S.group({x:540,y:OY,px:0,py:0}),dark5=free([-120,-590,150,150],c=>{c.save();c.scale(Q,Q);cut(c,G.strip(CRK.slice(1,11),t=>30-t*12),{color:'#3a0d10',to:'#1a0608',lift:0,rim:0});c.restore()},{lift:0,shadow:0,res:.8}),hL=half5(-1),hR=half5(1);t5.add(dark5,hL,hR);
+const t5=S.group({x:540,y:OY,px:0,py:0}),dark5=free([-120,-590,150,150],c=>{c.save();c.scale(Q,Q);cut(c,G.strip([[13,-229],...CRK.slice(3,11)],t=>30-t*12),{color:'#3a0d10',to:'#1a0608',lift:0,rim:0});c.restore()},{lift:0,shadow:0,res:.8}),hL=half5(-1),hR=half5(1);t5.add(dark5,hL,hR);
 const gumF=free([-160,960,1240,1480],c=>{const E='M-160 1480 L-160 1186 C-60 1196 60 1138 112 1030 C142 1122 300 1182 540 1186 C780 1182 938 1122 968 1030 C1020 1138 1140 1196 1240 1186 L1240 1480Z',s=sh(E);
   cut(c,E,{color:'#e58c98',to:'#7a3048',lift:0,rough:.8,rim:2.4,paint:q=>{const f=noise1(9);[[20,'#dd7f8d','#8a3a50'],[46,'#d06f80','#7c3048'],[96,'#bd5c70','#692740'],[150,'#a34b60','#4c1c32']].forEach(([d,A,Z],i)=>cut(q,s.map(p=>p.map(([x,y])=>[x,y+d+f(x/70+i*3)*7])),{color:A,to:Z,lift:6,rough:.9,rim:1.1}));
    const r=rng(4);for(let i=0;i<420;i++){const x=-140+r()*1360,y=1070+r()*330;q.fillStyle=r()>.5?'rgba(255,214,214,.3)':'rgba(110,24,48,.3)';q.beginPath();q.ellipse(x,y,1.4+r()*2.4,1+r()*1.6,0,0,7);q.fill()}for(let i=0;i<8;i++)vessels(q,20+i*150,1440,{n:4,len:90,a:.4,w:3,seed:i+20})}});
@@ -454,8 +454,8 @@ const near5=free([-160,1240,1240,1480],c=>{for(const d of[0,1]){c.save();if(d){c
  tD.to(ex+.2,{x:'+=560',y:'-=360',rot:34},.36,'in');
  // the crown comes back on its thread: nothing left to sit on
  gumF.to(ex-.06,{y:'+=88',shade:.12},.46,'soft');
- for(const n of[cr5,cr5i]){n.set(ex+.1,{s:1.56,x:430,y:380,rot:-20}).to(ex+.22,{x:548,y:1088,rot:9},.44,'soft').to(ex+.66,{rot:-6,x:536},.46,'sine').to(ex+1.12,{rot:4,x:543},.5,'sine')}S.sfx(ex+.5,'tick',.8);
- thr5.t0=ex+.2}
+ for(const n of[cr5,cr5i]){n.set(ex+.1,{s:1.56,x:430,y:380,rot:-20}).to(ex+.33,{x:548,y:1088,rot:9},.4,'soft').to(ex+.73,{rot:-6,x:536},.44,'sine').to(ex+1.17,{rot:4,x:543},.5,'sine')}S.sfx(ex+.55,'tick',.8);
+ thr5.t0=ex+.3}
 
 // ---------- b6: the page. Whatever date the pencil rings, the date falls out ----------
 const T6=B.b6.t0,g6=S.group({order:19,x:0,y:0}),CW=212,CH=196,PY=716,PXO=540-3.5*CW,cell6=(c,r)=>[PXO+(c+.5)*CW,PY+(r+.5)*CH];
@@ -548,8 +548,10 @@ const WEB=(()=>{const C=[866,1150],hub=[1008,1000],out=[],an=[[1080,760],[930,82
 const web7=S.dyn((c,t)=>{const h=at('b7','hold')-.2,u=clamp((t-h)/(at('b7','worked')-h)),z=clamp((t-at('b7','advises')-.28)/.22);if(z>=1)return;const n=WEB.length*u;c.save();c.lineCap='round';WEB.forEach((q,i)=>{const k=clamp(n-i);if(k<=0)return;c.strokeStyle=`rgba(214,226,246,${(i<8?.8:.62)*(1-z)})`;c.lineWidth=i<8?2:1.5;c.beginPath();const m=z*z*60*((i%5)-2);c.moveTo(q[0][0]+m,q[0][1]+z*z*90);if(q.length>2){if(k>=1)c.quadraticCurveTo(q[1][0]+m,q[1][1]+z*z*150,q[2][0]+m,q[2][1]+z*z*90);else c.lineTo(lerp(q[0][0],q[2][0],k),lerp(q[0][1],q[2][1],k))}else c.lineTo(lerp(q[0][0],q[1][0],k)+m,lerp(q[0][1],q[1][1],k)+z*z*60);c.stroke()});c.restore()},{});
 const spid=free([-52,-44,52,46],c=>{const L=[];for(const d of[-1,1])for(let i=0;i<4;i++){const a=-.9+i*.55;L.push([[d*8,-2+i*3],[d*(26+i%3*3),-22+i*13],[d*(38+(i%2)*6),2+i*12-(i<2?14:0)]])}lines(c,L.map(p=>G.smooth(p,false)[0]),{color:'#0c0a12',w:4,a:1});gild(c,G.ellipse(0,12,17,21),{color:'#4a3f58',to:'#14101c',lift:4,sc:'0,0,10',hc:'220,210,255',lc:'0,0,0',w:1.4});gild(c,G.ellipse(0,-10,11,10),{color:'#5b4e6b',to:'#1c1626',lift:3,sc:'0,0,10',hc:'220,210,255',lc:'0,0,0',w:1});for(const x of[-4,4]){c.fillStyle='#ffd56a';c.beginPath();c.arc(x,-13,2.2,0,7);c.fill()}},{lift:8,res:1.6,tex:.1,px:0,py:0,s:.9}),thr7=S.dyn((c,t)=>{const y=spid.get('y',t);c.strokeStyle='rgba(214,226,246,.8)';c.lineWidth=1.8;c.beginPath();c.moveTo(1000,520);c.lineTo(spid.get('x',t),y-16);c.stroke()},{});
 const near7=free([-160,1260,1240,1480],c=>{cut(c,'M-160 1330 C60 1312 300 1334 620 1326 C900 1320 1100 1330 1240 1322 L1240 1480 L-160 1480Z',{color:'#141a30',to:'#05070f',lift:0,rim:1.6});},{blur:4,lift:30,res:.5,tex:.1});
-const rays7=S.dyn((c,t)=>{const u=E.out(clamp((t-at('b7','advises')-.42)/.5));if(u<=0)return;c.save();c.globalCompositeOperation='screen';c.translate(548,960);for(let i=0;i<16;i++){const a=i/16*TAU+t*.12,w=.07+.05*Math.sin(i*2.7),R=760*u*(i%2?1:.78);c.fillStyle=rad(c,0,0,60,R,'rgba(255,206,110,.42)',[1,'rgba(255,180,70,0)']);c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(a-w)*R,Math.sin(a-w)*R);c.lineTo(Math.cos(a+w)*R,Math.sin(a+w)*R);c.fill()}c.restore()},{});
-g7.add(halo7,box7,off7,film7,cone7,warm7,rays7,cr7,web7,thr7,spid,lens7,near7);
+// behind the risen crown: a sunburst cut from two sheets of card, night blue under bronze
+const burst7=(n,off,A,Z,w)=>free([-820,-820,820,820],c=>{for(let i=0;i<n;i++){const a=(i+off)/n*TAU,d=TAU/n*w,m=1+.22*Math.sin(i*2.4+off*9);gild(c,[[pol(90,a-d*.8*m),pol(820,a-d*m),pol(820,a+d*m),pol(90,a+d*.8*m)]],{color:A,lift:11,rough:1.2,w:1.8,tex:.34,sc:'14,8,20',hc:'255,236,180',lc:'60,26,4',paint:q=>{q.fillStyle=rad(q,0,0,170,700,A,[.5,mix(A,Z,.55)],[1,Z]);q.fillRect(-820,-820,1640,1640)}})}},{x:548,y:968,lift:0,shadow:0,res:.62,tex:.14}),
+ rays7=[burst7(15,0,'#3f5590','#121a3a',.25),burst7(15,.5,'#dc9628','#5f3512',.17)];
+g7.add(halo7,box7,off7,film7,cone7,...rays7,warm7,cr7,web7,thr7,spid,lens7,near7);
 {const dn=at('b7',"don't"),ho=at('b7','hold'),ju=at('b7','just'),se=at('b7','see'),iff=at('b7','if'),ro=at('b7','root'),wk7=at('b7','worked'),aa=at('b7','AAE'),ad=at('b7','advises'),ag=at('b7','against'),w=T7-.36;
  // the empty page is torn off; under it, the dark room
  g7.t0=w-.02;page6.to(w,{rot:-34,x:-420,y:-260},.44,'in');pencil.to(w,{x:'+=700',y:'+=300'},.32,'in');near6.to(w+.1,{y:'+=200'},.3,'in');g6.t1=w+.46;S.sfx(w,'tear',.9);
@@ -562,7 +564,7 @@ g7.add(halo7,box7,off7,film7,cone7,warm7,rays7,cr7,web7,thr7,spid,lens7,near7);
  lens7.to(aa-.1,{x:'+=60',y:'-=30',s:1.02},.5,'sine').to(ad-.1,{x:'-=760',y:'-=120',rot:-30},.42,'in');lens7.t1=ad+.4;
  const sw=ad+.06;off7.to(sw,{a:.92},.08,'lin').to(sw+.08,{a:.5},.05,'lin').to(sw+.13,{a:1},.1,'lin');halo7.to(sw,{a:0},.2,'lin');film7.to(sw,{shade:.72},.16,'lin');box7.to(sw,{shade:.6},.16,'lin');S.sfx(sw,'tick',1);
  cone7.to(sw+.12,{a:1},.22,'out');warm7.to(sw+.12,{a:.75},.25,'out');for(const n of[cr7.in,cr7.out])n.to(sw+.12,{shade:0},.2,'out');
- const gx=ad+.3;cr7.to(gx,{y:1150,x:548,s:1.62,rot:-5},.62,'back').to(gx+.7,{rot:3},.9,'sine');cone7.to(gx-.02,{a:0},.2,'in');warm7.to(gx,{x:548,y:960,s:1.7,a:1},.5,'io');near7.to(gx,{y:'+=0'},.1);S.sfx(gx+.02,'snip',.7);S.sfx(gx+.1,'whoosh',.6);
+ const gx=ad+.3;cr7.to(gx,{y:1150,x:548,s:1.62,rot:-5},.62,'back').to(gx+.7,{rot:3},.9,'sine');cone7.to(gx-.02,{a:0},.2,'in');warm7.to(gx,{x:548,y:950,s:1.35,a:.62},.5,'io');near7.to(gx,{y:'+=0'},.1);rays7.forEach((n,i)=>{n.t0=gx+.14;n.set(-1,{s:.04,rot:-46+i*22}).to(gx+.14+i*.05,{s:1.02,rot:0},.5,'soft').to(gx+.66+i*.05,{s:1.06,rot:i?9:5},1.5,'lin')});S.sfx(gx+.02,'snip',.7);S.sfx(gx+.1,'whoosh',.6);
  film7.to(ag-.14,{y:'+=860',rot:12},.5,'in');film7.t1=ag+.4;S.sfx(ag-.1,'flip',.6);g7.t1=B.b8.t0-.44}
 
 // ---------- b8: the chamber. Through the microscope, straight down into the open tooth: the core goes in, sheet on sheet ----------

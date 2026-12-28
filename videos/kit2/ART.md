@@ -12,6 +12,8 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
 
 ## The producer's notes on single videos (from looking at every one as a stranger would)
 
+**Read `kit2/REVIEW.md` for your video first.** Nine fresh reviewers looked at every video at 21:57 UTC on 28 December. Their "must" items have to be gone before a video goes out: hair-like strokes on roots (the ligament is one smooth thin band, no strokes at all), and shapes that a stranger could take for a private body part, an eye or food.
+
 - **01, 10.8 s:** the ligament around the root tip: wide, even, parallel bundles that visibly run into bone. No spray of thin straws.
 - **06, 55.6 s:** check that no frame is an empty blue panel.
 - **08, 27 to 36 s:** "Cusp stiffness" sits on the citation. Move it up.
