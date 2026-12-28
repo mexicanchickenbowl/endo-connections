@@ -2,4 +2,4 @@ node_modules
 # previews and temporary pictures; only the cover and the finished video are kept
 **/out/*
 !**/out/cover.jpg
-!**/out/*.mp4
+__pycache__/
