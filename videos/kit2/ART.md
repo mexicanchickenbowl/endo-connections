@@ -57,6 +57,7 @@ Everything is deterministic: use `rng(seed)`, never Math.random.
 The rich layered backdrop is on for every video: gold relief behind the headline, haze and arches behind the art, a cross-section ground under the captions, dark corner shapes in front.
 It picks one of six designs per zone from the video's number. `S.opts.backdrop=[header,middle,ground]` (each 0-5) chooses by hand, `S.opts.glowAt=[x,y]` moves the pool of light behind the subject,
 `S.opts.frame=false` drops the dark edge shapes (do that when your art runs edge to edge). So spend your effort on the stage, not on the header or the caption ground.
-At about 20:56 UTC the art department also switches on richer versions of `K.tooth`, `K.jaw`, `K.file`, `K.syringe`, `K.clock`, `K.calendar`, `K.study`, `K.stat` and the other props (same names,
-sizes and landmarks), and new close-ups and instruments. Their list will then be here; read this section again if you are still working at that time. Draw the hero
-of your topic yourself with the tools above.
+The header ends in a crisp cut-paper edge near y 620 (y 480 under a one-line headline): art may run up underneath it.
+On now: richer `K.tooth`, `K.jaw`, `K.file`, `K.syringe`, `K.clock`, `K.calendar`, `K.balance`, `K.magnifier`, `K.pill` (same names, sizes and landmarks). At about 20:57 UTC come the final versions, more
+instruments, people and new close-ups (apex, canal wall with tubules, pulp tree, occlusal view, root section, sinus floor, bone block); their list will then be here. Read this section again
+if you are still working at that time. Draw the hero of your topic yourself with the tools above, or build on these.
