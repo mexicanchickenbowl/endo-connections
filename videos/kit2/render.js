@@ -7,6 +7,12 @@ const fs=require('fs'),path=require('path'),{spawn,spawnSync,fork}=require('chil
 const T=require('./theatre.js'),{createCanvas}=T;
 const arg=n=>{const i=process.argv.indexOf(n);return i<0?null:process.argv[i+1]};
 const dir=path.resolve(process.argv[2]),slug=path.basename(dir),out=path.join(dir,'out');fs.mkdirSync(out,{recursive:true});
+// the machine is shared: at most 4 previews draw at once, and they are the first to go if memory runs out
+try{fs.writeFileSync('/proc/self/oom_score_adj','700')}catch{}
+const preview=['--sheet','--at','--strip','--cover'].some(a=>process.argv.includes(a));
+if(preview){const sd=path.join(require('os').tmpdir(),'kit2-slots');fs.mkdirSync(sd,{recursive:true});const nap=ms=>Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,ms),t0=Date.now();let slot;
+ while(!slot&&Date.now()-t0<90000){for(let i=0;i<4&&!slot;i++){const f=path.join(sd,''+i);try{fs.writeFileSync(f,''+process.pid,{flag:'wx'});slot=f}catch{try{const p=+fs.readFileSync(f,'utf8');if(p)process.kill(p,0)}catch(e){if(e.code==='ESRCH')fs.rmSync(f,{force:true})}}}if(!slot)nap(120+Math.random()*120)}
+ if(slot)process.on('exit',()=>fs.rmSync(slot,{force:true}))}
 function load(cover){const J=f=>JSON.parse(fs.readFileSync(path.join(dir,f)));const script=J('script.json');let timing;const tf=path.join(dir,'timing.json');
  if(fs.existsSync(tf))timing=J('timing.json');else{ // estimate until the narration exists
   let t=.35;timing={estimated:true,beats:script.beats.map(b=>{const w=b.say.split(/\s+/),d=w.length/2.55+.25,t0=t,L=w.map(q=>q.length+3),S=L.reduce((a,c)=>a+c,0);let u=t0;const words=w.map((q,i)=>{const e=u+d*L[i]/S,r={w:q,t0:u,t1:e-.03};u=e;return r});t+=d+.28;return{id:b.id,t0,t1:t0+d,words}})};timing.duration=t+1.5}

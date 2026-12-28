@@ -1,7 +1,7 @@
 {
  "question": "A root canal treated tooth looks fine on the radiograph but still hurts months later. How often does this happen, how often is the tooth to blame, and what should be checked before retreating it?",
- "bottom_line": "Months after root canal treatment, roughly half of persistent tooth pain has no dental source that examiners can find, and referred muscle pain and neighboring teeth are leading alternatives. Retreat when the examination and imaging, including CBCT when films leave doubt, point at the treated tooth; when they do not, look elsewhere, monitor or refer, because more dental treatment would not be expected to help.",
- "tension": "Persistent pain usually triggers a retreatment reflex, yet a 2010 meta-analysis (s4) attributed 56% of painful cases to nonodontogenic causes, a separate practice network (s5) found no obvious dental cause in 62%, and the one study with a full two-specialist workup (s6) traced only 4 of 19 cases to the treated tooth alone. The pushback is just as real: when symptomatic teeth that looked healed on film were scanned (s3), CBCT found something local in 5 of 8, and in s6 films missed the dental cause in 3 of 7. Those older 'not the tooth' percentages were made by exclusion before routine CBCT. The test most people reach for does not break the tie, because percussion was tender in both groups (s6, s7). So neither 'redo it' nor 'it is not the tooth' is a safe reflex; the findings have to choose.",
+ "bottom_line": "Months to years after root canal treatment, roughly 4 to 6 in 10 painful treated teeth show no clear dental cause when examiners use strict criteria, and referred jaw muscle pain and neighboring teeth are leading alternatives. Retreat when the examination and imaging, with CBCT when films leave doubt, point at the treated tooth; when they do not, check the neighbors and the muscles, then monitor or refer, because more treatment of that tooth would not be expected to resolve pain that comes from somewhere else.",
+ "tension": "Persistent pain usually triggers a retreatment reflex, yet a 2010 meta-analysis (s4) attributed 56% of painful cases to nonodontogenic causes, a separate practice network (s5) found no obvious dental cause in 62%, and the one study with a full two-specialist workup (s6) traced only 4 of 19 cases to the treated tooth alone. The pushback is just as real. In a Swedish checkup cohort most painful root filled teeth did have signs of dental disease, 30 of 53 (s7), and when the same group accepted weaker signs in a 2026 analysis only 6 of 55 had no finding at all (s10). When symptomatic teeth that looked healed on film were scanned (s3), CBCT found something local in 5 of 8, and in s6 films missed the dental cause in 3 of 7. So the share that is 'not the tooth' depends heavily on how strictly a dental cause is defined and how hard examiners look. The test most people reach for does not break the tie, because percussion was tender in both groups (s6, s7). Neither 'redo it' nor 'it is not the tooth' is a safe reflex; the findings have to choose.",
  "claims": [
   {
    "id": "c1",
@@ -11,10 +11,10 @@
    "where": "Abstract, Results",
    "source": "s1",
    "population": "26 studies, 5,777 teeth enrolled, 2,996 with pain follow-up at 6 months or more; mostly university or specialist settings; initial treatment and retreatment",
-   "caveat": "All causes, including pain from the treated tooth, so this is not a rate of nonodontogenic pain. About half the teeth were lost to follow-up. Prospective studies found 7.6% and retrospective studies 0.9%, and the authors say their estimate likely reflects a lower limit. No newer meta-analysis of this question was found.",
+   "caveat": "All causes, including pain from the treated tooth, so this is not a rate of nonodontogenic pain. About half the teeth were lost to follow-up. Prospective studies found 7.6% and retrospective studies 0.9%, and the authors say their estimate likely reflects a lower limit. A newer meta-analysis lands in the same place with less certainty: 5% (95% CI 1 to 10%, I2 96%), falling to 2% when limited to larger samples (Martins 2026, Braz J Oral Sci, doi 10.20396/bjos.v25i00.8679272). It mixes persistent pain with nonodontogenic pain and pools some studies whose denominators were already painful or referred patients, so s1 stays the main source.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. All numbers and the quote match. Corrected the caveat, which said no newer meta-analysis exists: one was published in 2026 and was read on SciELO. It agrees with about 5% and is methodologically weaker."
   },
   {
    "id": "c2",
@@ -24,10 +24,10 @@
    "where": "Abstract, Results; 95% CI 7.8 to 12.6% in Results text",
    "source": "s2",
    "population": "651 of 708 adults, initial treatment only, 46 general dentists and 16 endodontists, National Dental PBRN",
-   "caveat": "The bar for pain was low: at least 1 day in the past month with average intensity of at least 1 out of 10. It does not say where the pain came from, and it is not a failure rate. s6 and s8 are drawn from this same cohort, so the three are not independent. In this cohort, patients who had more root canal treatment on the tooth had pain more often (41.9% vs 8.3%), but painful teeth are the ones that get retreated, so this cannot be read as harm from retreatment.",
+   "caveat": "The bar for pain was low: at least 1 day in the past month with average intensity of at least 1 out of 10. It does not say where the pain came from, and it is not a failure rate. s6 and s8 are drawn from this same cohort, so the three are not independent. In this cohort, patients who had more root canal treatment on the tooth had pain more often (41.9% vs 8.3%), but painful teeth are the ones that get retreated, so this cannot be read as harm from retreatment. A higher figure exists for any symptom at all: in a Swedish public dentistry questionnaire 7 to 9 years after treatment, 63.5% reported no current pain and nearly all of the rest called it mild (Wigsten 2025, Int Endod J, doi 10.1111/iej.70018). There was no examination, so the cause is unknown.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. 65 of 651, 10.0% (7.8 to 12.6%), 46 general dentists plus 16 endodontists, and 41.9% vs 8.3% all confirmed. Added the 2025 Swedish questionnaire as context (full text read on PMC)."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract (published version, PubMed)",
    "source": "s3",
    "population": "249 teeth with complete or incomplete periapical healing, from 198 patients with 264 teeth at one London teaching hospital; initial treatment and retreatment",
-   "caveat": "Always say 'pain or discomfort'. The accepted manuscript gives 62/249 (25%) in its Results, with pain in 34 and discomfort without pain in 28. Counting only teeth that looked completely healed, Table 1 lists pain in 10 of 65 (15.4%) and discomfort in 6 of 65 (9.2%). Teaching hospital, 69% recall, symptoms counted by tooth. An older teaching hospital cohort from the same group found pain in 21 of 175 patients (12%) after radiographically successful treatment (Polycarpou 2005, doi 10.1111/j.1365-2591.2004.00923.x, abstract only).",
+   "caveat": "Always say 'pain or discomfort'. The accepted manuscript gives 62/249 (25%) in its Results, with pain in 34 and discomfort without pain in 28. Of the 249 'healing' teeth, 184 showed only incomplete healing. Counting only teeth that looked completely healed, Table 1 lists pain in 10 of 65 (15.4%) and discomfort in 6 of 65 (9.2%). Teaching hospital, 69% recall, symptoms counted by tooth. An older teaching hospital cohort from the same group found pain in 21 of 175 patients (12%) after radiographically successful treatment (Polycarpou 2005, doi 10.1111/j.1365-2591.2004.00923.x, abstract only).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. Manuscript PDF read: 62/249 with 34 pain and 28 discomfort, Table 1 values and 69% recall confirmed. Added that most of the 249 were incompletely healed, so this number must not be used for 'perfect' films. Use the 65 completely healed teeth for that."
   },
   {
    "id": "c4",
@@ -50,10 +50,10 @@
    "where": "Abstract, Results",
    "source": "s4",
    "population": "78 painful cases in 9 of the 10 included prospective studies; at least 12 months of follow-up",
-   "caveat": "This is 56% of the painful cases, never 56% of patients. Nonodontogenic was assigned by exclusion when no dental pathology was seen, in studies done before routine CBCT, so missed canals or small lesions could be hiding in this group. One study (Polycarpou 2005) supplied 21 of the 48 nonodontogenic cases in the review. Across all followed teeth the frequency of nonodontogenic pain was 3.4% (95% CI 1.4 to 5.5%). The review cannot tell pain that predated treatment from pain that began after it.",
+   "caveat": "This is 56% of the painful cases, never 56% of patients. Nonodontogenic was assigned by exclusion when no dental pathology was seen, in studies done before routine CBCT, so missed canals or small lesions could be hiding in this group. One study (Polycarpou 2005) supplied 21 of the 48 nonodontogenic cases in the review. Across all followed teeth the frequency of nonodontogenic pain was 3.4% (95% CI 1.4 to 5.5%). The review cannot tell pain that predated treatment from pain that began after it. The 43% is 23 of 53 teeth in s7 (c14) and the 62% is 39 of 63 patients in s5 (c5).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. 44/78, nine studies, 48 cases with 21 from Polycarpou, 3.4% (1.4 to 5.5%) and I2 65% confirmed. Added pointers to the other estimates because 56% alone overstates the certainty."
   },
   {
    "id": "c5",
@@ -63,10 +63,10 @@
    "where": "Abstract",
    "source": "s5",
    "population": "63 patients with persistent pain among 1,257 analyzed in 64 practices, mean 3.9 years after primary root canal therapy",
-   "caveat": "Abstract only. No cause found is not the same as a proven nonodontogenic diagnosis. Here pain included pain only on percussion, palpation or biting. Overall 5% (63/1257) had persistent pain. Independent of the cohort in s2, s6 and s8.",
+   "caveat": "Abstract only. In the same abstract 24 of 63 (38%) had periapical pathosis, root fracture or both. No cause found is not the same as a proven nonodontogenic diagnosis. Here pain included pain only on percussion, palpation or biting. Overall 5% (63/1257) had persistent pain. Independent of the cohort in s2, s6 and s8.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "PubMed abstract only, full text not accessible. 39 of 63, 63 of 1257, 64 practices and mean 3.9 years confirmed there. s8 notes that this study did not report how many patients were contacted, so selection bias is possible."
   },
   {
    "id": "c6",
@@ -76,23 +76,23 @@
    "where": "Abstract, Results",
    "source": "s6",
    "population": "19 of 38 eligible patients with pain 6 months after initial treatment, Midwest region of the National Dental PBRN; periapical films and CBCT for all; consensus diagnosis",
-   "caveat": "Very small: say '4 of 19', not a population percentage (95% CI for solely nonodontogenic pain 20 to 64%). Half of eligible patients took part. The treated teeth at fault were not perfect: 2 missed mesiobuccal canals, 1 C-shaped distal canal, 1 delayed healing with lupus. The Discussion of the paper states different splits (3 treated teeth; two thirds adjacent) that do not match its own Abstract and Results; use the Results. The study cannot say whether TMD was there before treatment, set off by it, or the original cause.",
+   "caveat": "Very small: say '4 of 19', not a population percentage (95% CI for solely nonodontogenic pain 20 to 64%). Half of eligible patients took part. Both patients with a mixed diagnosis also had an adjacent tooth involved, so of the 17 still in pain a dental cause played a part in 9, a neighboring tooth in 5 and the treated tooth in 4. The treated teeth at fault were not perfect: 2 missed mesiobuccal canals, 1 C-shaped distal canal, 1 delayed healing with lupus. The Discussion of the paper states different splits (3 treated teeth; two thirds adjacent) that do not match its own Abstract and Results; use the Results. The study cannot say whether TMD was there before treatment, set off by it, or the original cause.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. Abstract, Results and tables agree on 4, 3, 8 (7 plus 1), 2 and 2. The mismatch in the paper's own Discussion is real. Added the tooth-by-tooth count including the mixed cases."
   },
   {
    "id": "c7",
-   "text": "Palpate the masticatory muscles: in patients whose pain was not from a tooth, pressing the masseter, temporalis or lateral pterygoid reproduced part of the complaint, and three quarters had never been diagnosed with TMD.",
+   "text": "Palpate the masticatory muscles. In patients whose tooth pain was referred from TMD, pressing the masseter, temporalis or lateral pterygoid reproduced part of the complaint. Three quarters of the patients with a nonodontogenic diagnosis had no earlier TMD diagnosis.",
    "number": "75%",
    "quote": "Clinical findings supporting a nonodontogenic diagnosis included tenderness to palpation on the masseter, temporalis, and lateral pterygoid muscles, as well as the temporalis tendons, reproducing a component of the patient's complaints of persistent pain.",
    "where": "Results, Physical findings related to pain. The 75% is in Results, Pain-related characteristics: \"75% of patients with nonodontogenic reasons for their pain, which was mainly TMD, reported no previous history of TMD diagnoses.\"",
    "source": "s6",
-   "population": "8 patients with solely nonodontogenic diagnoses within the 19 examined",
-   "caveat": "75% here is 6 of 8 people. The finding that counts is reproducing the familiar pain, not tenderness alone, because TMD and tooth disease often coexist. In a separate 2023 study of 100 patients arriving for endodontic treatment with tooth pain, painful TMD was unrelated in 26%, contributed in 20% and was the sole cause in 8% (Daline 2023, J Oral Rehabil, PMID 37021602, doi 10.1111/joor.13457, abstract only). Pain to touch on sensory testing supported a diagnosis of persistent dentoalveolar pain disorder in 2 of the 19.",
+   "population": "8 patients with solely nonodontogenic diagnoses within the 19 examined, 7 of them with referred TMD pain",
+   "caveat": "75% here is 6 of 8 people, and a history of TMD does not separate the groups. The paper continues: \"These patients fit the TMD diagnosis of myofascial pain with referral.\" The finding that counts is reproducing the familiar pain, not tenderness alone, because TMD and tooth disease often coexist. In a separate 2023 study of 100 patients arriving for endodontic treatment with tooth pain, painful TMD was unrelated in 26%, contributed in 20% and was the sole cause in 8% (Daline 2023, J Oral Rehabil, PMID 37021602, doi 10.1111/joor.13457, abstract only). Pain to touch on sensory testing supported a diagnosis of persistent dentoalveolar pain disorder in 2 of the 19. Screening questions are a start, not a diagnosis: in endodontic patients with tooth pain the 6-question TMD Pain Screener had sensitivity 0.85 but specificity only 0.52 (Daline 2024, J Endod, doi 10.1016/j.joen.2023.10.011, abstract only), and in s10 positive TMD screening did not differ clearly between painful and pain-free root filled teeth (27.7% vs 11.5% of patients, p = 0.074).",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. Quote confirmed. Wording narrowed: the palpation finding belongs to the 7 patients with referred TMD pain, not to all 8, because the eighth had persistent dentoalveolar pain disorder. Daline 2023 and 2024 figures confirmed in PubMed abstracts."
   },
   {
    "id": "c8",
@@ -102,23 +102,23 @@
    "where": "Results 3.2; counts in Table 1: 13 (43.3%) of 30 teeth with signs of disease vs 7 (30.4%) of 23 without",
    "source": "s7",
    "population": "53 painful root filled teeth in 49 patients, Swedish public dental service",
-   "caveat": "Small and cross-sectional, so a real difference could have been missed. No CBCT and no formal TMD examination, so the group without signs is not proven nonodontogenic. The same pattern appears in s6: vertical percussion was tender in 6 of 7 odontogenic and 5 of 8 nonodontogenic patients (Table 3). Apical palpation conflicts: tender only in the disease group here (8 of 30 vs 0 of 23, p = 0.007), but in 1 of 7 odontogenic vs 3 of 8 nonodontogenic patients in s6.",
+   "caveat": "Small and cross-sectional, so a real difference could have been missed. No CBCT and no formal TMD examination, so the group without signs is not proven nonodontogenic. The same pattern appears in s6: vertical percussion was tender in 6 of 7 odontogenic and 5 of 8 nonodontogenic patients (Table 3). Apical palpation conflicts: tender only in the disease group here (8 of 30 vs 0 of 23, p = 0.007), but in 1 of 7 odontogenic vs 3 of 8 nonodontogenic patients in s6. Percussion does flag a painful tooth: in s10 it was tender in 21 of 55 painful teeth and in none of 55 matched pain-free teeth. It does not say why the tooth hurts. In the 2023 Daline abstract, TMD was itself associated with tenderness to tooth percussion and palpation.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. 13 of 30 vs 7 of 23, p = 0.337, and the apical palpation counts confirmed. s6 Table 3 figures confirmed. Added the 2026 comparison with pain-free teeth."
   },
   {
    "id": "c9",
-   "text": "CBCT added information that films missed: in the 7 patients whose pain was dental, periapical films showed the cause in 4 and CBCT showed findings in all 7.",
+   "text": "CBCT added information that films missed: in the 7 patients whose pain was dental, periapical films showed findings in 4 and CBCT showed findings in all 7.",
    "number": "57% vs 100%",
    "quote": "In 57% of the patients the findings were evident on their periapical films, while 100% of patients had findings evident on their cbCT scans.",
    "where": "Results, Radiographic findings; Table 4",
    "source": "s6",
    "population": "7 patients with solely odontogenic diagnoses; among the 8 with solely nonodontogenic diagnoses, 7 had a normal CBCT",
-   "caveat": "The examiners used the CBCT to make the diagnosis, so this overstates its accuracy. Only 7 and 8 patients. Findings included missed canals, C-shaped canals and over- or underfilled canals. CBCT is weaker around existing root fillings: the 2023 ESE S3 guideline cites sensitivity 0.63 and specificity 0.69 for apical periodontitis in root filled roots (cadaver data) and warns of overdiagnosis and overtreatment if it is not combined with the clinical examination (doi 10.1111/iej.13974).",
+   "caveat": "The examiners used the CBCT to make the diagnosis, so this overstates its accuracy. Only 7 and 8 patients. Films can mislead the other way too: 2 of the 8 patients with nonodontogenic pain had a radiolucency on film. Findings included missed canals, C-shaped canals and over- or underfilled canals. CBCT is weaker around existing root fillings: the 2023 ESE S3 guideline cites sensitivity 0.63 and specificity 0.69 for apical periodontitis in root filled roots, from one cadaver study using histology as the reference, and warns of overdiagnosis and overtreatment if it is not combined with the clinical examination (doi 10.1111/iej.13974). The same guideline says CBCT may be considered when the diagnosis is in doubt. The AAE and AAOMR updated their joint CBCT statement (doi 10.1016/j.joen.2025.09.008), but its recommendations could not be opened, so do not quote or paraphrase them.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. 57% vs 100% and the 7 normal scans confirmed in Table 4. Changed 'showed the cause' to 'showed findings', which is what the table reports. ESE guideline figures and cadaver basis confirmed in the guideline PDF."
   },
   {
    "id": "c10",
@@ -130,34 +130,34 @@
    "population": "8 of the 10 teeth still symptomatic at the second review with complete healing on periapical radiographs",
    "caveat": "Main counter-evidence to 'it is not the tooth'. 5 of 8 is the sum of 3 and 2. The accepted manuscript splits the same five differently (2 radiolucencies, 3 fenestrations; 3 scans with no apical pathosis), so quote only the total. No pain-free teeth were scanned for comparison, so these findings may not be the cause of the pain. The manuscript says all 16 symptomatic teeth with complete healing at first review met criteria for persistent dentoalveolar pain. Of 9 patients reached ten years later, 7 reported no symptoms.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. Manuscript PDF read: same total of 5 of 8 with the split reversed, as the caveat says. No newer controlled CBCT series of painful, healed-looking teeth turned up in my searches."
   },
   {
    "id": "c11",
-   "text": "Most of this pain settles. Of 27 patients with pain at six months, only 5 still met the definition more than three years later, and most improved without further intervention.",
+   "text": "Most of this pain settles. Of 27 patients with pain at six months, only 5 still met the definition more than three years later, and 56% improved without additional treatment.",
    "number": "5 of 27",
    "quote": "Progression of persistent post-RCT pain occurs in 19% of patients. The majority (56%) of patients improved without additional interventions. Both the group that improved and the group that continued to experience pain had a mixture of odontogenic and non-odontogenic etiologies.",
    "where": "Abstract, Conclusions; \"Five of the 27 patients (19%)\" in Results",
    "source": "s8",
    "population": "27 of 45 approached patients with pain 6 months after initial treatment, mean follow-up 3.4 years",
-   "caveat": "Small, observational and with losses to follow-up. Improvement over time is not a reason to skip the workup: some of those who improved had been treated, including one patient whose neighboring tooth had irreversible pulpitis and whose pain resolved after endodontic treatment of that tooth. A longer cohort (s3) also reports spontaneous improvement in most teeth without radiographic disease.",
+   "caveat": "Small and observational: 27 of the 65 patients with pain at six months were followed. 7 of the 22 who improved had some further care. Of the 5 examined patients whose only diagnosis was TMD, 4 were free of the pain at three years. Improvement over time is not a reason to skip the workup: some of those who improved had been treated, including one patient whose neighboring tooth had irreversible pulpitis and whose pain resolved after endodontic treatment of that tooth. A longer cohort (s3) also reports spontaneous improvement in most teeth without radiographic disease.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. 5 of 27, 56% and 3.4 years confirmed. Text now carries the 56% exactly as published. Added the follow-up denominator and the outcome of the TMD-only patients."
   },
   {
    "id": "c12",
-   "text": "In the five whose pain lasted, more dentistry did not change it. Four had further treatment, including two retreatments and one extraction, and their pain scores stayed almost the same.",
+   "text": "In the five whose pain lasted, further dental treatment was not followed by relief. Four had more treatment, including two retreatments and one extraction, and their pain scores stayed almost the same.",
    "number": "4 of 5",
    "quote": "By the 3-year follow-up, 4/5 (80%) patients who continued to report pain received additional treatments, including 2 retreatments, 1 extraction and 1 occlusal adjustment.",
    "where": "Results, Additional care received. Same paragraph: \"Regardless of these treatments, pain intensity scoring of those with 3-year persistent pain remained almost unchanged across all follow-ups from 1-week post-RCT to the >3-year follow-up (Figure 2).\"",
    "source": "s8",
    "population": "5 patients still in pain more than 3 years after initial treatment",
-   "caveat": "Five people chosen because they still hurt, with no comparison group, so this does not show that retreatment fails. Of the 6 retreatments in the whole group, 4 were in patients who ended up without pain (Table 2). No trial comparing retreatment with monitoring or referral in teeth without dental findings was found.",
+   "caveat": "Five people chosen because they still hurt, with no comparison group, so this does not show that retreatment fails. One retreated patient went from 3/10 to 2/10, and the patient whose treated tooth was extracted had no reduction in pain. Of the 6 retreatments in the whole group, 4 were in patients who ended up without pain (Table 2). No trial comparing retreatment with monitoring or referral in teeth without dental findings was found.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Full text read on PMC. Counts, quote and Table 2 confirmed. 'More dentistry did not change it' read as cause and effect, so it was softened."
   },
   {
    "id": "c13",
@@ -167,10 +167,62 @@
    "where": "Abstract",
    "source": "s9",
    "population": "Narrative review for general dentists on toothache that persists despite dental treatment",
-   "caveat": "Expert opinion from a selective literature review, not trial evidence. It matches the conclusion of the meta-analysis in s4: \"therapy directed at the tooth in question would not be expected to resolve nonodontogenic pain.\" A retrospective orofacial pain clinic study leans the other way when doubt remains, calling retreatment relatively noninvasive compared with surgery for ruling out a dental source (Erdogan 2022, doi 10.1002/cre2.497).",
+   "caveat": "Expert opinion from a selective literature review, not trial evidence. It matches the conclusion of the meta-analysis in s4: \"therapy directed at the tooth in question would not be expected to resolve nonodontogenic pain.\" A retrospective orofacial pain clinic study leans the other way when doubt remains, calling retreatment relatively noninvasive compared with surgery for ruling out a dental source (Erdogan 2022, doi 10.1002/cre2.497). The same article tells dentists in doubt not to go ahead with another dental treatment, and to involve an endodontist when a failed root canal treatment is in question.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Quote confirmed in the PubMed abstract. The open article was opened at jcda.ca and agrees. The s4 quote and the Erdogan 2022 position were confirmed in their PMC full texts. This is expert opinion and should be said as such."
+  },
+  {
+   "id": "c14",
+   "text": "The tooth is often to blame. In a 2024 Swedish practice study, 30 of 53 painful root filled teeth (57%) had at least one sign of dental disease, and 23 (43%) had none.",
+   "number": "30 of 53",
+   "quote": "The DD+ group included 27 participants (30 teeth) and the DD− group 22 participants (23 teeth).",
+   "where": "Abstract; counts repeated in Table 1. The percentages are calculated from these counts. DD+ means at least one sign of inflammatory dental disease.",
+   "source": "s7",
+   "population": "53 painful root filled teeth in 49 patients, found among 550 regular checkup patients with 1,256 root filled teeth",
+   "caveat": "Counter-evidence to 'just over half have no dental source'. Time since root canal treatment was not known. A sign of disease does not prove it caused the pain, and no CBCT or full TMD examination was done, so teeth could be misplaced in either group. These are checkup patients with mild pain, not patients seeking care.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Full text read on PMC. This majority runs the other way from s4 and s5 and was missing from the file."
+  },
+  {
+   "id": "c15",
+   "text": "How strictly you define a dental cause changes the answer. In a 2026 analysis of 55 painful root filled teeth, 14 had definite apical periodontitis, 34 more had weaker signs of it, and only 6 had no finding that could explain the pain.",
+   "number": "14 of 55",
+   "quote": "Of the 55 symptomatic teeth, n = 14 (25.5%) presented with definite AP, n = 11 (20.0%) with probable AP, n = 9 (16.4%) with possible AP and n = 14 (25.5%) with conceivable AP.",
+   "where": "Results 3.2, Clinical Reasoning. The 6 teeth: \"Six (10.9%) of the painful root-filled teeth did not qualify in any category.\"",
+   "source": "s10",
+   "population": "55 painful and 55 matched pain-free root filled teeth in 100 adults at regular checkups, 23 Swedish public dental clinics, data from 2015",
+   "caveat": "Same cohort as s7, not independent evidence. The 34 is 11 plus 9 plus 14. The one remaining tooth had only marginal periodontitis. The weakest category needed only an indirect sign such as a short root filling, a poor restoration or caries, and the authors say counting 9 of those as unexplained would raise the total to 15 of 55 (27.3%). Categories overlap, with TMD screening positive alongside many of the teeth. Films only, no CBCT, no formal TMD examination, no treatment outcome to confirm the cause.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Newest study found on this exact question, full text read on PMC. The paper gives 15 teeth with TMD signs in the Abstract and 14 in the Results, so do not quote a TMD count from it."
+  },
+  {
+   "id": "c16",
+   "text": "A clean film is common in a painful root filled tooth, and a lesion on film is not proof. About a third of painful teeth had an apical radiolucency, and so did about a sixth of matched teeth that did not hurt.",
+   "number": "36% vs 15%",
+   "quote": "A third of the symptomatic teeth and a sixth of the asymptomatic teeth had apical radiolucency.",
+   "where": "Results 3.1.3, Radiographic Findings; Table 3: 20 (36.4%) of painful vs 8 (14.8%) of pain-free teeth, p = 0.040",
+   "source": "s10",
+   "population": "55 painful and 55 matched pain-free root filled teeth, periapical films read by three blinded radiologists",
+   "caveat": "A lesion was still more common in painful teeth (odds ratio 3.76, 95% CI 1.08 to 13.01), so it counts as evidence, just not as proof. A widened ligament space was counted as healthy. Films miss lesions that CBCT shows, and a radiolucency may be a healing lesion.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "Added by the verifier. Full text and Table 3 read on PMC."
+  },
+  {
+   "id": "c17",
+   "text": "When the tooth hurts and a lesion is there, retreatment has good odds. In symptomatic lower first molars with periapical lesions, 88% were healed or healing at least two years after retreatment.",
+   "number": "88%",
+   "quote": "The cumulative success rate was 88% in which 64% were healed and 24% were healing, and failure rate was recorded as 12%.",
+   "where": "Abstract, Results",
+   "source": "s11",
+   "population": "120 symptomatic, previously treated mandibular first molars with periapical lesions, 103 re-examined after at least 2 years",
+   "caveat": "Abstract only. Success was judged clinically and on radiographs, so 88% is not a pain relief rate. One experienced endodontist at one university, one tooth type, no comparison group. Every tooth had a visible lesion, which is the opposite of a tooth that looks perfect on film.",
+   "level": "abstract",
+   "verified": true,
+   "verifier_note": "Added by the verifier so the file covers both sides of the decision. Read in the PubMed abstract only."
   }
  ],
  "sources": [
@@ -245,7 +297,7 @@
    "short": "Sjögren 2024, J Oral Facial Pain Headache",
    "full": "Sjögren JJ, Kvist T, List T, Eliasson A; EndoReCo; Pigg M. Characteristics and impact of pain from root-filled teeth. A practice-based cross-sectional study comparing painful teeth with and without signs of inflammatory dental disease. J Oral Facial Pain Headache 2024;38(1):64-76",
    "design": "Practice-based cross-sectional study",
-   "n": "49 patients, 53 painful root filled teeth (30 with and 23 without signs of dental disease)",
+   "n": "49 patients, 53 painful root filled teeth (30 with and 23 without signs of dental disease), from 550 checkup patients",
    "followup": "None (cross-sectional)",
    "pmid": "39788577",
    "doi": "10.22514/jofph.2024.007",
@@ -254,9 +306,9 @@
   {
    "id": "s8",
    "short": "Daline 2020, J Endod",
-   "full": "Daline IH, Nixdorf DR, Law AS, Pileggi R; National Dental PBRN Collaborative Group. 3-year outcome of patients with persistent pain after root canal treatment. J Endod 2020;46(5):619-626.e2",
+   "full": "Daline IH, Nixdorf DR, Law AS, Pileggi R; National Dental PBRN Collaborative Group. 3-year outcome of patients with persistent pain after root canal treatment: the National Dental Practice-Based Research Network. J Endod 2020;46(5):619-626.e2",
    "design": "Prospective follow-up of patients from the s2 cohort with pain at 6 months",
-   "n": "27 of 45 approached patients",
+   "n": "27 of 45 approached patients (65 had pain at 6 months)",
    "followup": "Mean 3.4 years (range 3.1 to 3.9)",
    "pmid": "32171563",
    "doi": "10.1016/j.joen.2020.01.018",
@@ -271,13 +323,35 @@
    "followup": "Not applicable",
    "pmid": "38350017",
    "doi": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38350017/"
+   "url": "https://jcda.ca/o2"
+  },
+  {
+   "id": "s10",
+   "short": "Sjögren 2026, J Oral Rehabil",
+   "full": "Sjögren JJ, Pigg M, Eliasson A; EndoReCo; Kvist T. Root-filled teeth with and without pain in a cohort of individuals scheduled for regular dental check-ups. A matched case-control study. J Oral Rehabil 2026;53(2):368-378",
+   "design": "Matched case-control study within the s7 cohort",
+   "n": "55 painful and 55 matched pain-free root filled teeth in 100 participants",
+   "followup": "None (cross-sectional data)",
+   "pmid": "41147382",
+   "doi": "10.1111/joor.70089",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12813518/"
+  },
+  {
+   "id": "s11",
+   "short": "Serefoglu 2021, Int Endod J",
+   "full": "Serefoglu B, Miçooğulları Kurt S, Kandemir Demirci G, Kaval ME, Çalışkan MK. A prospective cohort study evaluating the outcome of root canal retreatment in symptomatic mandibular first molars with periapical lesions. Int Endod J 2021;54(12):2173-2183",
+   "design": "Prospective cohort, one operator, no comparison group (abstract only)",
+   "n": "120 teeth, 103 re-examined",
+   "followup": "At least 2 years",
+   "pmid": "34516682",
+   "doi": "10.1111/iej.13631",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34516682/"
   }
  ],
  "limits": [
   "The best cause-by-cause data come from 19 patients in one US region (s6). Treat its percentages as a signal, not a population rate.",
-  "Nonodontogenic was mostly a diagnosis of exclusion in the older studies, made without CBCT, so 56% and 62% may overstate it.",
-  "s2, s6 and s8 follow the same cohort, and Polycarpou 2005 is already counted inside s4. They are not independent confirmations.",
+  "Nonodontogenic was mostly a diagnosis of exclusion, made without CBCT, so 56% and 62% may overstate it. The same kind of count gave 43% in s7 and as little as 11% in s10 when weaker dental signs were accepted. Give a range, not one number.",
+  "s2, s6 and s8 follow the same cohort, s7 and s10 share another, and Polycarpou 2005 is already counted inside s4. They are not independent confirmations.",
   "No trial was found that compared retreatment with monitoring, TMD care or referral in painful root filled teeth without dental findings. The advice not to retreat rests on reasoning, small observational follow-up and expert opinion.",
   "No study here can tell whether the pain began before the first root canal (a wrong first diagnosis), was set off by treatment, or arose separately.",
   "Definitions differ: at least 1 day of mild pain in a month (s2), pain or discomfort (s3), pain on percussion, palpation or biting (s5). Frequencies should not be compared directly.",
@@ -287,12 +361,14 @@
   "It is not the tooth, or it is almost never the tooth. Missed canals, small lesions and neighboring teeth explain a real share.",
   "56% of root canal patients have pain that is not from a tooth. It is 56% of the 78 painful cases.",
   "10% of root canals fail. Pain at six months is not failure.",
-  "Retreatment does not work, or retreatment causes the pain. Four of the six retreated patients in s8 ended without pain, and painful teeth are the ones that get retreated.",
-  "Percussion is useless. It could not separate the groups on its own in these small samples.",
+  "Retreatment does not work, or retreatment causes the pain. Four of the six retreatments in s8 were in patients who ended without pain, symptomatic molars with lesions did well after retreatment (s11), and painful teeth are the ones that get retreated.",
+  "Percussion is useless. It flags a painful tooth (s10), it just could not separate dental from nonodontogenic causes on its own in these small samples.",
   "The root canal caused the TMD, or TMD was the original cause. The data cannot tell.",
   "A clear CBCT rules out the tooth, or every painful treated tooth needs a CBCT.",
   "Phantom tooth pain is the usual explanation. Referred TMD pain was far more common than persistent dentoalveolar pain in s6.",
   "All of these were perfect root canals. In s6 the treated teeth at fault mostly had missed or complex canal anatomy.",
-  "Just wait, it goes away. Most improved, but only after a workup, and 5 of 27 still hurt past three years."
+  "Just wait, it goes away. Most did improve, but only 27 of the 65 with pain were followed, some had further treatment, and 5 of 27 still hurt past three years.",
+  "Half of these teeth are not the problem, as a flat statement. The share without a clear dental cause ran from 11% to 62% depending on the definition.",
+  "The AAE recommends a CBCT here. The 2025 AAE and AAOMR statement could not be read, so its wording is unverified."
  ]
 }

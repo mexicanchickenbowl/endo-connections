@@ -1,0 +1,161 @@
+{
+ "slug": "32-patency-or-not",
+ "title": "Apical patency: help or harm?",
+ "cover_headline": "Patency: help or harm?",
+ "cover_visual": "One giant upper root stands up like a chimney, front cut away, set in tan bone. A slim steel file runs up its dark canal and the last 60 px pokes out of the opening at the top, circled by a gold ring. A soft red halo of inflamed tissue sits around the root tip, already fading to pale on one side. No numbers, no second tooth.",
+ "hero": "A root as a chimney and the patency file as the sweep's rod. The tooth is an upper one, so the root points up and the foramen is the opening at the top. BUILD, at 80 px per mm: a dentin sheet about 400 px wide at y 1330 (lower end tucked behind the ground) tapering to a rounded tip at y 790; a dark canal 46 px wide at the bottom and 16 px at the opening; a steel file with an 8 px tip (a size 10 file to scale) that slides 60 px out of the top; a dark ligament line and tan bone around it all. RULE for the whole video: what comes out of the chimney is the argument. Red halo = pain, dark specks = debris, dark hollow in the bone = lesion, gold ring = the foramen, and the ring never changes size. It transforms in this order: one root, a field of 100 roots, one bare root puffing debris, twin roots (one file through, one stopped inside), two brick stacks at 82 and 70 percent, a blocked root with its front open, a small cluster on a long empty roofline, and the first root again.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Going through the foramen on purpose may mean less pain.",
+   "tts": "Going through the foramen on purpose may mean less pain.",
+   "headline": "Patency: help or harm?",
+   "visual": "Subline: 'A small file, just through'. At t=0 the giant root is already center stage in its bone, tip up, with the slim file climbing the canal and a red halo about 300 px across glowing around the root tip. On 'through' the file tip slides 60 px out of the opening. On 'foramen' the gold ring snaps around the opening. On 'purpose' the file gives one small, controlled dip and returns, so it reads as deliberate. On 'less' the halo cools from red to pale and shrinks by about a third, leaving a thin pink edge because the finding is a 'may'. Cover frame at the end of this beat.",
+   "number": null,
+   "number_label": null,
+   "source": "Xiqian 2024, Eur J Oral Sci",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "That's apical patency, with a small file. Most US dental schools in a 2021 survey teach it.",
+   "tts": "That's apical patency, with a small file. Most U S dental schools in a twenty twenty-one survey teach it.",
+   "headline": "Widely taught",
+   "visual": "Hold the root for the first sentence. On 'small' the camera pushes in to about 1.2 on the ring, showing clear space on both sides of the file tip inside the opening. On 'Most' the bone drops away and the camera pulls back until the root is one of 100 in a 10 by 10 field, steel blue, spaced about 100 px across and 68 px down between y 650 and y 1300. A sweep crosses the field and exactly 73 turn gold, each pushing up a file tip with a tiny bounce. The other 27 stay steel with no file. The field stands for percent, never for a count of schools.",
+   "number": "73%",
+   "number_label": "of 46 schools that replied",
+   "source": "Do 2023, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "The fear is pushing debris out. Lab studies haven't settled it.",
+   "tts": "The fear is pushing debris out. Lab studies haven't settled it.",
+   "headline": "The debris worry",
+   "visual": "The field folds back into the one root, now bare with no bone around it, because this is an extracted tooth. Its canal walls are dusted with dark paper specks. On 'pushing' the file drives up like a sweep's rod and about 12 specks puff out of the opening like soot, then hang in midair. On 'Lab' the specks fall into the two pans of a paper balance that has risen in front of the root. On 'settled' the beam rocks a few degrees one way, then the other, and is still rocking when the beat ends. No weights shown.",
+   "number": null,
+   "number_label": "extracted teeth",
+   "source": "Deonizio 2013, Braz Dent J (lab)",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "A 2024 review of randomized trials found less pain with patency, but only for a day or two.",
+   "tts": "A twenty twenty-four review of randomized trials found less pain with patency, but only for a day or two.",
+   "headline": "Less early pain",
+   "visual": "The balance sinks and the root splits sideways into twins at x 300 and x 780, each about 430 px tall and back in bone. The left file pokes out of its opening, the right file stops inside the canal. On 'randomized' equal red halos bloom around both tips. On 'less' the left halo shrinks to a clearly smaller ring than the right one. On 'day' a calendar pad between them sheds its first page, on 'two' the second, and the right halo then shrinks until the two match. Halo sizes are symbolic, with no scale and no curve.",
+   "number": "OR 0.59",
+   "number_label": "odds of pain at 24 h, moderate certainty",
+   "source": "Xiqian 2024; Strickland 2025",
+   "claims": [
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Not every trial agrees. One from 2021 found more pain, even a week later.",
+   "tts": "Not every trial agrees. One from twenty twenty-one found more pain, even a week later.",
+   "headline": "Trials disagree",
+   "visual": "Same twins, opposite result. On 'Not' two cream study slips swing down on strings beside the left root, marked Shubham 2021 and Akbar 2025, so it is plain that more than one trial points this way. On 'more' the left halo swells past the right one and turns a deeper red. On 'week' the calendar pad flips to 7 and the left halo is still the larger. Symbolic sizes again, because the 2021 paper reports ranks and gives no point difference.",
+   "number": "160",
+   "number_label": "patients, 2021 trial",
+   "source": "Shubham 2021, BMC Oral Health",
+   "claims": [
+    "c4",
+    "c13"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Healing matters more. A 2011 London cohort linked patency to about twice the odds.",
+   "tts": "Healing matters more. A twenty eleven London cohort linked patency to about twice the odds.",
+   "headline": "Healing: twice the odds",
+   "visual": "The halos go out. On 'Healing' the camera pushes in on the left root tip, where the bone above it now has a dark round hollow about 240 px wide, the lesion. From 'cohort' torn bone-colored sheets slide in from the rim and close the hollow layer by layer. On 'linked' one gold paper link clips between the file tip and the healed patch and hangs a little slack, to read as a link and nothing stronger.",
+   "number": "OR 2.2",
+   "number_label": "95% CI 1.4 to 3.6, adjusted",
+   "source": "Ng 2011, Int Endod J; Ng 2008 thesis",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Twice the odds isn't twice the healing. In retreatment, 82 percent healed with patency, 70 without.",
+   "tts": "Twice the odds isn't twice the healing. In retreatment, eighty-two percent healed with patency, seventy without.",
+   "headline": "Odds aren't rates",
+   "visual": "The camera eases back to flat and the twins turn into two chimney stacks (plain blocks scored with a few brick lines) on one shared baseline at y 1300, with 100 percent = 460 px. On the second 'twice' a dashed outline at double the right stack's height flashes up, runs past the 100 percent line, and tears away. On '82' the left stack stops at 377 px with a gold file tip poking out of the top. On '70' the right stack stops at 320 px with a flat lid on it. Heights come from 81.9 and 69.6. The gap is small and exact.",
+   "number": "82% vs 70%",
+   "number_label": "retreated roots healed",
+   "source": "Ng 2008, UCL thesis",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "But canals that stayed blocked may have been harder from the start.",
+   "tts": "But canals that stayed blocked may have been harder from the start.",
+   "headline": "Or a harder canal?",
+   "visual": "The left stack slides off and the lidded right stack turns back into a dentin root about 600 px tall. On 'blocked' its front swings open like a door and shows the canal inside: a sharp curve, a ledge, and a pale calcified plug near the top. A file climbs, bends, bumps the plug twice and stops short of the opening. On 'start' the plug glows gold, showing the obstacle was there before the file arrived.",
+   "number": null,
+   "number_label": "blocked canal",
+   "source": "Ng 2011, Int Endod J (cohort)",
+   "claims": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "A 2019 randomized trial found no significant difference in healing, but was too small to rule one out.",
+   "tts": "A twenty nineteen randomized trial found no significant difference in healing, but was too small to rule one out.",
+   "headline": "Too small to settle",
+   "visual": "The root shrinks into a long night roofline that runs off both edges of the stage. On 'randomized' two clusters of root chimneys drop into the middle of it: 20 on the left with file tips showing, 22 on the right without. On 'difference' 17 of the 20 and 19 of the 22 light gold. On 'small' the camera pulls back and the two lit clusters become a small patch in a wide roofline of empty dashed outlines, the teeth nobody has studied yet.",
+   "number": "85% vs 86%",
+   "number_label": "50 enrolled, 12 months",
+   "source": "Arslan 2019, Quintessence Int",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Patency is reasonable. Keep the file small, go gently, and don't enlarge the foramen.",
+   "tts": "Patency is reasonable. Keep the file small, go gently, and don't enlarge the foramen.",
+   "headline": "Small file, gentle pass",
+   "visual": "The camera dives back to the opening picture: the one giant root in its bone, tip up, no halo. On 'small' the slim file rises up the canal while a file four times as thick waits beside the root. On 'gently' the slim tip slides just past the opening, slower than in the first beat, with no specks. On 'enlarge' the thick file edges toward the opening, the gold ring holds its size, and the thick file sinks back behind the ground. Hold: slim file just through, ring snug around an opening that has not changed, slow sway.",
+   "number": null,
+   "number_label": "size 8 or 10",
+   "source": "Ng 2008, UCL thesis; Sabeti 2026",
+   "claims": [
+    "c2",
+    "c7",
+    "c12"
+   ]
+  }
+ ],
+ "ig_caption": "Going through the foramen on purpose, with a small file, may mean less pain for a day or two.\n\nWhat's taught: 73% of the 46 US dental schools that answered a 2021 survey teach apical patency, up from 50% in a 1997 survey.\n\nPain: a 2024 meta-analysis of randomized trials found lower odds of pain at 24 hours (OR 0.59, moderate certainty) and lower scores on days 1 and 2 (low certainty). Painkiller use didn't differ, and a commentary cautions the gap may not matter to patients. Trials disagree: a 2021 trial (160 patients) and a 2025 trial (60) reported higher scores with patency. A 2026 trial in vital teeth found no difference.\n\nHealing: in a London cohort of 2,484 roots, patency was associated with about twice the odds of healing (OR 2.22, 95% CI 1.38 to 3.59). In retreatment, that was 82% of roots against 70%. In first-time treatment, 83% against 76%, not significant. Blocked canals may be harder canals, so this isn't proof of cause. A 2019 randomized trial of 50 teeth saw 85% and 86% success at 12 months, too small to rule out a difference.\n\nDebris: in 40 extracted teeth, patency didn't significantly change how much came out of the apex. That says little about infection or symptoms.\n\nPatency isn't foraminal enlargement. In a 2026 meta-analysis of 6 trials, shaping to the foramen was followed by more pain than stopping 1 mm short (low certainty).\n\nThe cohort passed a size 8 or 10 file passively, 0.5 mm beyond the canal terminus. Don't extend this to bigger files or force.\n\nRefs\nDo, J Endod 2023\nXiqian, Eur J Oral Sci 2024\nStrickland, Evid Based Dent 2025\nShubham, BMC Oral Health 2021\nAkbar, Khyber Med Univ J 2025\nDeger, Clin Oral Investig 2026\nNg, Int Endod J 2011; PhD thesis, UCL 2008\nArslan, Quintessence Int 2019\nDeonizio, Braz Dent J 2013\nSabeti, Restor Dent Endod 2026\n\n#endodontics #apicalpatency #rootcanal #dentalresident #evidencebaseddentistry",
+ "check_before_posting": [
+  "Read as abstracts only: Do 2023 (b2), Deonizio 2013 (b3), Xiqian 2024 (b1, b4), the Ng 2011 journal paper (b6, b8) and Arslan 2019 (b9). Shubham 2021, Akbar 2025, Deger 2026, Strickland 2025 and Sabeti 2026 were read in full, and the patency tables and protocol in the Ng 2008 thesis were checked.",
+  "b1: 'on purpose' means a small patency file, and the file size isn't spoken until b2. Keep the subline 'A small file, just through' on screen in b1, because shaping to the foramen was followed by more pain in the 2026 meta-analysis.",
+  "b1 and b4: 'may' and 'only for a day or two' have to stay. The review rates pain incidence (OR 0.59) moderate and pain scores low. Its abstract gives no confidence intervals and doesn't name the pain scale, so never show 1.69 as points out of 10. At most 7 of the 12 trials fed the pain-score pool.",
+  "b4: the fading after the first two days comes from the 2025 commentary on the review, which says the benefit became non-significant for the rest of the week.",
+  "b2: 73% is of the 46 schools that responded (65 were surveyed), and 8% of those teach it only to endodontic residents. The 100-icon field is a percentage, so don't relabel it as schools.",
+  "b3: 'haven't settled it' rests on small studies of extracted teeth in retreatment, weighing old filling material and not infected debris. With hand files the patency group averaged about twice as much debris (0.95 vs 0.47 mg), which was not significant with 10 teeth per group.",
+  "b5: the 2021 trial reports mean ranks, so the size of the difference is unknown. Its significant days were 1, 2 and 7. It is not the only trial pointing this way, which is why the second slip (Akbar 2025) is on screen. For Akbar say only 'reported higher average scores': its printed p values don't match its own standard deviations, and about the same number of people had pain (11 of 30 vs 10 of 30).",
+  "b6: the odds ratio (2.22, 95% CI 1.38 to 3.59) comes from the lead author's open-access PhD thesis on the same cohort. The 2011 abstract lists patency as a significant factor without printing the odds ratio. It is an adjusted association. 'Healing matters more' is a teaching judgment, not a finding.",
+  "b7: 82% vs 70% is 81.9% vs 69.6% of retreated roots, unadjusted, from the 2008 thesis. In first-time treatment the gap was 83.3% vs 76.3% and not significant, but only 76 of those roots were not patent. The author found no difference in the effect between the two, so don't present patency as a retreatment-only issue.",
+  "b8: the harder-canal explanation is a limit of the cohort design, a reasoned reading and not something the study measured.",
+  "b9: 17 of 20 and 19 of 22 are worked out from the published percentages; 50 were enrolled. 'Too small to rule one out' rests on our own rough 95% CI on the difference, about 23 points worse to 20 points better with patency, which is not printed in the paper. It is the only published randomized healing trial found, but a second one (NCT03454815) finished in 2014 with no results posted, so don't call it the only trial ever done.",
+  "b10: 'reasonable' is a clinical reading of the evidence, not a guideline statement. A word search of the 2023 European S3-level guideline found no mention of patency. 'Size 8 or 10' and 'gently' come from the cohort's protocol (thesis p. 93: passed passively, 0.5 mm beyond the terminus); most pain trials used a size 10 file 1 mm past working length. 'Don't enlarge the foramen' comes from a 2026 meta-analysis of 6 trials in asymptomatic necrotic teeth, low certainty with very high inconsistency, about short-term pain and not healing.",
+  "The art is schematic. The foramen is drawn at the very tip for clarity, although it often opens to one side.",
+  "Listen to 'foramen' in b1 and b10 and 'patency' throughout. They are written normally for the speech engine and should sound like 'for-AY-men' and 'PAY-ten-see'."
+ ]
+}

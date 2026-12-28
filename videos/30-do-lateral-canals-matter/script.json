@@ -1,0 +1,157 @@
+{
+ "slug": "30-do-lateral-canals-matter",
+ "title": "Do lateral canals matter?",
+ "cover_headline": "Filled lateral canal? Look inside.",
+ "cover_visual": "One big root tip fills the stage, apex down, caught mid-slice. The navy film sheet has slid halfway off to the lower left, still showing a pale root with one bright white spur. The slice behind it is in full color, and at the same height the spur is a red side canal with a few loose orange crumbs in it. The steel blade rests at the right edge. No labels.",
+ "hero": "A root tip made of thin paper slices, like a deck of cards: the serial sections themselves. The front sheet is the radiograph (navy, pale root, one white spur) and the slices behind it are the histology, so the film flattens the deck and the study opens it. BUILD: one root-tip silhouette, 430 px wide at the top (y 640), tapering to a rounded apex (y 1290); a main canal about 46 px wide down the middle; one side canal about 36 px wide leaving it to the right at y 1010 and reaching the root surface. Six copies are stacked with 6 px of offset. A steel blade takes off the film sheet, the deck fans, it deals out as four roots, multiplies into 163 mini slices (one per treated tooth in the 2010 table), gathers into two matching roots with blank result cards, closes under the film again, and ends as four irrigated roots, three with branches. COLOR CODE for the whole video: white = what the film shows, orange = filling material, red = inflamed tissue, near black = dead tissue, purple = bacteria, pale blue = irrigant.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "This lateral canal looks filled. It isn't.",
+   "tts": "This lateral canal looks filled. It isn't.",
+   "headline": "Filled lateral canal? Look inside.",
+   "visual": "At t=0 the big root tip already fills the stage (top edge y 640, rounded apex near y 1290, about 430 px wide at the top) in its film state: navy sheet, pale root, white canal line, and one bright white spur leaving the canal to the right at y 1010. The spur glows on 'filled'. Just before 'isn't' a steel microtome blade sweeps across from left to right and the front sheet, the film, slides off down and to the left. The slice behind it is in full color: dentin, orange canal filling, and where the white spur was, a red side canal with a few loose orange crumbs in it. The red pulses once as the sheet clears.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2010 histology study sectioned lateral canals like this. None were truly filled: material was tangled in inflamed tissue.",
+   "tts": "A twenty ten histology study sectioned lateral canals like this. None were truly filled: material was tangled in inflamed tissue.",
+   "headline": "None truly filled",
+   "visual": "On 'sectioned' the root fans open like a hand of cards: five thin slices step out to the right, each about 34 px over and 10 px down, each showing a little more of the same side canal. On 'none' the camera pushes in on the front slice until the side canal runs across the stage about 150 px tall. On 'tangled' seven orange crumbs sway in separate pockets of red paper fiber, with clear red between them and no continuous orange path from the main canal to the root surface. On 'inflamed' the red fibers swell slightly around the crumbs.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "About three in four teeth in that series had side branches.",
+   "tts": "About three in four teeth in that series had side branches.",
+   "headline": "Three in four teeth",
+   "visual": "The camera eases back and the fanned slices deal themselves out as four separate root tips in a row (centers x 160, 413, 667, 920, each about 210 px wide, y 760 to 1290). On 'three in four' side branches cut open in the first three, one after another, each in a different place in the lower third, and light up gold. The fourth root stays plain. The number lands above the row.",
+   "number": "75%",
+   "number_label": "of 493 teeth",
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "The belief is simple: fill them, and the tooth heals better.",
+   "tts": "The belief is simple: fill them, and the tooth heals better.",
+   "headline": "Fill it, heal better?",
+   "visual": "On 'fill' a steel plugger presses down into each of the first three roots and an orange spur squeezes out into each side branch, left to right. On 'heals' a check mark floats up over each of the three, drawn as a dashed cream outline with nothing inside it: a belief, not a result.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "But about six in ten failures had bacteria in those branches. The successes had none.",
+   "tts": "But about six in ten failures had bacteria in those branches. The successes had none.",
+   "headline": "Bacteria tracked with failure",
+   "visual": "The dashed checks drop away and the roots shrink and multiply into 163 mini slices (34 x 48 px, 46 px across, 56 px down), one per treated tooth with a branch, each with one pale side branch. Two blocks share a floor line at y 1304: 56 failures on the left (7 columns by 8 rows, from x 60) and 107 successes on the right (12 columns by 9 rows with the top right cell empty, from x 460). Small labels 'Failures' and 'Successes' sit over the blocks. Every color in this scene fills a block from the floor up, so it reads like a level. On 'bacteria' purple microbes pop into the branches of exactly 34 slices on the left: four full rows and six of the next. On 'none' a light sweeps the right block and finds no purple.",
+   "number": "34 of 56",
+   "number_label": "failures with bacteria",
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c7"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Dead tissue alone didn't rule out success. More than half of the successes still had some.",
+   "tts": "Dead tissue alone didn't rule out success. More than half of the successes still had some.",
+   "headline": "Dead tissue, still a success",
+   "visual": "The microbes fade, the camera slides toward the right block and the left block dims to a third. On 'more than half' the side branch of exactly 59 of the 107 success slices turns from pale to near black in one wave from the floor up: four full rows and eleven of the next. The dimmed left block changes too, 44 of 56, so the picture never suggests the failures were clean. No microbes appear on the right.",
+   "number": "59 of 107",
+   "number_label": "successes with dead tissue",
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Filling might still help. Material was more common in successes, though the authors never tested that.",
+   "tts": "Filling might still help. Material was more common in successes, though the authors never tested that.",
+   "headline": "Filling might still help",
+   "visual": "The camera returns to both blocks at full brightness and the dark branches fade back to pale. On 'material' orange chips drop into the branches from the floor up: exactly 7 of the 56 failures, which is one of the block's eight rows, and exactly 31 of the 107 successes, two full rows and seven of the third. Compare the share of each block, never the raw counts side by side. On 'never tested' a dashed cream bracket opens between the two orange levels and a small paper tag drops from it, blank where a P value would go.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "One histology study can't prove cause. In 2026, researchers still wanted controlled studies.",
+   "tts": "One histology study can't prove cause. In twenty twenty-six, researchers still wanted controlled studies.",
+   "headline": "Controlled studies still needed",
+   "visual": "On 'can't' the bracket and blank tag fall away and the slices sweep back together into two identical root tips side by side (centers x 290 and 790). The left one has an orange side branch, the right one an empty side branch. On 'controlled' a result card drops in under each root tip, and both cards are blank: dashed cream outlines on navy, swaying, with nothing written on them.",
+   "number": null,
+   "number_label": null,
+   "source": "Carpena 2026, Int Endod J",
+   "claims": [
+    "c7",
+    "c17"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "A white line shows where material went. It can't prove the canal is clean.",
+   "tts": "A white line shows where material went. It can't prove the canal is clean.",
+   "headline": "Can't prove it's clean",
+   "visual": "The two roots slide into one and become the big root from the opening, slices closed. On 'white line' the navy film sheet slides back over the front and the white spur lights up along the path of the orange crumbs. On 'clean' the film turns half see-through and the red tissue shows on both sides of the white spur, still there.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Lateral canals matter because bacteria can live there. Irrigate as if every tooth has them, whatever the film shows.",
+   "tts": "Lateral canals matter because bacteria can live there. Irrigate as if every tooth has them, whatever the film shows.",
+   "headline": "Irrigate for the branches",
+   "visual": "The film sheet slides away and the root deals out into the row of four from b3, three with a branch and one plain. On 'bacteria' a few purple microbes show in the three branches. On 'irrigate' pale blue ribbons run down all four main canals at once and swirl at the mouth of every branch, reaching a short way in and no farther, with red and purple still visible at the far end. On 'every tooth' the plain fourth root gets exactly the same ribbon. On 'film' one wide navy film sheet passes across the row; where it covers the roots they show four plain white canals and no branches. It slides off to the right and the branches and moving ribbons are still there. Hold on that.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2010, J Endod",
+   "claims": [
+    "c1",
+    "c5",
+    "c7"
+   ]
+  }
+ ],
+ "ig_caption": "Do lateral canals matter? Yes, as a disinfection problem. Whether filling them improves healing is still unproven.\n\nThey're common, but the figure depends on the method: accessory canals in about half of 1,400 teeth on micro-CT (2019), and lateral canals or apical ramifications in about 75% of 493 serially sectioned teeth (2010).\n\nThe 2010 series also examined lateral canals that looked filled on the radiograph. None were truly obturated: the material was mixed with inflamed tissue.\n\nIn 163 root canal treated teeth with ramifications, bacteria were seen there in 34 of 56 failures and 0 of 107 successes. Some necrotic tissue remained in 44 of the failures and 59 of the successes. These are untested associations, and bacteria in the main canal could also explain failure.\n\nFilling may still help. Material was present in 31 of the 107 successes and 7 of the 56 failures. In a 2026 case series, six accessory canals were filed and filled, and all six teeth showed partial or complete healing, with no control group.\n\nAt the chair, irrigate as if branches are present, but no method is a sure fix. A 2026 meta-analysis of five trials found better healing with activated irrigation, while the 2023 European guideline suggests against adjuncts. In a 2024 lab study, activation didn't disinfect artificial lateral canals better than a needle.\n\nLimits: the key histology is one series of extracted or surgically treated teeth, and its stain can miss some bacteria.\n\nRefs: Ricucci & Siqueira, J Endod 2010. Xu, J Endod 2019. Carpena, Int Endod J 2026. Fernández-Moreno, J Clin Med 2026. Duncan (ESE), Int Endod J 2023. Brisson-Suárez, Sci Rep 2024.\n\n#endodontics #rootcanal #lateralcanal #dentalresident #dentistry",
+ "check_before_posting": [
+  "Almost the whole argument rests on one paper, Ricucci and Siqueira 2010: a histology series of extracted or surgically treated teeth from one author's collection, read by one team. It is not a clinical trial. The 75% belongs to that series and must not be shown as a rate for all teeth.",
+  "'None were truly filled' follows the paper's own words (radiographically revealed lateral canals were 'never cleaned and filled', p.13). The paper gives no separate count of radiographically filled canals that were sectioned, so no number is attached to it.",
+  "The opening radiograph is a paper illustration of that finding, not a real case. 'It isn't' describes the root on screen and is not a claim about every filled lateral canal.",
+  "'About six in ten' is 34 of 56 failures and 'the successes had none' is 0 of 107 (a dash in Table 1). Both denominators are root canal treated teeth that had a ramification. Unadjusted, no statistical test, the stain can miss some bacteria, and bacteria in the main canal could explain failure too. Association only.",
+  "'More than half' is 59 of 107 successes (35 partially necrotic plus 24 necrotic), added up from Table 1 cells. Failures had more of it: 44 of 56 (7 plus 37), from the same table rows. The caption gives both and the b6 picture must not make the failures look clean.",
+  "The material counts (31 of 107 successes, 29%; 7 of 56 failures, 12.5%) are raw. An unplanned Fisher exact test in the evidence file gives p = 0.02, which is not in the paper. The authors concluded that filling does not help, so 'might still help' is a cautious reading of their own counts against their conclusion.",
+  "The paper does not say which teeth had which findings together. In b5 to b7 the colors all fill from the floor up, so the same slice can carry purple, black and orange in turn. That is a layout choice; clear each color before the next.",
+  "'In 2026, researchers still wanted controlled studies' is one case series (Carpena, April 2026 issue, published online December 2025). No controlled comparison of filled and unfilled lateral canals was found in the evidence search, which does not prove that none exists.",
+  "'Irrigate as if every tooth has them' is clinical reasoning and was not tested by the cited studies. Activated irrigation is contested, as the caption says. The last picture must not show irrigant clearing a branch completely.",
+  "Xu 2019 is caption only and was read as an abstract. 'About half' is 735 of 1,400, calculated.",
+  "In the 2026 case series four of the six teeth had only partial healing at 6 to 14 months, and the main canals were treated too."
+ ]
+}

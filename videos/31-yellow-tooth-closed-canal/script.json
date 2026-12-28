@@ -1,0 +1,147 @@
+{
+ "slug": "31-yellow-tooth-closed-canal",
+ "title": "Yellow tooth, closed canal: treat or watch?",
+ "cover_headline": "Yellow. Closed. Probably alive.",
+ "cover_visual": "The last frame of beat 1, complete: the large yellow upper front tooth, crown down, with a round slice of its root pulled forward in front of it. The slice is a tunnel of nested cream, gold and dentin paper rings, packed almost shut, with a small vital red core glowing at the center. No numbers.",
+ "hero": "The ring tunnel: a round slice of root, seen end-on, built from nested paper rings like the growth rings of a tree. It is the canal closing itself. RULES for the whole video: rings = dentin the pulp has laid down; red core = living pulp; dark core (pdl) = necrotic pulp. BUILD at full size, center (540, 970): outer dentin disc radius 330, then ring sheets (G.arc bands about 14 px wide, alternating dentin, gold2 and cream) stepping inward, each a little deeper in z so the disc reads as a tunnel with real shadows. At the center a red pulp disc that can be any radius from 210 (young, open) to 24 (almost shut) and keeps a slow heartbeat (scale 1 to 1.06). The core never vanishes: the canal looks shut, it isn't gone. The slice belongs to one yellow upper front tooth (K.tooth incisor, upper, crown sheet tinted yellow) and slides out of its root like a coaster out of a stack. It TRANSFORMS: slides out alive (b1), deals into 20 specimens that give up their cores (b2), stacks back into one, rewinds to wide open and closes ring by ring while the crown yellows (b3), its rings become 20 years and its core a survival dial (b4), shrinks into ten tested teeth (b5), meets a card of 62 teeth that argue back (b6), slides home into the root as a film takes over (b7), becomes the warning light inside the tooth (b8), and ends still beating in a tooth that is still yellow (b9).",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Yellow tooth, closed canal. The pulp is probably alive.",
+   "tts": "Yellow tooth, closed canal. The pulp is probably alive.",
+   "headline": "Yellow. Closed. Probably alive.",
+   "visual": "At t=0 the yellow upper front tooth is already on stage, crown down, large (center near x 540, about 620 px tall), still settling with a small sway. Its root shows no canal, only solid dentin. On 'closed' a round slice slides out of mid-root toward the viewer and grows until the ring tunnel fills the lower stage in front of the tooth (radius about 250), rings packed tight around a pinpoint center. On 'alive' the center lights vital red, glows on the inner rings and starts its heartbeat. Subline under the headline: 'Treat it or watch it?'",
+   "number": null,
+   "number_label": null,
+   "source": "IADT 2020; Robertson 1996",
+   "claims": [
+    "c3",
+    "c5"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 1980 study examined twenty pulps removed because their canals were closing. Only one was inflamed.",
+   "tts": "A nineteen eighty study examined twenty pulps removed because their canals were closing. Only one was inflamed.",
+   "headline": "Twenty removed. One inflamed.",
+   "visual": "The tooth sinks back out of view and a dark panel rises. On 'twenty' the slice deals out like a deck of cards into exactly 20 small slices, 5 across and 4 down (centers about x 120 to 680, y 700 to 1240, radius 60), leaving the right side free for the number. On 'removed' the 20 red cores lift out of their slices toward the viewer in a quick wave, each leaving a small dark hole. On 'closing' a paper magnifier starts gliding along the rows. On 'one' a single core jumps forward, turns hot red with small dark cell dots and gets a gold rim. The other 19 stay calm pulp pink and settle back.",
+   "number": "1 of 20",
+   "number_label": "inflamed under the microscope",
+   "source": "Lundberg 1980, Acta Odontol Scand",
+   "claims": [
+    "c17"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "After trauma, a living pulp can add dentin until the canal looks shut. That may explain the yellow.",
+   "tts": "After trauma, a living pulp can add dentin until the canal looks shut. That may explain the yellow.",
+   "headline": "Pulp canal obliteration",
+   "visual": "The cores drop home and the 20 slices stack back into one large slice at (640, 970), radius 320. The front tooth returns on the left, partly tucked behind it, crown now cream: we have gone back in time. On 'trauma' a paper wedge knocks the tooth, it jolts and settles, and the slice springs open: rings fly outward and the red core swells to radius 210. On 'add' rings slide in one after another, each landing with a soft step and squeezing the red smaller, until on 'shut' only a red point of radius 24 is left, still beating. On 'yellow' a yellow sheet wipes down the crown from the neck to the edge.",
+   "number": null,
+   "number_label": null,
+   "source": "IADT 2020; Bastos 2018",
+   "claims": [
+    "c3",
+    "c8"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "What if you wait? In a 1996 cohort, an estimated 84% of pulps survived twenty years.",
+   "tts": "What if you wait? In a nineteen ninety-six cohort, an estimated eighty-four percent of pulps survived twenty years.",
+   "headline": "What if you wait?",
+   "visual": "The tooth slides off left and the slice centers at (540, 970), radius 330, now with exactly 20 rings of 15 px, one per year. From 'cohort' a gold light steps inward ring by ring. On '84%' the red core opens in front of the rings into a dial of radius 200: 302 degrees vital red, 58 degrees dark, computed from 84%, with the number in the middle. On 'years' the last ring lights and the dial holds. Draw no curve and no error bar.",
+   "number": "84%",
+   "number_label": "estimated pulp survival at 20 years",
+   "source": "Robertson 1996, J Endod",
+   "claims": [
+    "c5"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Pulp tests can mislead. In that cohort, 40% didn't respond normally to EPT, yet looked healthy.",
+   "tts": "Pulp tests can mislead. In that cohort, forty percent didn't respond normally to E P T, yet looked healthy.",
+   "headline": "Abnormal test. Normal exam.",
+   "visual": "The dial shrinks into the root of one of ten yellow front teeth, 5 across and 2 down, each with a small round window in its root. On 'tests' a slim navy probe with a cream bolt runs along the edges. On '40%' exactly 4 of the 10 lift forward, each giving only a dim, stunted spark. Don't draw a dead flat line here: some of these teeth answered at a raised threshold. On 'healthy' the windows of those 4 open on beating red cores, with clean bone around their root tips. The other 6 fade back without a verdict.",
+   "number": "40%",
+   "number_label": "no normal EPT response, normal exam and film",
+   "source": "Robertson 1996, J Endod",
+   "claims": [
+    "c6",
+    "c7"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "But in a 2009 clinic series, every unresponsive yellow tooth already had an apical lesion.",
+   "tts": "But in a two thousand nine clinic series, every unresponsive yellow tooth already had an apical lesion.",
+   "headline": "Another series disagrees",
+   "visual": "The four teeth with red windows slide to the left edge. From the right a big navy card unfolds like a map, printed with exactly 62 tiny yellow teeth. On 'every' a dark spot blooms at the root tip of each one in a fast wave until all 62 carry it. The card shoves the four a little aside and the two groups face each other, red windows against dark root tips.",
+   "number": "62 of 62",
+   "number_label": "yellow, no EPT response, lesion present",
+   "source": "Oginni 2009, Dent Traumatol",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "So check the apex before you reach for a bur.",
+   "tts": "So check the apex before you reach for a bur.",
+   "headline": "No response? Check the apex.",
+   "visual": "Both groups fold away and the single yellow tooth returns, large, its slice sliding home into the root. The probe touches the edge and its gold line stays flat. A paper bur drives in from the lower left toward the crown. On 'apex' a dental film drops between bur and tooth, the bur stops short, and the camera pushes in on the root tip, where a gold magnifier settles over an even, intact ligament line. On 'bur' the bur backs out of frame.",
+   "number": null,
+   "number_label": null,
+   "source": "Bastos 2018; Oginni 2009",
+   "claims": [
+    "c7",
+    "c8",
+    "c12"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "For these teeth, the 2021 European statement reserves treatment for irreversible pulpitis or apical periodontitis.",
+   "tts": "For these teeth, the twenty twenty-one European statement reserves treatment for irreversible pulpitis or apical periodontitis.",
+   "headline": "Two reasons to treat",
+   "visual": "The camera pulls back to the whole tooth in bone, with the bur waiting behind a closed paper gate at the right edge. On 'pulpitis' the red core flares hot, throws a glow up the root, and the gate lifts halfway. The core calms and the gate drops. On 'periodontitis' the core goes dark, a dark lesion with a red rim grows at the root tip, and the gate lifts again. Two separate triggers, one at a time. The yellow crown never moves the gate.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE 2021, Int Endod J",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "No trial has compared treating with waiting. Keep up the recalls, and let symptoms or the apex decide, not the color.",
+   "tts": "No trial has compared treating with waiting. Keep up the recalls, and let symptoms or the apex decide, not the color.",
+   "headline": "Watch. Recall. Recheck the apex.",
+   "visual": "The lesion and gate clear and the core is small, red and beating again. On 'trial' a blank cream study card swings in beside the tooth, empty, and drops away. On 'recalls' five small films flip past behind the root like calendar pages, each with the same clean root tip. On 'apex' a gold light leaves the crown, travels along the root and settles as a ring around the root tip. On 'color' the crown, still yellow, eases back half a step into shade. Hold: the same yellow tooth as frame one, left alone, with a red core beating in its nearly shut canal and clean bone at the tip.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE 2021; Robertson 1996",
+   "claims": [
+    "c5",
+    "c9",
+    "c10"
+   ]
+  }
+ ],
+ "ig_caption": "Yellow tooth, closed canal: the pulp is probably alive.\n\nPulp canal obliteration follows trauma. The 2020 IADT guideline says it usually indicates living tissue in the canal. The yellow is usually attributed to extra dentin, though the mechanism isn't settled.\n\nTreat before it closes? In 1980, 20 upper incisors had root canal treatment because their canals were narrowing. Under the microscope, one pulp was inflamed.\n\nWait? In a 1996 cohort of 82 incisors (mean 16 years), 8.5% developed a periapical lesion. Estimated pulp survival at 20 years was 84%. A 1977 series was less reassuring: 21% of totally obliterated teeth had periapical changes.\n\nTests can mislead. In the 1996 cohort, 40% didn't respond normally to EPT but were clinically and radiographically normal. In a 2009 Nigerian clinic series, every yellow tooth with no EPT response had a lesion. So no response calls for a careful look at the apex.\n\nThe 2021 European statement advises against root canal treatment in asymptomatic obliterated teeth without irreversible pulpitis or apical periodontitis. If color is the complaint, a 2026 review puts external bleaching first.\n\nLimits: no trial was found comparing early treatment with watching. The long cohorts are small and predate CBCT. Necrosis seems to become more common with time, and no study was found that tests a recall interval. This doesn't cover the first weeks after a severe injury.\n\nRefs\nBourguignon (IADT), Dent Traumatol 2020\nLundberg & Cvek, Acta Odontol Scand 1980\nRobertson, J Endod 1996\nJacobsen & Kerekes, Scand J Dent Res 1977\nOginni, Dent Traumatol 2009\nBastos & Cortes, Braz Oral Res 2018\nESE (Krastl), Int Endod J 2021\nKrastl, Int Endod J 2026\n\n#endodontics #dentaltrauma #rootcanal #dentalresident #pulpcanalobliteration",
+ "check_before_posting": [
+  "b1: 'probably alive' is a reading of the 1996 cohort (84% estimated survival at 20 years) plus the IADT and ESE statements that obliteration usually signals living pulp. It assumes no symptoms and a normal apex. The 1996 abstract calls yellow discoloration 'a frequent finding' but gives no count and no result for yellow teeth alone.",
+  "b2: Lundberg 1980 is abstract only: 20 upper incisors, no comparison group, treated about 44 months after injury (Bastos 2018), so it can't speak to late necrosis. 'Inflamed' stands for a moderate inflammatory infiltrate. The other pulps were not all textbook normal: collagen was increased and nine had mineralized areas, but the authors judged that none of them needed treatment. The abstract doesn't report color, symptoms or pulp tests, so don't call these teeth yellow.",
+  "b3: 'may explain the yellow' is deliberately hedged. Bastos 2018 attributes it to excess dentin; Krastl 2026 says the exact mechanism is unclear. In evidence.json this sits in the caveat of c8, not in a claim of its own.",
+  "b4 and b5: Robertson 1996 is abstract only, 82 incisors, plain radiographs. 84% is a life-table estimate and few teeth reach 20 years. The crude lesion rate was 8.5% at a mean of 16 years (caption).",
+  "b5: say 'didn't respond normally', never 'no response'. The 40% (of all 82 teeth) seems to include teeth that answered only at a raised threshold. Another 51% responded normally, so don't imply these teeth never respond. EPT only, not cold. 'Looked healthy' means a normal clinical and radiographic exam, not histology.",
+  "b6 is contested against b5. '62 of 62' is arithmetic from the Oginni abstract (62 of 186 yellow teeth had lesions and were the only yellow teeth with no EPT response). It is a university clinic sample with no follow-up reported in the abstract, so it probably over-represents teeth with problems and gives no risk over time.",
+  "b8: 'treatment' means root canal treatment. The same 2021 ESE statement has a general rule after luxation that two of three signs (discoloration, negative sensibility, growing apical radiolucency) justify root canal treatment. A yellow, unresponsive obliterated tooth could seem to meet it. Its obliteration section is the specific one used here. Expect this in the comments. Read from the accepted manuscript.",
+  "b9: 'no trial' means none was found in searches to December 2026. No recall interval has been tested; the ESE suggests follow-up to one year, then yearly for five years, but late lesions can appear after that. 'Symptoms' means signs of irreversible pulpitis or apical disease.",
+  "Left out of the narration: the 1977 series (21% of totally obliterated teeth, abstract only) is in the caption. The case for treating early (97.9% success without a lesion against 62.5% with one, 1988) was seen only through a 2021 review and is not used. The 45% obliteration rate after extrusion was cut: it came through a 2024 review, the 1989 paper was not opened and its 2012 correction could not be seen.",
+  "Scope: established obliteration only. The 2020 IADT guideline says early endodontic treatment is typically advisable for fully developed teeth after intrusion, severe extrusion or lateral luxation.",
+  "Bleaching advice (caption) rests on a 2026 narrative review. The ESE 2026 statement on discoloration could not be opened, so don't attribute it to the ESE."
+ ]
+}

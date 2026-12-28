@@ -60,10 +60,12 @@ def main():
         while True:
             L=[l.strip() for l in open(lf)] if os.path.exists(lf) else []
             new=[l for k,l in enumerate(L) if l and l!='END' and k%n==i and l not in done]
-            if new:done.add(new[0]);yield root+'/'+new[0].split()[0]
+            if new:done.add(new[0]);yield from ([] if all(os.path.exists(f'{root}/{new[0]}/{f}') for f in('narration.flac','timing.json')) else [root+'/'+new[0].split()[0]])
             elif 'END' in L:return
             else:time.sleep(5)
+    import ctypes,gc
     for d in queue():
+        gc.collect();ctypes.CDLL('libc.so.6').malloc_trim(0)
         d=os.path.abspath(d);sc=json.load(open(d+'/script.json'));cache=d+'/out/voice';os.makedirs(cache,exist_ok=True);t0=time.time();out=[np.zeros(int(LEAD*SR),np.float32)];pos=LEAD;beats=[];bad=[]
         for b in sc['beats']:
             txt=(b.get('tts') or b['say']).strip();say=b['say'].split();h=hashlib.md5(txt.encode()).hexdigest()[:10];f=f'{cache}/{h}.wav'

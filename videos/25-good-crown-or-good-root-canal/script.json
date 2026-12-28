@@ -1,0 +1,167 @@
+{
+ "slug": "25-good-crown-or-good-root-canal",
+ "title": "Can a good crown save a bad root canal?",
+ "cover_headline": "Can a crown save it?",
+ "cover_visual": "One large lower molar on a split-page book, cut straight across at the gum line, gold binding rings down the left edge. The upper leaf shows a gleaming gold crown. The lower leaf shows two roots with a short, thin orange root filling, empty dark canal below it and a red lesion at one root tip. Gold on top, trouble underneath, and the cut between them reads at thumbnail size.",
+ "hero": "A split-page book, the children's kind where heads and bodies are cut apart so any top can meet any bottom, except the figure is a molar. The page is cut at the gum line. The upper leaf is the restoration: a sound one with flush margins, or one with a dark open gap at the margin. The lower leaf is the root canal: orange gutta-percha filling both roots, or a short, thin filling with empty dark canal below it. Turning the leaves makes the four combinations these studies compared, so the hero is the study design. BUILD: two cream paper leaves about 620 wide, bound by gold rings on the left edge near x 230, turning around that edge; the cut runs at about y 925. K.tooth lowerMolar at s 1, origin (540, 975), puts the crown top near y 669 and the root tips near y 1301. The art on each leaf is the same molar masked at the cut, so any top always lines up with any bottom. For data the page becomes smaller cards (about 300 x 350, tooth at s 0.5) that stand on blocks drawn at 4 px per percent from one baseline at y 1310. TRANSFORMS: gold paper fails to cover the bottom half, the page splits into two mismatched cards, the cards trade first place between 1995 and 2000, nine of them fold into one, the two flawed cards swap places without tipping their platform, a coin finds nothing to assign, four cuts close together, and at the end the short filling is replaced, the crown seats and the molar is whole.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "Can a good crown save a bad root canal? Don't count on it.",
+   "tts": "Can a good crown save a bad root canal? Don't count on it.",
+   "headline": "Can a crown save it?",
+   "visual": "At t=0 the split-page molar already fills the stage, cut in two at the gum line, with the upper leaf mid-turn. On 'good crown' that leaf lands on a bright gold crown and catches the light. On 'bad' the lower leaf turns to a short, thin orange root filling with empty dark canal below it, and a red lesion swells at one root tip. On 'save' a sheet of gold paper unrolls downward from the crown as if to cover the roots, and stops dead at the cut. On \"Don't\" it snaps back up and the lesion is still there, swaying. Subline: Good top, poor bottom.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c3",
+    "c5",
+    "c13"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "The case for yes is Ray and Trope, 1995. In about a thousand teeth, the restoration beat the root filling.",
+   "tts": "The case for yes is Ray and Trope, nineteen ninety-five. In about a thousand teeth, the restoration beat the root filling.",
+   "headline": "1995: the top half",
+   "visual": "On 'Ray' the page splits down the middle into two cards, each about 300 x 350 with the tooth at s 0.5, that slide apart onto one baseline at y 1310. LEFT card (x 290): good restoration over a short root filling. RIGHT card (x 790): restoration with a dark gap over a full root filling. On 'thousand' the gold crown on the left card turns over to a plain cream restoration, because this study counted any permanent restoration. On 'beat' two blocks push up under the cards at 4 px per percent: left 270 px (67.6), right 176 px (44.1). The left block turns gold, the right stays steel.",
+   "number": "68% vs 44%",
+   "number_label": "healthy root tips on film",
+   "source": "Ray and Trope 1995, Int Endod J",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Five years later in Oslo, Tronstad found the reverse.",
+   "tts": "Five years later in Oslo, Tronstad found the reverse.",
+   "headline": "2000: the bottom half",
+   "visual": "Same two cards, same places, same baseline. On 'Five years later' both blocks drop to zero with a soft thud. On 'Tronstad' they start up again side by side. On 'reverse' they stop in the opposite order: left 224 px (56), right 284 px (71). Gold drains out of the left block and rises in the right one, and the orange root filling on the right card glows. It should read as the last shot run backward.",
+   "number": "56% vs 71%",
+   "number_label": "success on film",
+   "source": "Tronstad 2000, Endod Dent Traumatol",
+   "claims": [
+    "c3"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "Both were snapshots. A lesion on film could be healing or failing.",
+   "tts": "Both were snapshots. A lesion on film could be healing or failing.",
+   "headline": "One look per tooth",
+   "visual": "On 'snapshots' a pale flash crosses the stage and a dark radiograph frame drops over the two cards, freezing their sway. The camera pushes in on one root tip inside the film, where a single dark round lesion sits. On 'healing' a dashed ring draws itself inside the lesion's edge; on 'failing' a second dashed ring draws itself outside it. The lesion itself never changes size, because one film can't say which way it is going.",
+   "number": null,
+   "number_label": null,
+   "source": "Both cross-sectional, no follow-up",
+   "claims": [
+    "c1",
+    "c3"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "A 2011 meta-analysis pooled them with other clashing studies and got a draw.",
+   "tts": "A twenty eleven meta-analysis pooled them with other clashing studies and got a draw.",
+   "headline": "Pooled: a draw",
+   "visual": "The camera eases back. A thin gold center line drops from y 640 to y 1300 at x 540, with a small good upper leaf parked at far left and a small full root filling at far right as the two sides. On 'pooled' nine small split-tooth cards deal out from the center. On 'clashing' three slide left toward the restoration and six slide right toward the root filling, all stopping the same distance out, since only direction is being shown. On 'draw' all nine rush back, stack, and fold into one gold diamond that settles on the center line, where a pooled odds ratio of 1.04 belongs.",
+   "number": "9 studies",
+   "number_label": "no difference once pooled",
+   "source": "Gillen 2011, J Endod",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "A 2026 cohort tracked crowned teeth over time. When both parts were good, 81 percent succeeded.",
+   "tts": "A twenty twenty-six cohort tracked crowned teeth over time. When both parts were good, eighty-one percent succeeded.",
+   "headline": "Both halves good",
+   "visual": "The diamond unfolds into a single card at x 540. On 'crowned' its upper leaf turns from the plain cream restoration back to the gold crown. On 'over time' twelve blank page tabs flick past along its right edge, one for each month of the minimum year of follow-up. On 'both' the lower leaf turns to the full orange root filling and the two cut edges line up. On '81' a yellow block lifts the card 325 px (81.2 at 4 px per percent) off the baseline at y 1310.",
+   "number": "81%",
+   "number_label": "success, both parts good",
+   "source": "Patel 2026, J Dent",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "With just one flaw, crown or root canal, about 60 percent did. Neither flaw was clearly worse.",
+   "tts": "With just one flaw, crown or root canal, about sixty percent did. Neither flaw was clearly worse.",
+   "headline": "One flaw, either half",
+   "visual": "The yellow 81 block stays in the middle, in front. Behind it one long steel platform rises from x 60 to x 1020: solid to 227 px (56.8), with a paler strip on top up to 258 px (64.5). On 'crown' a card with a gapped crown over a full root filling steps onto its left end; on 'root canal' a card with a sound crown over a short root filling steps onto its right end. Both stand at the same level, clearly lower than the middle card. On 'Neither' the two cards hop and trade places, and the platform doesn't tip. Never tie either percentage to one of the two flaws.",
+   "number": "57 to 65%",
+   "number_label": "success, one flaw",
+   "source": "Patel 2026: no significant difference",
+   "claims": [
+    "c13"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Nobody randomizes patients to bad dentistry, so this is all association.",
+   "tts": "Nobody randomizes patients to bad dentistry, so this is all association.",
+   "headline": "No trial to settle it",
+   "visual": "Platform and blocks sink away. Two cards are left, x 290 and x 790: both halves sound, and both halves poor. On 'randomizes' a gold paper coin spins up between them from y 1280 to y 720. On 'bad dentistry' the poor card folds itself shut, so there is nothing for the coin to assign. On 'association' the coin drops out of the bottom of the stage without landing on either side, and only a loose dashed thread is left hanging between the cards.",
+   "number": null,
+   "number_label": null,
+   "source": "All observational data",
+   "claims": [
+    "c4",
+    "c13"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Still, every study here agrees: two good halves beat one.",
+   "tts": "Still, every study here agrees: two good halves beat one.",
+   "headline": "Best with both good",
+   "visual": "The thread pulls four small split-tooth cards into a row at x 165, 415, 665 and 915, one for each study named, with small year tags 1995, 2000, 2011, 2026. All four start as mismatches, two of each kind. On 'agrees' they flip left to right to the same face: sound crown over full root filling. On 'two good halves' all four cuts close at once and each seam turns gold. Direction only: all four stay the same height, because the 2011 paper reports odds and not rates.",
+   "number": null,
+   "number_label": null,
+   "source": "Ray 1995, Tronstad 2000, Gillen 2011, Patel 2026",
+   "claims": [
+    "c1",
+    "c3",
+    "c5",
+    "c13"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "So before a new crown, judge the root filling as closely as the margins. If it's poor, consider retreatment first.",
+   "tts": "So before a new crown, judge the root filling as closely as the margins. If it's poor, consider retreatment first.",
+   "headline": "Look below the margins",
+   "visual": "The four cards stack back into the full-size book at center, showing the opening mismatch: gold crown, short root filling. On 'before' the crown lifts about 60 px and waits, staying below y 610. On 'root filling' a paper magnifier travels down the canals and the short filling shows large in the lens; on 'margins' it glides back up along the crown edge. On 'poor' the short filling glows red. On 'retreatment' it slides out and orange gutta-percha fills both canals from the tips up. On 'first' the gold crown comes down and seats flush, the cut closes, and the split molar is one whole tooth for the first time. Hold on it with slow light across the gold.",
+   "number": null,
+   "number_label": null,
+   "source": "Judgment from observational data",
+   "claims": [
+    "c5",
+    "c13",
+    "c16"
+   ]
+  }
+ ],
+ "ig_caption": "Can a good crown save a bad root canal? Don't count on it.\n\nThe case for yes is Ray and Trope, 1995. They graded about 1,000 root-filled teeth on film. With a good restoration over a poor root filling, 68% had a healthy root tip, against 44% for the reverse. In 2000, Tronstad's team graded 1,001 teeth in Oslo and got the opposite: 56% against 71%. Both studies saw each tooth once. Only the second included teeth with posts.\n\nA 2011 meta-analysis of nine conflicting studies, these two included, found no difference between the two mismatches (OR 1.04, 95% CI 0.90 to 1.20).\n\nIn a 2026 cohort of 689 teeth with full-coverage restorations, 81% succeeded when both parts were sound and 36% when both were poor. The single-flaw groups, at 57% and 65%, didn't differ significantly. That isn't proof they're equal.\n\nIn all four, teeth did best when both parts were sound.\n\nNewer film surveys lean toward the root filling. Among 1,350 teeth in Croatia, 59% of those with a poor root filling had a lesion even under a good restoration. With an adequate root filling it was 12%, whether the restoration was good or poor.\n\nLimits: this is all observational, and \"restoration\" in most of these studies means any permanent filling or crown.\n\nAt the chair: before a new crown, judge the root filling as closely as the margins. If it's poor, consider retreatment first, case by case.\n\nRefs\nRay and Trope, Int Endod J 1995\nTronstad et al., Endod Dent Traumatol 2000\nGillen et al., J Endod 2011\nPersic Bukmir et al., Eur J Dent 2022\nJohansson et al., Clin Exp Dent Res 2024\nHernández et al., Int Endod J 2026\nPatel et al., J Dent 2026\n\n#endodontics #rootcanal #dentalcrown #restorativedentistry #dentalresident",
+ "check_before_posting": [
+  "The opening was changed in editing from 'good crown or good root canal?' to 'can a good crown save a bad root canal?', because the evidence gives no dependable winner to the first question and does answer the second. The slug keeps the old wording.",
+  "\"Don't count on it\" is a judgment. It rests on a good restoration over a poor root filling falling short of teeth with both parts sound (Gillen: OR 2.73 for both sound against that mismatch; Tronstad: 81% vs 56%). It does not mean the restoration has no effect. In Ray and Trope, a poor root filling did far better under a good restoration (68%) than under a poor one (18%); in Tronstad it did no better (56% vs 57%).",
+  "Read as abstracts only: Tronstad 2000 and Patel 2026 (both reopened in PubMed during editing; numbers match). Ray and Trope 1995 was read from a machine-read copy, not the publisher PDF. Gillen 2011, Persic Bukmir 2022, Hernández 2026 and Johansson 2024 were read in full text.",
+  "The brief called Tronstad 2000 a cohort. It was a cross-sectional film study like Ray and Trope, so the narration calls both snapshots.",
+  "Beat 1 asks about a crown because that is the chairside question, but Ray and Trope and Tronstad graded any permanent restoration, fillings included. Beat 2 therefore says 'restoration', and the art swaps the gold crown for a plain restoration until the 2026 cohort, where every tooth had full coverage.",
+  "Ray and Trope reports 1,010 teeth, but its four groups add up to 985.5. 'About a thousand' covers both. The abstract mislabels two rates (30.2% and 48.6%), so they are not used.",
+  "'Beat' and 'the reverse' are shorthand for each paper's own conclusion about which factor was significantly more important. The outcome is the look of the root tip on film, and it is association.",
+  "The two studies differ in at least one known way: Ray and Trope excluded post and core cases and Tronstad included posts. That may explain part of the reversal. It is in the caption and not narrated.",
+  "'Got a draw' is a pooled odds ratio of 1.04 (95% CI 0.90 to 1.20) from nine observational studies that disagreed strongly (heterogeneity p < 0.001), so it is an average of conflicting results. The 3 to 6 split in beat 5 is direction only; not all nine results were significant.",
+  "Patel 2026 went online December 23, 2026 and is a retrospective cohort at one dental school with at least 1 year of radiographic follow-up. Success was a composite outcome. Try to get the full text before posting: the abstract does not give group sizes or spell out which single flaw had 56.8% and which had 64.5%. The art must never assign them.",
+  "'About 60 percent' covers the two single-flaw groups, 56.8% and 64.5%; the screen shows 57 to 65%. The authors conclude that a deficiency in either phase was independently associated with lower odds of success.",
+  "'Neither flaw was clearly worse' rests on P = .879 between the two single-flaw groups. The two raw rates are about 8 points apart, so that P value may be adjusted; check it in the full text. No significant difference is not proof of equality.",
+  "'Nobody randomizes patients to bad dentistry' means no trial that randomized teeth to good or poor root canals and restorations was found, and one would be hard to justify ethically.",
+  "'Every study here agrees' means the four named in the video. Both sound against the two mismatches: Ray and Trope 91% vs 68% and 44%; Tronstad 81% vs 71% and 56%; Gillen OR 2.73 and 2.81; Patel 81% vs 57% and 65%. Gillen pools the first two, so these are not four independent results, and the abstracts do not report a test for every pair. The Croatian survey in the caption is not one of the four: with an adequate root filling, lesions were equally common under good and poor restorations (12.2% each).",
+  "Newer film surveys (Persic Bukmir 2022, Hernández 2026) lean toward the root filling. That lean is in the caption and is not spoken as a verdict, because the 2011 meta-analysis and the 2026 cohort found no difference.",
+  "'Consider retreatment first' is a judgment, not a rule that every short filling must be redone. The patient data behind it (Johansson 2024) is a small subgroup of roots with cast posts and one event in the retreated group, and most poor fillings left alone (77%) did not develop a lesion."
+ ]
+}

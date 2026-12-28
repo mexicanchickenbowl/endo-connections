@@ -1,7 +1,7 @@
 {
  "question": "Is Enterococcus faecalis the cause of failed root canal treatment, or a hardy survivor that is often there and often not? What should a board candidate say today?",
- "bottom_line": "E. faecalis turns up more often in previously treated, infected canals than in untreated ones, and it is well equipped to survive there, but it has not been shown to be the cause of failure: it is missing from many failed teeth, and the two small studies designed to compare root-filled teeth with and without a lesion found no link to disease. Post-treatment apical periodontitis is best described as a mixed infection that varies from tooth to tooth, so the clinical aim is to lower the total bacterial load, not to target one species.",
- "tension": "The classic culture studies made E. faecalis the most common isolate in failed root canals, and lab work showed how it can tolerate high pH. That part holds up: two meta-analyses confirm it is found more often in previously treated infected canals than in untreated ones. The dispute is what that means. Compare root-filled teeth WITH a lesion to root-filled teeth WITHOUT one, and two PCR studies (2005, 2006) found no positive link with disease, while the 1998 culture study and a small 2023 culture pilot lean the other way. Sequencing adds a second dispute: the 2025 meta-analysis calls the genus a low-abundance member in most studies, yet in a minority of failed teeth E. faecalis dominates the canal. Viewers care because 'E. faecalis causes failure' is a reflex board answer, and it shapes how people choose irrigants and medicaments.",
+ "bottom_line": "E. faecalis turns up more often in previously treated, infected canals than in untreated ones, and it is well equipped to survive there, but it has not been shown to be the cause of failure: it is missing from many failed teeth, it is usually a small fraction of the community when it is present, and the two modern PCR studies designed to compare root-filled teeth with and without a lesion found no link to disease. Post-treatment apical periodontitis is best described as a mixed infection that varies from tooth to tooth, so the clinical aim is to lower the total bacterial load, not to target one species.",
+ "tension": "The classic culture studies made E. faecalis the most common isolate in failed root canals, and lab work showed how it can tolerate high pH. That part holds up: two meta-analyses confirm it is found more often in previously treated infected canals than in untreated ones. The dispute is what that means. Compare root-filled teeth WITH a lesion to root-filled teeth WITHOUT one, and two PCR studies (2005, 2006) found no positive link with disease, while the 1998 culture study and a small 2023 culture pilot lean the other way. Quantity is a second dispute: a 2012 qPCR study of 29 failed teeth found E. faecalis in 38% but as the main component of the community in only one tooth, with streptococci far more abundant, while two sequencing studies found it dominating the canal in a minority of failed teeth. A 2025 meta-analysis of sequencing studies calls the genus a low-abundance member in most studies; a small 2026 sequencing study reports the opposite. Viewers care because 'E. faecalis causes failure' is a reflex board answer, and it shapes how people choose irrigants and medicaments.",
  "claims": [
   {
    "id": "c1",
@@ -11,23 +11,23 @@
    "where": "Abstract, Results",
    "source": "s1",
    "population": "54 root-filled teeth with persisting periapical lesions, sampled at retreatment",
-   "caveat": "Every tooth had a lesion, so the study cannot say whether the species is linked to disease. Culture misses organisms that do not grow in the lab. The abstract gives no percentage for E. faecalis; the often-quoted 38% and 66% could not be confirmed without the full text, so do not use them.",
+   "caveat": "Every tooth had a lesion, so the study cannot say whether the species is linked to disease. Culture misses organisms that do not grow in the lab. The abstract gives no percentage for E. faecalis; the often-quoted 38% and 66% are not in it, so do not use them. Two numbers in the abstract ARE usable if needed: 'The overall success rate of re-treatment was 74%' and the finding that 'Infection at the time of root filling and size of the periapical lesion were factors that had a negative influence on the prognosis.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 9474621). Both quoted sentences are verbatim and in the Results section of the abstract. I could not obtain the full text (no PMC copy); a 2020 review attributes '38% of failing canals' to this paper, but since that figure is not in the source itself I left it out, as the researcher did."
   },
   {
    "id": "c2",
    "text": "In 100 root-filled teeth with apical periodontitis, enterococci were the most frequently isolated genus, recovered in 32 cases, usually with heavy growth.",
-   "number": "32 of 100 teeth",
+   "number": "32 cases of 100 teeth",
    "quote": "Enterococci were the most frequently isolated genera, showing 'heavy' or 'very heavy' growth in 25 out of 32 cases (78%).",
    "where": "Abstract",
    "source": "s2",
    "population": "100 root-filled teeth with radiographic apical periodontitis; 20 root-filled teeth without signs of periapical pathosis as comparison",
-   "caveat": "The 78% is the share of enterococcus-positive cases with heavy growth. It is NOT the prevalence, which is 32 of 100. This study leans toward 'villain': a later paper (s10, Discussion, secondary) reports its comparison as 'enterococci were recovered from 32% of teeth with radiographically verified apical periodontitis versus only 5% in teeth with no apical periodontitis'. The 5% rests on 20 teeth and is not in the abstract. Genus level, culture.",
+   "caveat": "The 78% is the share of enterococcus-positive cases with heavy growth. It is NOT the prevalence. The denominator for the 32 cases is not stated in the abstract: a later paper (s10, Discussion, secondary) reports the comparison as 'enterococci were recovered from 32% of teeth with radiographically verified apical periodontitis versus only 5% in teeth with no apical periodontitis', which makes 32 of 100. Note that only 68 of the 100 lesion teeth grew anything at all ('In the P group 117 strains of bacteria were recovered in 68 teeth'), so enterococci were in roughly half of the culture-positive teeth. The lesion-free comparison is thin by the abstract's own account: 'In 11 teeth of the T group no bacteria were recovered, whilst the remaining nine yielded 13 microbial strains. Eight of these grew very sparsely.' The 5% rests on those 20 teeth and is not in the abstract. Genus level, culture.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 9823122) and confirmed the quote verbatim. The '32 of 100' denominator is an inference, not abstract text; I confirmed the 32%-vs-5% framing by reading the Gaeta 2023 full text myself, where that sentence appears verbatim in the Discussion. Added the T-group sentences and the 68-teeth figure as verified context, and added the missing DOI (10.1046/j.1365-2591.1998.t01-1-00111.x) to s2."
   },
   {
    "id": "c3",
@@ -37,10 +37,10 @@
    "where": "Abstract, Results. The proton pump finding is in the same section: 'addition of a proton pump inhibitor resulted in a dramatic reduction of cell viability of E. faecalis in calcium hydroxide.'",
    "source": "s3",
    "population": "LAB STUDY. One strain (JH2-2) exposed to sublethal concentrations of calcium hydroxide",
-   "caveat": "Lab data on a single strain, not teeth or patients. It explains how the species could survive where the pH stays lower; it does not show that calcium hydroxide fails clinically, and it shows the organism is not resistant at the higher pH.",
+   "caveat": "Lab data on a single strain, not teeth or patients. It explains how the species could survive where the pH stays lower; it does not show that calcium hydroxide fails clinically, and it shows the organism is not resistant at the higher pH. The abstract also rules out one mechanism: 'Survival of E. faecalis in calcium hydroxide appears to be unrelated to stress induced protein synthesis, but a functioning proton pump is critical for survival of E. faecalis at high pH.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 11985673). Both quotes verbatim. Design is a laboratory study with one strain, exactly as the citation says."
   },
   {
    "id": "c4",
@@ -49,37 +49,37 @@
    "quote": "The difference was statistically significant (odds ratio = 7.247; 95% confidence interval, 4.039-13.002).",
    "where": "Abstract, Results",
    "source": "s4",
-   "population": "10 studies, 972 teeth, culture and PCR; persistent intraradicular infection vs untreated chronic periapical periodontitis",
-   "caveat": "The comparison is treated vs UNTREATED infected teeth, not failed vs successful treatment. It shows that the species is associated with previously treated canals, not that it caused the failure. The authors reported high heterogeneity among studies. Say 'odds', not 'seven times more likely'.",
+   "population": "Systematic review of 10 studies and 972 teeth; the pooled odds ratio comes from a SUBSET of those studies, not all 10",
+   "caveat": "Two limits the researcher's version understated. First, the pooled OR is not from all 10 studies: 'Meta-analysis was conducted with the help of Stata/SE 12.0 after excluding studies with uncertain forms of pulpal and periradicular lesions in their primary infection groups.' The abstract does not say how many studies or teeth survived that exclusion, so do not attach 972 teeth to the 7.2. Second, 'Descriptive statistics were applied first because of the high heterogeneity among studies.' The comparison is treated vs UNTREATED infected teeth, not failed vs successful treatment, so it shows association with previously treated canals, not that the species caused the failure. Say 'odds', not 'seven times more likely'.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 26015157). The OR and CI are verbatim. Corrected the population field: the researcher attached the 972 teeth to the pooled estimate, but the abstract says studies were excluded before the meta-analysis. PubMed indexes this as both Comparative Study and Systematic Review; the abstract states a meta-analysis was done, so the design field stands."
   },
   {
    "id": "c5",
    "text": "In 50 root-filled teeth, PCR found E. faecalis just as often without a lesion (81.5%) as with one (78%).",
    "number": "81.5% without vs 78% with a lesion",
    "quote": "Of 27 root-filled teeth with no periradicular lesions, E. faecalis was found in 22 cases (81.5%) by PCR and in five cases (18.5%) by culture. Of 23 root-filled teeth with periradicular lesions, E. faecalis was identified in 18 cases (78%) by PCR and in three cases (13%) by culture.",
-   "where": "Abstract. The next sentence gives the test result: 'no significant difference was observed when comparing the occurrence of E. faecalis in root-filled teeth with and without periradicular lesions (p > 0.05)'",
+   "where": "Abstract. The next sentence gives the test result: 'Regardless of the identification technique used, no significant difference was observed when comparing the occurrence of E. faecalis in root-filled teeth with and without periradicular lesions (p > 0.05)'",
    "source": "s5",
    "population": "50 root-filled teeth: 27 without and 23 with periradicular lesions",
-   "caveat": "Small and cross-sectional, so a real difference is not ruled out. PCR can detect DNA from dead cells and reports presence, not amount. The PCR prevalence here is far higher than in most other studies. The authors themselves said other factors need clarifying before the doubt 'turns into certainty'.",
+   "caveat": "Small and cross-sectional, so a real difference is not ruled out. PCR can detect DNA from dead cells and reports presence, not amount. The PCR prevalence here (80% overall) is far higher than in most other studies, including the same group's later work. The authors themselves hedged: 'Although these findings apparently put into question the status of E. faecalis as the main species causing endodontic treatment failure, other related factors still need to be clarified before this assumption turns into certainty.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 16861069). Quotes verbatim; arithmetic checks (22/27 = 81.5%, 18/23 = 78.3%). Added the missing 'Regardless of the identification technique used' opening to the test-result quote and the authors' own hedge verbatim."
   },
   {
    "id": "c6",
    "text": "In 58 previously treated teeth, bacteria overall were linked to having a lesion, but enterococci were not: they were linked to a normal periapex.",
    "number": "12% enterococci; 58 teeth",
    "quote": "Using logistic regression, a statistically significant relationship was found between teeth with normal periapex and the presence of Enterococcus spp. (p = 0.023). This study revealed that bacteria are significantly associated with endodontic treatment failure but enterococci are not associated with disease.",
-   "where": "Abstract. Prevalence and the bacteria result are in the preceding sentences: 'the overall prevalence of bacteria was 90% and Enterococcus spp. was 12%' and a significant relationship between a lesion and bacteria (p = 0.032)",
+   "where": "Abstract. Prevalence and the bacteria result are in the preceding sentences: 'The results showed that the overall prevalence of bacteria was 90% and Enterococcus spp. was 12%' and 'chi analysis revealed a statistically significant relationship between the presence of a lesion and the presence of bacteria, as detected by the universal primers (p = 0.032)'",
    "source": "s6",
    "population": "58 teeth with root canal therapy more than 1 year earlier that needed retreatment, with or without a periradicular lesion; PCR",
-   "caveat": "At 12% of 58 teeth, only a handful were positive, so the link to a normal periapex is fragile and should not be presented as protective. Genus level. All teeth needed retreatment for some reason, so the lesion-free group is not a group of proven successes.",
+   "caveat": "At 12% of 58 teeth, only about seven were positive, so the link to a normal periapex is fragile and should not be presented as protective. Genus level. All teeth needed retreatment for some reason, so the lesion-free group is not a group of proven successes. The abstract does not report the split of those positives between the lesion and no-lesion groups.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 16306816). All three quotes verbatim. 12% of 58 is 6.96, so 'only a handful' is right; I made it explicit. The abstract gives no per-group counts, which I added to the caveat."
   },
   {
    "id": "c7",
@@ -88,11 +88,11 @@
    "quote": "The presence of Enterococcus faecalis in root canals significantly increased the odds of periapical lesion (OR=11.03; 95% CI [1.273, 95.704]; p<0.05).",
    "where": "Results, text before Table 3; also in the Abstract",
    "source": "s10",
-   "population": "67 teeth in five groups: healthy vital, healthy treated, irreversible pulpitis, necrosis and post-treatment apical periodontitis; culture",
-   "caveat": "Not a comparison of root-filled teeth only: vital teeth and teeth with pulpitis are in the model. Only 11 canals were positive. The paper's numbers do not fully agree: text says 16.6% of healthy treated teeth were positive, while Table 2 shows 2 of 9, yet it also lists 0 of 18 positive among lesion-free teeth. The 49 teeth counted as having a lesion equal every tooth scored PAI 1 or higher (our reading), and PAI 1 is usually read as normal. Use only to say that the question is not closed.",
+   "population": "67 teeth in five groups: healthy vital (7), healthy treated without lesion (9), irreversible pulpitis (13), necrosis (18) and post-treatment apical periodontitis (20); culture",
+   "caveat": "Not a comparison of root-filled teeth only: vital teeth and teeth with pulpitis are in the model. Only 11 of 67 canals were positive. The 11.03 is the ADJUSTED estimate from n=57 (adjusted for tooth position, restoration type and whether the restoration was proper), not the whole sample; the crude estimate is given as 9.3 with a garbled confidence interval printed as lower 77.6 and upper 12.4. The paper's own numbers disagree elsewhere: the text says the highest frequency was 'PTAP group (30%), followed by N (22.2%) and HTT (16.6%)', but Table 2 shows 2 of 9 healthy treated teeth (22%) and 3 of 18 necrotic (17%), so those two percentages appear swapped. 'Lesion present' means every tooth scored PAI 1 or higher (49 of 67, confirmed by summing Table 1: 16+7+20+4+2), and PAI 1 is usually read as normal. Use only to say that the question is not closed.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read the PMC full text myself (PMC10118032). Quote verbatim. Three corrections to the researcher's version: the 11.03 is the adjusted model at n=57 (Table 3), the crude OR is 9.3 with an impossible CI, and the text-vs-table percentage conflict is a swap of the N and HTT values rather than a contradiction with '2 of 9'. I verified the PAI reading by summing Table 1 rather than leaving it as 'our reading'; Table 2 confirms 0 of 18 lesion-free teeth were positive while 2 of 9 nominally healthy treated teeth were, which only reconciles if those two scored PAI 1."
   },
   {
    "id": "c8",
@@ -102,10 +102,10 @@
    "where": "Abstract, Results",
    "source": "s7",
    "population": "28 sequencing studies, 16 in the meta-analysis; secondary (SRCI), persistent (PRCI) and primary (PrRCI) root canal infections",
-   "caveat": "Genus level, not E. faecalis specifically. The comparison group is untreated infected teeth, not successful root-filled teeth. It follows that the genus was NOT detected in roughly 60% of secondary infections (pooled 95% CI for detection 23.5% to 56.5%). Sampling method changed detection a lot within primary infections. Full text not accessible (publisher returned 403).",
+   "caveat": "Genus level, not E. faecalis specifically. The comparison group is untreated infected teeth, not successful root-filled teeth. It follows that the genus was NOT detected in roughly 60% of secondary infections (pooled 95% CI for detection 23.5% to 56.5%), and the persistent-infection estimate is useless on its own (95% CI 0 to 97.6%). Sampling method changed detection a lot within primary infections: 'the cryogenic pulverization (CP) method yielded a significantly higher detection rate (0.768; 95% CI: 0.642-0.894) than the paper points/hand or rotary instruments (PP) method (0.113; 95% CI: 0.045-0.180)'. Full text not accessible (publisher returned 403 on both attempts).",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 40491192). Quotes verbatim. Risk of bias was assessed with the JBI Prevalence Critical Appraisal Checklist, and the review is registered (PROSPERO CRD42024609984); the abstract reports no GRADE rating. I added the uselessly wide PRCI interval and the verbatim sampling-method figures. Publisher full text still blocked."
   },
   {
    "id": "c9",
@@ -115,10 +115,10 @@
    "where": "Abstract, Results. Conclusion: 'Enterococcus seems not to be a predominant genus in most studies based on its relatively low abundance.'",
    "source": "s7",
    "population": "Sequencing studies that reported relative abundance",
-   "caveat": "These appear to be study-level figures, so they hide single teeth where the genus dominates (see c10, c11). The authors say abundance data 'remain insufficient'. Others read similar data differently: a 2025 narrative review (s12) calls the pattern 'inconsistently detected yet dominant when present'. Relative abundance is a share of DNA reads, not a count of living cells.",
+   "caveat": "These are study-level ranges, so they hide single teeth where the genus dominates (see c10, c11) and single studies that fall outside the range (see c14). The authors say the abundance data 'remain insufficient in literatures'. Others read similar data differently: a 2025 narrative review (s12) calls the pattern 'inconsistently detected yet dominant when present'. Relative abundance is a share of DNA reads, not a count of living cells.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 40491192); both quotes verbatim. I checked the s12 phrase in the PMC full text myself: 'This identification pattern, i.e., inconsistently detected yet dominant when present (Table 1), was effectively exemplified in one hierarchical cluster analysis of taxa found in post-treatment infections.' Changed 'These appear to be study-level figures' to a statement, since s12's Table 1 shows the same per-study extraction, and cross-linked the conflicting 2026 study (c14)."
   },
   {
    "id": "c10",
@@ -128,23 +128,23 @@
    "where": "Abstract, Results. Denominator from Methods: 'Root apices were obtained from 36 root canal-treated teeth subjected to periradicular surgery.'",
    "source": "s8",
    "population": "36 root canal-treated teeth with post-treatment apical periodontitis treated by periradicular surgery; ground apices, quantitative PCR",
-   "caveat": "No lesion-free comparison group. Apical segment only. In the same samples Actinobacteria occurred in 35 and streptococci in 33, usually dominant. An earlier 2016 sequencing study from the same group found Enterococcus in 4 of 10 apices at low abundance (PMID 27689802), so dominance when present is not universal.",
+   "caveat": "No lesion-free comparison group. Apical segment only. In the same samples 'Actinobacteria and streptococci occurred in 35 and 33 specimens, respectively, and were usually dominant in the community', so the dominant organisms here were not E. faecalis. An earlier 2016 sequencing study from the same group found 'Enterococcus was found in 4 cases, always in relatively low abundance' among 10 apices (PMID 27689802), so dominance when present is not universal even within this group's own work.",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 32525058); both quotes verbatim, denominator confirmed in the abstract Methods. I also re-read the 2016 PLoS One abstract (PMID 27689802) and confirmed the 4-of-10 low-abundance sentence verbatim, including the denominator ('Apical root specimens obtained during periradicular surgery of ten adequately treated teeth')."
   },
   {
    "id": "c11",
    "text": "A 2018 sequencing study found that in 7 of 22 failed root-filled teeth, E. faecalis made up between 17% and 99.9% of the canal community, while others were dominated by different bacteria.",
    "number": "7 of 22; 17% to 99.9%",
-   "quote": "One of them consisted of seven SAP samples (Figure 1A) with low bacterial diversity, containing relatively high levels (17–99.9%) of E. faecalis OTU6.",
+   "quote": "One of them consisted of seven SAP samples (Figure 1A) with low bacterial diversity, containing relatively high levels (17-99.9%) of E. faecalis OTU6.",
    "where": "Results, 'Microbiota Profiles in Relation to Primary and Secondary Infections'. Denominator from Results: 'The remaining 43 dental roots (of which 21 were associated with PAP and 22 with SAP)'",
    "source": "s9",
    "population": "Extracted teeth with apical periodontitis: 22 with previous root canal treatment (SAP), 21 without (PAP); apical 5 mm sampled, 16S sequencing",
-   "caveat": "Extracted teeth are a selected group. No lesion-free root-filled controls. E. faecalis was the most abundant taxon overall in the treated teeth, so this study does not support 'always a minor player'. The authors still wrote that it 'was not detected in all SAP samples, challenging the role of this species as a main SAP pathogen'.",
+   "caveat": "Extracted teeth are a selected group, and all had a lesion (PAI 3 or higher), so there are no lesion-free root-filled controls. 'In SAP samples, E. faecalis OTU6 was the most abundant OTU detected, with proportions significantly higher than those in PAP', so this study does not support 'always a minor player'. A 2025 review that re-extracted this paper's data reports detection in 11 of 22 SAP samples (s12, Table 1), i.e. the other 4 positives were at lower levels. The authors still wrote that E. faecalis 'was not detected in all SAP samples, challenging the role of this species as a main SAP pathogen'.",
    "level": "fulltext",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Read the PMC full text myself (PMC6189451). Quote, denominator and the authors' caveat are all verbatim. Added two verified details: inclusion required PAI 3 or higher ('Only teeth presenting with periapical lesions visible on intraoral radiographs were included in this study (PAI score >= 3)'), and s12's Table 1 gives prevalence '>50%' with mean abundance 18.9% for this study and states '11/22 samples displayed E. faecalis', which reconciles with the 7 high-level cases."
   },
   {
    "id": "c12",
@@ -154,10 +154,36 @@
    "where": "Abstract, Results. S3 is the sample taken after calcium hydroxide medication.",
    "source": "s11",
    "population": "Root-filled teeth with apical periodontitis undergoing retreatment; 52 randomized, 45 seen at 1 year, 33 at 4 years",
-   "caveat": "The test measured TOTAL bacteria, not E. faecalis. Teeth were not randomized to bacteria-free or not, so this is an association within a trial. The randomized comparison, 1% sodium hypochlorite vs 2% chlorhexidine, showed no difference in healing (65% vs 64% at 1 year; 81% vs 82% at the later visit). Small numbers with heavy loss by 4 years; the abstract does not say which visit the 79% and 45% refer to.",
+   "caveat": "The test measured TOTAL bacteria, not E. faecalis. Teeth were not randomized to bacteria-free or not, so this is an association within a trial. The randomized comparison, 1% sodium hypochlorite vs 2% chlorhexidine, showed no difference in healing (65% vs 64% at 1 year; 81% vs 82% at 4 years). Small numbers with heavy loss by 4 years, and the abstract does not say which visit the 79% and 45% refer to. The abstract adds a dose-type observation worth knowing: 'All S3-positive canals containing <3.12 x 10^3 bacterial cell counts healed.'",
    "level": "abstract",
-   "verified": null,
-   "verifier_note": ""
+   "verified": true,
+   "verifier_note": "Re-read the PubMed abstract (PMID 31300248). Quote verbatim, sample sizes confirmed ('Forty-five (NaOCl, n = 20; CHX, n = 25) and 33 teeth (NaOCl, n = 16; CHX, n = 17) were available at the 1- and 4-year follow-up'). The 81% and 82% are explicitly 'at the later follow-up', i.e. 4 years, so I stated that. Added the verbatim low-count sentence, which supports the 'lower the load' framing better than any single species claim."
+  },
+  {
+   "id": "c13",
+   "text": "A 2012 qPCR study of 29 failed root-filled teeth found E. faecalis in 38%, but it was the main part of the bacterial community in only one tooth; streptococci made up most of the bacteria.",
+   "number": "38% of teeth; main component in 1",
+   "quote": "E. faecalis was detected by qPCR in 11/29 (38%) cases, with a mean number of cells of 1.28 x 10^3. In the samples positive for E. faecalis, this species comprised from 0.3% to 91% of total bacterial counts (median, 1.1%; mean, 9.76%).",
+   "where": "Full text, text under Table 2. The dominance figure is in the next paragraph: 'In the qPCR experiment, which is more sensitive than the checkerboard, E. faecalis was detected at a higher frequency, but in terms of proportion, in only one case was it the main component of the community.'",
+   "source": "s13",
+   "population": "42 asymptomatic root canal-treated teeth with radiographic apical periodontitis, treated more than 2 years earlier; 29 samples analyzed by quantitative PCR",
+   "caveat": "All teeth had a lesion, so there is no lesion-free comparison. Paper point sampling of the canal, which under-samples the apex (see c8 and the sampling effect in c8's caveat). The contrast with the same 29 teeth is the point: streptococci were in 12 of 29 (41%) and 'comprised from 9% to 99% of the total bacterial counts (median, 75.5%; mean, 65.78%)'. Do not report the mean of 9.76% without the median of 1.1%, because one tooth at 91% drags the mean up. The authors' own reading: 'Our findings are in line with recent studies that have questioned the status of E. faecalis as the main pathogen in posttreatment apical periodontitis.'",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED BY VERIFIER. This is the strongest quantitative counter-evidence the file was missing, and it is open access. I read the PMC full text myself (PMC3347098) and confirmed every quote verbatim, including the inclusion criteria ('All the root canal-treated teeth were asymptomatic, showed radiographic evidence of apical periodontitis, and had had endodontic therapy completed more than 2 years earlier') and the checkerboard result ('only 5 of the 42 cases were positive for E. faecalis, and in none of these was this species the most dominant taxon'). It also independently reproduces the 38% prevalence figure that could not be confirmed in s1."
+  },
+  {
+   "id": "c14",
+   "text": "Newest counter-evidence: a 2026 sequencing study of 45 molars reported E. faecalis at a mean 38.5% of the community in treated teeth with persisting lesions versus 2.1% in untreated ones.",
+   "number": "38.5% vs 2.1%",
+   "quote": "Persistent cases showed enrichment of Gram-positive taxa, particularly Enterococcus faecalis (38.5% vs. 2.1%; Log2 fold change +4.2, FDR < 0.001)",
+   "where": "Abstract, Results. Supplementary Table 1 labels these 'Mean RA (%)', i.e. mean relative abundance, not prevalence.",
+   "source": "s14",
+   "population": "45 mandibular molars with PAI 2 to 4: 30 previously treated more than 1 year earlier (refractory), 15 untreated (primary); paper points, 16S V3-V4 sequencing",
+   "caveat": "Treat this as a single discordant study, not as a correction of c9. A mean relative abundance of 38.5% is far above the 0.01% to 18.88% range the 2025 meta-analysis found across studies (c9) and above every study in the 2025 review's table (s12). Single centre, cross-sectional, no lesion-free comparison group, and the authors name their own confounders: 'coronal leakage (26.7%) and sinus tracts (20%), observed exclusively in the RAP group, may have facilitated secondary microbial ingress and represent important structural confounders'. Paper point sampling 'primarily captured planktonic and luminal bacteria'. No prevalence (how many of the 30 teeth were positive) is reported, so this cannot be compared with c8 or c13 directly. Do not state the 38.5% as a prevalence or as the share of failed teeth.",
+   "level": "fulltext",
+   "verified": true,
+   "verifier_note": "ADDED BY VERIFIER as the newest evidence that cuts against c9, which the standard requires us to look for. I read the PMC full text myself (PMC13285878); the abstract quote and the Supplementary Table 1 values (RAP 38.5, PAP 2.1, Log2FC 4.2, FDR <0.001, 95% CI 3.1 to 5.3) are verbatim, as is the limitations passage. I am flagging it rather than promoting it: the value is an outlier against the pooled data, the paper confuses 'RCT' in a table abbreviation list, and E. faecalis at 38.5% mean abundance alongside Olsenella uli at 10.2% is hard to reconcile with the reduced-diversity profile reported. Usable to say the dispute is live in 2026; not usable as a number in the script."
   }
  ],
  "sources": [
@@ -180,7 +206,7 @@
    "n": "120 teeth (100 with, 20 without apical periodontitis)",
    "followup": "None (cross-sectional)",
    "pmid": "9823122",
-   "doi": "",
+   "doi": "10.1046/j.1365-2591.1998.t01-1-00111.x",
    "url": "https://pubmed.ncbi.nlm.nih.gov/9823122/"
   },
   {
@@ -198,8 +224,8 @@
    "id": "s4",
    "short": "Zhang 2015, J Endod",
    "full": "Zhang C, Du J, Peng Z. Correlation between Enterococcus faecalis and Persistent Intraradicular Infection Compared with Primary Intraradicular Infection: A Systematic Review. J Endod 2015;41(8):1207-13",
-   "design": "Systematic review with meta-analysis of prevalence studies (culture and PCR)",
-   "n": "10 studies, 972 teeth",
+   "design": "Systematic review with meta-analysis of prevalence studies (culture and PCR); pooled OR from a subset after exclusions",
+   "n": "10 studies, 972 teeth in the review",
    "followup": "None (cross-sectional studies)",
    "pmid": "26015157",
    "doi": "10.1016/j.joen.2015.04.008",
@@ -231,7 +257,7 @@
    "id": "s7",
    "short": "Liu 2025, Int Endod J",
    "full": "Liu RZ, Bai LA, Luo Y, Liu P, Hua F, Fan W, Fan B. The presence of Enterococcus in root canal infections based on next-generation sequencing: A systematic review and meta-analysis. Int Endod J 2025;58(9):1331-1353",
-   "design": "Systematic review and meta-analysis of sequencing studies, PROSPERO CRD42024609984",
+   "design": "Systematic review and meta-analysis of sequencing studies, PROSPERO CRD42024609984, JBI prevalence appraisal",
    "n": "28 studies, 16 in the meta-analysis",
    "followup": "None (cross-sectional studies; search to 24 October 2024)",
    "pmid": "40491192",
@@ -286,23 +312,58 @@
    "id": "s12",
    "short": "Parga 2025, NPJ Biofilms Microbiomes",
    "full": "Parga A, Mattu J, Belibasakis GN, Kline KA, Leprince JG, Manoil D. A polymicrobial perspective into the ecological role of Enterococcus faecalis in dental root canal infections. NPJ Biofilms Microbiomes 2025;11(1):83",
-   "design": "Narrative review of omics studies (context only, quoted in the c9 caveat; shares an author with s9)",
+   "design": "Narrative review of omics studies (context only, quoted in the c9 and c11 caveats; shares an author with s9)",
    "n": "Not applicable",
    "followup": "Not applicable",
    "pmid": "40404644",
    "doi": "10.1038/s41522-025-00722-w",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12098920/"
+  },
+  {
+   "id": "s13",
+   "short": "Rôças 2012, J Clin Microbiol",
+   "full": "Rôças IN, Siqueira JF Jr. Characterization of microbiota of root canal-treated teeth with posttreatment disease. J Clin Microbiol 2012;50(5):1721-4",
+   "design": "Cross-sectional molecular study: checkerboard DNA-DNA hybridization plus quantitative real-time PCR",
+   "n": "42 teeth sampled, 29 analyzed by qPCR",
+   "followup": "None (cross-sectional)",
+   "pmid": "22403423",
+   "doi": "10.1128/JCM.00531-12",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3347098/"
+  },
+  {
+   "id": "s14",
+   "short": "Shivanand 2026, J Conserv Dent Endod",
+   "full": "Shivanand S, Tiwari RVC, Joon R, Mustafa M, Shetty SK, Bennadi D. Microbial dynamics in primary and refractory apical periodontitis: Next-generation 16S rRNA sequencing reveals selective shifts and reduced diversity. J Conserv Dent Endod 2026;29(6):667-671",
+   "design": "Cross-sectional comparative study, 16S rRNA V3-V4 sequencing, DESeq2 differential abundance (single centre, India)",
+   "n": "45 mandibular molars (30 refractory, 15 primary)",
+   "followup": "None (cross-sectional)",
+   "pmid": "42339027",
+   "doi": "10.4103/JCDE.JCDE_247_26",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13285878/"
+  },
+  {
+   "id": "s15",
+   "short": "de Lima 2026, Aust Endod J",
+   "full": "de Lima IG, Facury AGL. Enterococcus faecalis and Endodontic Treatment Failure: A Qualitative Systematic Review of Its Role and Elimination Strategies. Aust Endod J 2026;52(2):585-605",
+   "design": "Qualitative systematic review, PROSPERO CRD420251022741, 76 studies 1997 to 2025 (context only, quoted in limits)",
+   "n": "76 studies",
+   "followup": "Not applicable",
+   "pmid": "41837388",
+   "doi": "10.1111/aej.70072",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436183/"
   }
  ],
  "limits": [
   "Almost all of this evidence is a single sample at one point in time, taken after treatment has already failed. It can show association, not cause, and it cannot tell whether E. faecalis got in before, during or after treatment.",
-  "The comparison that matters most, root-filled teeth with a lesion vs without one, rests on small studies (50 and 58 teeth by PCR, plus 20 lesion-free teeth in the 1998 culture study). We did not find a large modern sequencing study that makes this comparison.",
-  "Lesion-free root-filled teeth in these studies were not proven successes. In the 2005 study they needed retreatment for some reason, and a radiograph can miss a lesion.",
-  "Detection depends heavily on method. In the same 50 teeth, PCR found E. faecalis in 80% and culture in 16% (s5). DNA methods can pick up dead cells; culture misses organisms that do not grow.",
+  "The comparison that matters most, root-filled teeth with a lesion vs without one, rests on small studies (50 and 58 teeth by PCR, plus 20 lesion-free teeth in the 1998 culture study). We searched again in December 2026 and still found no large modern sequencing study that makes this comparison; the 2025 and 2026 systematic reviews do not report one either.",
+  "Lesion-free root-filled teeth in these studies were not proven successes. In the 2005 study they needed retreatment for some reason, in the 2023 pilot the lesion-free group was defined as PAI 0 while PAI 1 counted as diseased, and a radiograph can miss a lesion.",
+  "Detection depends heavily on method, and the newest systematic review says so plainly: 'Reported E. faecalis prevalence ranged from approximately 4%-78%, depending on detection methods and sampling strategies' (s15, Abstract). In the same 50 teeth, PCR found E. faecalis in 80% and culture in 16% (s5). DNA methods can pick up dead cells; culture misses organisms that do not grow.",
+  "Sampling site matters as much as sampling method. Paper points sample the canal lumen; grinding the apex finds more (s7 reports 76.8% vs 11.3% detection in primary infections by method), so prevalence figures from different studies are not interchangeable.",
   "Many sequencing studies report the genus Enterococcus, not the species E. faecalis.",
-  "We did not come across a trial testing whether treatment aimed specifically at E. faecalis heals more teeth than good general disinfection, but we did not run a dedicated search for one.",
-  "Certainty is low by our own plain reading: consistent for 'more common in previously treated than untreated infected teeth', weak and conflicting for any link with having a lesion. We did not find a formal GRADE rating in the abstracts we read.",
-  "Nine of the twelve sources were read as abstracts only (s1 to s8 and s11). Full text was read for s9, s10 and s12."
+  "We found no trial testing whether treatment aimed specifically at E. faecalis heals more teeth than good general disinfection. A dedicated search for randomized trials with healing outcomes returned nothing on that question, and the 2026 systematic review of 76 studies reports elimination strategies by microbiological endpoints, not healing.",
+  "Certainty is low by our own plain reading: consistent for 'more common in previously treated than untreated infected teeth', weak and conflicting for any link with having a lesion, and conflicting for how much of the community it makes up. Neither 2025/2026 review reports a GRADE rating; s7 used the JBI prevalence checklist and s15 made no formal certainty assessment. We read only the abstract of the 2023 ESE S3-level clinical practice guideline (PMID 37772327) and cannot say what, if anything, it says about single species.",
+  "Ten of the fifteen sources were read as abstracts only (s1 to s8, s11 and the 2016 study quoted in c10's caveat). Full text was read for s9, s10, s12, s13, s14 and s15. The s7 publisher page returned 403 on both attempts.",
+  "This file carries more sources than the house standard asks for because the question turns on four separate comparisons. The five that carry the video are s1 or s2 for the classic claim, s4 or s7 for the treated-vs-untreated association, s5 and s6 for the lesion-vs-no-lesion comparison, and s13 for how much of the community it actually is."
  ],
  "do_not_say": [
   "E. faecalis causes root canal failure, or is the main cause of failure.",
@@ -311,11 +372,13 @@
   "E. faecalis is just as common in healthy teeth. The comparison is root-filled teeth without a visible lesion, and only two small PCR studies support it.",
   "Calcium hydroxide does not work on E. faecalis. In the lab study it was not resistant at pH 11.5.",
   "78% of failed teeth in Molander 1998 had enterococci. That figure is heavy growth among the 32 positive cases.",
-  "Sundqvist 1998 found E. faecalis in 38% of teeth or healing in 66% of those cases. We could not confirm either number.",
+  "Sundqvist 1998 found E. faecalis in 38% of teeth or healing in 66% of those cases. Neither number is in the paper's abstract. The 38% figure CAN be said of Rôças 2012, which found it by qPCR in 11 of 29 failed teeth.",
   "E. faecalis protects against lesions (from the 2005 link with a normal periapex).",
-  "E. faecalis is seven times more likely to cause failure. The odds ratio compares treated with untreated infected teeth.",
+  "E. faecalis is seven times more likely to cause failure. The odds ratio compares treated with untreated infected teeth, and comes from a subset of the ten studies.",
   "You need chlorhexidine to beat E. faecalis. The retreatment trial found no healing difference from 1% sodium hypochlorite.",
   "The 79% vs 45% healing result is about E. faecalis. It is about total bacteria.",
-  "Sequencing proves that the bacteria it finds are alive or are causing disease."
+  "Sequencing proves that the bacteria it finds are alive or are causing disease.",
+  "E. faecalis made up 38.5% of the bacteria in failed teeth. That is the mean relative abundance in one small 2026 study and is far above every pooled estimate; the better-supported figure is a median of about 1% of total bacterial counts (Rôças 2012).",
+  "When E. faecalis is there, it takes over the canal. In 29 failed teeth it was the main component in one."
  ]
 }

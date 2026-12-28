@@ -1,0 +1,159 @@
+{
+ "slug": "29-cyst-or-granuloma",
+ "title": "Cyst or granuloma: can the X-ray tell you?",
+ "cover_headline": "Cyst or granuloma?",
+ "cover_visual": "A navy film card with one pale root coming down to a large round lesion that has a thick white rim. The lesion's dark cover is swung half open on its left edge like a locket, with a clear shadow, and the page behind it is solid red tissue. No gold ring, no numbers. At thumbnail size it should read as a dark circle with a white border being opened to see what's inside.",
+ "hero": "The round book. A periapical lesion built as a stack of round paper slices with a near-black cover and a white rim. The cover is what imaging shows; the pages are what the microscope shows, and the stack of slices is the serial sectioning itself. There are only two kinds of page: solid red tissue means not a cyst, and a gold ring around a dark hollow means cyst (the gold is the epithelial lining). RULE for the whole video: a gold ring is only ever the lining of a cyst, a white rim is only ever the border on the film, and a cover opens only when the study had histology. BUILD: cover = one night-colored circle plus a cream ring 22 px wide; pages = 4 or 5 circles stacked with 6 px offsets; the cover hinges on its left edge (scale x from 1 to -1, or fold). Across the video the cover opens on the wrong answer, multiplies into 10 with 3 gold rings, swells and bursts into 33 with 22 solid red, sorts into a block of 35 where CBCT and a one-word stamp score the same 23, opens as the two cyst types on a beam that levels, then stays shut on a 100-disc grid while 73 shrink and 9 close, refuses to open for the magnifier, shrinks when its canal is filled, and is finally opened by the scalpel, the one tool that gets tissue under the glass.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "A white border doesn't make it a cyst.",
+   "tts": "A white border doesn't make it a cyst.",
+   "headline": "Cyst or granuloma?",
+   "visual": "At t=0 the film is already on stage and settling: a navy radiograph card (x 90 to 990, y 620 to 1310) with one pale root coming down from its top edge to a tip at (540, 850), an empty dark canal line inside it. Hanging at the tip is the round book, 400 px across, centered at (540, 1070): a near-black cover with a thick white rim. On 'white border' a glint of light runs once around the white rim. On 'doesn't' the cover lifts off the film, hinged at its left edge like a locket, and throws a shadow. By 'cyst' it is wide open and the page inside is solid red tissue, edge to edge, with no gold ring and no hole. The white rim stays in place around the red page, so border and contents are seen together. Subline under the headline: Can the X-ray tell?",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2006, Oral Surg Oral Med Oral Pathol",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "A 2006 study put ten lesions like that under the microscope. Only three were cysts.",
+   "tts": "A two thousand six study put ten lesions like that under the microscope. Only three were cysts.",
+   "headline": "The border misled",
+   "visual": "The open book claps shut, shrinks and becomes the first of ten. On 'ten' nine more drop in, two rows of five (x 140, 340, 540, 740, 940; y 730 and 940), each 165 px across, all with the same dark cover and white rim, so they cannot be told apart. On 'microscope' a paper magnifier sweeps from left to right along both rows and every cover it passes flips open. On 'only three' exactly 3 pages show a gold ring around a dark hole and those 3 step forward; the other 7 are solid red and stay back. Scatter the 3 (second and fifth in the top row, third in the bottom row). The big 3 of 10 lands below the rows near y 1200.",
+   "number": "3 of 10",
+   "number_label": "bordered lesions were cysts",
+   "source": "Ricucci 2006, Oral Surg Oral Med Oral Pathol",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "Cysts run larger, but most big lesions in one surgical series were granulomas.",
+   "tts": "Cysts run larger, but most big lesions in one surgical series were granulomas.",
+   "headline": "Bigger isn't proof",
+   "visual": "Nine books slide off. The one left closes and stands against a cream paper ruler. On 'larger' it swells from 150 to 400 px across, pushing past the ruler's mark, and a gold ring flickers for a moment through the closed cover, like a guess. On 'most big lesions' the book bursts into exactly 33 equal closed discs in three rows of eleven (x 120 to 960, spacing 84; y 760, 850, 940). On 'granulomas' a flip runs down the rows: the top two rows, 22 discs, open to solid red, and the bottom row, 11 discs, opens to gold rings. Two full rows against one makes the share readable without counting. The big 22 of 33 lands below near y 1190.",
+   "number": "22 of 33",
+   "number_label": "lesions 1 cm or more: granulomas",
+   "source": "Banomyong 2023, Eur J Dent",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In a 2021 study of mostly cysts, CBCT got 23 of 35 right. Calling them all cysts would've tied.",
+   "tts": "In a twenty twenty-one study of mostly cysts, C B C T got twenty-three of thirty-five right. Calling them all cysts would've tied.",
+   "headline": "What CBCT got right",
+   "visual": "The discs sort into one block of exactly 35 on the left, 5 wide and 7 high (x 130 to 450, y 690 to 1130). This block is the histology. On 'mostly cysts' its pages show: the bottom 23, four full rows and three more, are gold rings, and the 12 above them are solid red. On 'CBCT' a block of 35 pale empty slots, same size and same height, unfolds on the right (x 630 to 950) and a blue paper scanner ring drops over it like a hoop. As it passes, 23 slots fill with cream discs from the bottom up, to exactly the level of the gold rings. The big 23 of 35 lands under the right block near y 1230. On 'Calling them all' a paper stamp with a gold ring on its face thumps down on the left block, and each of the 23 gold rings gets a cream disc behind it while the 12 red ones stay bare. On 'tied' a cream strip drops flat across the tops of both 23s. The right block counts correct answers only (21 cysts and 2 granulomas), so do not line up or link single lesions between the blocks.",
+   "number": "23 of 35",
+   "number_label": "matched histology",
+   "source": "Das 2021, J Conserv Dent",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "Some cysts open into the canal. A 1998 review argued sealed ones are less likely to heal without surgery.",
+   "tts": "Some cysts open into the canal. A nineteen ninety-eight review argued sealed ones are less likely to heal without surgery.",
+   "headline": "Pocket or true cyst?",
+   "visual": "The two blocks fold away and two root tips come down side by side, tips at (290, 850) and (790, 850), each with an open page about 380 px across below it. Both pages show a gold ring around a dark hollow in red tissue. Left, the pocket cyst: the ring has a gap at the top and its two gold ends join the root on either side of the canal opening, so the dark canal and the dark hollow are one continuous space. A small pale ribbon slides down the canal and out into the hollow on 'open'. Right, the true cyst: a complete ring sitting a little below the root tip with red tissue between them. On 'sealed' the last piece of that ring clicks shut and the ribbon in the right canal stops at the root tip. On 'surgery' a paper scalpel slides in from the right edge and stops short, pointing at the sealed one. The headline reads left to right in the same order as the pictures.",
+   "number": null,
+   "number_label": null,
+   "source": "Nair 1998, Int Endod J (expert opinion)",
+   "claims": [
+    "c8"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "But a 2020 study found bacteria in both kinds and no significant differences. It didn't compare healing.",
+   "tts": "But a twenty twenty study found bacteria in both kinds and no significant differences. It didn't compare healing.",
+   "headline": "Bacteria in both",
+   "visual": "Same two pictures, no cut. On 'bacteria' small paper microbes pop up inside both root canals, the same number on each side. Keep them in the canals, because that is where nearly every specimen had them; fewer than half had bacteria inside the cyst itself. On 'both kinds' a long cream beam drops in at y 640, pivoted at (540, 640), and the two root-and-cyst pictures hang from its ends, rocking. On 'no significant differences' the beam settles dead level. The gap in the left ring and the closed ring on the right both stay visible, because the two types are still different shapes. The scalpel on the right backs away from the sealed cyst, but on 'healing' it stops with its tip still showing at the right edge: this study didn't settle that question.",
+   "number": null,
+   "number_label": null,
+   "source": "Ricucci 2020, J Endod (23 cysts)",
+   "claims": [
+    "c9"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Two years after root canal treatment, 82% of large cyst-like lesions in one cohort had shrunk or resolved.",
+   "tts": "Two years after root canal treatment, eighty-two percent of large cyst-like lesions in one cohort had shrunk or resolved.",
+   "headline": "Most got smaller",
+   "visual": "The scalpel slides out and both pages close and merge into the opening picture: one root on the navy film with a large closed book at its tip. From here the covers stay shut, because this study had no histology. On 'root canal' orange gutta-percha fills the canal from the tip up. On '82%' the camera pulls back and the lesion becomes one of a 10 by 10 grid of closed dark discs on the left two thirds of the stage. On 'shrunk' exactly 73 discs draw in to about 63% of their width, each leaving a pale ring of new bone where its edge used to be. On 'resolved' 9 more close completely to pale bone. The other 18 stay full size. The big 82% lands at the right.",
+   "number": "82%",
+   "number_label": "73% shrank, 9% resolved",
+   "source": "Saini 2023, Int Endod J",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "None were biopsied, so nobody knows how many were cysts.",
+   "tts": "None were biopsied, so nobody knows how many were cysts.",
+   "headline": "Never biopsied",
+   "visual": "The magnifier from beat 2 comes back over the same grid and sweeps the same way, left to right. This time no cover opens: each one it touches only rattles and settles. On 'nobody knows' the magnifier stops over one shut disc near the middle, which grows to about 330 px across under the glass, still a plain dark closed cover with a thin seam. A cream paper question mark is the only thing on it.",
+   "number": null,
+   "number_label": null,
+   "source": "Saini 2023, Int Endod J",
+   "claims": [
+    "c10"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "If the problem started in a canal you can treat, start there.",
+   "tts": "If the problem started in a canal you can treat, start there.",
+   "headline": "Treat the canal first",
+   "visual": "The magnifier lifts off, the question mark peels away, and the rest of the grid drops out. The disc that was under the glass is now the closed book at the tip of one large root, centered, tip near (540, 850). On 'problem' the small microbes from beat 6 pop up along its dark canal. On 'treat' orange gutta-percha rises from the tip up and the microbes fold flat ahead of it. On 'start there' the book steps down in size twice, leaving two pale rings of new bone where its edge used to be, and holds small. The cover stays shut throughout.",
+   "number": null,
+   "number_label": null,
+   "source": "Saini 2023; Artaza 2024",
+   "claims": [
+    "c10",
+    "c12",
+    "c15"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Histology matters most when a lesion persists, grows, looks atypical, or needs surgery.",
+   "tts": "Histology matters most when a lesion persists, grows, looks atypical, or needs surgery.",
+   "headline": "When histology matters",
+   "visual": "The healed-down root slides left to x 290 and stays small and closed. On 'Histology' a second root, also filled, comes down at x 790 with a book 260 px across, and the magnifier waits above it. On 'persists' the book stays full size and a gray outline snaps around it. On 'grows' it pushes out past that outline to 300 px. On 'atypical' its smooth edge turns ragged. On 'surgery' the scalpel returns from the right edge, slips its tip under the free side of the cover and lifts it on its left hinge, the only cover to open since beat 6. Stop the cover at about a third of its width so it never reaches the left root. The magnifier swings over and the round slices fan out like a hand of cards, some solid red and some with a gold ring. Hold there with a slow sway: small closed lesion on the left, open fanned book under the glass on the right.",
+   "number": null,
+   "number_label": null,
+   "source": "Barbosa 2026, Clin Oral Investig",
+   "claims": [
+    "c13",
+    "c1"
+   ]
+  }
+ ],
+ "ig_caption": "A white border doesn't make a periapical lesion a cyst.\n\nIn a 2006 study with serial sections, 10 lesions had a white border on film. Three were cysts and 7 were granulomas or abscesses. A 21-tooth CBCT study disagrees: there, a cortical border favored a cyst.\n\nSize is a clue. Among 83 surgical cases, 11 of 15 cysts were 1 cm or larger, but so were 22 granulomas.\n\nCBCT has been poor to moderate at this in small studies. In 35 patients it matched histology in 23, and periapical films in 19. That sample held 23 cysts, so calling every lesion a cyst also scores 23.\n\nIn 1998 Nair proposed that pocket cysts, open to the canal, may heal after root canal treatment and that true cysts are less likely to without surgery. That's expert opinion. A 2020 study of 23 cysts found bacteria in both types and no significant differences. It didn't compare healing.\n\nIn a 2023 cohort of large cyst-like lesions, 73.3% had shrunk and 8.9% had resolved two years after root canal treatment. There was no histology, so the share of cysts is unknown. In a 2024 retrospective study of large lesions, 67% of first-time treatments were classified as healed.\n\nIf the cause is endodontic and the canal can be treated, starting there is reasonable. That's an inference: no trial was found that chose treatment by cyst status. Histology matters most for lesions that persist, enlarge, look atypical or are treated surgically.\n\nRefs\nNair, Int Endod J 1998\nRicucci et al., Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2006\nRosenberg et al., J Endod 2010\nGuo et al., J Endod 2013\nRicucci et al., J Endod 2020\nDas & Adhikari, J Conserv Dent 2021\nEtöz et al., Oral Radiol 2021\nBanomyong et al., Eur J Dent 2023\nSaini et al., Int Endod J 2023\nArtaza et al., J Endod 2024\nBarbosa et al., Clin Oral Investig 2026\n\n#endodontics #periapicalcyst #CBCT #dentalresident #dentistry",
+ "check_before_posting": [
+  "Full text was read for Banomyong 2023, Das 2021 and the ESE guideline section only. Ricucci 2006, Nair 1998, Ricucci 2020, Saini 2023, Artaza 2024, Barbosa 2026, Rosenberg 2010, Guo 2013 and Etöz 2021 were read as abstracts.",
+  "Beat 2: 'ten lesions like that' means the 10 with a white border, out of 57 readable images. All 60 lesions were sectioned. Only 10 had a border, so 3 of 10 is imprecise. The other 7 were granulomas or abscesses, so the solid red page means 'not a cyst', not 'granuloma'. Etöz 2021 (21 teeth, CBCT) found the opposite, that a cortical border favored a cyst. It is in the caption, not the narration.",
+  "Beat 3: 'most big lesions' is 22 of 33 lesions of 1 cm or more. The study enrolled only granulomas and cysts, so abscesses and scars are not in the count. Size did carry a signal: 11 of 15 cysts were 1 cm or more, p = 0.003 before adjustment and not significant after.",
+  "Beat 4: the tie is worked out from Das 2021 Table 1 and is not stated by the authors. It holds only because 23 of the 35 lesions were cysts, so keep 'of mostly cysts' in the line. Do not shorten it to 'CBCT is no better than guessing'. The 3 abscesses could never be scored as right because CBCT had no abscess category.",
+  "Beat 4 gives one CBCT study. Rosenberg 2010 found 51% and 63% accuracy with poor reader agreement; Guo 2013 found moderate accuracy (AUC 0.69 to 0.76) with excellent agreement. The caption says 'poor to moderate'. The point is only cyst against granuloma, not the overall value of CBCT.",
+  "Beat 5: 'sealed ones are less likely to heal without surgery' follows Nair's wording, 'less likely to be resolved without surgical intervention'. It is his opinion from histology, not a measured outcome, and the source line says so.",
+  "Beat 6: 'no significant differences' covers the clinical, radiographic and histologic features assessed. The line says healing was not compared; keep that sentence. With 23 cysts a real difference could have been missed.",
+  "Beat 7: 82% is 8.9% resolved plus 73.3% reduced. Never change it to 'healed'. Single operator, no comparison group, upper anterior teeth, 88% recall. The abstract does not state the denominator and the percentages fit 45 lesions, not the 77 enrolled teeth, so do not add 'of 77 teeth'. The 100-disc grid shows percentages, not patients.",
+  "Beat 8: 'none were biopsied' rests on the abstract, which describes only clinical and imaging follow-up. Confirm in the full text.",
+  "Beat 9: 'start there' is an inference. No trial was found that chose treatment by cyst status, and the 2023 ESE guideline never mentions cysts, so it is not cited on screen. 'If the problem started in a canal' carries the endodontic diagnosis: in the Barbosa archive 7.4% of submitted lesions were not endodontic in origin.",
+  "Beat 10 is the Barbosa authors' recommendation ('may be particularly important'), not a measured benefit. 'Needs surgery' stands for their 'surgically treated'.",
+  "Against the takeaway: Carrillo 2008 (70 lesions, about 6 cysts) reported that cysts did worst 12 months after surgery. It is left out of the script because larger lesions also did worse and the two effects cannot be separated.",
+  "Spoken statistics are 3 of 10, 23 of 35 and 82%. Study years and 'two years' are extra spoken numbers.",
+  "Nair 1996 (15% cysts on serial sections of 256 lesions) and the Barbosa archive (47.1%) were left out, because extracted-tooth lesions and submitted biopsies are different samples and there was no room to explain that."
+ ]
+}

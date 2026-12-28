@@ -1,0 +1,151 @@
+{
+ "slug": "26-sealer-puff",
+ "title": "Sealer puff: badge of honor or a problem?",
+ "cover_headline": "Sealer puff: badge of honor?",
+ "cover_visual": "One big round navy merit badge, almost filling the stage, its rim sewn in 100 gold stitches. A root tip with an orange fill hangs into it from above and a cream paper puff blooms from the apex at its center. One gold thread has come loose at the top and dangles, and the badge sits slightly crooked, as if it was never really earned.",
+ "hero": "A stitched merit badge with a sealer puff in the middle. BUILD: a round navy felt disc, radius 300, centered at (540, 965), with a slightly lighter inner disc for depth. A dentin root tip (a cone about 250 px wide where it enters at the top of the disc, rounded apex near y 960) comes in from above with an orange gutta-percha core 44 px wide that stops at y 930, just short of the apex. The puff is one cream cloud made of four overlapping circles (radii 34 to 54) centered at (552, 1015), joined to the apex by a thin neck. The rim is exactly 100 short paper stitches (12 x 34 px, radius 318). RULE: when a percentage is on screen one stitch is 1% and the count is exact; when there is none, the ring is one plain color. TRANSFORMS: its gold ring snaps and goes dull (b1), it shrinks beside the pooled result (b2), splits into twin badges that both stop at 80 (b3), resets and recounts to 51 and 80 (b4), has its strings pulled by the lesion (b5), recounts to 66 for gutta-percha (b6), lifts off as a red target ring over the nerve canal and the sinus (b7), restitches into a 48-hour dial (b8), and finally unravels into one gold thread that measures the distance from the puff to the canal (b9). COLOR CODE: puff always cream, gutta-percha always orange, lesion always dark red, fully healed gold, still healing pale blue.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "A sealer puff isn't a badge of honor.",
+   "tts": "A sealer puff isn't a badge of honor.",
+   "headline": "Not a badge of honor",
+   "visual": "Already moving at t=0. The big navy badge fills the stage, ring fully sewn in gold, root tip and orange fill hanging into it, cream puff squeezing out of the apex like icing. On 'puff' it swells to full size with one soft overshoot. On 'isn't' the top stitch snaps and the badge swings about 9 degrees clockwise on its pin, one loose gold thread dangling. From 'badge' to 'honor' the stitches flip from gold to dull steel in a wave running clockwise from the snapped one. The cover frame is just before 'isn't', with the ring still gold.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c19"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "In a 2020 meta-analysis, teeth with extruded sealer more often failed to heal.",
+   "tts": "In a twenty twenty meta-analysis, teeth with extruded sealer more often failed to heal.",
+   "headline": "Linked to non-healing",
+   "visual": "The badge shrinks to about half size and slides to the upper left, near (270, 850). On 'meta-analysis' exactly six cream study slips fan in from the right and square up into one sheet behind two paper columns with a shared zero baseline at y 1310: a steel one at x 620, 300 px tall, tagged 'No puff', and a red one at x 850, tagged 'Puff', which starts at the same 300 px. On 'failed' the red column climbs to 396 px, exactly 1.32 times the steel one, and the small badge's stitches flip red. These are relative risks, so no percent sign appears anywhere.",
+   "number": "RR 1.32",
+   "number_label": "risk of non-healing",
+   "source": "Aminoshariae 2020, Aust Endod J",
+   "claims": [
+    "c2"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "A 2026 cohort disagrees. In apical periodontitis, about 80% fully healed at one year, puff or not.",
+   "tts": "A twenty twenty-six cohort disagrees. In apical periodontitis, about eighty percent fully healed at one year, puff or not.",
+   "headline": "637 teeth, no difference",
+   "visual": "On 'disagrees' the columns fold flat and a second badge slides out from behind the first like a card from a deck. They hang side by side, radius 205, centers (285, 960) and (795, 960). Same root tip and same small dark red lesion in both; the left one has the puff, the right one doesn't. All 100 stitches on each ring start steel. On '80%' gold runs clockwise from the top of both rings in step and stops at exactly stitch 80 on each. On 'puff or not' the puff gives one small bounce and neither ring moves.",
+   "number": "80%",
+   "number_label": "fully healed at 1 year, both groups",
+   "source": "Cardinali 2026, Clin Oral Investig",
+   "claims": [
+    "c16"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In two smaller studies, full healing was less common with a puff, mainly when a lesion was already there.",
+   "tts": "In two smaller studies, full healing was less common with a puff, mainly when a lesion was already there.",
+   "headline": "A gap with lesions",
+   "visual": "Same two badges, new study. On 'smaller' both rings flip back to plain steel, so nobody reads this as the same teeth. Gold runs round both again in step. On 'less' the left ring stops at stitch 51 while the right one carries on to 80. The left ring's next 42 stitches then turn pale blue, with a small tag 'Still healing'. End state: left 51 gold, 42 pale blue, 7 dark; right 80 gold, 18 pale blue, 2 dark. On 'lesion' the dark red blobs behind both root tips swell once and the camera pushes in gently between the badges.",
+   "number": "51% vs 80%",
+   "number_label": "fully healed, puff vs none, lesion at start",
+   "source": "Li 2022 (51% vs 80%); Sinsareekul 2026",
+   "claims": [
+    "c15",
+    "c5"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "No trial has randomized puffs, so the lesion itself could be the reason.",
+   "tts": "No trial has randomized puffs, so the lesion itself could be the reason.",
+   "headline": "Is it the lesion?",
+   "visual": "The right badge unhooks and drops away. The left one swings to center, grows back to radius 300, and its ring goes plain steel, because no percentage is on screen. On 'randomized' a paper coin spins up from below, puff on one side, bare root tip on the other, then falls flat and off stage: nobody has flipped for this. On 'lesion' the dark red blob steps out from behind the root tip like a puppeteer holding two gold strings, one tied to the puff, the other to a loose run of stitches. On 'reason' it tugs both at once: the puff stretches out and the stitches come loose together.",
+   "number": null,
+   "number_label": null,
+   "source": "Aminoshariae 2020; Li 2022",
+   "claims": [
+    "c2",
+    "c15"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "Gutta-percha past the apex is different. In pooled studies, long root fillings did worst.",
+   "tts": "Gutta-percha past the apex is different. In pooled studies, long root fillings did worst.",
+   "headline": "Gutta-percha is different",
+   "visual": "The strings snap, the lesion tucks back behind the root, and the cream puff folds up into the apex and is gone, so nobody reads this number as a puff number. On 'past' the orange cone slides down through the foramen and pokes 110 px beyond the root tip, solid and straight, with a small tear where it breaks through. On 'pooled' a cream notch rises on the rim at stitch 81, for fills ending within 2 mm of the apex. On 'long' orange runs clockwise round the ring and stops at exactly stitch 66, well short of the notch.",
+   "number": "66% vs 81%",
+   "number_label": "success, long vs within 2 mm of apex",
+   "source": "Ng 2008, in Gulabivala 2023, Int Endod J",
+   "claims": [
+    "c7",
+    "c19"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "Where a puff lands matters. In the mandibular canal or sinus, filling material has been linked to serious harm.",
+   "tts": "Where a puff lands matters. In the mandibular canal or sinus, filling material has been linked to serious harm.",
+   "headline": "Location matters",
+   "visual": "The orange cone slides back up, the cream puff returns, and the camera pulls back until the badge is just a target ring round one root tip of a lower molar in a full jaw (root tips near y 1130). Below runs the mandibular canal, a dark paper tunnel from edge to edge at y 1195 to 1275 with one yellow nerve cord inside. On 'lands' ring and puff drift down through the bone together. On 'mandibular' the puff drops into the tunnel, bends the cord, and the ring snaps red. On 'sinus' the whole jaw flips top to bottom like a turning page: now it's an upper molar, roots up, under a pale blue sinus, and the same puff pokes up through the thin sinus floor inside the same red ring.",
+   "number": null,
+   "number_label": null,
+   "source": "ESE guideline 2023; Stanley 2023; Im 2026",
+   "claims": [
+    "c21",
+    "c13",
+    "c18"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "If numbness outlasts the anesthetic, refer that day. In one series, all five patients operated on within 48 hours fully recovered.",
+   "tts": "If numbness outlasts the anesthetic, refer that day. In one series, all five patients operated on within forty-eight hours fully recovered.",
+   "headline": "Still numb? Refer today",
+   "visual": "The page flips back to the lower molar, which slides left. The yellow nerve cord runs out of the canal to the right and ends in a paper lower lip and chin, front view, about 340 wide at (790, 850). On 'numbness' the cord dims from the puff outward and half of the lip and chin fades to pale blue. On '48' the red ring lifts off, moves to (300, 850) and restitches into a dial of 48 gold ticks with one hand sweeping round once. Two groups of paper figures stand along y 1240: five on the left tagged 'Within 48 h', six on the right tagged 'Later'. On 'recovered' the five light gold one after another and color returns to the chin. The six stay steel, because none of them recovered fully.",
+   "number": "5 of 5 vs 0 of 6",
+   "number_label": "full recovery, within 48 h vs later",
+   "source": "Pogrel 2007, J Am Dent Assoc",
+   "claims": [
+    "c12"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "Don't aim for a puff. If you get one, check where it landed, then follow the healing.",
+   "tts": "Don't aim for a puff. If you get one, check where it landed, then follow the healing.",
+   "headline": "Check it, then follow it",
+   "visual": "Back to the opening picture, one large root tip with its puff in the badge, ring gold again. On 'aim' the loose thread from the first beat is pulled: all 100 stitches unravel into one long gold line and the badge backing falls away, leaving the puff in plain bone. On 'landed' that gold thread drops into a neat measuring line from the puff straight down to the mandibular canal, clear of it. On 'follow' two small recall films slide in at right, the lesion smaller on the second one, and a third frame stays empty, waiting. Hold still on that.",
+   "number": null,
+   "number_label": null,
+   "source": "Gulabivala 2023, Int Endod J",
+   "claims": [
+    "c19",
+    "c5"
+   ]
+  }
+ ],
+ "ig_caption": "A sealer puff isn't a badge of honor. Whether it affects healing is less settled.\n\nA 2020 meta-analysis of six studies linked extruded sealer with a higher risk of non-healing (RR 1.32, 95% CI 1.12 to 1.54). A 2026 cohort of 637 teeth with apical periodontitis disagrees: about 80% fully healed at one year, puff or not.\n\nTwo smaller studies found a gap. In one, among teeth that started with a lesion, 51% with a puff had fully healed against 80% without. The other compared roots and leaned the same way. When \"still healing\" counted as success, neither found a significant difference.\n\nThe lesion could be the reason. A large one may both let sealer out and heal more slowly, and no trial has randomized puffs. In 155 teeth that all had extruded sealer, lesion size predicted full healing. Resin or bioceramic made no clear difference.\n\nGutta-percha past the apex is a separate question. Pooled success was 66% for long fills and 81% for fills within 2 mm of the apex. Don't apply the 66% to a puff.\n\nLocation matters. Filling material in the mandibular canal or sinus has been linked to serious harm, and bioceramic isn't exempt. If numbness or pain outlasts the anesthetic, refer that day. In one series, 5 of 5 patients operated on within 48 hours recovered fully, and 0 of 6 operated on later did. Published cases look better (91% full or partial recovery), but that's no reason to wait.\n\nRefs\nPogrel, JADA 2007\nRosen et al., J Endod 2016\nAminoshariae & Kulild, Aust Endod J 2020\nLi et al., Head Face Med 2022\nGulabivala & Ng, Int Endod J 2023\nDuncan et al., Int Endod J 2023\nStanley et al., J Endod 2023\nBamrungwong et al., J Dent 2025\nCardinali et al., Clin Oral Investig 2026\nIm et al., Laryngoscope 2026\nSinsareekul et al., J Dent 2026\n\n#endodontics #rootcanal #sealerpuff #dentalresident #endodontist",
+ "check_before_posting": [
+  "Read as abstracts only: Aminoshariae 2020 (the pooled RR), Sinsareekul 2026, Bamrungwong 2025, Stanley 2023, Pogrel 2007 and Rosen 2016.",
+  "The opening line is a reading of the evidence, not a study result. It rests on Gulabivala 2023, a narrative review that calls the sealer data contradictory and still advises keeping every filling material inside the root. No source tested whether a puff is a sign of quality.",
+  "RR 1.32 is a relative risk. Never caption or voice it as '32% fail'. The authors rate the evidence moderate certainty and say better research is needed to confirm causation. The b2 columns show the ratio only, not real rates.",
+  "About 80% (Cardinali 2026) is strict success at 1 year: reported as 81.0% with a puff and 80.5% without, P = 0.886, but 325 of 406 is 80.0%. All teeth had symptomatic apical periodontitis, one operator, one bioceramic sealer, and the paper has several table inconsistencies.",
+  "51% vs 80% in b4 is from Li 2022 alone (23 of 45 vs 43 of 54 teeth that started with a lesion). The authors did not test that gap, it is unadjusted, and it must not be called significant. Their own conclusion is that extrusion had no adverse effect, because they counted healing teeth as success. Sinsareekul 2026 supports the direction at root level (P = 0.021) but its abstract gives no percentages.",
+  "Stitch counts in b4 are rounded from Li 2022 Table 2: 51.1, 42.2 and 6.7 with a puff, 79.6, 18.5 and 1.9 without. The 80 in b3 and the 80 in b4 are different studies, so the rings must reset between them.",
+  "'Two smaller studies' is not the full list. Radwanski 2024 (283 teeth) shows a strict-criteria gap too, but with 7.56 months of mean follow-up and no split by lesion. Kim 2022 (74 teeth) found lower success with a puff even on loose criteria (P = .049). Both were left out for length.",
+  "'No trial has randomized puffs' means none was found in the evidence search. 'The lesion itself could be the reason' is a confounding argument, and Cardinali 2026 found no gap in teeth with apical periodontitis.",
+  "66% vs 81% is secondary: Gulabivala 2023 quoting Ng 2008, which was not opened. It describes root filling length, older studies, unadjusted. 'Within 2 mm' is the paper's meaning of flush. The puff must be gone from the picture while this number is up.",
+  "Studies disagree on whether extruded gutta-percha heals worse than extruded sealer (Krikeli 2024 says yes, Goldberg 2020 found no relation), so the script only says that long root fillings did worst.",
+  "'Linked to serious harm' in b7 follows a background remark in the 2023 ESE guideline, not a recommendation about puffs. The sinus evidence is an association: filling material in the sinus was found on the fungal ball side in 9 of 203 patients and on the other side in none (Im 2026). It gives no risk for a patient with a puff.",
+  "Pogrel 2007 advises immediate referral when sealer is seen in the mandibular canal and numbness or pain continues after the anesthetic should have worn off. The narration drops the first condition on purpose, to be cautious.",
+  "The 48-hour line is 5 patients in one referral series, not randomized, covering nerve injury from root canal therapy in general. It supports urgent referral, not surgery for everyone. The 0 of 6 is counted from the abstract (four partial, two none). The verifier asked for the 91% figure (Rosen 2016) to sit beside it: that is in the caption, not the narration.",
+  "The 2025 cohort on lesion size and sealer type (Bamrungwong) is only in the caption. It had no group without a puff, and no difference is not proof the sealers are equal.",
+  "'Follow the healing' in b9 is the practical reading of the cohorts. Sinsareekul 2026 recommends longer follow-up, but no source gives a recall schedule for puffs. The shrinking lesion on the recall films is an illustration.",
+  "The hero is a schematic. Real puffs vary, and no source gives a safe size."
+ ]
+}

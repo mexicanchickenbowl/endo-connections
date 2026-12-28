@@ -1,0 +1,163 @@
+{
+ "slug": "27-perfect-root-canal-still-hurts",
+ "title": "Perfect root canal, and it still hurts",
+ "cover_headline": "Perfect. Still hurts.",
+ "cover_visual": "The map at the end of beat 1. A clean lower molar with neat orange fillings stands in bone at the center. Above it a cream compass dial carries one long red needle, and the needle points away from the tooth to a red striped jaw muscle at the right edge. At thumbnail size it should read as: good tooth, needle pointing somewhere else.",
+ "hero": "A pain compass: a round cream dial with a brass pin, set above a lower molar, carrying one long red paper needle. Whatever the red tip points at is where the evidence says the pain comes from, so the needle never rests on something the narration hasn't supported, and it wavers when a test can't decide. The map around it is fixed: straight down is the treated molar, down and left is the neighboring premolar, right is the masseter. The dial changes job as the argument moves: compass over the jaw (b1), a clock of 20 teeth (b2), a two-color ring that is mostly steel, meaning no dental source (b3), a circle of 19 patients who leave the rim for the tooth, the muscle or the neighbor (b4, b5), the same ring with its colors swapped, now mostly gold, meaning signs of dental disease (b6), a needle that finds a target only when a scan slides in (b7), a pin on a face (b8), a needle swinging between two empty results (b9), and the compass over the jaw again, visiting every suspect before it settles (b10). The b3 and b6 rings are the turn of the video: nearly the same angle (203 and 204 degrees) in opposite colors. Build list: one dial, one needle, one brass pin, one two-color ring, one K.tooth lower molar with orange fillings, one premolar, one second molar, one striped masseter strip with a cheekbone strip, one temporalis fan, one face profile, 20 mini teeth, 19 people, one film card, one scan slice, one purple file.",
+ "beats": [
+  {
+   "id": "b1",
+   "say": "This perfect-looking root canal still hurts. The cause may be a jaw muscle.",
+   "tts": "This perfect-looking root canal still hurts. The cause may be a jaw muscle.",
+   "headline": "Perfect. Still hurts.",
+   "visual": "THE MAP, in side view. At t=0 it is all on stage and moving: a lower first molar at (470, 1150), scale 0.5, with neat orange fillings that reach both root tips and clean bone around them; a lower premolar to its left at about x 250; a second molar to its right at about x 690; and at the right edge the masseter, a red striped sheet hanging from a cheekbone strip near (900, 660) to the angle of the jaw near (880, 1180). The cream compass dial, radius 165, is pinned at (470, 800) and its long red needle points straight down at the molar, quivering. On 'hurts' the molar gives one short throb. On 'cause' the needle breaks away and swings about 75 degrees to the right. On 'muscle' it stops on the masseter, which bunches and thickens once while its stripes flush a deeper red. The tooth, the fillings and the bone stay clean throughout.",
+   "number": null,
+   "number_label": null,
+   "source": "Nixdorf 2015, J Endod",
+   "claims": [
+    "c6",
+    "c7",
+    "c9"
+   ]
+  },
+  {
+   "id": "b2",
+   "say": "About 1 in 20 treated teeth still hurt after six months.",
+   "tts": "About one in twenty treated teeth still hurt after six months.",
+   "headline": "Pain past six months",
+   "visual": "The jaw slides down out of frame and the dial grows to radius 200 at (400, 960). On '1 in 20' exactly 20 mini teeth pop up around its rim like the hours on a clock, evenly spaced, all steel. The needle sweeps one full turn past them. On 'hurt' it brakes on a single tooth, which turns red and throbs. The other 19 stay steel and still. The big 5% lands to the right of the dial, near x 850.",
+   "number": "5%",
+   "number_label": "still hurt, any cause",
+   "source": "Nixdorf 2010, J Endod (26 studies)",
+   "claims": [
+    "c1"
+   ]
+  },
+  {
+   "id": "b3",
+   "say": "The reflex is to retreat. Yet a 2010 meta-analysis found no dental source in over half the painful cases.",
+   "tts": "The reflex is to retreat. Yet a twenty ten meta-analysis found no dental source in over half the painful cases.",
+   "headline": "Often, no dental source",
+   "visual": "The 19 steel teeth drop away. The dial rises to (400, 850) and the red tooth grows to about 190 px and sits right below it, near y 1210, with the needle pointing straight at it. On 'retreat' a purple file darts in from the upper right and stops just short of the crown. On 'no dental source' a steel ring sweeps clockwise around the dial from 12 o'clock and stops at exactly 203 degrees (44 of 78). The remaining 157 degrees fill with gold. As the ring closes, the needle lifts off the tooth and rests in the middle of the steel part, and the file backs out of frame. The big 56% lands to the right of the dial.",
+   "number": "56%",
+   "number_label": "of 78 painful cases",
+   "source": "Nixdorf 2010, J Endod 36(9)",
+   "claims": [
+    "c4"
+   ]
+  },
+  {
+   "id": "b4",
+   "say": "In 2015, two specialists examined 19 such patients. The treated tooth alone explained 4.",
+   "tts": "In twenty fifteen, two specialists examined nineteen such patients. The treated tooth alone explained four.",
+   "headline": "Two specialists looked",
+   "visual": "The colored ring peels off the dial, and the dial shrinks to radius 150. On 'two specialists' two paper magnifiers with different rims, one gold and one blue, slide in from the left and the right. On '19' exactly 19 small paper people stand up around the rim, all steel, and the magnifiers pass over them from both sides, then leave. On 'treated tooth' the needle swings straight down to the molar under the dial. On '4' exactly four people turn gold, slide off the rim and line up beside that molar. The other 15 stay on the rim, waiting.",
+   "number": "4 of 19",
+   "number_label": "treated tooth alone",
+   "source": "Nixdorf 2015, J Endod",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b5",
+   "say": "For most of the rest, it was a jaw muscle or the tooth next door.",
+   "tts": "For most of the rest, it was a jaw muscle, or the tooth next door.",
+   "headline": "Muscle, or next door",
+   "visual": "THE MAP slides up again under the dial: premolar left, molar center with its four gold people, masseter right. The 15 waiting people are still on the rim. On 'muscle' the needle swings right to the masseter, and exactly seven of them fly over and land along it. On 'next door' the needle swings all the way across to the premolar, whose pulp flushes red, and exactly three land beside it. The last five fade to pale steel and stay on the rim. Nothing on the treated molar moves.",
+   "number": null,
+   "number_label": null,
+   "source": "Nixdorf 2015, J Endod",
+   "claims": [
+    "c6"
+   ]
+  },
+  {
+   "id": "b6",
+   "say": "But in a 2024 Swedish study, over half the painful teeth had signs of dental disease.",
+   "tts": "But in a twenty twenty-four Swedish study, over half the painful teeth had signs of dental disease.",
+   "headline": "Often, signs of disease",
+   "visual": "The map drops away and the ring from beat 3 snaps back onto the dial at (400, 850), same place, same size, so the viewer recognizes it, with the big tooth below it again. The needle starts in the steel part, where beat 3 left it. On 'over half' the ring flips like a turned card and its colors swap: gold now sweeps from 12 o'clock to exactly 204 degrees (30 of 53) and steel keeps the remaining 156. On 'signs' the needle jumps to the gold part, slides off its edge and drops straight down to the tooth. On 'disease' a small red spot shows at that tooth's root tip. The big 57% lands exactly where 56% stood. The viewer should feel the same picture give the opposite answer.",
+   "number": "57%",
+   "number_label": "30 of 53 painful teeth",
+   "source": "Sjögren 2024, J Oral Facial Pain Headache",
+   "claims": [
+    "c14"
+   ]
+  },
+  {
+   "id": "b7",
+   "say": "And when a film looks healed, CBCT can still show a lesion.",
+   "tts": "And when a film looks healed, C B C T can still show a lesion.",
+   "headline": "A clean film isn't proof",
+   "visual": "Close-up. The tooth grows into a root-filled molar about 600 px tall on the left two thirds of the stage, and its red spot is covered as a dental film card drops over the root tips. The film shows clean, even bone. The dial, now radius 80, rides at the upper right with its needle drifting. On 'CBCT' a navy scan slice, a slim frame with a pale blue edge, slides down behind the film. On 'show' the film card slips off to the side. On 'lesion' the slice shows one small dark lesion tucked at a root tip and the needle snaps to it.",
+   "number": "5 of 8",
+   "number_label": "healed on film, CBCT finding",
+   "source": "Philpott 2019, Int Endod J",
+   "claims": [
+    "c9",
+    "c10"
+   ]
+  },
+  {
+   "id": "b8",
+   "say": "Percussion alone won't settle it. If pressing the masseter or temporalis reproduces the patient's pain, suspect the muscle.",
+   "tts": "Percussion alone won't settle it. If pressing the masseter or temporalis reproduces the patient's pain, suspect the muscle.",
+   "headline": "Press the muscle",
+   "visual": "Still on the close-up: on 'Percussion' a paper mirror handle taps the crown twice, and the needle shivers left, right, left and ends up pointing at nothing. On 'pressing' the tooth shrinks into the jaw of a large paper face in profile, looking left, about 680 px tall and centered near (560, 970), and the dial becomes a pin, radius 60, over the lower molars. Two striped muscle sheets sit on the face: the masseter, a slanted strip from the cheekbone to the angle of the jaw, and the temporalis, a fan spread over the temple. On 'masseter' two paper fingertips press that strip, the sheet dips under them and its stripes redden. On 'temporalis' they move up and press the fan. On 'reproduces' they are back on the masseter and a red ripple travels from the muscle to the tooth under the pin. On 'suspect' the needle swings to the masseter and stays.",
+   "number": null,
+   "number_label": null,
+   "source": "Sjögren 2024; Nixdorf 2015",
+   "claims": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "id": "b9",
+   "say": "These studies are mostly small, and none tested retreatment against waiting.",
+   "tts": "These studies are mostly small, and none tested retreatment against waiting.",
+   "headline": "What's still untested",
+   "visual": "The face folds away and the dial sits alone at (540, 780). On 'small' it shrinks by a third and settles. On 'retreatment' an empty result block, just a dashed cream outline about 230 px wide and 300 px tall, drops in at the lower left with the purple file standing on it. On 'waiting' an identical empty outline drops in at the lower right with a calendar page on it. The needle swings from one to the other and back in a slowing arc and never settles. Both outlines stay empty, with no numbers and no fill.",
+   "number": null,
+   "number_label": null,
+   "source": null,
+   "claims": [
+    "c12",
+    "c13"
+   ]
+  },
+  {
+   "id": "b10",
+   "say": "Check the neighbors and the muscles. Retreat when the findings point to that tooth.",
+   "tts": "Check the neighbors and the muscles. Retreat when the findings point to that tooth.",
+   "headline": "Let the findings point",
+   "visual": "THE MAP returns for the last time, laid out exactly as in the opening. On 'neighbors' the needle swings to the premolar, then the second molar, and each gives a small nod. On 'muscles' it sweeps to the masseter, which bunches once. On 'Retreat' the purple file comes in above the treated molar and waits, not touching it. On 'findings' the scan slice from beat 7 slides behind the molar's roots and shows a small lesion at one root tip. On 'point' the needle swings straight down and locks on that tooth with a small settle, and only then does the file lower to the crown. Hold there with slow sway: the opening picture, except the needle has now checked every suspect and has a reason to point.",
+   "number": null,
+   "number_label": null,
+   "source": "Kolbinson 2024, J Can Dent Assoc",
+   "claims": [
+    "c6",
+    "c7",
+    "c13"
+   ]
+  }
+ ],
+ "ig_caption": "A root canal can look perfect and still hurt, and sometimes the pain comes from a jaw muscle or the tooth next door.\n\nHow common: a 2010 meta-analysis of 26 studies found pain at six months or later in 5.3% of teeth, from any cause.\n\nWhere it comes from: in a second 2010 meta-analysis, 44 of 78 painful cases (56%) had no dental source found. In 2015, an endodontist and an orofacial pain specialist examined 19 patients. The treated tooth alone explained 4, a neighboring tooth 3, and referred TMD pain 7.\n\nThe other side: a 2024 Swedish study found signs of dental disease in 30 of 53 painful root-filled teeth (57%). When the same group counted weaker signs in 2026, only 6 of 55 had no finding. The share shifts with how strictly a dental cause is defined.\n\nTelling them apart: percussion tenderness didn't differ between teeth with and without signs of disease. Of 8 painful teeth that looked healed on film, 5 had a CBCT finding at the root tip. Palpate the masseter and temporalis for the patient's familiar pain, because tenderness alone isn't enough. Test the neighbors.\n\nThen decide: retreat when the findings point to that tooth. If they don't, expert opinion is that treating it wouldn't be expected to resolve the pain. Consider monitoring or an orofacial pain referral.\n\nLimits: small groups, and \"no dental source\" was mostly a diagnosis of exclusion. No trial was found comparing retreatment with monitoring.\n\nRefs\nNixdorf et al., J Endod 2010 (two meta-analyses)\nNixdorf et al., J Endod 2015\nPhilpott et al., Int Endod J 2019\nSjögren et al., J Oral Facial Pain Headache 2024\nKolbinson & Goulet, J Can Dent Assoc 2024\nSjögren et al., J Oral Rehabil 2026\n\n#endodontics #rootcanal #orofacialpain #dentalresident #dentistry",
+ "check_before_posting": [
+  "b1: the opening patient is an illustration, and 'may' has to stay. It rests on the 7 of 19 patients diagnosed with referred TMD pain in 2015; 7 of the 8 patients with purely nonodontogenic pain had a normal CBCT. In the same study the treated teeth that were at fault had missed or complex canals or delayed healing, so those were not perfect root canals. 'Jaw muscle' simplifies TMD, which the authors describe as myofascial pain with referral.",
+  "b2: 5.3% (95% CI 3.5 to 7.2) is pain from any cause at six months or later, including pain from the treated tooth. It is not a failure rate and not a rate of muscle pain. About half the teeth were lost to follow-up, and the authors call it a likely lower limit. A 2016 practice cohort from the same group found 10% at six months. The ring of 20 rounds 5.3% to 1 in 20. The voice doesn't name the study, so the on-screen citation has to be there.",
+  "b3: 'over half' is 44 of 78 painful cases (56%), never 56% of patients. The label must keep 'painful cases'. No dental source was a diagnosis of exclusion, mostly before routine CBCT, so it may be too high. Other estimates run from 11% to 62% depending on the definition. This is the second Nixdorf 2010 paper (September), not the one cited in b2 (February).",
+  "b3: 'The reflex is to retreat' describes a habit. No study in the evidence file measured how often it happens.",
+  "b4: 4 of 19 is a very small series from one US region, and half of the eligible patients took part. Keep it as a count and never turn it into a percentage. The paper's own Discussion gives different splits from its Abstract and Results. These numbers follow the Results.",
+  "b5: 'most of the rest' is 10 of 15, made up of 7 with referred TMD pain and 3 with an adjacent tooth. The other 5 were 2 mixed, 1 persistent dentoalveolar pain and 2 whose pain no longer met the criteria. The study can't say whether the TMD came before the root canal.",
+  "b6: 'over half' is 30 of 53 teeth. The 57% is calculated from those counts. They were checkup patients with mild pain, examined without CBCT or a full TMD exam, and a sign of disease doesn't prove it caused the pain. This result cuts against b3 to b5 on purpose. The two rings compare different studies and populations, so the match between 56% and 57% is a coincidence and shouldn't be described as anything more.",
+  "b7: 5 of 8 is teeth that looked healed on film and still hurt, where CBCT found a small lesion or a root apex through the facial plate. The published abstract and the accepted manuscript split the five differently, so use only the total. The voice says 'can' and 'a lesion', which fits only part of the five, so the label has to say 'finding'. No pain-free teeth were scanned, so the finding may not be the cause of the pain.",
+  "b7: the voice doesn't say every painful tooth needs a CBCT, and a clear scan doesn't rule out the tooth. The 2025 AAE/AAOMR statement could not be opened, so don't cite it here.",
+  "b8: percussion tenderness was 13 of 30 with signs of disease and 7 of 23 without (p = 0.337). The groups are small, so a real difference could have been missed. Percussion still flags a painful tooth, so keep the word 'alone'.",
+  "b8: the palpation finding comes from 7 patients with referred TMD pain in one study, and there is no validated chairside rule. TMD and tooth disease often coexist, so the voice says 'suspect'.",
+  "b9: 'mostly small' covers the 78 painful cases, the 19 patients, the 53 teeth and the 8 scanned teeth. The first 2010 meta-analysis is the exception, with 2,996 teeth followed. 'None tested' refers to the studies cited here. The evidence search also found no such trial. The two outlines on screen must stay empty.",
+  "b10 is clinical reasoning and expert opinion (Kolbinson 2024, a narrative review, plus the conclusion of the second 2010 meta-analysis), not trial evidence. Nothing here should read as 'retreatment doesn't work': four of the six retreatments in the three-year follow-up (Daline 2020, not in the video or caption) were in patients who ended up without pain.",
+  "Every study used in the narration was read in full text except Philpott 2019, where the published abstract and the open manuscript were read. The three Nixdorf papers come from one research group, and the two Swedish papers share one cohort."
+ ]
+}
