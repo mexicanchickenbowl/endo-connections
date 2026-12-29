@@ -187,7 +187,7 @@ const heldMolar=(o={})=>{const g=grp(o);g.add(forcepsB(),K.tooth(S,{x:0,y:0,s:1,
 // ================= picture 1: a heart with a new valve and a new knee, before the same root canal =================
 const HX=286,HY=1148,HS=.86,KX=846,KY=1098,KS=.9,ROW=722;
 const P1=grp({order:10}),HG=grp(),RG=grp(),KG=grp();
-const chestArt=(c,cx,x0,x1)=>{const g=c.createRadialGradient(cx,930,60,cx,930,820);g.addColorStop(0,'#7a2a35');g.addColorStop(.5,'#3a1830');g.addColorStop(1,'#0e1230');c.fillStyle=g;c.fillRect(x0,410,x1-x0,1130);
+const chestArt=(c,cx,x0,x1)=>{const g=c.createRadialGradient(cx,930,60,cx,930,820);g.addColorStop(0,'#2f5fae');g.addColorStop(.5,'#1a2f62');g.addColorStop(1,'#0b1330');c.fillStyle=g;c.fillRect(x0,410,x1-x0,1130);
  for(const d of[-1,1]){const X=x=>cx+d*x,lobe=k=>[smooth([[X(286+k),400],[X(500),380],[X(720),620],[X(740),1100],[X(620),1500],[X(280+k*1.4),1480],[X(372+k),1290],[X(300+k),1080],[X(372+k),900],[X(326+k),700]],true)];for(let i=0;i<4;i++)cut(c,lobe(i*24),{color:mix('#3d3f6e','#6b6ea6',i/3),to:'#23254a',lift:10,free:1,rough:1.4,th:3,hi:.35});const r=rng(d+7);for(let i=0;i<4;i++)branch(c,X(372),640+i*190,d>0?-.25+i*.22:PI+.25-i*.22,150,11,3,r,'#8f93c9',{hi:'#d5d8ff',curl:.8})}
  pool(c,cx,960,520,'255,150,110',.30,'screen')};
 const chest1=free([-620,420,1330,1520],c=>chestArt(c,HX,-640,1350),{key:'chest1',lift:0,shadow:0,res:.9});
@@ -218,7 +218,7 @@ P1.add(HG,RG,KG,L1,cap1,tick1,v1,n1);
 // ================= picture 2: one giant heart with four numbered doors, four groups =================
 const P2=grp({order:14}),B2=beating(grp({px:540,py:980}),.012);
 const HK=2.25,HCX=524,HCY=905,DW=344,DH=274,WC=[[318,806],[756,806],[352,1140],[752,1140]];
-const chest2=free([-120,430,1200,1500],c=>{const g=c.createRadialGradient(540,930,60,540,930,760);g.addColorStop(0,'#7a2a35');g.addColorStop(.5,'#3a1830');g.addColorStop(1,'#0e1230');c.fillStyle=g;c.fillRect(-140,410,1400,1120);
+const chest2=free([-120,430,1200,1500],c=>{const g=c.createRadialGradient(540,930,60,540,930,760);g.addColorStop(0,'#2f5fae');g.addColorStop(.5,'#1a2f62');g.addColorStop(1,'#0b1330');c.fillStyle=g;c.fillRect(-140,410,1400,1120);
  // the lungs behind, lobes in stacked sheets with their airways
  for(const d of[-1,1]){const X=x=>540+d*x,lobe=k=>[smooth([[X(330+k),420],[X(560),400],[X(760),620],[X(760),1100],[X(640),1500],[X(300+k*1.4),1480],[X(392+k),1290],[X(330+k),1080],[X(410+k),900],[X(372+k),700]],true)];for(let i=0;i<4;i++)cut(c,lobe(i*24),{color:mix('#3d3f6e','#6b6ea6',i/3),to:'#23254a',lift:10,free:1,rough:1.4,th:3,hi:.35});const r=rng(d+7);for(let i=0;i<4;i++)branch(c,X(400),640+i*190,d>0?-.25+i*.22:PI+.25-i*.22,150,11,3,r,'#8f93c9',{hi:'#d5d8ff',curl:.8})}
  pool(c,540,900,560,'255,150,110',.30,'screen')},{key:'chest2',lift:0,shadow:0,z:-160,s:1.1,px:540,py:960});

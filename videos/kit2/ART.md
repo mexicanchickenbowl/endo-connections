@@ -83,7 +83,7 @@ Speed: at most about 60 sheets on stage at once and about six full-screen layers
 Everything is deterministic: use `rng(seed)`, never Math.random.
 
 ## Kit parts
-The rich layered backdrop is on for every video: gold relief behind the headline, haze and arches behind the art, a cross-section ground under the captions, dark corner shapes in front.
+The rich layered backdrop is on for every video: navy relief behind the headline, haze and arches behind the art, a gold cross-section ground under the captions, dark corner shapes in front.
 It picks one of six designs per zone from the video's number. `S.opts.backdrop=[header,middle,ground]` (each 0-5) chooses by hand, `S.opts.glowAt=[x,y]` moves the pool of light behind the subject,
 `S.opts.frame=false` drops the dark edge shapes (do that when your art runs edge to edge). So spend your effort on the stage, not on the header or the caption ground.
 The header ends in a crisp cut-paper edge near y 620 (y 480 under a one-line headline): art may run up underneath it.

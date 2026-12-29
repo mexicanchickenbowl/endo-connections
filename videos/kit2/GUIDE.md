@@ -11,10 +11,13 @@ Do NOT run the full video render or the voice builder; those are run centrally. 
 so render only what you will look at. Edit only your own folder. If the kit lacks something, write it inside your scene.js.
 
 ## The look: match the account's own "Endo explainer" posts
-Blurred gold-to-navy backdrop, dark ENDO EXPLAINER pill, large left-aligned Inter headline (first line cream, second line gold),
+**The owner's choice is Night** (28 December, again 29 December): navy header with a cream and gold headline, gold ENDO EXPLAINER pill, blue depth behind the art,
+gold caption band with navy words and a white chip on the spoken word. The renderer draws this frame. In your pictures, walls, boards, cabinets and other surroundings are navy or blue
+with gold trim, never brown, bronze, maroon or green. Teeth, bone, gum, pulp and gutta-percha keep their real colours; blue bone means a scan. `KIT_LOOK=bronze` gives the earlier frame.
+Navy backdrop, gold ENDO EXPLAINER pill, large left-aligned Inter headline (first line cream, second line gold),
 real anatomy colours, coloured stat blocks, gold callout pills, handle and citation in small type. On top of that: layered paper with
 thickness, soft shadows and parallax.
-The renderer already draws: backdrop pill, progress bar, headlines, handle, citation, captions, navy ground. **Never redraw those**, and
+The renderer already draws: backdrop pill, progress bar, headlines, handle, citation, captions, gold ground. **Never redraw those**, and
 never repeat the caption or headline words as art.
 
 Anatomy colours: `enamel` `dentin` `pulp` (vital red) `red` (inflamed) `pdl` (dark; necrotic, sockets) `gum` `bone` `marrow` `orange` (gutta-percha).

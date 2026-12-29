@@ -3,6 +3,9 @@
 // S.opts.backdrop=0..5 picks one design for all zones, or [header,middle,ground]. S.opts.glowAt=[x,y] moves the pool of light. S.opts.frame=false drops the foreground.
 const P=require('./paper.js'),{G,mix,rng,noise1,lerp,clamp,createCanvas}=P,W=1080,H=1920,LO=+(process.env.KIT_LO||1),TAU=Math.PI*2;
 
+// Night: the same relief, re-lit by brightness. The header goes to navy, the ground under the captions to gold.
+const NIGHT=process.env.KIT_LOOK!=='bronze',RAMPS={navy:[[0,'#060c1f'],[.12,'#0f1a36'],[.3,'#182b55'],[.5,'#24468a'],[.72,'#3f73c4'],[1,'#a9c8f2']],gold:[[0,'#7a4e12'],[.05,'#b5801f'],[.12,'#dda62f'],[.22,'#f0bb42'],[.4,'#f7cd62'],[1,'#fff0bd']]};
+const relight=(b,k)=>{if(!NIGHT)return b;const R=RAMPS[k].map(([o,h])=>[o,...[1,3,5].map(i=>parseInt(h.slice(i,i+2),16))]),lut=[...Array(256)].map((_,i)=>{const u=i/255;let j=1;while(R[j][0]<u)j++;const a=R[j-1],c=R[j],f=(u-a[0])/(c[0]-a[0]);return[1,2,3].map(q=>a[q]+(c[q]-a[q])*f)}),x=b.cv.getContext('2d'),w=b.cv.width,h=b.cv.height,im=x.getImageData(0,0,w,h),d=im.data;for(let i=0;i<d.length;i+=4){const v=lut[Math.min(255,Math.round(d[i]*.3+d[i+1]*.59+d[i+2]*.11))];d[i]=v[0];d[i+1]=v[1];d[i+2]=v[2]}x.putImageData(im,0,0);return b};
 // ---------- bitmaps in screen units, and pieces of paper laid on them ----------
 const mk=(x,y,w,h,res=1)=>{const r=res*LO,cv=createCanvas(Math.max(1,Math.ceil(w*r)),Math.max(1,Math.ceil(h*r))),c=cv.getContext('2d');c.scale(r,r);c.translate(-x,-y);c._r=r;return{cv,c,x,y,w,h,r}};
 const put=(x,b,dx=0,dy=0)=>x.drawImage(b.cv,b.x+dx,b.y+dy,b.w,b.h);
@@ -98,8 +101,8 @@ const MID=[
 const root=(c,X,Y,k,sd,d,l,rot=0)=>{const T=q=>G.tf(G.svg(q),{x:X,y:Y,s:k,rot}),M=T(MOLAR);ply(c,G.offset(M,9*k),{fill:dusk(c,-.36),lift:l,...NR,seed:sd});ply(c,M,{fill:dusk(c,d+.05),lift:6,...NR,rim:.55,seed:sd+3});for(const q of CANALS)hole(c,T(q),{fill:mix('#101c3e','#b5732c',.24),depth:6*k,rough:.6,rim:.4,rc:'255,206,130',seed:sd})};
 const plane=(k,far,sd,x,y)=>{const b=mk(-320,180,1720,1800,.55),c=b.c;c._l=[x,y];c._h=sd%3;
  if(far){c.fillStyle=dusk(c,.06);c.fillRect(-400,100,2000,1800)}MID[k][far?0:1](c,x,y,sd);
- if(far){c.globalCompositeOperation='screen';glow(c,x,y,400,'120,170,245',.10,380);c.globalCompositeOperation='source-over';const g=c.createLinearGradient(700,540,460,980);g.addColorStop(0,'rgba(190,122,44,.42)');g.addColorStop(.5,'rgba(120,80,52,.16)');g.addColorStop(1,'rgba(60,50,60,0)');c.fillStyle=g;c.fillRect(-400,300,2000,900)}
- else{const g=c.createLinearGradient(760,540,520,940);g.addColorStop(0,'rgba(170,108,40,.30)');g.addColorStop(1,'rgba(90,60,40,0)');c.globalCompositeOperation='source-atop';c.fillStyle=g;c.fillRect(-400,300,2000,900);c.globalCompositeOperation='source-over'}
+ if(far){c.globalCompositeOperation='screen';glow(c,x,y,400,'120,170,245',.10,380);c.globalCompositeOperation='source-over';const g=c.createLinearGradient(700,540,460,980);g.addColorStop(0,NIGHT?'rgba(63,115,196,.30)':'rgba(190,122,44,.42)');g.addColorStop(.5,NIGHT?'rgba(42,84,160,.14)':'rgba(120,80,52,.16)');g.addColorStop(1,'rgba(60,50,60,0)');c.fillStyle=g;c.fillRect(-400,300,2000,900)}
+ else{const g=c.createLinearGradient(760,540,520,940);g.addColorStop(0,NIGHT?'rgba(63,115,196,.24)':'rgba(170,108,40,.30)');g.addColorStop(1,'rgba(90,60,40,0)');c.globalCompositeOperation='source-atop';c.fillStyle=g;c.fillRect(-400,300,2000,900);c.globalCompositeOperation='source-over'}
  grain(b,.2);return soft(b,far?1.6:1)};
 
 // ---------- ground: a cut-open jaw at night; calm under the captions, rich below them ----------
@@ -174,13 +177,13 @@ module.exports={ground:true,
   S.dyn((x,t)=>{x.globalCompositeOperation='screen';x.globalAlpha*=.62+.2*Math.sin(t*.5);put(x,R(),Math.sin(t*.16)*46)},{z:-300,order:-635})},
  front(S){const p=pick(S),sd=(S.seed||1)*13+5,g=S._bd||{gx:900,gy:430},scrim=S.opts.scrim??['house','hills','waves','sky','panel'].includes(S._world),D=k=>lazy(k);
   // header relief: a sheet in front of the art with a cut lower edge (it replaces the painted scrim), or, when the scene switched the scrim off, a soft relief behind the art
-  if(scrim||S._world==='house'){const h=D(()=>header(p[0],sd,g.gx,g.gy)),l=D(()=>lip(p[0],sd)),e=EDGE[p[0]](sd),gl=D(()=>{const b=mk(0,0,800,800,.3);glow(b.c,400,400,400,'255,196,96',1);return b});
+  if(scrim||S._world==='house'){const h=D(()=>relight(header(p[0],sd,g.gx,g.gy),'navy')),l=D(()=>lip(p[0],sd)),e=EDGE[p[0]](sd),gl=D(()=>{const b=mk(0,0,800,800,.3);glow(b.c,400,400,400,NIGHT?'120,168,240':'255,196,96',1);return b});
    S.opts.scrim=false; // this sheet replaces the painted scrim
    // the edge hangs just under the last line of text and moves when a headline changes
    let K=null;const keys=()=>{const H=S.script.beats.map((b,i)=>({b,t:S.T.beats[i].t0})).filter(q=>q.b.headline&&S.hl[q.b.id]?.off!==true),w=S.nodes.filter(n=>n.o.order===202&&n.txt);return H.map((q,i)=>{const t=i?q.t-.12:-1,u=i<H.length-1?H[i+1].t-.4:1e9,L=w.filter(n=>n.t0>=t-.6&&n.t0<u).map(n=>n.o.y+n.o.size*.33),y=L.length?Math.max(...L):404;return[t,S.hl[q.b.id]?.sub?Math.max(y+80,566):Math.max(y+56,520)]})};
    const edgeAt=t=>{K=K||keys();if(!K.length)return 520;let v=K[0][1];for(const[a,e]of K){const d=e>v?.3:0,u=clamp((t-a+d)/.5);if(u<=0)break;v=lerp(v,e,u*u*(3-2*u))}return v};
    S.dyn((x,t)=>{const dx=Math.sin(t*.33)*6,dy=Math.sin(t*.27+1)*4,E=edgeAt(t)+Math.sin(t*.4)*1.5;put(x,l(),0,E);x.save();const q=curve(X=>e(X)+E);x.beginPath();x.moveTo(-60,-60);for(const v of q)x.lineTo(...v);x.lineTo(1140,-60);x.clip();put(x,h(),dx,dy);x.restore();line(x,q,2.2,'#f2c566',.72);
     x.globalCompositeOperation='screen';x.globalAlpha*=.12+.10*Math.sin(t*.55);x.drawImage(gl().cv,g.gx+40-400,g.gy-140-400,800,620)},{hud:true,order:scrim?191:-634})}
-  if(S.opts.ground!==false){const art=D(()=>groundArt(p[2],sd)),f=rimLine(sd),top=(dy,o)=>{const s=below(f,-40,1120,1960);return S.paper(s,{color:'#1a2742',lift:34,thick:3,rough:1.2,tex:.35,lit:.3,plies:0,grainy:false,mottle:.4,seed:sd,hud:true,y:dy,py:0,px:0,...o,paint:c=>{put(c,art());for(const[d,a,w]of[[1.5,.8,2.2],[13,.24,1.4],[27,.13,1.2]])line(c,curve(X=>f(X)+d*(1+.25*Math.sin(X/130+d))),w,d<2?AU:'#9cc0f2',a)}})};
+  if(S.opts.ground!==false){const art=D(()=>relight(groundArt(p[2],sd),'gold')),f=rimLine(sd),top=(dy,o)=>{const s=below(f,-40,1120,1960);return S.paper(s,{color:'#1a2742',lift:34,thick:3,rough:1.2,tex:.35,lit:.3,plies:0,grainy:false,mottle:.4,seed:sd,hud:true,y:dy,py:0,px:0,...o,paint:c=>{put(c,art());for(const[d,a,w]of[[1.5,.8,2.2],[13,.24,1.4],[27,.13,1.2]])line(c,curve(X=>f(X)+d*(1+.25*Math.sin(X/130+d))),w,NIGHT?(d<2?'#fff0bd':'#8a5a14'):d<2?AU:'#9cc0f2',a)}})};
    S._g=[top(0,{order:46})];S._g[0].sub=true;top(112,{order:151}).coverOnly=true}
-  if(S.opts.frame!==false){const k=[0,1,1,0,1,0][p[1]];for(const v of[1,-1]){const b=D(()=>sidePiece(k,v,sd));S.dyn(x=>put(x,b(),k?0:-v*12),{hud:true,order:170}).sway({x:5,y:12,rot:.2,period:11+v*2,phase:v*.2});const q=D(()=>cornerPiece(v,sd));S.dyn(x=>put(x,q()),{hud:true,order:171}).sway({x:7,y:5,period:9-v,phase:.4+v*.15}).sub=true}}}};
+  if(S.opts.frame!==false){const k=[0,1,1,0,1,0][p[1]];for(const v of[1,-1]){const b=D(()=>sidePiece(k,v,sd));S.dyn(x=>put(x,b(),k?0:-v*12),{hud:true,order:170}).sway({x:5,y:12,rot:.2,period:11+v*2,phase:v*.2});if(NIGHT)continue;const q=D(()=>cornerPiece(v,sd));S.dyn(x=>put(x,q()),{hud:true,order:171}).sway({x:7,y:5,period:9-v,phase:.4+v*.15}).sub=true}}}};
