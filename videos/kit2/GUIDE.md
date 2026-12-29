@@ -106,6 +106,16 @@ Child of a group: `group.add(node)`; its x,y are then in the group's own coordin
 - **Hard words:** give a beat a `tts` line in `script.json` next to `say`. The voice reads `tts`, the captions show `say`. Examples: "tram-a-doll" for tramadol in 10, and the full name for the AAE, because every short spelling came out as "A-E". Only the changed line is recorded again.
 - **A finished file is only valid when the render ends without an error:** the frame count is checked at the end, because a helper process that runs out of memory used to leave a video that was too short.
 
+## Show the real thing
+
+The owner found the pictures "a little too abstract". Each beat shows the clinical thing itself, in the act the sentence describes:
+- "Dried until a point came out dry": a paper point goes into a real canal and comes out wet, less wet, dry.
+- "Nine points higher": 43 molars on each side, the healed ones clean, the others with a lesion at the root tip.
+- "Not significant" is written on the picture. It is not a tipping scale or a slab on a thread.
+- A trial is its patients or its teeth, split into its two groups. "No trial" is the same two groups, empty.
+- A guideline is a tag with its name on the tooth or tissue it speaks about, not a book, a court or a crown.
+Preview every beat without reading its line. If you have to explain the picture, it is a stand-in: replace it.
+
 ## No hair, anywhere
 
 Thin loose strokes on teeth and tissue read as hair. The shared ligament is one smooth band and the shared granuloma has round capillary loops: use them. If a scene draws its own ligament, make it a band with faint ties fixed at both ends (see `ligament` in 20). A lesion on a film needs a clean edge with plain bone round it (see `xray` in 11). Gum vessels: few, thick, unbranched. No loose fibres on cotton.

@@ -7,12 +7,16 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
 - About the wisdom tooth video, 21:22 UTC: "the tooth looks like it has hair." So: **no hair, fur, bristles, eyelashes or stubble on any tooth, root, tissue or cell, at any size.**
   A tooth out of the mouth has a white crown and a smooth cream root; its ligament is only a thin rose or gold band at the root's edge.
   A ligament close up is a row of short, even, parallel bundles tied at BOTH ends (root edge to bone edge). Nothing hangs loose or ends in mid-air. No flesh-colored roots.
+- 00:13 UTC, 29 December: "I feel like the video animations are a little too abstract." So: **show the real thing.** Every picture is the tooth, canal, tissue, instrument, film or patient
+  the sentence is about, doing what the sentence says, with the number large beside it. **No stand-ins:** no castles, umbrellas, scales, courtrooms, theatres, hedges, bridges, gears, hourglasses,
+  flames, mountains, drawers, sheep or skylines. Test every beat with the sound off: could a resident name the clinical step from the picture alone? If not, redraw it.
+  What it looks like when it works: 35 (real root tips filed one, two, three sizes wider), 38 (heart valve, knee, capsule, tooth), 23 (all 86 molars of the trial), 41 (wet point, filled canal, real gaps).
 - Look at every frame once the way a stranger would: does anything read as something silly it is not meant to be (hair, legs, fingers, food, a face)? If so, redraw it.
 - "It's a bit too basic. I want you to make the images really good, and I want multiple iterations." "Really high quality, likely to get a lot of views, very useful."
 
 ## The producer's notes on single videos (from looking at every one as a stranger would)
 
-**Read `kit2/REVIEW.md` for your video first.** Nine fresh reviewers looked at every video at 21:57 UTC on 28 December. Their "must" items have to be gone before a video goes out: hair-like strokes on roots (the ligament is one smooth thin band, no strokes at all), and shapes that a stranger could take for a private body part, an eye or food.
+**Read `kit2/REVIEW.md` for your video first.** Where a review praises or asks for a stand-in object, the owner's note above wins. Nine fresh reviewers looked at every video at 21:57 UTC on 28 December. Their "must" items have to be gone before a video goes out: hair-like strokes on roots (the ligament is one smooth thin band, no strokes at all), and shapes that a stranger could take for a private body part, an eye or food.
 
 - **01, 10.8 s:** the ligament around the root tip: wide, even, parallel bundles that visibly run into bone. No spray of thin straws.
 - **06, 55.6 s:** check that no frame is an empty blue panel.
@@ -43,8 +47,8 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
 4. **Detail that belongs to the topic**, cut into the sheet: strata, tubules, trabeculae, vessels, fibres, threads, engraved scales, stitches, folds, wood grain, tiles, a label on a bottle.
    Aim for detail in the subject and calm around it.
 5. **Light tells the eye where to look.** One warm pool of light on the subject, darker edges, a rim of light on the top left. Glow only from things that glow.
-6. **Numbers become objects.** A figure is carved, stacked, weighed, poured or counted out in the scene's own material, never typed on an empty panel. The number itself stays huge (110 px or more)
-   and exact, with a label of one to three words. Bars start at zero and are to scale.
+6. **Numbers are counted in the real thing.** A figure is shown in what was measured: teeth that healed, gaps in a filling, lesions on a film, patients in a trial, millimetres on a file. Draw the exact
+   count or the exact share, never a stand-in object. The number itself stays huge (110 px or more) and exact, with a label of one to three words. If a chart is clearer, use a plain one that starts at zero, to scale.
 7. **Clean changes.** One picture leaves before or while the next covers it: a sheet slides over, a page turns, an iris opens, the camera dives into a detail, the hero transforms. Never fade
    two busy pictures through each other. `exit` the old one in 0.25-0.4 s, with the new one covering it.
 8. **Motion with weight.** Anticipation, overshoot, settle, follow-through; parts trail the body; liquids wobble; paper bends. Something meaningful moves at least every 2 s, on a spoken word.
@@ -53,7 +57,8 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
 10. **The end is useful.** The last beat holds one clear picture that a resident can use chairside that day: the decision, the sequence or the threshold, drawn, in at most three short labels.
     Hold it still at least 1.5 s. No "save this", no "follow me".
 11. **Exact and true.** Numbers, counts, proportions and anatomy stay exactly right. Beauty never overrides truth.
-12. **Its own look.** Give this video a setting, palette accent and composition of its own within the house colours, so that 41 videos side by side never look alike.
+12. **Its own look, from its own subject.** The difference between two videos comes from the anatomy, the instrument, the distance and the light, within the house colours. Never from a costume or a setting
+    that has nothing to do with the topic.
 
 ## New tools
 Every sheet cut with `S.paper` now gets a stacked edge, uneven hand-painted colour and a material that follows its colour name (bone pores, dentin tubules, enamel bands, gum stipple, metal sheen).

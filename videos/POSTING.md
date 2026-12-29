@@ -17,9 +17,9 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 9. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers. Not ready: pictures still need fixes.
 10. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument. Not ready: pictures still need fixes.
 11. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans. Not ready: pictures still need fixes.
-12. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis. Being finished: do not post an older copy.
+12. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis. Ready to post.
 13. Retreat or implant? (`05-retreat-or-implant`): retreat or implant. Not ready: pictures still need fixes.
-14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Being finished: do not post an older copy.
+14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Ready to post.
 15. One visit or two? (`07-one-visit-or-two`): one visit or two. Ready to post.
 16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Ready to post.
 17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Ready to post.
@@ -27,14 +27,14 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 19. Cold or EPT? (`09-cold-or-ept`): cold or EPT. Being finished: do not post an older copy.
 20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
 21. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus. Not ready: pictures still need fixes.
-22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Being finished: do not post an older copy.
+22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Ready to post.
 23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Ready to post.
 24. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up. Being finished: do not post an older copy.
 25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Ready to post.
 26. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait. Not ready: pictures still need fixes.
 27. Looks short. Already through. (`01-where-canal-ends`): where the canal ends. Not ready: pictures still need fixes.
 28. Patency: help or harm? (`32-patency-or-not`): patency. Not ready: pictures still need fixes.
-29. Bigger apex, better healing? (`35-how-big-should-the-apex-be`): apical size. Being finished: do not post an older copy.
+29. Bigger apex, better healing? (`35-how-big-should-the-apex-be`): apical size. Ready to post.
 30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Ready to post.
 31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
 32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
@@ -236,7 +236,7 @@ ADA Antibiotic Stewardship Decision Aid, 2026
 
 ## 04-how-long-can-the-crown-wait: Can the crown wait?
 
-**Not ready: pictures still need fixes.** Caption 1722 of 2,200 characters.
+**Not ready: pictures still need fixes.** 49 seconds. Caption 1722 of 2,200 characters.
 
 ### Caption
 
@@ -363,7 +363,7 @@ Mota de Almeida et al., J Dent 2027 (online 2026)
 
 ## 06-craze-crack-or-split: Craze, crack or split?
 
-**Not ready: pictures still need fixes.** Caption 1651 of 2,200 characters.
+**Not ready: pictures still need fixes.** 59 seconds. Caption 1651 of 2,200 characters.
 
 ### Caption
 
@@ -742,7 +742,7 @@ Refs: León-López, J Clin Med 2025. Martins, J Endod 2026. Fadhil, Eur Endod J 
 
 ## 12-small-access-stronger-tooth: Tiny access, stronger tooth?
 
-**Not ready: pictures still need fixes.** Caption 1737 of 2,200 characters.
+**Not ready: pictures still need fixes.** 57 seconds. Caption 1737 of 2,200 characters.
 
 ### Caption
 
@@ -868,7 +868,7 @@ Peters et al., AAE Communique 2026
 
 ## 14-tooth-or-sinus: Sinus or tooth?
 
-**Not ready: pictures still need fixes.** Caption 1822 of 2,200 characters.
+**Not ready: pictures still need fixes.** 64 seconds. Caption 1822 of 2,200 characters.
 
 ### Caption
 
@@ -1457,7 +1457,7 @@ ACOG Practice Advisory, 2025
 
 ## 23-one-percent-or-five: 1% or 5%?
 
-**Being finished: do not post an older copy.** 57 seconds. Caption 1540 of 2,200 characters.
+**Ready to post.** 57 seconds. Caption 1540 of 2,200 characters.
 
 ### Caption
 
@@ -1493,6 +1493,7 @@ Dahlstrand Rudin et al., Int Endod J 2024
 - Read as abstracts only: Verma 2019, Dahlstrand Rudin 2024, Mostafa 2020, Farzaneh 2018, Stojicic 2010, Siqueira 2000. The number of patients examined at six years is not in the abstract.
 - Beat 1: 'no trial has shown' rests on the searches in evidence.json, the 2022 systematic review behind the ESE guideline, and a repeat PubMed search during editing. Only one randomized trial (Verma 2019) compared 1% with 5% for healing. It means a benefit is unproven, not that the strengths are equal.
 - Beat 3: 'nine points' is our subtraction, 81.4% minus 72.1% = 9.3 percentage points. The paper reports the two rates, which are both on screen. 'Necrotic molars' is short for mandibular molars with necrotic pulps and chronic apical periodontitis. Healing was judged at 12 months.
+- Beats 3 and 4: the 31 of 43 and 35 of 43 healed molars on screen, and '4 teeth', are worked out from the abstract, which gives 86 teeth, 72.1%, 81.4% and 76.7% overall. They are the only whole numbers that fit, but the paper's own table was not read, so compare them with it.
 - Beat 5: the strengths are 0.5% and 3%, not 1% and 5%, so the tags must change on screen. The trial is quasi-randomized (even or odd date), which is stated in the on-screen source and the caption. The outcome is absence of radiographic signs of apical periodontitis across all diagnoses (74.0% vs 64.1%, p = .20), not healing of lesions, so keep the label 'no apical lesion'. Do not let the edit suggest that weaker is better.
 - Beat 6: the two trials compared different strengths (1.3% vs 5.25%, and 2.5% vs 5.25%). Both were rated at high risk of bias by a 2026 review. The two pain meta-analyses (2024 and 2026) also disagree, and a 2026 trial found no overall effect of strength. The irreversible pulpitis difference held for the first 72 hours only.
 - Beat 7: crediting volume and exchange is the authors' interpretation. The study did not test volume, and used one species (E. faecalis) in the lab. Another lab study (Berber 2006) found 5.25% more effective inside dentinal tubules.
@@ -1523,7 +1524,7 @@ Dahlstrand Rudin et al., Int Endod J 2024
 
 ## 24-vertical-root-fracture: Fracture line. Intact root.
 
-**Being finished: do not post an older copy.** 54 seconds. Caption 1574 of 2,200 characters.
+**Ready to post.** 54 seconds. Caption 1574 of 2,200 characters.
 
 ### Caption
 
@@ -1592,7 +1593,7 @@ Patel et al., Int Endod J 2022
 
 ## 25-good-crown-or-good-root-canal: Can a crown save it?
 
-**Not ready: pictures still need fixes.** Caption 1697 of 2,200 characters.
+**Not ready: pictures still need fixes.** 57 seconds. Caption 1697 of 2,200 characters.
 
 ### Caption
 
@@ -1661,7 +1662,7 @@ Patel et al., J Dent 2026
 
 ## 26-sealer-puff: Sealer puff: badge of honor?
 
-**Not ready: pictures still need fixes.** Caption 1799 of 2,200 characters.
+**Not ready: pictures still need fixes.** 55 seconds. Caption 1799 of 2,200 characters.
 
 ### Caption
 
@@ -1799,7 +1800,7 @@ Sjögren et al., J Oral Rehabil 2026
 
 ## 28-faecalis-villain-or-bystander: Villain or bystander?
 
-**Not ready: pictures still need fixes.** Caption 1878 of 2,200 characters.
+**Not ready: pictures still need fixes.** 56 seconds. Caption 1878 of 2,200 characters.
 
 ### Caption
 
@@ -1873,7 +1874,7 @@ Liu et al., Int Endod J 2025
 
 ## 29-cyst-or-granuloma: Cyst or granuloma?
 
-**Not ready: pictures still need fixes.** Caption 1852 of 2,200 characters.
+**Not ready: pictures still need fixes.** 58 seconds. Caption 1852 of 2,200 characters.
 
 ### Caption
 
@@ -1943,7 +1944,7 @@ Barbosa et al., Clin Oral Investig 2026
 
 ## 30-do-lateral-canals-matter: Filled lateral canal? Look inside.
 
-**Not ready: pictures still need fixes.** Caption 1715 of 2,200 characters.
+**Not ready: pictures still need fixes.** 55 seconds. Caption 1715 of 2,200 characters.
 
 ### Caption
 
@@ -1997,7 +1998,7 @@ Refs: Ricucci & Siqueira, J Endod 2010. Xu, J Endod 2019. Carpena, Int Endod J 2
 
 ## 31-yellow-tooth-closed-canal: Yellow. Closed. Probably alive.
 
-**Not ready: pictures still need fixes.** Caption 1764 of 2,200 characters.
+**Not ready: pictures still need fixes.** 56 seconds. Caption 1764 of 2,200 characters.
 
 ### Caption
 
@@ -2060,7 +2061,7 @@ Krastl, Int Endod J 2026
 
 ## 32-patency-or-not: Patency: help or harm?
 
-**Not ready: pictures still need fixes.** Caption 1881 of 2,200 characters.
+**Not ready: pictures still need fixes.** 55 seconds. Caption 1881 of 2,200 characters.
 
 ### Caption
 
@@ -2254,7 +2255,7 @@ Duggal et al. Eur Arch Paediatr Dent 2017
 
 ## 35-how-big-should-the-apex-be: Bigger apex, better healing?
 
-**Being finished: do not post an older copy.** 61 seconds. Caption 1744 of 2,200 characters.
+**Ready to post.** 61 seconds. Caption 1744 of 2,200 characters.
 
 ### Caption
 
@@ -2289,7 +2290,7 @@ AAE Treatment Standards
 - Read as abstracts only: Saini 2012 (the main trial), Shao 2027 and Furtado 2026. Full text was read for Ng 2011, Hirata-Tsuchiya 2024, Souza 2012, Mittal 2016 and the AAE standards.
 - Beat 1: 'a trial says yes, but cohorts say no' is the overall lean, qualified in beats 3 to 5. The trial's own conclusion is that three sizes is adequate and more adds nothing. One small trial in single-rooted teeth (Souza 2012) found no difference between two and three sizes, and Ng 2011 found no significant size effect in retreatment.
 - Beats 2 and 3: 129 of 167 patients were evaluated, at 12 months, in mandibular first molars. Only the two-size group was significantly worse in the authors' analysis. By our own arithmetic on reconstructed group sizes, 48% vs 71% taken alone is not significant (P about .10).
-- Beat 3: not significant doesn't mean equal. The same abstract reports a positive link between final size and improvement in the periapical score, so the upper steps should look loose, never wrong or removed.
+- Beat 3: not significant doesn't mean equal. The same abstract reports a positive link between final size and improvement in the periapical score, so the upper sizes are shown as 'no significant difference', never as wrong.
 - Beat 4: 85.7% vs 76.3% is unadjusted and covers primary treatment in Ng 2011. Keep 'unadjusted' on screen. After adjustment for periapical status and lesion size the effect stayed significant in primary treatment, then dropped out once retreatment cases were added. The Hiroshima percentages (91.1% and 53.8%) are our arithmetic from Table 3; its outcome counts a smaller lesion as good, and size there means filling size.
 - Beat 5: the canal influencing the file is our reading plus the authors' own comments, not a tested result. 'May' and 'part of' have to stay: canals that started at 30 or smaller and were taken past 30 still did worse (about 79% vs 86%, our arithmetic).
 - Beat 6: paraphrases the AAE Treatment Standards White Paper (expert consensus): 'there can be no standardized apical canal size', with enlargement dictated by initial canal size, irrigation regimen and obturation technique. The AAE does not recommend three sizes; keep beats 6 and 7 visually separate.
@@ -2298,6 +2299,8 @@ AAE Treatment Standards
 - Beat 8, dentin: ten canals from five extracted molars, one file system. The thin spot is 1 to 2 mm below the furcation, not at the apex, and reflects taper as well as tip size. Thinner dentin is not a measured fracture.
 - Spoken results are 48%, 71% and 92% only; two, three and six are file-size counts and 2012 is a year. 86% vs 76% and 1 mm to 0.6 mm appear on screen only.
 - Left out of the narration: the 2015 Aminoshariae and Kulild review and the 2024 Sabeti meta-analysis (same few trials), and the bacterial studies, which are split (Rodrigues 2017 for larger sizes, Yavuz 2025 against).
+- On-screen example in beats 7 and 8: hand files 20, 25, 30, 35 (+3) and 40 (+4) are simple ISO steps to show how to count. They aren't sizes reported by the trial.
+- Lesion sizes on screen are drawn from the healing percentages (area left = share not healed). They are an illustration, not measured lesion sizes. Hiroshima's are only 'smaller' and 'larger'.
 
 ### Sources
 
@@ -2422,7 +2425,7 @@ Wigsten E et al. Acta Odontol Scand 2024
 
 ## 38-antibiotic-before-the-root-canal: Who needs the antibiotic?
 
-**Being finished: do not post an older copy.** 65 seconds. Caption 1893 of 2,200 characters.
+**Ready to post.** 65 seconds. Caption 1893 of 2,200 characters.
 
 ### Caption
 
@@ -2466,7 +2469,7 @@ Fosbøl et al., Am Heart J 2026
 - Beat 8: 'think everyday chewing causes more endocarditis than dentistry' is the guideline committees' view as reported in Vähäsarja 2023, not a measured comparison. The source names chewing and brushing; the narration says chewing only, so nobody hears it as a reason to brush less.
 - Clindamycin is in the caption only. It answers 'which drug', not 'who needs it', so its beat was cut from the narration. The AHA phrase is 'may cause more frequent and severe adverse reactions', and it applies to prophylaxis before dental work, not every use of clindamycin.
 - Contrary evidence, caption only: a 2026 Danish cohort (Fosbøl, Am Heart J, read as an abstract) found no link between dental care and endocarditis, high-risk patients included (HR 0.96, 95% CI 0.83 to 1.10). It doesn't report prophylaxis use or endodontic results, and a letter and author reply from December 2026 weren't readable.
-- The rain is a metaphor. Drops, chewing strokes and the sizes of the showers in beats 5 and 8 aren't data. Only the two gauges in beat 4 and the strip in beat 5 are drawn to scale.
+- Pictures that are not data: the ten and five infected valves in beat 4 show the odds ratio (1.0 against 0.49), not patients. The bacteria in beat 8 are not counts; they show the committees' view that everyday chewing outweighs dental visits. The six patients in beat 8 show what a trial would look like. The ruler in beat 5 is drawn to scale.
 
 ### Sources
 
@@ -2652,6 +2655,7 @@ Yang et al., Front Dent Med 2025
 ### Check before posting
 
 - b5 rests on 6 teeth per group (Nawar 2024): EndoSequence BC, single cone, upper premolar canals with curvature of 20 degrees or less, one month in the mouth. 13.14% and 2.26% are shares of the canal volume.
+- b5: the dark gaps are drawn to scale, 13% and 2% of the canal area on screen. Their number, shape and position are drawn, not copied from a scan of the study.
 - b7: 'the third' describes that trial only. Don't turn it into 'three points are enough'.
 - b2: the 2012 lab study recommends leaving canals slightly moist, which is the opposite of the trial's advice. The video says so. Read as an abstract.
 - b9: no trial linking dryness to healing was found in PubMed or ClinicalTrials.gov on 28 Dec 2026. That is a search result, not proof that none exists.

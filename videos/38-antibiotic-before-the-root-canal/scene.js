@@ -1,4 +1,4 @@
-// One gold umbrella stands for antibiotic cover; the rain is chains of strep. It belongs over four kinds of heart, not over a new knee.
+// Real things only: a heart with a new valve, a new knee, the capsule, the tooth and the patients. Nothing stands in for anything else.
 module.exports=(S,T)=>{
 const {K,G,D,E,PAL,Node,mix,lerp,clamp,measure,font,rng,noise1,createCanvas,roughen,TEX}=T;
 const LO=+(process.env.KIT_LO||1),PI=Math.PI,TAU=PI*2,sin=Math.sin,cos=Math.cos,abs=Math.abs,GET=Node.prototype.get;
@@ -61,64 +61,22 @@ const plate=(t,{size=38,color='#f6e7c4',ink='night',...o}={})=>{const L=String(t
 // clip everything between two orders to a moving outline: open() before it, close() after it
 const clipGate=(order0,order1,shapeAt,t0,t1)=>{const on=t=>t>=t0&&t<t1;S.dyn((c,t,n)=>{const s=shapeAt(t);c.restore();c.save();c.setTransform(...n._scr);path(c,s);c.clip();c.save()},{order:order0,hud:true}).show(t0).hide(t1);S.dyn(c=>{c.restore();c.restore();c.save()},{order:order1,hud:true}).show(t0).hide(t1)};
 
-// ================= the umbrella: gold paper, eight ribs, a capsule on the front panel =================
-// 0,0 is the middle of the open hem; m: 0 furled, 1 open, 2 pulled out of shape toward the right
-const UR=245,UH=168,FAZ=[-90,-54,-18,18,54,90],BAZ=[-90,-62,-22,22,62,90];
-const prof=(s,u)=>{const o=[sin(s*PI/2*.985),1-cos(s*PI/2)],q=[sin(PI*(s*.6+.07)),s];return[lerp(q[0],o[0],u),lerp(q[1],o[1],u)]};
-const rib=(az,s,u,pull,back)=>{const k=sin(u*PI/2),R=lerp(25,UR,k),H=lerp(322,UH,u*u),sx=sin(az*PI/180),[X,Y]=prof(s,u),e=(back?30:-15)*k;let x=R*sx*X,y=-UH+H*Y+e*cos(az*PI/180)*Y;if(pull&&sx>0){const w=sx*X;x+=pull*285*Math.pow(w,1.35);y+=pull*(30*w*w-52*w*(1-w))}return[x,y]};
-const hemK=(a,b,u,pull,back)=>{const p=rib(a,1,u,pull,back),q=rib(b,1,u,pull,back),d=Math.hypot(q[0]-p[0],q[1]-p[1])*.19*(back?.5:1)*(1-.55*pull)+3,o=[];for(let i=0;i<=12;i++){const t=i/12;o.push([lerp(p[0],q[0],t),lerp(p[1],q[1],t)-d*4*t*(1-t)*(u<.5?-.6:1)])}return o};
-const side=(az,u,pull,back,n=16,s0=0)=>[...Array(n+1)].map((_,i)=>rib(az,lerp(s0,1,i/n),u,pull,back));
-const paintCanopy=(c,m)=>{const u=clamp(m),pull=clamp(m-1),hem=[];for(let k=0;k<5;k++)hem.push(hemK(FAZ[k],FAZ[k+1],u,pull));
- const all=[[...side(-90,u,pull),...hem.flat(),...side(90,u,pull).reverse()]];
- cut(c,all,{color:'#c98a22',to:'#8f5a12',lift:0,free:1,th:5,rough:.4,edge:'#6d420d'});
- const tone=[['#e3a531','#bd7d1c'],['#ffe07c','#e8ae3b'],['#fbcf54','#dc9d2c'],['#f0ba42','#c98a20'],['#d6962a','#9f6916']];
- for(let k=0;k<5;k++){const a=side(FAZ[k],u,pull),b=side(FAZ[k+1],u,pull).reverse(),g=[[...a,...hem[k],...b]],w=G.bbox(g).w;
-  cut(c,g,{color:tone[k][0],to:tone[k][1],lift:4,rough:.3,th:1.4,rim:.9});
-  if(w>26){ // a second, lighter sheet inside each panel, embossed rings and a pierced border along the hem
-   const mid=(FAZ[k]+FAZ[k+1])/2,in1=(s,f)=>{const q=rib(lerp(mid,FAZ[k],f),s,u,pull),r=rib(lerp(mid,FAZ[k+1],f),s,u,pull);return[q,r]},L=[],R=[],kk=.80;for(let i=0;i<=12;i++){const[q,r]=in1(lerp(.10,.80,i/12),kk);L.push(q);R.unshift(r)}
-   const lo=[];for(let i=1;i<10;i++){const t=i/10,q=L[12],r=R[0];lo.push([lerp(q[0],r[0],t),lerp(q[1],r[1],t)-w*.13*4*t*(1-t)*(1-.5*pull)])}
-   cut(c,[[...L,...lo,...R]],{color:mix(tone[k][0],'#fff2c4',.34),to:mix(tone[k][1],'#f7cf6b',.42),lift:2.4,rough:.3,rim:1,paint:q=>{for(const s of[.28,.42,.56,.70]){const p=[];for(let i=0;i<=10;i++){const t=i/10,[a1,b1]=in1(s,1);p.push([lerp(a1[0],b1[0],t),lerp(a1[1],b1[1],t)-w*.12*4*t*(1-t)])}groove(q,p,1.6,.3,'#7a4a0c','#fff7d8')}for(let i=-3;i<=3;i++){const p=[];for(let j=0;j<=10;j++)p.push(rib(mid+(FAZ[k+1]-mid)*i*.24,lerp(.1,.82,j/10),u,pull));line(q,p,1.1,'#8a560f',.22)}}});
-   if(u>.6)for(let i=1;i<=6;i++){const t=i/7,a0=rib(FAZ[k],.905,u,pull),b0=rib(FAZ[k+1],.905,u,pull),r=Math.min(6.2,w*.042);hole(c,G.ellipse(lerp(a0[0],b0[0],t),lerp(a0[1],b0[1],t)-w*.155*4*t*(1-t)*(1-.5*pull),r*.8,r*1.15,16),{color:'#5a3409',depth:2.4,rough:0})}}
-  line(c,hem[k].map(([x,y])=>[x,y-3.5]),2.6,'#fff0bd',.62)}
- for(let k=0;k<6;k++){const p=side(FAZ[k],u,pull);line(c,p.map(([x,y])=>[x+2.6,y+1]),6,'#5a3307',.32);line(c,p,4.6,'#a86c17',1);line(c,p.map(([x,y])=>[x-1.1,y-.8]),1.7,'#ffedb4',.85);const e=p[p.length-1];dot(c,e[0]+1.6,e[1]+2.4,6.4,'#4b2b08',.5);dot(c,e[0],e[1],5.8,'#c98f2f');dot(c,e[0]-1.6,e[1]-1.8,2.2,'#fff3cc')}
- if(pull>.04)for(let i=0;i<9;i++){const s=.30+i*.075,p=[];for(let j=0;j<=12;j++)p.push(rib(14+j*6.2,s,u,pull));line(c,p,2.6,'#6f430a',.42*pull);line(c,p.map(([x,y])=>[x,y+2.4]),1.6,'#fff3c8',.4*pull)}
- // light from the upper left over the whole dome
- c.save();path(c,all);c.clip();const g=c.createRadialGradient(-90*u,-UH+44,10,-60*u,-UH+70,260);g.addColorStop(0,'rgba(255,252,232,.55)');g.addColorStop(.5,'rgba(255,240,190,.06)');g.addColorStop(1,'rgba(60,26,2,.20)');c.fillStyle=g;c.fillRect(-300,-260,900,520);c.restore();
- cut(c,[[...Array(33)].map((_,i)=>{const a=i/32*TAU,r=lerp(13,25,u)+2.4*cos(a*8);return[r*cos(a),-UH+4+r*.52*sin(a)]})],{color:'#a86a16',to:'#6f430c',lift:3,rough:0,rim:1.1})};
-const paintLining=(c,m)=>{const u=clamp(m),pull=clamp(m-1),h=[];for(let k=0;k<5;k++)h.push(hemK(BAZ[k],BAZ[k+1],u,pull,true));const sh=[[...h.flat(),...side(90,u,pull,true,14,.4).reverse(),...side(-90,u,pull,true,14,.4)]];
- cut(c,sh,{color:'#7a4c17',to:'#3a2009',lift:0,free:1,th:3,rough:.4});if(u<.4)return;
- c.save();path(c,sh);c.clip();for(let k=0;k<5;k++){const a=BAZ[k],b=BAZ[k+1];for(let i=1;i<5;i++){const p=side(lerp(a,b,i/5),u,pull,true,8,.3);line(c,p,1.4,'#e8b75c',.16)}}pool(c,-60,-20,240,'255,196,96',.28);c.restore();
- const run=[0,-UH+lerp(250,104,u)];for(const az of BAZ){const p=side(az,u,pull,true,10,.25);line(c,p.map(([x,y])=>[x+2,y+2]),5,'#1c0d02',.5);line(c,p,3.4,'#c9ced8',.95);const q=rib(az,.62,u,pull,true);line(c,[[run[0]+2,run[1]+3],[q[0]+2,q[1]+3]],4.6,'#1c0d02',.45);line(c,[run,q],3.2,'#dfe6ef',.95)}};
-const umbrella=(o={})=>{const U={b:grp({...o}),f:grp({...o})};
- U.lin=pfree([-262,-190,552,190],paintLining,{steps:20,max:2,key:'lin',lift:10,res:1.7});
- U.shaft=free([-16,-UH-6,16,250],c=>{cut(c,G.rrect(-6.5,-UH,13,410,6),{color:'steel',cyl:'x',lift:0,free:1,th:2,rough:.2});cut(c,G.rrect(-11,-68,22,26,5),{color:'brass',cyl:'x',lift:3,rough:.2});cut(c,G.rrect(-10,150,20,16,4),{color:'brass',cyl:'x',lift:3,rough:.2})},{key:'shaft',lift:7,res:1.7});
- U.hook=free([-26,150,92,300],c=>{const p=[[0,160],[0,214],[4,250],[27,274],[56,262],[66,232]],s=tube(p,t=>lerp(23,19,t));cut(c,s,{color:'#8c2f2b',to:'#4e1419',lift:0,free:1,th:4,rough:.4});const q=smooth(p);for(let i=5;i<q.length-3;i+=7){const a=q[i],b=q[i+1],d=Math.hypot(b[0]-a[0],b[1]-a[1])||1,n=[-(b[1]-a[1])/d,(b[0]-a[0])/d];line(c,[[a[0]+n[0]*8,a[1]+n[1]*8],[a[0]-n[0]*8,a[1]-n[1]*8]],1.8,'#2c070b',.45)}line(c,q.map(([x,y])=>[x-4.5,y-1.5]).slice(2,-3),3.2,'#ffc9ae',.55);cut(c,G.rrect(-13,156,26,12,4),{color:'gold',cyl:'x',lift:2,rough:.1})},{key:'hook',lift:9,res:1.7});
- U.b.add(U.lin,U.shaft,U.hook);
- U.tip=free([-12,-UH-52,12,-UH+8],c=>{cut(c,`M-7 ${-UH+6} L-4.5 ${-UH-34} C-4 ${-UH-46} 4 ${-UH-46} 4.5 ${-UH-34} L7 ${-UH+6}Z`,{color:'brass',cyl:'x',lift:0,free:1,th:2,rough:.1});cut(c,G.ellipse(0,-UH-22,8,3.6),{color:'gold',lift:2,rough:0})},{key:'tip',lift:6,res:1.7});
- U.can=pfree([-262,-232,552,176],paintCanopy,{steps:20,max:2,key:'can',lift:16,res:1.7});
- U.cap=free([-66,-32,66,32],c=>{cut(c,G.rrect(-60,-26,120,52,26),{color:'#e9f1fb',to:'#a9bfdf',lift:0,free:1,th:3.4,rough:.2});c.save();c.beginPath();c.rect(-70,-40,68,80);c.clip();cut(c,G.rrect(-60,-26,120,52,26),{color:'#d5483f',to:'#8c1f27',lift:0,th:0,rough:.2});c.restore();cut(c,G.rect(-4,-28,8,56),{color:'#f6fbff',to:'#c9d7ea',lift:3,rough:.1});line(c,[[-44,-13],[-14,-13]],6,'#ffd9cd',.8);line(c,[[14,-13],[42,-13]],6,'#ffffff',.95);for(let i=0;i<14;i++)dot(c,12+((i*37)%40),2+((i*23)%19),2.4,i%2?'#f2bf47':'#d9564c',.75)},{key:'cap',x:0,y:-84,s:.98,rot:-16,lift:8,res:2});
- U.f.add(U.tip,U.can,U.cap);
- for(const g of[U.b,U.f])g.sway({rot:1.5,y:3,period:4.2});
- U.to=(t,p,d,e)=>{U.b.to(t,p,d,e);U.f.to(t,p,d,e);return U};U.set=(t,p)=>{U.b.set(t,p);U.f.set(t,p);return U};U.show=t=>{U.b.show(t);U.f.show(t);return U};U.hide=t=>{U.b.hide(t);U.f.hide(t);return U};
- U.m=(t,m,d=.4,e='out')=>{U.can.to(t,{m},d,e);U.lin.to(t,{m},d,e);return U};
- U.open=(t,d=.42)=>{U.m(t,1,d,'out');U.cap.to(t+.04,{s:.98,a:1},.42,'spring');S.sfx(t,'whoosh',.8);return U};
- U.shut=(t,d=.3)=>{U.m(t,0,d,'io');U.cap.to(t,{s:0},.2,'in');S.sfx(t+d-.06,'snip',.7);return U};
- U.can.set(-1e8,{m:1});U.lin.set(-1e8,{m:1});return U};
-
-// ================= the rain: chains of strep that bounce off gold paper =================
+// ================= the capsule, tick and cross, a round window, plain grounds =================
+const paintCap=(c,L=['#d5483f','#8c1f27'],Q=['#e9f1fb','#a9bfdf'],beads=true)=>{cut(c,G.rrect(-60,-26,120,52,26),{color:Q[0],to:Q[1],lift:0,free:1,th:3.4,rough:.2});c.save();c.beginPath();c.rect(-70,-40,68,80);c.clip();cut(c,G.rrect(-60,-26,120,52,26),{color:L[0],to:L[1],lift:0,th:0,rough:.2});c.restore();cut(c,G.rect(-4,-28,8,56),{color:'#f6fbff',to:'#c9d7ea',lift:3,rough:.1});line(c,[[-44,-13],[-14,-13]],6,beads?'#ffd9cd':'#ffffff',.8);line(c,[[14,-13],[42,-13]],6,'#ffffff',.95);if(beads)for(let i=0;i<14;i++)dot(c,12+((i*37)%40),2+((i*23)%19),2.4,i%2?'#f2bf47':'#d9564c',.75)};
+const capsule=(o={})=>free([-66,-32,66,32],c=>paintCap(c),{key:'capR',lift:12,res:3,rot:-14,...o});
+const dummyCap=(o={})=>free([-66,-32,66,32],c=>paintCap(c,['#f6f1e4','#cdc4ae'],['#fffdf6','#dcd4c0'],false),{key:'capW',lift:12,res:3,rot:-14,...o});
+const badge=(ok,o={})=>free([-52,-52,52,58],c=>{cut(c,G.ellipse(0,0,46,46,60),{color:'#fffaf0',to:'#dfe6f0',lift:0,free:1,rough:.4,th:5,rim:1.5});cut(c,G.ellipse(0,0,38,38,60),{color:ok?'#2f8f5b':'#c23b2e',to:ok?'#1d6a40':'#8f241c',lift:2,rough:.3});cut(c,G.tf(G.svg(D[ok?'check':'cross']),{s:.29}),{color:'#fffdf6',to:'#e8edf5',lift:3,rough:.2})},{key:'bdg'+ok,lift:14,res:2.4,...o});
+// capsule with its verdict beside it: drop(t) brings the capsule, mark(t) the tick or cross
+const verdict=(ok,o={})=>{const g=grp(o);g.cap=capsule({x:-70,y:0,s:1.45});g.bad=badge(ok,{x:88,y:0,s:1.05});g.add(g.cap,g.bad);g.drop=t=>{g.cap.from(t,{y:-190,a:0,rot:26},.42,'back');S.sfx(t+.1,'pop',.7);return g};g.mark=t=>{g.bad.from(t,{s:0,rot:-50},.36,'back');S.sfx(t+.05,ok?'tick':'thud',.8);return g};return g};
+// a round window with a brass rim, clipped to its circle
+const porthole=(R0,kids,o={})=>{const g=grp(o),on=S.dyn(c=>{const m=c.getTransform();c.restore();c.save();c.setTransform(m);c.beginPath();c.arc(0,0,R0,0,7);c.clip();c.save()}),end=S.dyn(c=>{c.restore();c.restore();c.save()}),rim=free([-R0-28,-R0-28,R0+28,R0+34],c=>{cut(c,G.add(G.ellipse(0,0,R0+20,R0+20,110),G.ellipse(0,0,R0-4,R0-4,110)),{color:'gold',lift:0,free:1,th:6,rough:.2,rim:1.7});cut(c,G.add(G.ellipse(0,0,R0+13,R0+13,110),G.ellipse(0,0,R0+7,R0+7,110)),{color:'#8a5614',lift:0,th:0,rough:0,rim:.4});c.save();c.globalAlpha=.34;c.strokeStyle='#fff';c.lineWidth=R0*.045;c.lineCap='round';c.beginPath();c.arc(0,0,R0*.90,PI*1.08,PI*1.40);c.stroke();c.restore()},{lift:24,res:1.6});g.add(on,...kids,end,rim);return g};
+// blue ground: wide rings of cut paper, darker to the edge
+const blueGround=(c,x0,x1,cx,cy,{a='#2a5296',b='#111d42'}={})=>{const g=c.createLinearGradient(0,430,0,1500);g.addColorStop(0,b);g.addColorStop(.55,mix(a,b,.35));g.addColorStop(1,b);c.fillStyle=g;c.fillRect(x0,410,x1-x0,1120);for(let i=0;i<6;i++){const R=980-i*140;cut(c,G.ellipse(cx,cy,R*.86,R,90),{color:mix(b,a,(i+1)/6),to:mix(dk(b,.3),dk(a,.3),(i+1)/6),lift:11,free:1,rough:1.5,th:3,rim:1,hi:.35})}};
+const strip38=(x,w=12)=>c=>cut(c,G.rect(x-w/2,400,w,1140),{color:'#fff6e0',to:'#dcc79a',lift:0,free:1,th:4,rough:.5,rim:1.3});
+// bacteria: short chains of cocci
 const germArt=(n,sd)=>{const g=[],r=rng(sd);let a=-.4+r()*.5,x=0,y=0;for(let i=0;i<n;i++){g.push([x,y]);a+=(r()-.5)*1.1;x+=cos(a)*23;y+=sin(a)*23}const mx=g.reduce((s,q)=>s+q[0],0)/n,my=g.reduce((s,q)=>s+q[1],0)/n;return g.map(([X,Y])=>[X-mx,Y-my])};
 const paintGerm=(c,g,R=15,col=['#ff8f7c','#d8404a','#7d1426'])=>{g.forEach(([x,y],i)=>{cut(c,G.ellipse(x,y,R,R,30),{color:col[0],to:col[1],rad:[x-R*.35,y-R*.45,R*1.6],lift:i?3.5:0,free:i?0:1,th:2.6,rough:.5,edge:col[2],rim:.8});oval(c,x-R*.34,y-R*.42,R*.3,R*.2,-.6,'#fff1e6',.85);c.save();c.globalAlpha=.35;c.strokeStyle=col[2];c.lineWidth=1.3;c.beginPath();c.arc(x+R*.1,y+R*.12,R*.62,.2,1.9);c.stroke();c.restore()})};
 const germ=(n,sd,R=15,key='g')=>{const g=germArt(n,sd),b=G.bbox([g]),q=free([b.x-R-3,b.y-R-3,b.x+b.w+R+3,b.y+b.h+R+3],c=>paintGerm(c,g,R),{key:key+n+'_'+sd+'_'+R,res:2,lift:8});return q};
-const GERM=[[3,1],[2,2],[4,3],[1,4],[3,5],[5,6]].map(([n,s])=>{const q=germ(n,s);S.nodes.pop();return q});
-const drops=[],R0=rng(38),US=[];
-const drop=(t,x,y,o={})=>{const d={t,x,y,vx:0,vy:200,g:560,k:Math.floor(R0()*GERM.length),s:.8+R0()*.34,r:R0()*360,rv:(R0()-.5)*160,floor:1318,die:3,set:'a',...o};drops.push(d);return d};
-// steady rain between two times over a range of x
-const rain=(t0,t1,x0,x1,y,rate,o={})=>{const n=Math.round((t1-t0)*rate);for(let i=0;i<n;i++){const u=((i*.618)%1+R0()*.08)%1;drop(t0+(i+R0()*.7)/rate,lerp(x0,x1,u),typeof y==='function'?y(lerp(x0,x1,u)):y,{vx:(R0()-.5)*16,...o})}};
-const settle=()=>{for(const d of drops){const pos=q=>[d.x+d.vx*q,d.y+d.vy*q+.5*d.g*q*q];d.end=d.t+d.die;let was=true;for(let q=0;q<d.die;q+=1/60){const[x,y]=pos(q),T=d.t+q;if(!d.noU)for(const U of US){const ux=GET.call(U.b,'x',T),uy=GET.call(U.b,'y',T),us=GET.call(U.b,'s',T),um=U.can.get('m',T);if(T>=U.b.t0&&T<U.b.t1&&um>.7){const w=UR*us,k=(x-ux)/w;if(abs(k)<.985){const top=uy-UH*us*Math.sqrt(1-k*k)-14;if(y>=top&&was){d.hit={q,x,y:top,vx:k*250+(k>=0?1:-1)*(40+R0()*70),vy:-(200+R0()*90)};d.end=T+.66;break}was=y<top}else was=y<uy}}if(d.hit)break;const fl=typeof d.floor==='function'?d.floor(x,T):d.floor;if(y>=fl){d.end=T+.2;d.land=T;break}}}};
-const farRain=(n,x0,x1,y0,y1,{s=.42,a=.55,seed=5,v=330}={})=>S.dyn((c,t)=>{const r=rng(seed),A0=c.globalAlpha;for(let i=0;i<n;i++){const X=lerp(x0,x1,(i*.618+r()*.05)%1),k=Math.floor(r()*GERM.length),sp=v*(.8+r()*.5),ph=r(),h=y1-y0,q=((t*sp/h+ph)%1+1)%1,m=GERM[k].bake(),sc=s*(.75+r()*.5);c.save();c.globalAlpha=A0*a*Math.min(1,q*8,(1-q)*6);c.translate(X-q*30,y0+q*h);c.rotate(r()*6+t*(r()-.5));c.scale(sc,sc);c.drawImage(m.face,m.x,m.y,m.w,m.h);c.restore()}});
-const drawRain=(set,order,scr)=>S.dyn((c,t)=>{const A0=c.globalAlpha;for(const d of drops){if(d.set!==set||t<d.t||t>=d.end)continue;const q=t-d.t;let x,y,a=clamp(q/.12),s=d.s,h=d.hit;if(h&&q>h.q){const w=q-h.q;x=h.x+h.vx*w;y=h.y+h.vy*w+540*w*w;a*=clamp((d.end-t)/.3)}else{const e=d.land&&t>d.land?d.land-d.t:q;x=d.x+d.vx*e;y=d.y+d.vy*e+.5*d.g*e*e;if(d.land&&t>d.land){const u=(t-d.land)/.2;a*=1-u;s*=1+u*.4}else a*=clamp((d.end-t)/.35)}
- const m=GERM[d.k].bake(),sh=m.sh[0];c.save();c.translate(x,y);c.save();c.translate(6,10);c.rotate((d.r+d.rv*q)*PI/180);c.scale(s,s);c.globalAlpha=A0*a*.5;c.drawImage(sh.c,m.x-sh.p,m.y-sh.p,sh.w,sh.h);c.restore();c.rotate((d.r+d.rv*q)*PI/180);c.scale(s,s);c.globalAlpha=A0*a;c.drawImage(m.face,m.x,m.y,m.w,m.h);c.restore()}},{order});
-
 // ================= valves =================
 // three leaflets seen from above, local radius 100; m 0 closed .. 1 open
 const paintLeaves=(c,m,{R=80,rot=-90,col='#f6e3bd',to='#c79a62',vein='#9c6a3a',thick=1,bent=-1}={})=>{for(let k=0;k<3;k++){const a0=(rot+k*120)*PI/180,a1=a0+TAU/3,P0=[R*cos(a0),R*sin(a0)],P1=[R*cos(a1),R*sin(a1)],arc=[],edge=[],mm=k===bent?.55:m;for(let i=0;i<=22;i++){const a=lerp(a0,a1,i/22);arc.push([(R+5)*cos(a),(R+5)*sin(a)])}
@@ -211,28 +169,12 @@ const paintKnee=c=>{const skin=['#26396a','#131d3b'],fib=(q,p0,p1,n,col,a)=>{for
  cut(c,G.rrect(-18,-66,26,74,8),{color:'steel',cyl:'x',lift:4,rough:.2,a:.95});
  // tendon over the kneecap down to the shin
  const ten=[[150,-134],[20,-160],[-92,-138],[-142,-70],[-138,20],[-112,110],[-82,196]];cut(c,tube(ten,t=>30+16*sin(t*PI)),{color:'#fff3da',to:'#d8b98a',lift:8,th:3,rough:.9,paint:q=>{const p=smooth(ten);for(let j=-3;j<=3;j++)line(q,p.map(([x,y],i)=>[x+j*5.2*(i/p.length>.35?1:.3),y+j*5.2*(i/p.length>.35?.2:1)]),1.4,j%2?'#a9834c':'#ffffff',.4)}});
- cut(c,G.blob(-140,-46,30,56,{seed:3,amp:.05}),{color:'#fbeccb',to:'#c99f62',lift:9,th:4,rough:.8});cut(c,G.blob(-139,-45,21,44,{seed:3,amp:.05}),{color:'#eed4a0',to:'#c0935a',lift:2,rough:.5});cut(c,'M-122 -86 C-108 -80 -104 -20 -122 -6 C-116 -30 -116 -60 -122 -86Z',{color:'#ffffff',to:'#ccd6e4',lift:3,rough:.2});
- // healed cut on the skin, with its marks
- const sc=smooth([[40,-196],[-86,-180],[-160,-100],[-172,-20],[-150,66]]);groove(c,sc.map(([x,y])=>[x+9,y+9]),3,.5);for(let i=6;i<sc.length-4;i+=6){const a=sc[i],b=sc[i+1],d=Math.hypot(b[0]-a[0],b[1]-a[1])||1,n=[-(b[1]-a[1])/d,(b[0]-a[0])/d];line(c,[[a[0]+9-n[0]*1,a[1]+9-n[1]*1],[a[0]+9+n[0]*-15,a[1]+9+n[1]*-15]],3.4,'#f6e7c4',.95)}};
+ cut(c,G.blob(-140,-46,30,56,{seed:3,amp:.05}),{color:'#fbeccb',to:'#c99f62',lift:9,th:4,rough:.8});cut(c,G.blob(-139,-45,21,44,{seed:3,amp:.05}),{color:'#eed4a0',to:'#c0935a',lift:2,rough:.5});cut(c,'M-122 -86 C-108 -80 -104 -20 -122 -6 C-116 -30 -116 -60 -122 -86Z',{color:'#ffffff',to:'#ccd6e4',lift:3,rough:.2});};
 const lattice=(c,b,sd,keep)=>{const g=30,cells=latticeCells(b,g,sd);for(const q of cells){if(keep&&!keep(q))continue;hole(c,[q],{color:'#a8713a',to:'#5e3517',depth:4,rough:0,lip:'rgba(255,244,214,.6)'})}};
 const latticeCells=(b,g,sd,strut=9)=>{const r=rng(sd),nx=Math.ceil(b.w/g)+1,ny=Math.ceil(b.h/g)+1,P=[],o=[];for(let j=-1;j<=ny;j++)for(let i=-1;i<=nx;i++)P.push([b.x+(i+.5+(r()-.5)*.8+(j&1?.3:0))*g,b.y+(j+.5+(r()-.5)*.8)*g]);for(const p of P){let q=[[p[0]-g*2,p[1]-g*2],[p[0]+g*2,p[1]-g*2],[p[0]+g*2,p[1]+g*2],[p[0]-g*2,p[1]+g*2]];const st=strut*(.7+r()*.6);for(const w of P){const dx=w[0]-p[0],dy=w[1]-p[1],d=Math.hypot(dx,dy);if(!d||d>3.2*g)continue;const ux=dx/d,uy=dy/d,lim=d/2-st/2,f=v=>(v[0]-p[0])*ux+(v[1]-p[1])*uy-lim,n=[];for(let i=0;i<q.length;i++){const a=q[i],e=q[(i+1)%q.length],fa=f(a),fb=f(e);if(fa<=0)n.push(a);if(fa*fb<0){const t=fa/(fa-fb);n.push([lerp(a[0],e[0],t),lerp(a[1],e[1],t)])}}q=n;if(q.length<3)break}if(q.length<3)continue;for(let k=0;k<2;k++){const n=[];for(let i=0;i<q.length;i++){const a=q[i],e=q[(i+1)%q.length];n.push([lerp(a[0],e[0],.25),lerp(a[1],e[1],.25)],[lerp(a[0],e[0],.75),lerp(a[1],e[1],.75)])}q=n}o.push(q)}return o};
 const KBOX=[-196,-214,632,772];
 const knee=(o={},res=1.25)=>{const g=grp(o),k={g};k.art=free(KBOX,paintKnee,{key:'knee'+res,res,lift:18});k.shine=S.dyn((c,t)=>{const u=GET.call(k.shine,'m',t);if(u<=0||u>=1)return;c.save();path(c,G.svg('M30 -148 L64 -146 C66 -132 40 -128 14 -128 C-62 -128 -116 -92 -116 -24 C-116 44 -60 86 6 86 C62 86 104 58 112 14 L88 6 C78 36 50 58 8 58 C-44 58 -88 28 -88 -24 C-88 -70 -50 -102 12 -102 L30 -102Z'));c.clip();c.fillStyle='rgba(255,255,255,.85)';const x=lerp(-170,170,u);c.beginPath();c.moveTo(x,-160);c.lineTo(x+44,-160);c.lineTo(x-26,100);c.lineTo(x-70,100);c.fill();c.restore()},{});g.add(k.art,k.shine);k.glint=t=>k.shine.set(t,{m:0}).to(t,{m:1},.6,'lin');return k};
 
-// ================= storm, clouds, hills =================
-// one cloud: rounded top (or belly), stacked sheets that lighten toward the middle, a few curled lines
-const cloud=(c,cs,x0,x1,base,{a='#22325a',b='#5f80b8',n=5,step=14,lift=9,up=true,wob=7,seed=1,free1=1,fill=0}={})=>{const w=noise1(seed);for(let i=0;i<n;i++){const u=i/(n-1||1),q=cs.map(([X,Y,R])=>[X-i*2,Y+(up?1:-1)*i*step*.86,R*(1-i*.035)]),bb=up?base-(i?2:0):base+(i?2:0),tp=blobs(q,x0+i*step*.9,x1-i*step*.9,bb,up,5,fill),bt=[];for(let x=x1-i*step*.9;x>=x0+i*step*.9;x-=12)bt.push([x,bb+(up?1:-1)*(4+wob*w(x/70+i))]);cut(c,[[...tp,...bt]],{color:mix(a,b,u),to:mix(mix(a,b,u),up?'#d79a5c':'#101a35',up?.22:.42),lift:i?lift*.7:lift,free:i?0:free1,th:i?2:4,rough:1,rim:1.05,hi:.34})}
- cs.forEach(([X,Y,R],j)=>{if(R<44)return;const p=[],s=j%2?1:-1;for(let i=0;i<=26;i++){const t=i/26,r=R*(.52-.42*t),q=(up?-2.5:.7)+s*t*4.6;p.push([X-n*2+cos(q)*r,Y+(up?4:-4)+sin(q)*r])}groove(c,p,2,.24,'#0b1530','#cfe0ff')})};
-const bumps=(x0,x1,y,n,r0,r1,sd,amp=30)=>{const r=rng(sd),o=[];for(let i=0;i<n;i++){const u=(i+.5)/n;o.push([lerp(x0,x1,u)+(r()-.5)*30,y+(r()-.5)*amp-sin(u*PI)*amp*.8,lerp(r0,r1,r())])}return o};
-const storm=(c,[x0,y0,x1,y1],{glow=[430,1190,620],seed=4,cols=['#101a38','#1f3767','#4a6c9c','#eeb055','#3a3344']}={})=>{const g=c.createLinearGradient(0,y0,0,y1),h=y1-y0;[0,.34,.58,.745,.93].forEach((o,i)=>g.addColorStop(o,cols[i]));c.fillStyle=g;c.fillRect(x0,y0,x1-x0,h);pool(c,...glow,'255,196,104',.75,'screen');pool(c,glow[0],glow[1],glow[2]*.4,'255,232,176',.55,'screen');
- const r=rng(seed),band=(y,n,r0,r1,sd,a,b,st,drop)=>cloud(c,bumps(x0-40,x1+40,y,n,r0,r1,sd,34),x0-90,x1+90,y+drop,{a,b,n:4,step:st,seed:sd,lift:13,wob:12,fill:1});
- band(y0+520,10,84,132,3,'#22396c','#4d70a8',16,230);band(y0+650,10,82,118,7,'#3a5888','#8ea9cf',13,220);band(y0+800,9,84,112,9,'#8d6a58','#f3c884',11,200);
- for(let i=0;i<220;i++){const x=x0+r()*(x1-x0),y=y0+r()*h,l=40+r()*80;line(c,[[x,y],[x-l*.2,y+l]],1.2+r()*1.4,r()>.3?'#eaf0ff':'#0c1734',.06+r()*.12)}
- pool(c,x0+60,y0+470,420,'8,12,34',.55);pool(c,x1-40,y0+520,420,'8,12,34',.45)};
-const hills=(c,x0,x1,{y=1290,a='#253d6b',b='#13203f',seed=3,n=3,gap=38,glow}={})=>{for(let i=0;i<n;i++){const f=noise1(seed+i),k=i/(n-1||1),p=[];for(let x=x0;x<=x1;x+=16)p.push([x,y+i*gap+26*f(x/260+i)+12*sin(x/170+i*2+seed)]);
- for(let j=0;j<3;j++)cut(c,[[...p.map(([X,Y])=>[X,Y+j*(9+i*2)]),[x1,y+330],[x0,y+330]]],{color:mix(mix(a,b,k),j?'#0a1024':glow||'#7fa0d6',j?.10*j:.12),to:mix(b,'#0a1024',.3),lift:j?4:13,free:i||j?0:1,th:j?1.6:3,rough:1.3,rim:1.1,hi:.42,paint:j<2?null:q=>{for(let m=1;m<5;m++)groove(q,p.map(([X,Y])=>[X,Y+24+m*(13+i*2)+4*f(X/120+m)]),1.5,.2,'#060c20','#a9c6f5')}})}};
-// big, dark, out-of-focus chains close to the lens
-const nearGerm=(n,sd,R=54,blur=7)=>{const g=germArt(n,sd).map(([x,y])=>[x/23*R*1.5,y/23*R*1.5]),b=G.bbox([g]);return free([b.x-R-24,b.y-R-24,b.x+b.w+R+24,b.y+b.h+R+24],c=>paintGerm(c,g,R,['#8e2f3f','#4a1426','#240815']),{key:'ng'+n+sd+R,blur,lift:26,tex:.2,res:.8})};
 // ================= lower molar forceps with a whole molar in the beaks: white crown, smooth cream roots =================
 const beak=(k=0)=>[smooth([[0,8],[-17,-28],[-36,-78],[-42,-132],[-26,-186],[22,-228],[92,-252],[170,-262],[232,-226],[196,-176],[120,-172],[72,-156],[46,-120],[35,-74],[17,-28]].map(([x,y])=>[x+k,y]),true)];
 const bar=(c,p,w,dark)=>{const s=tube(p,t=>w*(1-.12*t));cut(c,s,{color:dark?'dark':'steel',cyl:'y',lift:dark?4:9,free:1,th:4,rough:.25,rim:1.4});const q=smooth(p),n=q.length;const L0=q.slice(Math.floor(n*.30),Math.floor(n*.86));let acc=0;for(let i=1;i<L0.length;i++){const a=L0[i-1],b=L0[i],d=Math.hypot(b[0]-a[0],b[1]-a[1])||1,nx=-(b[1]-a[1])/d,ny=(b[0]-a[0])/d,h=w*.30;for(;acc<d;acc+=7.5){const X=lerp(a[0],b[0],acc/d),Y=lerp(a[1],b[1],acc/d);for(const k of[-1,1])line(c,[[X+nx*h-5*k,Y+ny*h],[X-nx*h+5*k,Y-ny*h]],1.3,'#1b2746',dark?.5:.34)}acc-=d}line(c,q.slice(2,-2).map(([x,y])=>[x,y-w*.30]),2.6,'#ffffff',dark?.3:.8)};
@@ -242,33 +184,36 @@ const forcepsF=()=>free([-60,-330,1010,30],c=>{bar(c,[[210,-216],[350,-252],[510
 const creamRoots=()=>free([-180,-54,190,340],c=>{path(c,G.svg(D.lowerMolar));c.clip();const g=c.createLinearGradient(0,-50,0,340);g.addColorStop(0,'rgba(255,248,228,.74)');g.addColorStop(1,'rgba(252,236,204,.62)');c.fillStyle=g;c.fillRect(-190,-49,390,400);pool(c,-120,120,120,'255,255,246',.5);for(const x of[60,190])pool(c,x,240,90,'150,100,60',.16)},{key:'cream4',lift:0,shadow:0,tex:.25,res:1.4});
 const heldMolar=(o={})=>{const g=grp(o);g.add(forcepsB(),K.tooth(S,{x:0,y:0,s:1,cut:false}),creamRoots(),forcepsF());return g};
 
-// ================= picture 1: storm. A heart with a new valve, a new knee, one umbrella =================
-const HX=286,HY=1118,HS=.9,KX=826,KY=1112,KS=.9,TX=806;
-const P1=grp({order:10}),U1=umbrella({x:HX+6,y:900,s:1.26});
-const sky1=free([-110,430,1190,1500],c=>storm(c,[-110,430,1190,1500]),{key:'sky1',lift:0,shadow:0,z:-220,s:1.13,px:540,py:960});
-const bank1=free([-140,430,1310,900],c=>{cloud(c,[[-60,470,150],[120,500,140],[300,470,150],[470,500,130],[620,520,150],[800,560,190],[1000,540,190],[1160,500,170],[1270,480,150]],-140,1310,470,{a:'#111a36',b:'#3d5588',n:6,step:16,up:false,seed:8,lift:16})},{key:'bank1',lift:26,z:-90}).sway({x:9,period:9});
-const hill1=free([-140,1210,1310,1660],c=>hills(c,-140,1310,{y:1282}),{key:'hill1',lift:20,z:-30});
-const H1=heart({x:HX,y:HY,s:HS}),N1=knee({x:KX,y:KY,s:KS});H1.g.sway({rot:.9,period:4.6});N1.g.sway({rot:.5,period:5.6});
-// the molar that hangs in the cloud
-const T1=grp({x:TX,y:770}),t1=K.tooth(S,{x:0,y:0,s:.45,pulp:'pdl'});T1.add(t1);
-const puff1=free([-260,-150,280,60],c=>{cloud(c,[[-190,-20,52],[-120,-44,70],[-60,-8,44]],-250,-10,20,{a:'#3a5488',b:'#8fabd9',n:4,step:11,seed:3,lift:8});cloud(c,[[70,-6,42],[130,-40,68],[205,-14,56]],24,268,24,{a:'#354e80',b:'#86a3d3',n:4,step:11,seed:4,lift:8,free1:1})},{key:'puff1',lift:16}).sway({x:6,period:6.4});T1.add(puff1);t1.sway({rot:2.2,period:4.6});
-const near1=grp({z:120});{const a=nearGerm(3,1,58),b=nearGerm(2,2,50);a.set(-1e8,{x:592,y:1372,rot:-14}).sway({x:10,y:16,rot:4,period:6});b.set(-1e8,{x:1058,y:700,rot:60}).sway({x:8,y:18,rot:5,period:7,phase:.4});near1.add(a,b)}
-const rain1=drawRain('a');
-const far1=farRain(26,-40,1120,560,1330);P1.add(sky1,bank1,far1,hill1,U1.b,N1.g,H1.g,T1,U1.f,rain1,near1);
-US.push(U1);
-{const v=A('b1','valve')-.1,a=A('b1','Antibiotic')-.1,rc=A('b1','root')-.05,k=A('b1','knee')-.1,u=A('b1','Usually')-.08;
+// ================= picture 1: a heart with a new valve and a new knee, before the same root canal =================
+const HX=286,HY=1148,HS=.86,KX=846,KY=1098,KS=.9,ROW=722;
+const P1=grp({order:10}),HG=grp(),RG=grp(),KG=grp();
+const chestArt=(c,cx,x0,x1)=>{const g=c.createRadialGradient(cx,930,60,cx,930,820);g.addColorStop(0,'#7a2a35');g.addColorStop(.5,'#3a1830');g.addColorStop(1,'#0e1230');c.fillStyle=g;c.fillRect(x0,410,x1-x0,1130);
+ for(const d of[-1,1]){const X=x=>cx+d*x,lobe=k=>[smooth([[X(286+k),400],[X(500),380],[X(720),620],[X(740),1100],[X(620),1500],[X(280+k*1.4),1480],[X(372+k),1290],[X(300+k),1080],[X(372+k),900],[X(326+k),700]],true)];for(let i=0;i<4;i++)cut(c,lobe(i*24),{color:mix('#3d3f6e','#6b6ea6',i/3),to:'#23254a',lift:10,free:1,rough:1.4,th:3,hi:.35});const r=rng(d+7);for(let i=0;i<4;i++)branch(c,X(372),640+i*190,d>0?-.25+i*.22:PI+.25-i*.22,150,11,3,r,'#8f93c9',{hi:'#d5d8ff',curl:.8})}
+ pool(c,cx,960,520,'255,150,110',.30,'screen')};
+const chest1=free([-620,420,1330,1520],c=>chestArt(c,HX,-640,1350),{key:'chest1',lift:0,shadow:0,res:.9});
+const H1=heart({x:HX,y:HY,s:HS}),N1=knee({x:KX,y:KY,s:KS});H1.g.sway({rot:.7,period:4.6});N1.g.sway({rot:.4,period:5.6});HG.add(chest1,H1.g);
+// the root canal itself: a lower molar in its jaw with a file in the canal
+const rootCanal=(s=.5)=>{const J=K.jaw(S,{x:0,y:26,s,pulp:'pdl'}),f=K.file(S,{color:'purple',iso:'',len:1010,x:-104,y:292,s:.62,rot:1.5});J.add(f);const bg=free([-260,-260,260,260],c=>{const g=c.createRadialGradient(0,-60,20,0,-60,300);g.addColorStop(0,'#8a4a4e');g.addColorStop(1,'#33142a');c.fillStyle=g;c.fillRect(-260,-260,520,520)},{key:'mouthR',lift:0,shadow:0});return{J,f,kids:[bg,J]}};
+const rc1=rootCanal(.5),L1=porthole(196,rc1.kids,{x:808,y:1098});
+// what comes first: the capsule, then an arrow down to the tooth
+const cap1=capsule({x:770,y:ROW+18,s:2.1}),tick1=badge(true,{x:968,y:ROW+22,s:1.32}),arr1=free([-40,-52,40,60],c=>cut(c,'M-13 -46 L13 -46 L13 6 L34 6 L0 48 L-34 6 L-13 6Z',{color:'gold',lift:0,free:1,th:5,rough:.4,rim:1.6}),{x:808,y:852,s:.86,lift:12,res:1.8});RG.add(arr1);
+KG.add(free([534,420,1330,1520],c=>{blueGround(c,534,1330,846,1010)},{key:'ground1',lift:30,res:.9}),N1.g,free([526,396,554,1545],strip38(540),{key:'strip',lift:16}));
+const v1=verdict(false,{x:812,y:ROW}),n1=S.tag('Usually not',{x:812,y:ROW+118,size:50,color:'cream'});
+P1.add(HG,RG,KG,L1,cap1,tick1,v1,n1);
+{const v=A('b1','valve')-.1,a=A('b1','Antibiotic')-.12,bf=A('b1','before')-.06,rc=A('b1','root')-.08,nk=A('b1','New',1)-.34,k=A('b1','knee')-.06,u=A('b1','Usually')-.10,nt=A('b1','not')-.12;
  S.headline('b1',{sub:'What the guidelines say'});
- // the camera follows the sentence: heart, tooth in the cloud, knee, and out again
- const nk=A('b1','New',1)-.12,cam=(t,s,cx,cy,tx,ty,d,e='io')=>P1.to(t,{s,x:tx-s*cx,y:ty-s*cy},d,e);P1.o.px=0;P1.o.py=0;P1.set(-1e8,{s:1,x:0,y:0});
- cam(v-.42,1.17,300,1000,420,1000,.75);cam(a+.2,1.2,310,985,440,1000,rc-a-.3,'sine');cam(rc-.1,1.26,690,815,560,880,.62);cam(nk,1.24,850,1078,640,1010,.55);cam(u-.02,1,0,0,0,0,.72);
- U1.set(-1e8,{x:452,y:884,rot:9});
- // the valve turns in its seat and settles
- H1.valve.to(v,{rot:120},.7,'back');H1.ring.to(v,{s:1.12},.2,'out').to(v+.24,{s:1},.45,'spring');S.sfx(v,'tick',.7);
- // the umbrella comes down over the heart
- U1.to(a-.34,{x:HX+40,y:842,rot:-7},.32,'io').to(a,{x:HX+6,y:900,rot:0},.55,'spring');S.sfx(a-.3,'whoosh',.8);S.sfx(a+.05,'thud',.35);
- U1.cap.to(a,{s:1.3},.16,'out').to(a+.18,{s:.98},.5,'spring');
- t1.to(rc,{s:.52},.2,'out').to(rc+.22,{s:.45},.5,'spring');
- N1.glint(k);S.sfx(k,'slide',.5);U1.to(k-.05,{x:500,y:872,rot:16},.5,'io').to(u,{x:HX+6,y:900,rot:0},.85,'spring');S.sfx(u,'whoosh',.6);N1.g.to(k,{y:KY-18},.2,'out').to(k+.22,{y:KY},.4,'bounce')}
+ // the heart alone first, large and in the middle; the new valve turns into its seat
+ const Z=1.2;HG.set(-1e8,{s:Z,x:540-Z*HX,y:1096-Z*(HY+20)});H1.valve.to(v,{rot:120},.7,'back');H1.ring.to(v,{s:1.14},.2,'out').to(v+.24,{s:1},.45,'spring');S.sfx(v,'tick',.7);
+ // it makes room: capsule, then the root canal
+ HG.to(a-.34,{s:1,x:0,y:0},.52,'io');S.sfx(a-.3,'slide',.6);
+ cap1.from(a,{y:ROW-190,a:0,rot:30},.44,'back').sfx(a+.12,'pop',.8);tick1.from(a+.3,{s:0,rot:-50},.36,'back').sfx(a+.34,'tick',.8);
+ arr1.from(bf,{y:'-=40',a:0},.26,'back');
+ L1.from(rc-.12,{s:.1,a:0},.42,'back').sfx(rc,'pop',.5);rc1.f.set(-1e8,{y:292-240}).to(rc+.12,{y:292},.6,'io').to(rc+.78,{y:262},.24,'io').to(rc+1.02,{y:292},.24,'io');S.sfx(rc+.3,'tick',.4);
+ // the knee comes in from the right; the capsule and its tick stay with the heart, the tooth stands between the two
+ KG.from(nk,{x:600},.56,'soft').sfx(nk,'slide',.8);arr1.exit(nk-.06,{a:0},.16);
+ cap1.to(nk,{x:HX-74,y:ROW,s:1.45},.56,'io');tick1.to(nk,{x:HX+86,y:ROW,s:1.05},.56,'io');L1.to(nk,{x:540,y:ROW+26,s:.46},.56,'io');
+ N1.glint(k+.1);N1.g.to(k,{y:KY-16},.18,'out').to(k+.2,{y:KY},.4,'bounce');S.sfx(k+.1,'thud',.4);
+ v1.drop(u);v1.mark(nt);n1.from(u+.10,{s:.3,a:0},.32,'back')}
 
 // ================= picture 2: one giant heart with four numbered doors, four groups =================
 const P2=grp({order:14}),B2=beating(grp({px:540,py:980}),.012);
@@ -372,47 +317,26 @@ B2.add(bare,...W.map(w=>w.g),seal);P2.add(chest2,B2,sac);
  const all=B.b4.t0-.16;P2.to(all,{s:1,x:0,y:0},.62,'io');S.sfx(all,'whoosh',.5);
  [['Valve or repair',0],['Past endocarditis',1],['Certain congenital',2],['Transplant with\nvalve disease',3]].forEach(([s,i])=>{const n=plate(s,{size:36,x:WC[i][0],y:WC[i][1]+DH/2-(i===3?18:4),order:30,res:1.4});n.from(all+.42+i*.06,{s:.5,a:0},.3,'back');W[i].tag=n})}
 
-// ================= picture 3: two glass rain gauges on a weather bench. Odds, drawn to scale from zero =================
-const P3=grp({order:18}),GX=[272,800],GY=1226,FULL=400,GW=150;
-const sky3=free([-120,420,1200,1520],c=>{storm(c,[-120,420,1200,1520],{glow:[800,980,560],seed:11,cols:['#0c1430','#18305e','#335a94','#5f7fae','#22335c']});
-  // hanging cloud bank with the two root tips of a molar let into it
-  cloud(c,[[-60,520,130],[90,560,120],[250,530,140],[420,560,120],[580,520,130],[760,540,130],[930,560,120],[1100,530,140]],-160,1240,430,{a:'#121b38',b:'#40598e',n:5,step:15,up:false,seed:21,lift:14,free1:0})},{key:'sky3',lift:40});
-// invasive dentistry, small and exact: a molar in the forceps over the open glass
-const tooth3=heldMolar({x:4,y:702-GY,s:.29,sx:-1,rot:5});tooth3.sway({rot:1.6,y:3,period:4.4});
-// the bench: planks with grain and brass screws
-const bench=free([-140,1262,1220,1520],c=>{for(let r=0;r<3;r++){const y=1284+r*60;let x=-140-r*160;for(let k=0;x<1220;k++){const w=430+((k*97+r*53)%5)*50,s=G.rrect(x,y,w-6,64,5);cut(c,s,{color:mix('#6b4326','#8a5a32',((k*3+r)%4)/3),to:'#33201a',lift:7,free:1,th:4,rough:1.1,rim:1.2,paint:q=>{const n=noise1(k*7+r*3+1);for(let i=0;i<9;i++){const p=[];for(let X=x;X<=x+w;X+=18)p.push([X,y+5+i*7+3.5*n(X/70+i*.6)+2*sin(X/50+i)]);line(q,p,1.3,i%3?'#1c0f0c':'#e0a56a',i%3?.34:.2)}const kx=x+w*(.3+.12*k%.5),ky=y+34;for(let i=0;i<4;i++){q.save();q.globalAlpha=.4;q.strokeStyle='#1c0f0c';q.lineWidth=1.4;q.beginPath();q.ellipse(kx,ky,16-i*3.6,8-i*1.8,0,0,7);q.stroke();q.restore()}}});for(const q of[x+18,x+w-26]){cut(c,G.ellipse(q,y+18,6,6),{color:'brass',lift:2,rough:0});line(c,[[q-3.4,y+15],[q+3.4,y+21]],1.6,'#3a2208',.8)}x+=w}}cut(c,G.rect(-140,1262,1360,26),{color:'#a87242',to:'#6b4326',lift:8,free:1,th:4,rough:1.2,rim:1.4})},{key:'bench',lift:20});
-const tubeShape=(w,top,bot=0,ry=20)=>{const p=[];for(let i=0;i<=20;i++){const a=PI-i/20*PI;p.push([w*cos(a),bot+ry*sin(a)])}for(let i=0;i<=20;i++){const a=-i/20*PI;p.push([w*cos(a),top+ry*sin(a)*1])}return[p]};
-const gauge=(x,name)=>{const g=grp({x,y:GY}),q={g};
- q.back=free([-172,-468,172,30],c=>{const s=tubeShape(GW,-436);path(c,s);const l=c.createLinearGradient(-GW,0,GW,0);for(const[o,v]of[[0,'#070d22'],[.2,'#16264d'],[.5,'#23407a'],[.8,'#16264d'],[1,'#070d22']])l.addColorStop(o,v);c.fillStyle=l;c.fill();c.save();c.clip();for(let i=0;i<=10;i++)line(c,[...Array(13)].map((_,k)=>{const a=PI+k/12*PI;return[GW*cos(a),-i*40+18*sin(a)]}),1.4,'#a9c6f5',.12);pool(c,20,-220,150,'130,170,240',.22,'screen');c.restore();cut(c,G.add(G.ellipse(0,-436,GW+8,27,60),G.ellipse(0,-436,GW-3,19,60)),{color:'#c9d8ee',to:'#5f7aa6',lift:0,free:1,th:1,rough:0})},{key:'gback',lift:16,res:1.5});
- q.fill=v=>{const L=FULL*v,n=free([-GW-4,-L-6,GW+4,30],c=>{const s=tubeShape(GW-4,-L);path(c,s);const l=c.createLinearGradient(-GW,0,GW,0);for(const[o,k]of[[0,'#6d1222'],[.22,'#c2313c'],[.42,'#ea5a55'],[.7,'#b82c3a'],[1,'#560d1c']])l.addColorStop(o,k);c.fillStyle=l;c.fill();c.save();c.clip();const r=rng(8+Math.round(v*10)),N=Math.round(L/400*210);for(let k=0;k<3;k++)for(let i=0;i<N/3;i++){const gm=germArt(2+Math.floor(r()*4),i*3+k),X=(r()*2-1)*(GW-8),Y=-r()*L*1.0+6,rot=r()*6,d=1-abs(X/GW)**2*.5,z=(k+1)/3;const pts=gm.map(([a,b])=>[X+(a*cos(rot)-b*sin(rot))*.62,Y+(a*sin(rot)+b*cos(rot))*.62]);c.save();c.globalAlpha=.45+.5*z;paintGerm(c,pts,9.4,[mix('#7a1626','#ff9382',z*d),mix('#4e0c1a','#d43c47',z*d),'#4a0a18']);c.restore()}const h=c.createLinearGradient(-GW,0,GW,0);h.addColorStop(0,'rgba(20,2,14,.62)');h.addColorStop(.25,'rgba(20,2,14,0)');h.addColorStop(.72,'rgba(20,2,14,0)');h.addColorStop(1,'rgba(20,2,14,.66)');c.fillStyle=h;c.fillRect(-GW-5,-L-30,2*GW+10,L+70);c.restore()},{shadow:0,lift:0,res:1.4,dir:'up'});return n};
- q.top=free([-GW-4,-24,GW+4,24],c=>{cut(c,G.ellipse(0,0,GW-4,19,60),{color:'#ff9a88',to:'#c93b45',lift:0,free:1,th:0,rough:0,rim:1.2,paint:p=>{const r=rng(4);for(let i=0;i<26;i++){const a=r()*TAU,d=Math.sqrt(r());oval(p,d*cos(a)*GW*.9,d*sin(a)*15,9,4.4,0,i%2?'#ffc2b2':'#9e2434',.45)}}})},{key:'gtop',shadow:0,lift:0,res:1.4});
- q.front=free([-226,-476,226,96],c=>{ // glass edges, shine, engraved scale, brass feet and rim
-  const s=tubeShape(GW+7,-436,4,24);c.save();path(c,G.add(s,tubeShape(GW-1,-436,0,20)));c.fillStyle='rgba(214,230,252,.62)';c.fill('evenodd');c.restore();for(const[X,w,a]of[[-GW+20,17,.34],[-GW+46,5,.4],[GW-28,9,.24]]){const l=c.createLinearGradient(0,-430,0,0);l.addColorStop(0,`rgba(255,255,255,${a})`);l.addColorStop(.6,`rgba(255,255,255,${a*.45})`);l.addColorStop(1,`rgba(255,255,255,${a*.8})`);c.fillStyle=l;c.beginPath();c.roundRect(X-w/2,-416,w,408,w/2);c.fill()}
-  for(let i=0;i<=20;i++){const y=-i*20,big=i%10===0,mid=i%5===0,w=big?52:mid?36:20;line(c,[[GW-2-w,y+1.6],[GW-4,y+1.6]],big?4:2.6,'#040a20',.5);line(c,[[GW-2-w,y],[GW-4,y]],big?4:2.6,'#eef5ff',.9)}
-  const rim=G.add(G.ellipse(0,-436,GW+22,33,70),G.ellipse(0,-440,GW-1,19,70));c.save();c.beginPath();c.rect(-300,-437,600,90);c.clip();cut(c,rim,{color:'brass',lift:0,free:1,th:5,rough:0,rim:1.4});c.restore();
-  cut(c,G.rrect(-176,2,352,24,8),{color:'brass',cyl:'x',lift:5,free:1,rough:.2,th:3});cut(c,G.rrect(-206,20,412,66,12),{color:'#7a4c2a',to:'#3d2417',lift:8,free:1,th:5,rough:.7,rim:1.3,paint:p=>{for(let i=0;i<8;i++)line(p,[[-210,26+i*8],[-60,24+i*8+3*sin(i)],[80,28+i*8],[210,25+i*8]],1.3,i%2?'#1c0f0c':'#e0a56a',.24)}});cut(c,G.rrect(-172,27,344,50,9),{color:'brass',lift:3,th:2,rough:.3});for(const X of[-158,158])dot(c,X,52,4,'#5d3a0c');word(c,name,0,66,40,{color:'#3a2106',w:800})},{lift:14,res:1.5});
- return q};
-const near3=grp({z:120});{const a=nearGerm(3,9,60),b=nearGerm(2,14,52);a.set(-1e8,{x:12,y:1376,rot:-20}).sway({x:9,y:14,rot:4,period:6.4});b.set(-1e8,{x:1072,y:1352,rot:50}).sway({x:8,y:14,rot:4,period:7.2,phase:.3});near3.add(a,b)}
-const GL=gauge(GX[0],'No antibiotic'),GR=gauge(GX[1],'Antibiotic'),fl=GL.fill(1),fr=GR.fill(.49);
-const U3=umbrella({x:GX[1]-4,y:810,s:1.06}),rain3=drawRain('c'),in3=grp({x:-GX[0],y:-GY}),far3=farRain(34,-40,1120,560,1290,{s:.4,a:.5,seed:9,v:520});
-in3.add(drawRain('ci'));GL.g.add(GL.back,tooth3,fl,GL.top,in3,GL.front);GR.g.add(GR.back,fr,GR.top,GR.front);
-const one3=S.text('1.0',{x:0,y:-292,size:150,color:'cream',lift:9}),num3=S.text('0.49',{x:-8,y:-314,size:138,color:'yellow',lift:10}),or3=label('odds ratio',{x:-14,y:-222,size:42,color:'#ffe9b0',lift:4});
-const lvl3=S.dyn((c,t)=>{const p=E.out(clamp((t-lvl3.t)/.45));if(p<=0)return;const y=GY-FULL,x0=GX[0]+GW+16,x1=GX[1]+GW-4;c.save();c.lineCap='round';c.setLineDash([18,14]);for(const[dy,cc,a]of[[3,'#1c0d02',.5],[0,PAL.yellow,1]]){c.globalAlpha=a;c.strokeStyle=cc;c.lineWidth=5.5;c.beginPath();c.moveTo(x0,y+dy);c.lineTo(lerp(x0,x1,p),y+dy);c.stroke()}c.restore()},{});
-const tag3=grp({x:GX[0]-6,y:GY-142});tag3.add(plate('US claims data,\nassociation only',{size:36,res:1.5}));
-GL.g.add(one3);GR.g.add(num3,or3);U3.b.sway({rot:1,y:2,period:4.6});U3.f.sway({rot:1,y:2,period:4.6});
-P3.add(sky3,far3,bench,U3.b,GL.g,GR.g,U3.f,rain3,lvl3,tag3,near3);US.push(U3);
-{const y=A('b4','2022')-.26,ab=A('b4','antibiotics')-.14,hf=A('b4','half')-.05,x=B.b5.t0;
- P3.from(y,{y:-1000},.55,'soft').sfx(y,'slide',.7);
- W.forEach(w=>w.tag.exit(y+.1,{a:0},.12));P2.hide(y+.6);
- const T0=ab,T1=hf+.12;for(const[n,q,v]of[[fl,GL,1],[fr,GR,.49]]){n.set(-1e8,{wipe:0});n.to(T0,{wipe:1},T1-T0,'sine');q.top.set(-1e8,{y:0}).to(T0,{y:-FULL*v},T1-T0,'sine');q.top.show(T0)}
- S.sfx(ab,'drop',.6);U3.cap.to(ab,{s:1.35},.16,'out').to(ab+.18,{s:.98},.5,'spring');
- one3.from(hf-.1,{s:.3,a:0},.4,'back').sfx(hf-.1,'pop',.5);lvl3.t=hf+.08;num3.from(hf+.12,{s:.3,a:0},.5,'back').sfx(hf+.12,'pop',.8);or3.from(A('b4','odds')-.05,{a:0,y:'+=22'},.3);
- const e=A('b4','endocarditis')-.06;num3.to(e,{s:1.1},.16,'out').to(e+.18,{s:1},.5,'spring');
- tag3.from(A('b4','after')-.06,{y:'+=70',a:0,rot:-5},.4,'soft').sfx(A('b4','after'),'tap',.5);
- // rain: into the open glass on the left, off the paper on the right
- const lev=(v,t)=>GY-FULL*v*E.sine(clamp((t-T0)/(T1-T0)));
- rain(y-.7,x+.7,GX[0]-120,GX[0]+120,640,11,{set:'ci',noU:1,vy:320,floor:(X,t)=>lev(1,t)-4});rain(y-.6,x+.7,GX[1]-250,GX[1]+250,560,17,{set:'c',vy:320,floor:1262});
- for(const d of[-40,30])for(let q=y;q<x+.6;q+=.42)drop(q,GX[0]+d,786,{set:'ci',noU:1,vy:120,g:600,floor:(X,t)=>lev(1,t)-4})}
+// ================= picture 3: the same extraction, without and with the antibiotic; infected valves stand for the odds, to scale =================
+const P3=grp({order:18}),CX3=[270,810];
+const ground3=free([-120,420,1200,1520],c=>{blueGround(c,-120,1200,270,1000,{a:'#26427c',b:'#0f1a3a'});c.save();c.beginPath();c.rect(540,400,700,1160);c.clip();blueGround(c,540,1200,810,1000,{a:'#3a74c4',b:'#16306a'});c.restore();c.save();c.translate(0,0);strip38(540)(c);c.restore()},{key:'ground3',lift:40,res:.9});
+const held3=[heldMolar({x:CX3[0]+44,y:772,s:.3,sx:-1,rot:4}),heldMolar({x:CX3[1]-6,y:772,s:.3,rot:-4})],cap3=capsule({x:CX3[1]-176,y:748,s:1.35});
+const n3a=S.tag('No antibiotic',{x:CX3[0],y:910,size:50,color:'cream'}),n3b=S.tag('Antibiotic',{x:CX3[1],y:910,size:50,color:'gold'});
+// one infected valve: three leaflets from above with bacteria grown on them
+const sickValve=(o={})=>free([-52,-52,52,56],c=>{cut(c,G.ellipse(0,0,47,47,60),{color:'#e8907e',to:'#8a2c38',lift:0,free:1,th:4,rough:.3,rim:1.4});c.save();path(c,G.ellipse(0,0,37,37,50));c.clip();c.fillStyle='#2a0710';c.fillRect(-50,-50,100,100);c.scale(.37,.37);paintLeaves(c,.05,{R:98,rot:-90,...pinkLeaf,thick:1.6});c.restore();c.save();c.scale(.5,.5);paintGerm(c,[[-34,-20],[-12,-30],[10,-22],[24,-4],[8,8],[-14,4],[-4,28],[18,30]],13,['#ffd07a','#e0732c','#7d2a10']);c.restore()},{key:'sick',lift:9,res:2.4,...o});
+const sick3=[];for(let i=0;i<15;i++){const L=i<10,k=L?i:i-10,q=sickValve({x:CX3[L?0:1]+((k%5)-2)*93,y:L?1002+Math.floor(k/5)*98:1002});q.nth=k;sick3.push(q)}
+const one3=S.text('1.0',{x:CX3[0],y:1232,size:136,color:'cream',lift:9}),num3=S.text('0.49',{x:CX3[1],y:1232,size:136,color:'yellow',lift:10}),or3a=label('reference',{x:CX3[0],y:1312,size:42,color:'#e9dfc6',lift:4}),or3=label('odds ratio',{x:CX3[1],y:1312,size:42,color:'#ffe9b0',lift:4});
+const same3=S.tag('Odds of endocarditis',{x:CX3[1],y:1100,size:40,color:'blue'});
+P3.add(ground3,...held3,cap3,n3a,n3b,...sick3,same3,one3,num3,or3a,or3);
+{const y=A('b4','2022')-.26,ab=A('b4','antibiotics')-.12,hf=A('b4','half')-.05,en=A('b4','endocarditis')-.05,iv=A('b4','invasive')-.08;
+ S.headline('b4',{sub:'US claims data, association only'});
+ P3.from(y,{y:-1000},.55,'soft').sfx(y,'slide',.7);W.forEach(w=>w.tag.exit(y+.1,{a:0},.12));P2.hide(y+.6);
+ n3a.from(y+.5,{s:.3,a:0},.3,'back');cap3.from(ab,{y:560,a:0,rot:30},.42,'back').sfx(ab+.1,'pop',.8);n3b.from(ab+.1,{s:.3,a:0},.3,'back');
+ // every infected valve on the left, about half as many on the right
+ for(const q of sick3){const t=ab+.52+q.nth*.075;q.from(t,{s:.2,a:0},.24,'back');if(q.nth%2===0)S.sfx(t,'tick',.3);q.to(en+q.nth*.02,{s:1.1},.12,'out').to(en+.14+q.nth*.02,{s:1},.34,'spring')}
+ one3.from(hf-.24,{s:.3,a:0},.36,'back').sfx(hf-.24,'pop',.5);num3.from(hf+.06,{s:.3,a:0},.46,'back').sfx(hf+.06,'pop',.8);const od=A('b4','odds')-.05;or3.from(od,{a:0,y:'+=20'},.28);or3a.from(od,{a:0,y:'+=20'},.28);same3.from(en-.04,{s:.3,a:0},.32,'back');
+ // the invasive step itself
+ held3.forEach((h,i)=>{const s=i?-1:1;h.sway({rot:.7,period:3.2});h.to(iv,{rot:'+='+(6*s)},.16,'io').to(iv+.18,{rot:'-='+(10*s)},.2,'io').to(iv+.4,{rot:'+='+(4*s),y:'-=22'},.36,'back')});S.sfx(iv+.1,'snip',.5)}
 
 // ================= picture 4: extraction and surgery drove the signal; then one root-filled tooth over a slide rule =================
 const P4=grp({order:22}),A4=grp(),JX=470,JY=1010,JS=.98;
@@ -434,9 +358,7 @@ const FP=[[128,898],[176,880],[222,850],[262,820],[287,880],[304,942],[310,1010]
 const flapArt=back=>c=>{const s=[smooth(FP,true)];cut(c,s,back?{color:'#d8565e',to:'#8a2230',lift:0,free:1,th:4,rough:1,rim:1.3,paint:q=>{for(const[p,w]of[[[[186,1074],[190,1010],[176,950],[182,900]],8],[[[189,1000],[206,960],[214,920]],5.5],[[[252,1072],[250,1010],[264,950],[268,880]],8],[[[251,1004],[236,966],[234,926]],5.5]])vessel(q,p,w,'#9c1c28',{hi:'#ff9c94',lift:2,tip:.45})}}:{color:'#eda6ae',to:'#c96f7d',lift:0,free:1,th:4,rough:.6,rim:1.3,paint:q=>{const r=rng(3);for(let i=0;i<300;i++)dot(q,120+r()*200,820+r()*260,1.6,r()>.5?'#ffd3d4':'#a84a5a',.35)}})};
 const fl1=free([100,800,340,1110],flapArt(0),{key:'flap1',px:215,py:1078,lift:9,res:1.4}),fl2=free([100,800,340,1110],flapArt(1),{key:'flap2',px:215,py:1078,lift:18,res:1.4});
 const scal=free([-36,-620,36,8],c=>{cut(c,'M2 0 C-14 -24 -20 -62 -16 -108 L-10 -134 L12 -134 L13 -60 C12 -30 8 -10 2 0Z',{color:'steel',lift:0,free:1,th:2.4,rough:.1,rim:1.5,paint:q=>{line(q,smooth([[1,-6],[-9,-40],[-12,-104]]),3,'#ffffff',.9);cut(q,G.rrect(-4,-124,9,52,4),{color:'#3a4a6b',lift:0,th:0,rough:0,rim:.4})}});cut(c,'M-14 -128 L14 -128 L20 -190 L22 -620 L-22 -620 L-20 -190Z',{color:'steel',cyl:'x',lift:6,free:1,th:4,rough:.2,rim:1.4,paint:q=>{for(let i=0;i<16;i++)groove(q,[[-19,-214-i*13],[19,-214-i*13]],3,.42,'#22345a','#ffffff');word(q,'15',0,-160,22,{color:'#22345a'});groove(q,[[0,-440],[0,-618]],6,.3,'#22345a','#ffffff')}})},{key:'scal',lift:18,res:1.5});
-const tagW=grp({x:842,y:800});{const st=free([-70,-130,70,40],c=>{line(c,smooth([[2,-120],[-26,-60],[-2,6]]),5,'#4a2606',.5);line(c,smooth([[0,-124],[-28,-64],[-4,2]]),4,'#f4ca5c');line(c,smooth([[0,-124],[26,-64],[4,2]]),4,'#cf9326')},{lift:5});const tg=free([-150,-24,150,130],c=>{cut(c,'M-140 34 L-112 0 L112 0 L140 34 L140 122 L-140 122Z',{color:'gold',lift:0,free:1,th:5,rough:.4,rim:1.6});cut(c,'M-128 40 L-106 12 L106 12 L128 40 L128 110 L-128 110Z',{color:'#ffe08a',to:'#dba02f',lift:3,rough:.3});hole(c,G.ellipse(0,16,9,9),{color:'#4a1530',depth:3,rough:0});word(c,'0.49',0,103,92,{color:'#4a2606',w:800})},{lift:18,res:1.5});tagW.add(st,tg)}
-const rain4=drawRain('d'),front4=grp({z:110});{const a=nearGerm(3,3,64),b=nearGerm(2,5,54);a.set(-1e8,{x:1040,y:1300,rot:30}).sway({x:12,y:14,rot:5,period:6});b.set(-1e8,{x:20,y:1330,rot:80}).sway({x:10,y:14,rot:4,period:7});front4.add(a,b)}
-J4.add(sock4,wound,X4);A4.add(mouth,J4,bared,fl1,fl2,scal,tagW,rain4,front4);
+J4.add(sock4,wound,X4);const nEx=S.tag('Extraction',{x:800,y:1236,size:50,color:'cream'}),nSu=S.tag('Surgery',{x:226,y:1236,size:50,color:'cream'}),nDr=S.tag('0.49',{x:812,y:842,size:74,color:'gold',sub:'driven by these'});A4.add(mouth,J4,bared,fl1,fl2,scal,nEx,nSu,nDr);
 
 // ----- the root canal tooth and the slide rule
 const B4=grp(),LX=v=>540+440*Math.log2(v),RY=1084;
@@ -460,29 +382,28 @@ const one4=free([524,RY-40,556,RY+176],c=>{cut(c,G.rect(536.5,RY-4,7,172),{color
 const bead4=free([-30,-30,30,30],c=>{cut(c,G.ellipse(0,0,25,25,40),{color:'#fff6e4',to:'#e8c98f',lift:0,free:1,th:3,rough:.2});cut(c,G.ellipse(0,0,19,19,36),{color:'#ff6a5c',to:'#8c1422',rad:[-7,-8,30],lift:3,rough:.2});oval(c,-7,-8,6,4,-.6,'#fff',.9)},{lift:12,res:2});
 // what the number says, on a card pinned to the bone
 const card4=grp({x:846,y:806});card4.add(free([-196,-150,196,150],c=>{cut(c,G.rrect(-188,-140,376,280,22),{color:'gold',lift:0,free:1,th:6,rough:.6,rim:1.6});cut(c,G.rrect(-176,-128,352,256,15),{color:'#fff6dd',to:'#eed3a0',lift:4,rough:.5,paint:q=>{for(let i=0;i<9;i++)line(q,[[-170,-112+i*30],[170,-112+i*30]],1.2,'#a87a3c',.16)}});word(c,'1.04',0,20,164,{color:'#8c1f27',w:800,max:330});word(c,'odds ratio, 95% CI',0,68,37,{color:'night',w:700,max:326});word(c,'mixed heart risks',0,110,37,{color:'#5c3a1c',w:700,max:326});for(const[x,y]of[[-164,-116],[164,-116]]){cut(c,G.ellipse(x,y,9,9),{color:'brass',lift:3,rough:0});dot(c,x-3,y-3,2.4,'#fff',.8)}},{lift:24,res:1.5}));
-// the other end of the question: a heart valve in a brass ring, and a chain whose middle link is not clear
+// the other end of the question: a heart valve in a brass ring, and the vein that would have to carry bacteria there
 const val4=beating(grp({x:176,y:822,s:1.22}),.035);val4.add(free([-116,-116,116,116],c=>{cut(c,G.ellipse(0,0,108,108,70),{color:'gold',lift:0,free:1,th:5,rough:.3,rim:1.5});cut(c,G.ellipse(0,0,95,95,64),{color:'#d9756a',to:'#8a2c38',lift:4,rough:.6});c.save();path(c,G.ellipse(0,0,83));c.clip();c.fillStyle='#24060e';c.fillRect(-90,-90,180,180);paintLeaves(c,.04,{R:80,rot:-90,...pinkLeaf,thick:1.2});c.restore()},{lift:20,res:1.9}));
-const ring4=(w,h,t)=>G.add(G.rrect(-w/2,-h/2,w,h,h/2),G.rrect(-w/2+t,-h/2+t,w-2*t,h-2*t,(h-2*t)/2));
-const lk=(o)=>free([-52,-32,52,32],c=>cut(c,ring4(94,50,12),{color:'gold',lift:0,free:1,th:3.4,rough:.2,rim:1.5}),{key:'link4',lift:9,res:1.9,...o}),lkA=lk({x:334,y:846,rot:8}),lkC=lk({x:466,y:858,rot:-6}),lkB=lk({x:400,y:852,rot:2,s:.92});
-const ghost=S.dyn((c,t)=>{const a=clamp((t-ghost.t)/.4);if(a<=0)return;c.save();c.translate(400,852);c.rotate(.035);c.globalAlpha*=a;c.setLineDash([9,8]);c.lineCap='round';for(const[d,cc,w]of[[2,'#1c0d02',5],[0,'#fff0bd',4]]){c.strokeStyle=cc;c.lineWidth=w;c.beginPath();c.roundRect(-43,-22+d,86,44,22);c.stroke()}c.restore()},{});
-B4.add(edge4,bb,vig4,RT,val4,lkA,lkC,lkB,ghost,card4,rule,ci,one4,bead4);
+const VP=[[566,1046],[492,1056],[398,1016],[322,950],[262,884]],ves4=free([230,850,600,1090],c=>{vesselTube(c,VP,t=>lerp(30,40,t),'#3f6fbe',{free:1,lift:10});for(const[k,n,sd]of[[.22,3,1],[.5,4,3],[.78,3,5]]){const[x,y]=at1(smooth(VP),k);paintGerm(c,germArt(n,sd).map(([a,b])=>[x+a*.42,y+b*.34]),6.4,['#ffd07a','#e0732c','#7d2a10'])}},{key:'ves4',lift:12,res:1.6}),
+ ves4b=free([230,850,600,1090],c=>{const q=smooth(VP),n=q.length;for(const[a,b]of[[0,.2],[.8,1]])vesselTube(c,q.slice(Math.floor(a*n),Math.ceil(b*n)).filter((_,i,z)=>i%4===0||i===z.length-1),34,'#3f6fbe',{free:1,lift:10});const s=G.strip(VP,t=>lerp(30,40,t));c.save();c.setLineDash([13,10]);for(const[d,k,w]of[[2,'#1c0d02',5],[0,'#d9e6ff',3.6]]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();for(const p of s){p.forEach(([x,y],i)=>i?c.lineTo(x,y+d):c.moveTo(x,y+d));c.closePath()}c.stroke()}c.restore()},{key:'ves4b',lift:8,res:1.6}),
+ q4=free([-60,-60,60,66],c=>{cut(c,G.ellipse(0,0,52,52,60),{color:'gold',lift:0,free:1,th:6,rough:.4,rim:1.6});cut(c,G.ellipse(0,0,43,43,60),{color:'#fff6dd',to:'#eed3a0',lift:3,rough:.3});word(c,'?',0,27,78,{color:'#8c1f27',w:800})},{x:398,y:1004,lift:18,res:2});
+B4.add(edge4,bb,vig4,ves4,ves4b,RT,val4,q4,card4,rule,ci,one4,bead4);
 P4.add(A4,B4);
 {const T=B.b5.t0-.3,ex=A('b5','extractions')-.08,su=A('b5','surgery')-.12,dr=A('b5','drove')-.08,y4=A('b5','2024')-.3,ma=A('b5','meta')-.05,no=A('b5','no')-.06,ln=A('b5','link')-.1,bt=A('b5','between')-.02,rc=A('b5','root')-.05,ca=A('b5','canals')-.04,en=A('b5','endocarditis')-.05;
  P4.from(T,{y:980},.5,'soft').sfx(T,'slide',.8);P3.hide(T+.5);
  // out it comes: rock, then lift
  X4.to(ex-.16,{rot:5},.14,'io').to(ex-.02,{rot:-6},.16,'io').to(ex+.14,{y:-182,rot:-3},.42,'back');S.sfx(ex+.1,'pop',.9);X4.sway({rot:.8,period:2.6});
  wound.set(-1e8,{a:0}).to(ex+.13,{a:1},.08);
- const burst=(t,x,y,n,sp=1)=>{for(let i=0;i<n;i++)drop(t+R0()*.24,x+(R0()-.5)*200,y+(R0()-.5)*20,{set:'d',noU:1,vx:(R0()-.5)*520*sp,vy:-(330+R0()*430)*sp,g:1150,die:1.5,floor:1500,s:.75+R0()*.5})};
- burst(ex+.18,JX,JY+20,17);S.sfx(ex+.3,'thud',.5);
+ S.sfx(ex+.3,'thud',.5);
  scal.set(-1e8,{x:296,y:852,rot:-27}).from(su-.34,{x:-60,y:520,a:0},.3,'soft').to(su,{x:306,y:1070},.3,'io').to(su+.5,{x:236,y:792,rot:-34},.4,'io');S.sfx(su,'snip',.8);
- bared.show(su+.16);fl1.show(su+.16).to(su+.2,{fold:88},.17,'in').hide(su+.37);fl2.t0=su+.37;fl2.set(-1e8,{fold:92}).to(su+.37,{fold:150},.34,'soft');burst(su+.3,226,960,15,.9);S.sfx(su+.32,'tear',.5);
- tagW.from(dr-.02,{y:560,rot:26},.4,'soft').sfx(dr+.1,'tick',.7);tagW.to(dr+.4,{rot:-9},.3,'io').to(dr+.7,{rot:4},.35,'io').to(dr+1.05,{rot:0},.3,'io');burst(dr+.05,JX,JY+20,15,1.08);burst(dr+.1,226,960,10);
+ bared.show(su+.16);fl1.show(su+.16).to(su+.2,{fold:88},.17,'in').hide(su+.37);fl2.t0=su+.37;fl2.set(-1e8,{fold:92}).to(su+.37,{fold:150},.34,'soft');S.sfx(su+.32,'tear',.5);
+ nEx.from(ex+.16,{s:.3,a:0},.3,'back').sfx(ex+.2,'pop',.5);nSu.from(su+.12,{s:.3,a:0},.3,'back').sfx(su+.18,'pop',.5);nDr.from(dr-.02,{s:.3,a:0},.36,'back').sfx(dr+.06,'pop',.8);
  A4.set(-1e8,{px:0}).to(T+.5,{s:1.05,x:-.05*JX,y:-.05*JY},2.2,'sine');
  // the next sheet slides across
  B4.from(y4,{x:1330},.52,'io');A4.to(y4,{x:-430},.52,'io').hide(y4+.54);S.sfx(y4,'slide',.8);
  rule.from(ma,{x:-1300},.5,'soft').sfx(ma,'slide',.6);
  one4.from(no-.06,{y:-260,a:0},.24,'in').sfx(no+.16,'tick',.9);
- ghost.t=ln;lkB.to(ln,{a:0,s:1.15},.34,'io');lkA.to(ln+.05,{rot:24,y:852},.5,'spring');lkC.to(ln+.05,{rot:-22,y:866},.5,'spring');S.sfx(ln,'pop',.6);
+ ves4.set(-1e8,{wipe:1}).to(ln,{a:0},.3,'io');ves4b.from(ln-.04,{a:0},.3,'io');q4.from(ln+.06,{s:0,rot:-40},.4,'back').sfx(ln+.1,'pop',.7);
  ci.set(-1e8,{m:0,a:0}).to(bt,{a:1},.05).to(bt,{m:1},.5,'out').sfx(bt,'slide',.6);
  bead4.set(-1e8,{x:XM+2,y:1046,a:0}).to(rc-.06,{a:1},.1).to(rc+.02,{y:RY+108,x:XM},.36,'in').to(rc+.38,{y:RY+96},.1,'out').to(rc+.48,{y:RY+108},.12,'in');S.sfx(rc+.36,'drop',.9);
  card4.from(ca+.1,{s:.2,a:0,rot:-9},.42,'back').sfx(ca+.12,'pop',.8);val4.to(en,{amp:.08},.05).to(en+.9,{amp:.035},.2)}
@@ -508,10 +429,9 @@ const tagTall=(big,lines,{red='#8c1f27',...o}={})=>free([-146,-150,146,136],c=>{
 const ticket=(big,small,{w=400,...o}={})=>free([-w/2-8,-88,w/2+8,92],c=>{cut(c,`M${-w/2+38} -80 L${w/2} -80 L${w/2} 80 L${-w/2+38} 80 L${-w/2} 36 L${-w/2} -36Z`,{color:'gold',lift:0,free:1,th:6,rough:.5,rim:1.6});cut(c,`M${-w/2+43} -69 L${w/2-11} -69 L${w/2-11} 69 L${-w/2+43} 69 L${-w/2+11} 31 L${-w/2+11} -31Z`,{color:'#fff4d6',to:'#ecd09a',lift:4,rough:.4});hole(c,G.ellipse(-w/2+32,0,11,11),{color:'#4a1530',depth:4,rough:0,lip:'rgba(207,147,38,1)'});word(c,big,24,-6,70,{color:'#8c1f27',w:800});word(c,small,24,46,44,{color:'night',w:700,max:w-96})},{lift:22,res:1.6,...o});
 const cord=(a,b,sag,o={})=>free([Math.min(a[0],b[0])-20,Math.min(a[1],b[1])-20,Math.max(a[0],b[0])+20,Math.max(a[1],b[1])+sag+20],c=>{const p=smooth([a,[lerp(a[0],b[0],.5),lerp(a[1],b[1],.5)+sag],b]);line(c,p.map(([x,y])=>[x+2,y+5]),7,'#1c0508',.45);line(c,p,6,'#a8701c');line(c,p,3.4,'#f4ca5c');for(const e of[a,b]){dot(c,e[0]+1,e[1]+3,10,'#4a2606',.6);dot(c,e[0],e[1],9,'#cf9326');dot(c,e[0]-2,e[1]-3,3.4,'#fff3c6')}},{lift:7,res:1.4,...o});
 const cE=[AX+4,al(0,-34)[1]],tE=ticket('ESC','root canals',{x:212,y:716,w:384,rot:-3}),cdE=cord([56,722],cE,62),tA=tagTall('AHA',['periapical','region'],{x:914,y:952,rot:2}),cdA=cord([RC[0]+RR*.94,RC[1]-RR*.34],[914,846],36);
-const U5=umbrella({x:596,y:1722,s:2.75}),rain5=drawRain('e'),front5=grp({z:130}),pre5=grp();{const a=nearGerm(3,6,74,9),b=nearGerm(2,8,60,8);a.set(-1e8,{x:1064,y:1290,rot:70}).sway({x:12,y:18,rot:5,period:6});b.set(-1e8,{x:22,y:1120,rot:15}).sway({x:10,y:16,rot:4,period:7});front5.add(a,b)}
+const v5=verdict(true,{x:500,y:1236,s:1.12});
 const lamp5=free([-60,420,1200,1520],c=>{pool(c,560,900,620,'255,214,150',.30,'screen');for(const[x,y,r,a]of[[-20,560,460,.62],[1120,560,460,.62],[0,1360,440,.55],[1090,1360,440,.55]])pool(c,x,y,r,'26,8,14',a)},{key:'lamp5',lift:0,shadow:0,tex:0,res:.4});
-A5.add(ap,goldCan,fileA,warm5,lamp5,rain5,front5,cdE,tE,ring5,cdA,tA);P5.add(A5);
-US.push(U5);
+A5.add(ap,goldCan,fileA,warm5,lamp5,cdE,tE,ring5,cdA,tA,v5);P5.add(A5);
 {const t=B.b6.t0-.3,cv=A('b6','covers')-.18,rt5=A('b6','root')-.06,nm=A('b6','name')-.05,ah=A('b6','AHA')-.06,pe=A('b6','periapical')-.1,rg=A('b6','region')-.04,x=B.b7.t0;
  // dive into the root tip above the rule
  const vx=565,vy=1040;P4.to(t,{s:3.6,x:560-3.6*vx,y:1000-3.6*vy},.6,'in');S.sfx(t,'whoosh',.9);P4.hide(t+.6);
@@ -524,13 +444,11 @@ US.push(U5);
  goldCan.set(-1e8,{wipe:0}).to(rt5,{wipe:1},.55,'io').sfx(rt5,'slide',.6);
  tE.from(rt5+.16,{x:-260,rot:-24},.45,'soft').sfx(rt5+.3,'tap',.6);cdE.from(rt5+.42,{a:0},.16);tE.to(nm,{s:1.08},.14,'out').to(nm+.16,{s:1},.4,'spring');
  ring5.t=pe;S.sfx(pe,'slide',.6);S.sfx(pe+.55,'tick',.8);tA.from(ah,{x:1420,rot:22},.45,'soft').sfx(ah+.2,'tap',.6);cdA.from(pe+.3,{a:0},.16);tA.to(rg,{s:1.07},.14,'out').to(rg+.16,{s:1},.4,'spring');
- // the gold canopy opens again under the tip
- for(const g of[U5.b,U5.f]){g.o.order=g===U5.b?27.9:28;g.t0=cv-.3}
- U5.set(-1e8,{y:2180});U5.can.set(-1e8,{m:0});U5.lin.set(-1e8,{m:0});U5.to(cv-.3,{y:1722},.5,'soft');U5.open(cv,.45);
- for(let q=t+.7;q<x-.3;q+=.36)drop(q,FX+6+(R0()-.5)*14,FY+8,{set:'e',vy:60,g:640,die:1.6,floor:1420,s:.95+R0()*.3})}
+ // both name it: the capsule covers this step
+ v5.drop(cv);v5.mark(rt5+.1)}
 
 // ================= picture 6: a body in radiograph blue. Pacemaker, stent, new hip: the umbrella shuts =================
-const P6=grp({order:27}),C6=grp(),C6a=grp(),U6=umbrella({}),H2=1040,SPX=372;
+const P6=grp({order:27}),C6=grp(),C6a=grp(),H2=1040,SPX=372;
 const xray6=free([-70,430,1150,2560],c=>{const g=c.createLinearGradient(0,430,0,2560);for(const[o,k]of[[0,'#0c1534'],[.22,'#1d3c70'],[.42,'#122550'],[.6,'#183465'],[.78,'#1f3f74'],[1,'#0b1330']])g.addColorStop(o,k);c.fillStyle=g;c.fillRect(-80,420,1240,2150);
  for(const[x,y,r,a]of[[470,980,620,.36],[430,1900,640,.34]])pool(c,x,y,r,'120,176,245',a,'screen');
  // lungs: two dark fields in stacked sheets
@@ -588,59 +506,44 @@ const hip6=free([-500,-480,500,560],paintHip,{key:'hip6',x:HPX,y:HPY,lift:0,shad
 const shine6=S.dyn((c,t)=>{const u=GET.call(shine6,'m',t);if(u<=0||u>=1)return;c.save();c.translate(HPX,HPY);path(c,G.ellipse(0,0,110));c.clip();c.rotate(-.5);c.fillStyle='rgba(255,255,255,.8)';c.fillRect(lerp(-190,170,u),-160,44,320);c.fillRect(lerp(-190,170,u)+58,-160,12,320);c.restore()},{});shine6.set(-1e8,{m:0});
 const cold6=S.dyn((c,t)=>{const k=GET.call(cold6,'m',t);if(k<=0)return;c.save();c.globalCompositeOperation='multiply';c.globalAlpha*=k;c.fillStyle='#7f97cf';c.fillRect(-120,380,1320,2300);c.restore()},{});cold6.set(-1e8,{m:0});
 const tJ=tagTall('ADA',['in general,','no'],{x:794,y:H2+1186,rot:-3}),cdJ=cord([786,H2+1080],[903,H2+792],10);
-C6a.add(xray6);C6.add(h6,lead6,spark6,pace,loupe6,cold6,plP,plS,hip6,shine6,cdJ,tJ);P6.add(C6a,U6.b,C6);U6.f.o.order=28;
+C6a.add(xray6);C6.add(h6,lead6,spark6,pace,loupe6,cold6,plP,plS,hip6,shine6,cdJ,tJ);const v6=verdict(false,{x:212,y:716}),v6b=verdict(false,{x:846,y:H2+748,s:1.1});C6.add(v6,v6b);P6.add(C6a,C6);
 {const t=B.b7.t0-.52,pm=A('b7','Pacemakers'),sn=A('b7','stents')-.1,dn=A('b7',"don't")-.06,jo=A('b7','joints')-.32,yr=A('b7','2015')-.1,ge=A('b7','generally')-.05,no=A('b7','no')-.08;
- // the canopy swells over everything and lifts again to roof the next picture
- U5.to(t,{s:6.3,x:560,y:1540},.42,'in');U6.to(t+.46,{s:2.3,x:556,y:738},.5,'out');S.sfx(t,'whoosh',.8);P5.hide(t+.44);P6.show(t+.42);U5.hide(t+.44);U6.b.show(t+.44);U6.f.show(t+.44);U6.set(-1e8,{s:6.3,x:560,y:1540});
+ P6.from(t,{y:1000},.54,'soft').sfx(t,'slide',.8);P5.to(t,{y:'-=360'},.54,'out').hide(t+.56);
  pace.from(pm-.02,{s:1.16,rot:5},.5,'soft').sfx(pm+.05,'thud',.6);plP.from(pm+.36,{s:.4,a:0},.3,'back');
  loupe6.from(sn-.12,{s:0},.4,'back').sfx(sn-.05,'pop',.6);st6.set(-1e8,{m:0}).to(sn+.12,{m:1},.5,'out').sfx(sn+.14,'tick',.6);plS.from(sn+.24,{s:.4,a:0},.3,'back');
- // it shuts: no cover here, and the light goes cold
- U6.shut(dn,.26);cold6.to(dn+.05,{m:.72},.4,'io').to(jo+.1,{m:.18},.6,'io');U6.to(dn+.5,{s:1.26,x:986,y:1118,rot:180},.75,'io');S.sfx(dn+.5,'whoosh',.5);S.sfx(dn+1.22,'tap',.6);
- // tilt down to the hip; the furled umbrella is only a walking stick
+ // no antibiotic for these
+ v6.drop(sn+.34);v6.mark(dn+.02);cold6.to(dn+.05,{m:.34},.4,'io').to(jo+.1,{m:.10},.6,'io');
+ // tilt down to the hip
  for(const g of[C6,C6a])g.to(jo,{y:-H2},.68,'io');S.sfx(jo,'whoosh',.6);shine6.to(jo+.6,{m:1},.7,'lin');
  tJ.from(yr-.08,{y:'-=520',rot:18},.46,'soft').to(yr+.42,{rot:-7},.3,'io').to(yr+.74,{rot:-3},.3,'io').sfx(yr+.2,'tap',.6);cdJ.from(yr+.1,{a:0},.2);tJ.to(ge,{s:1.07},.14,'out').to(ge+.16,{s:1},.4,'spring');
- U6.to(no-.16,{y:1070},.16,'out').to(no,{y:1118},.14,'in');S.sfx(no+.1,'thud',.8)}
+ v6b.drop(ge-.1);v6b.mark(no-.02)}
 
-// ================= picture 7: a card catalogue of evidence. Every drawer is stuffed except one =================
-const P7=grp({order:32}),C7=grp({px:540,py:985}),DW7=338,DH7=236;
-const grain=(q,x,y,w,h,sd,a=1)=>{const n=noise1(sd),r=rng(sd);for(let i=0;i<h/9;i++){const p=[];for(let X=x-6;X<=x+w+6;X+=16)p.push([X,y+4+i*9+5*n(X/90+i*.35)+2.4*sin(X/46+i)]);line(q,p,1.4,i%3?'#1c0d08':'#ffc98a',(i%3?.30:.20)*a)}const kx=x+w*(.18+.64*r()),ky=y+h*(.25+.5*r());for(let i=0;i<5;i++){q.save();q.globalAlpha=.34*a;q.strokeStyle='#1c0d08';q.lineWidth=1.5;q.beginPath();q.ellipse(kx,ky,24-i*4.6,11-i*2.1,.1,0,7);q.stroke();q.restore()}};
-// drawer front, centred at 0,0: raised panel, brass card holder, cup pull
-const drawerFront=(c,label,sd,gold)=>{const w=DW7,h=DH7,z=measure(label,38,700)>236?34:38;cut(c,G.rrect(-w/2,-h/2,w,h,8),{color:mix('#a5653a','#8a5130',(sd%3)/2),to:'#5a321f',lift:0,free:1,th:8,rough:.8,rim:1.7,paint:q=>grain(q,-w/2,-h/2,w,h,sd)});cut(c,G.add(G.rrect(-w/2+15,-h/2+15,w-30,h-30,6),G.rrect(-w/2+25,-h/2+25,w-50,h-50,4)),{color:'#c98752',to:'#6d3f25',lift:4,rough:.6,rim:1.2});
- cut(c,G.rrect(-134,-88,268,82,9),{color:'brass',lift:8,th:4,rough:.3,rim:1.5});cut(c,G.rrect(-122,-77,244,60,4),{color:gold?'#ffe49a':'#fff6dd',to:gold?'#eab742':'#e9d3a4',lift:0,th:0,rough:.3,rim:.5});word(c,label,0,-47+z*.36,z,{color:gold?'#7a1622':'night',w:gold?800:700,max:236});
- cut(c,'M-70 90 L-70 60 C-70 22 -40 6 0 6 C40 6 70 22 70 60 L70 90Z',{color:'brass',lift:5,th:3,rough:.15,rim:1.3});c.save();c.fillStyle='rgba(12,5,4,.62)';c.beginPath();c.ellipse(0,93,60,7,0,0,7);c.fill();c.restore();
- cut(c,'M-57 88 L-57 60 C-55 30 -32 16 0 16 C32 16 55 30 57 60 L57 88 C30 94 -30 94 -57 88Z',{color:'brass',lift:11,th:4,rough:.1,rim:1.7,paint:q=>{const g=q.createLinearGradient(0,14,0,92);for(const[o,v]of[[0,'#fff3c4'],[.22,'#f1cd6c'],[.6,'#c1862a'],[.88,'#7c4b11'],[1,'#e7bd5a']])g.addColorStop(o,v);q.fillStyle=g;q.fillRect(-60,10,120,90);q.save();q.globalAlpha=.75;q.strokeStyle='#fffbe6';q.lineWidth=5;q.lineCap='round';q.beginPath();q.arc(-4,66,40,PI*1.12,PI*1.5);q.stroke();q.restore();line(q,[[-54,84],[54,84]],3,'#fff0b8',.8)}});};
-const stuffed=(c,sd)=>{const r=rng(sd*7+3),w=DW7-26,top=-DH7/2-4;for(let k=0;k<4;k++){let x=-w/2+r()*10;while(x<w/2-36){const cw=46+r()*64,h=16+r()*26+(3-k)*9;const X1=Math.min(x+cw,w/2);if(X1-x>26){cut(c,G.rrect(x,top-h,X1-x,h+30,4),{color:['#fff2d0','#f0dcae','#cfdcee','#f3c9a8','#fff8e6','#e3b75a'][Math.floor(r()*6)],to:'#b99a68',lift:4,free:1,th:2,rough:.8,rim:1.1,paint:q=>{for(let i=0;i<3;i++)line(q,[[x+7,top-h+8+i*6],[X1-8,top-h+8+i*6]],1.2,'#5b6b8c',.35)}});if(r()>.6){cut(c,G.rrect(x+6,top-h-9,24,16,3),{color:['#d9564c','#4a76c4','#e3a531'][Math.floor(r()*3)],lift:2,free:1,rough:.5})}}x+=cw*(.72+r()*.3)}}};
-const CELLS=[[0,0,'Cohorts'],[1,0,'Case-control'],[2,0,'Registers'],[0,1,'Claims data'],[2,1,'Case-crossover'],[0,2,'Time trends'],[1,2,'Meta-analyses'],[2,2,'Self-controlled']],cx7=i=>180+i*360,cy7=j=>722+j*266;
-const cab7=free([-90,420,1170,1540],c=>{cut(c,G.rect(-90,420,1260,1120),{color:'#6b3d24',to:'#3a2015',lift:0,free:1,rough:0,paint:q=>grain(q,-90,420,1260,1120,3)});
- for(let j=-1;j<4;j++)for(let i=0;i<3;i++){const x=cx7(i),y=cy7(j);cut(c,G.add(G.rrect(x-DW7/2-9,y-DH7/2-9,DW7+18,DH7+18,10),G.rrect(x-DW7/2-2,y-DH7/2-2,DW7+4,DH7+4,8)),{color:'#8a5432',to:'#4a2a1a',lift:4,rough:.6,rim:1.3});hole(c,G.rrect(x-DW7/2-3,y-DH7/2-3,DW7+6,DH7+6,8),{color:'#1a0c08',to:'#0a0406',depth:14,rough:.4})}
- for(const x of[0,360,720,1080]){cut(c,G.rect(x-8,420,16,1120),{color:'#9c6038',to:'#5a321f',cyl:'x',lift:5,rough:.6})}
- for(const[i,j,l]of CELLS){c.save();c.translate(cx7(i),cy7(j)+7);stuffed(c,i*5+j*3+1);drawerFront(c,l,i*3+j*7+2);c.restore()}for(const i of[0,1,2]){c.save();c.translate(cx7(i),cy7(3)+7);stuffed(c,i+40);drawerFront(c,'',i+21);c.restore()}
- const g=c.createRadialGradient(540,930,120,540,960,800);g.addColorStop(0,'rgba(255,206,130,.30)');g.addColorStop(.45,'rgba(255,190,110,.04)');g.addColorStop(1,'rgba(14,4,10,.72)');c.fillStyle=g;c.fillRect(-90,420,1260,1120)},{key:'cab7',lift:0,shadow:0,res:1.25});
-// the one that matters, pulled out toward us: m 0 shut .. 1 open
-const drw7=pfree([-230,-150,230,430],(c,m)=>{const S1=1+.24*m,oy=216*m,yf=oy-DH7/2*S1,w0=DW7/2-8,w1=DW7/2*S1-13;if(m>.02){const yb=lerp(-DH7/2+8,-DH7/2+34,m);hole(c,[[[-w0,-DH7/2+2],[w0,-DH7/2+2],[w1,yf+8],[-w1,yf+8]]],{color:'#241008',to:'#0c0506',depth:16,rough:.2,sh:.9});
-  // sides, floor and back of the box, lit by the lamp
-  const f=[[-w0+20,yb],[w0-20,yb],[w1-16,yf+6],[-w1+16,yf+6]];cut(c,[f],{color:'#7d4a2c',to:'#c98a52',lift:0,free:1,th:0,rough:.3,rim:.6,paint:q=>{for(let i=-9;i<=9;i++)line(q,[[i*(w0-20)/9,yb],[i*(w1-16)/9,yf+8]],1.3,i%2?'#1c0d08':'#ffc98a',.28);const r=rng(4);for(let i=0;i<150;i++){const u=r(),x=(r()*2-1)*lerp(w0-20,w1-16,u);dot(q,x,lerp(yb,yf,u),1+r()*1.8,'#ffe9c4',.35)}pool(q,-30,lerp(yb,yf,.6),200,'255,216,150',.55*m,'screen')}});
-  for(const d of[-1,1])cut(c,[[[d*(w0-20),yb],[d*w0,-DH7/2+6],[d*w1,yf+6],[d*(w1-16),yf+6]]],{color:d<0?'#5a321f':'#a5653a',to:d<0?'#2a150c':'#6d3f25',lift:3,free:1,th:0,rough:.3});cut(c,[[[-w0,-DH7/2+6],[w0,-DH7/2+6],[w0-20,yb],[-w0+20,yb]]],{color:'#3a2015',to:'#1c0d08',lift:2,free:1,th:0,rough:.3});
-  // a web in the corner, nothing else
-  if(m>.5){c.save();c.globalAlpha=(m-.5)*2;const X=w0-22,Y=yb+2;for(let i=0;i<6;i++){const a=PI*.52+i*PI*.095;line(c,[[X,Y],[X+cos(a)*92,Y+sin(a)*88]],1.6,'#f2ead8',.75)}for(const R of[24,44,64,82]){const p=[];for(let i=0;i<=20;i++){const a=PI*.52+i/20*PI*.475,k=R*(1-.12*Math.abs(sin(i/20*5*PI)));p.push([X+cos(a)*k*1.03,Y+sin(a)*k])}line(c,p,1.5,'#f2ead8',.7)}c.restore()}}
- c.save();c.translate(0,oy);c.scale(S1,S1);drawerFront(c,'Randomized trials',5,true);cut(c,G.rrect(-DW7/2,-DH7/2-5*m,DW7,11*m+.1,4),{color:'#e0a56a',to:'#a5653a',lift:0,free:1,th:0,rough:.3,rim:.8});c.restore()},{steps:16,x:cx7(1),y:cy7(1)+7,lift:24,res:1.6});
-// a paper moth is all that comes out
-const moth7=S.dyn((c,t)=>{const u=(t-moth7.t)/2.3;if(u<=0||u>=1)return;const x=540+(-90*sin(u*7))+u*u*420-40*u,y=930-470*Math.pow(u,1.15)+44*sin(u*11),f=.35+.65*abs(sin(t*21)),a=clamp(u*8);for(const sh of[1,0]){c.save();c.translate(x+(sh?18:0),y+(sh?30:0));c.rotate(.5*cos(u*9)-.2);c.globalAlpha=sh?a*.35:a;for(const d of[-1,1]){c.save();c.scale(d*f*1.05,1.05);const up='M2 -4 C20 -44 74 -58 88 -34 C94 -12 56 14 4 10Z',lo='M2 4 C28 8 62 26 50 50 C34 66 10 40 2 14Z';if(sh){c.fillStyle='#050208';path(c,G.svg(up));c.fill();path(c,G.svg(lo));c.fill()}else{path(c,G.svg(lo));c.fillStyle='#b99a68';c.fill();path(c,G.svg(up));const g=c.createLinearGradient(0,-50,80,10);g.addColorStop(0,'#fff2d0');g.addColorStop(1,'#cfa566');c.fillStyle=g;c.fill();line(c,[[4,0],[80,-34]],2,'#8a6130',.5);line(c,[[6,4],[70,-8]],2,'#8a6130',.4);dot(c,58,-28,8,'#6d4322',.8);dot(c,56,-30,3,'#fff6dd',.9)}c.restore()}if(!sh){oval(c,0,4,5,17,0,'#6d4322');line(c,[[-2,-12],[-12,-30]],1.6,'#6d4322');line(c,[[2,-12],[12,-30]],1.6,'#6d4322')}c.restore()}},{});
-const near7=free([-140,1120,1220,1600],c=>{for(const[x,y,w,h,r,k]of[[-120,1330,330,250,-.2,'#7d6238'],[20,1400,300,220,.12,'#5b4a30'],[1000,1320,330,260,.22,'#6b5532'],[860,1420,330,220,-.1,'#4a3c28']]){c.save();c.translate(x+w/2,y+h/2);c.rotate(r);cut(c,G.rrect(-w/2,-h/2,w,h,10),{color:k,to:dk(k,.5),lift:16,free:1,th:6,rough:1,paint:q=>{for(let i=0;i<6;i++)line(q,[[-w/2+22,-h/2+34+i*28],[w/2-22,-h/2+34+i*28]],4,'#1c0d08',.3)}});c.restore()}},{key:'near7',blur:7,lift:26,res:.7,z:120,tex:.15});
-C7.add(cab7,drw7,moth7);P7.add(C7,near7);
-{const t=B.b8.t0-.34,rz=A('b8','randomized')-.05,tr=A('b8','trial')-.12,ts=A('b8','tested')-.02,wk=A('b8','works'),gd=A('b8','Guideline')-.2;
- P7.from(t,{x:1290},.5,'soft').sfx(t,'slide',.8);P6.to(t,{x:-340},.5,'out').hide(t+.5);U6.hide(t+.3);U6.to(t,{x:'-=340'},.4,'out');
- C7.set(-1e8,{s:1.0}).to(t+.5,{s:1.09},wk-t-.3,'sine');
- drw7.set(-1e8,{m:0}).to(rz,{s:1.05},.16,'out').to(tr,{m:1,s:1},.62,'soft');S.sfx(tr,'slide',.9);S.sfx(tr+.5,'thud',.6);moth7.t=ts+.1;S.sfx(ts+.15,'whoosh',.25);
- near7.sway({x:8,period:7})}
+// ================= picture 7: the trial nobody has run. Patients split by chance into two groups; it stays an outline =================
+const P7=grp({order:32}),C7=grp({px:540,py:985});
+const ground7=free([-120,420,1200,1520],c=>blueGround(c,-120,1200,540,980,{a:'#3667b2',b:'#14264f'}),{key:'ground7',lift:0,shadow:0,res:.9});
+const box7=x=>S.dyn((c,t)=>{const p=E.out(clamp((t-box7.t)/.5));if(p<=0)return;c.save();c.setLineDash([26,18]);c.lineCap='round';for(const[d,k,w,a]of[[4,'#060d24',7,.5],[0,'#fff0c4',6,1]]){c.globalAlpha=a*p;c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.roundRect(x-244,812+d,488,318,34);c.stroke()}c.restore()},{});
+const boxes7=[box7(278),box7(802)];
+const LOOK=[['light','long','brown','#5a8fd0'],['brown','short','black','#d9a24a'],['tan','bun','grey','#8c4a5a'],['deep','curly','black','#4a8a6a'],['light','short','grey','#7a6ab0'],['tan','long','black','#c46a4a']];
+const crowd7=grp(),ppl=LOOK.map(([skin,hair,hairColor,clothes],i)=>{const p=K.person(S,{x:100+i*176,y:1104,s:.40,role:'patient',skin,hair,hairColor,clothes});crowd7.add(p);return p});
+const seat7=S.dyn((c,t)=>{const p=clamp((t-seat7.t)/.35);if(p<=0)return;c.save();c.setLineDash([13,10]);c.lineCap='round';c.lineJoin='round';for(const x of[122,278,434,646,802,958])for(const[d,k,w,a]of[[3,'#060d24',5.5,.5],[0,'#cfe0f5',4.4,.95]]){c.globalAlpha=a*p;c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.ellipse(x,918+d,36,43,0,0,7);c.stroke();c.beginPath();c.moveTo(x-64,1096+d);c.bezierCurveTo(x-70,1020+d,x-58,988+d,x-20,978+d);c.lineTo(x+20,978+d);c.bezierCurveTo(x+58,988+d,x+70,1020+d,x+64,1096+d);c.closePath();c.stroke()}c.restore()},{});seat7.t=1e9;
+const hd7=(x,cap,t)=>{const g=grp({x,y:742});const w=measure(t,50,700),tg=S.tag(t,{x:52,y:0,size:50,color:cap?'gold':'cream'});g.add(tg,cap?capsule({x:52-w/2-112,y:0,s:1.15}):dummyCap({x:52-w/2-112,y:0,s:1.15}));return g};
+const hA=hd7(278,true,'Antibiotic'),hB=hd7(802,false,'Placebo');
+const zero7=S.text('0',{x:304,y:1236,size:230,color:'yellow',lift:14}),zt7=S.text('randomized trials',{x:648,y:1246,size:64,color:'cream',lift:7});
+C7.add(ground7,...boxes7,seat7,crowd7,hA,hB,zero7,zt7);P7.add(C7);
+{const t=B.b8.t0-.34,rz=A('b8','randomized')-.08,tr=A('b8','trial')-.08,ts=A('b8','tested')-.06,wk=A('b8','works')-.05;
+ P7.from(t,{x:1290},.5,'soft').sfx(t,'slide',.8);P6.to(t,{x:-340},.5,'out').hide(t+.5);
+ // chance decides who goes where
+ const go=[[0,2],[1,0],[0,0],[1,2],[0,1],[1,1]],X7=[[122,278,434],[646,802,958]];
+ ppl.forEach((p,i)=>{const[g,k]=go[i];p.to(rz+i*.035,{x:X7[g][k],y:1064-(i%2?0:26)},.26,'io').to(rz+.26+i*.035,{y:1104},.26,'io')});S.sfx(rz+.05,'whoosh',.6);S.sfx(rz+.5,'tap',.5);
+ box7.t=tr-.02;hA.from(tr,{y:'-=70',a:0},.34,'back').sfx(tr+.08,'pop',.6);hB.from(tr+.14,{y:'-=70',a:0},.34,'back').sfx(tr+.22,'pop',.6);
+ // it has never happened: the patients leave, their places stay empty, the count is nought
+ ppl.forEach((p,i)=>p.exit(ts-.06+i*.03,{y:1330,a:0},.34,'in'));seat7.t=ts+.1;S.sfx(ts,'slide',.4);zero7.from(ts+.04,{s:2,a:0},.34,'in').sfx(ts+.34,'thud',.9);zt7.from(ts+.3,{x:'+=60',a:0},.32,'soft');zero7.to(wk,{s:1.12},.14,'out').to(wk+.16,{s:1},.4,'spring')}
 
-// ================= picture 8: a jointed paper head chews by day and by night; every bite sheds more than one tap of the mirror =================
+// ================= picture 8: a head in section chews; every bite sends more bacteria into the blood than one dental visit =================
 const P8=grp({order:34}),JP=[404,884],B8=B.b8;
 const sky8=free([-120,420,1200,1540],c=>{const g=c.createLinearGradient(0,420,0,1500);g.addColorStop(0,'#101a40');g.addColorStop(.55,'#24427f');g.addColorStop(1,'#101a38');c.fillStyle=g;c.fillRect(-120,410,1340,1140);const r=rng(6);
- // sky in rings of cut paper, with stars pricked through
- for(let i=0;i<6;i++){const R=1000-i*130;cut(c,G.ellipse(540,1010,R*.86,R,90),{color:mix('#16245a','#4d79c4',i/6),to:mix('#101a40','#2f569c',i/6),lift:12,free:1,rough:1.6,th:3,rim:1,hi:.35})}for(let i=0;i<70;i++){const x=-60+r()*1240,y=560+r()*640;cut(c,G.star(x,y,2+r()*5,1+r()*1.6,4,r()*90),{color:'#ffe9b0',lift:0,th:0,rough:0,rim:0,a:.4+r()*.5})}},{key:'sky8',lift:0,shadow:0,z:-160,s:1.08,px:540,py:960});
-// one wheel carries sun and moon: half a turn is half a day
-const wheel=grp({x:1000,y:1236});wheel.add(free([-190,-690,190,-310],c=>{const cx=0,cy=-500;pool(c,cx,cy,190,'255,214,110',.6);for(let i=0;i<20;i++){const a=i/20*TAU,b=a+TAU/40;cut(c,[[[cx+92*cos(a-.1),cy+92*sin(a-.1)],[cx+(i%2?164:182)*cos(a),cy+(i%2?164:182)*sin(a)],[cx+92*cos(a+.1),cy+92*sin(a+.1)]]],{color:i%2?'#eab742':'#ffe08a',to:'#cf9326',lift:5,free:1,th:2,rough:.3})}cut(c,G.ellipse(cx,cy,112,112,80),{color:'#ffe9a4',to:'#eaa93a',lift:9,free:1,th:4,rough:.3,rim:1.5,paint:q=>{for(let i=0;i<48;i++){const a=i/48*TAU;line(q,[[cx+20*cos(a),cy+20*sin(a)],[cx+108*cos(a),cy+108*sin(a)]],2,i%2?'#fff6d2':'#b87a1c',.35)}}});cut(c,G.ellipse(cx,cy,46,46,50),{color:'#fff3c6',to:'#f4ca5c',lift:4,rough:.2})},{key:'sun8',lift:20,res:1.3}),free([-190,310,190,690],c=>{const cy=500;pool(c,0,cy,190,'200,220,255',.5);cut(c,G.ellipse(0,cy,120,120,90),{color:'#f4f7ff',to:'#a9bcdf',lift:0,free:1,th:5,rough:.6,rim:1.5,paint:q=>{for(const[x,y,r]of[[-40,-30,28],[34,-54,18],[44,24,34],[-26,52,22],[-72,18,13],[6,2,11]])hole(q,G.blob(x,cy+y,r,r*.94,{seed:r,amp:.05}),{color:'#c3d0ea',to:'#8ba2cc',depth:5,rough:.4});pool(q,70,cy+60,130,'30,44,96',.5)}})},{key:'moon8',lift:20,res:1.3}));
+ // plain blue rings of cut paper
+ for(let i=0;i<6;i++){const R=1000-i*130;cut(c,G.ellipse(540,1010,R*.86,R,90),{color:mix('#16245a','#4d79c4',i/6),to:mix('#101a40','#2f569c',i/6),lift:12,free:1,rough:1.6,th:3,rim:1,hi:.35})}},{key:'sky8',lift:0,shadow:0,z:-160,s:1.08,px:540,py:960});
 const skin8=['#c98058','#8a4a35'];
 // back layer: neck with its opened vessels, nape and hair
 const neck8=free([-140,420,960,1560],c=>{cut(c,G.svg('M60 700 C40 860 70 1000 150 1110 C190 1200 170 1380 130 1560 L640 1560 C600 1430 590 1330 612 1216 L620 900 Z'),{color:mix(skin8[0],'#5a2a2a',.35),to:'#4a2230',lift:0,free:1,th:7,rough:1.2,rim:1.6});
@@ -687,71 +590,47 @@ const tong8=free([500,980,850,1100],c=>cut(c,G.smooth([[520,1080],[560,1020],[66
 // the apple, one bite smaller each time
 const apple8=pfree([-170,-190,170,170],(c,m)=>{const o=[smooth([[0,-104],[52,-128],[112,-102],[136,-20],[112,72],[56,128],[0,118],[-56,128],[-112,72],[-136,-20],[-112,-102],[-52,-128]],true)];let cutS=o;const bites=[[-128,-30,52],[-120,46,50],[-84,-92,46]].slice(0,Math.round(m*3));c.save();const all=createCanvas(1,1);cut(c,o,{color:'#e2473f',to:'#7d1426',rad:[-40,-50,210],lift:0,free:1,th:7,rough:.6,rim:1.9,paint:q=>{for(let i=-7;i<=7;i++)line(q,smooth([[i*4,-112],[i*19,-20],[i*5,122]]),2,i%2?'#ffb09a':'#5a0d1c',.26);pool(q,-46,-52,80,'255,214,190',.65)}});cut(c,'M-6 -108 C-2 -140 8 -160 26 -176 L38 -170 C22 -152 14 -134 10 -106Z',{color:'#8a5432',to:'#4a2a1a',lift:5,free:1,th:3,rough:.4});cut(c,'M20 -140 C52 -176 104 -172 128 -146 C96 -124 52 -120 20 -140Z',{color:'#6fae6a',to:'#2f6b46',lift:7,free:1,th:3,rough:.5,rim:1.4,paint:q=>line(q,[[24,-142],[122,-148]],2.4,'#d4f2d6',.7)});c.restore();
  for(const[x,y,r]of bites){c.save();c.globalCompositeOperation='destination-out';for(let i=0;i<4;i++){c.beginPath();c.arc(x-14+i*5,y-r*.8+i*r*.55,r*.62,0,7);c.fill()}c.beginPath();c.arc(x-r*.7,y,r,0,7);c.fill();c.restore();c.save();c.globalCompositeOperation='source-atop';c.strokeStyle='#fff3d0';c.lineWidth=30;for(let i=0;i<4;i++){c.beginPath();c.arc(x-14+i*5,y-r*.8+i*r*.55,r*.62+6,-1.2,1.3);c.stroke()}c.restore()}},{steps:3,lift:24,res:1.4,x:1010,y:1030});
-const rain8=drawRain('h');
+// chains of cocci that leave the gum line and travel down the vein of the neck
+const flow8=[],run8=(t,x,y,o={})=>flow8.push({t,x,y,k:flow8.length%5,s:.9+R8()*.3,d:1.5+R8()*.5,...o}),R8=rng(38),G8s=[0,1,2,3,4].map(i=>{const q=germ([2,3,3,4,2][i],i*2+1,13,'f');S.nodes.pop();return q});
+const rain8=S.dyn((c,t)=>{const A0=c.globalAlpha;for(const d of flow8){const u=(t-d.t)/d.d;if(u<0||u>1)continue;const p=smooth([[d.x,d.y],[lerp(d.x,520,.5),lerp(d.y,1066,.6)],[500,1076],[456,1130],[430,1290],[410,1480]]),v=E.sine(u),[x,y]=at1(p,v),a=clamp(u*9)*clamp((1-u)*7),m=G8s[d.k].bake();c.save();c.translate(x+Math.sin(d.x+t*5)*5,y);c.rotate(d.x+u*2.4);const s=d.s*(1+.25*Math.sin(clamp(u*4)*PI));c.scale(s,s);c.globalAlpha=A0*a;c.drawImage(m.face,m.x,m.y,m.w,m.h);c.restore()}},{});
+const nCh=S.tag('Every day',{x:222,y:706,size:56,color:'gold'}),nDe=S.tag('Dental visit',{x:238,y:706,size:56,color:'cream'});
 const mir8=grp({x:1560,y:860,rot:-66});mir8.add(K.mirror(S,{x:0,y:0,s:.72}));
-const day8=S.dyn((c,t)=>{const k=GET.call(day8,'m',t);if(k<=0)return;c.save();c.globalAlpha*=k;const g=c.createLinearGradient(0,500,0,1450);g.addColorStop(0,'rgba(150,200,250,.55)');g.addColorStop(1,'rgba(255,214,140,.40)');c.fillStyle=g;c.fillRect(-120,400,1340,1150);c.restore()},{});day8.set(-1e8,{m:0});
-const G8=grp({px:520,py:1000}),HD8=grp({x:-44});HD8.add(neck8,mou8,tong8,jaw8,upper8,pin8,apple8,rain8,mir8);G8.add(sky8,day8,wheel,HD8);P8.add(G8);
+const G8=grp({px:520,py:1000}),HD8=grp({x:-44});HD8.add(neck8,mou8,tong8,jaw8,upper8,pin8,apple8,rain8,mir8);G8.add(sky8,HD8);P8.add(G8,nCh,nDe);
 {const gd=A('b8','Guideline')-.16,ev=A('b8','everyday')-.08,ch=A('b8','chewing')-.04,cs=A('b8','causes')-.02,th=A('b8','than')-.06,de=A('b8','dentistry')-.06;
- // through the empty drawer into the night
- C7.to(gd,{s:4.2,y:420},.5,'in');near7.to(gd,{y:400},.3,'in');P7.hide(gd+.5);S.sfx(gd,'whoosh',.8);
- const e=q=>clamp((q-gd)/.5)**3,sh=q=>{const k=e(q),s=lerp(1.09,4.6,k),cx=540,cy=lerp(985,1010,k),w=clamp((q-gd-.02)/.2);return q>=gd+.48?[G.rect(-900,-400,2900,3000)[0]]:[[[cx-150*s*w,cy-95*s*w],[cx+150*s*w,cy-95*s*w],[cx+176*s*w,cy+70*s*w],[cx-176*s*w,cy+70*s*w]]]};
- clipGate(33.9,34.9,sh,gd+.02,gd+.52);P8.show(gd+.02);G8.set(-1e8,{s:.74}).to(gd+.05,{s:1},.62,'out').to(ev,{s:1.035},3.2,'sine');
+ P8.from(gd,{x:1290},.52,'soft').sfx(gd,'slide',.8);P7.to(gd,{x:-340},.52,'out').hide(gd+.54);
+ G8.to(ev,{s:1.035},3.2,'sine');nCh.from(ev-.06,{s:.3,a:0},.32,'back').exit(de-.5,{a:0},.16);nDe.from(de-.24,{s:.3,a:0},.32,'back');
  const open=(t,a,d=.2)=>{jaw8.to(t,{rot:a},d,'io');tong8.to(t,{y:a*4.6,rot:a*.4},d,'io')};
  open(gd+.35,3.5,.4);open(ev-.36,12.5,.3);
  const bites=[ev+.02,ch+.10,cs+.12,th-.10];
  apple8.set(-1e8,{m:0}).from(gd+.3,{x:1500,rot:40},.6,'soft').to(ev-.3,{x:958,y:1006,rot:-8},.28,'io');
  bites.forEach((t,i)=>{open(t,0,.13);S.sfx(t+.1,i%2?'tap':'snip',.75);if(i<3){apple8.to(t+.1,{m:(i+1)/3},.01).to(t+.12,{x:1040,rot:6},.2,'out');if(i<2)apple8.to(bites[i+1]-.24,{x:958,rot:-8},.22,'io');open(bites[i+1]-.3,11,.24)}
   G8.to(t+.08,{y:7},.06,'out').to(t+.14,{y:0},.2,'spring');
-  for(let j=0;j<15;j++){const T=TU[Math.floor(R0()*TU.length)];drop(t+.08+R0()*.3,T[0]+(R0()-.5)*30,980+R0()*40,{set:'h',noU:1,vx:-60+(R0()-.5)*200,vy:60+R0()*120,g:760,die:1.5,floor:1420,s:.72+R0()*.42})}});
- wheel.set(-1e8,{rot:-28}).to(gd+.2,{rot:0},.8,'out');[ev-.05,ch+.05,cs+.08].forEach((t,i)=>{wheel.to(t,{rot:180*(i+1)},.42,'io');day8.to(t+.05,{m:i%2?1:0},.36,'io')});day8.set(-1e8,{m:1});
+  if(i<3)for(let j=0;j<11;j++){const T=TU[1+Math.floor(R8()*(TU.length-1))];run8(t+.06+j*.045,T[0]+(R8()-.5)*24,j%3?1030:918)}});
  apple8.to(th+.1,{x:1500,rot:60},.4,'in');open(de-.3,6,.24);
- mir8.to(de-.36,{x:968,y:936,rot:-58},.32,'soft').to(de+.02,{x:944,y:950},.07,'in').to(de+.1,{x:972,y:930},.22,'out');S.sfx(de+.05,'tick',.9);drop(de+.09,868,1010,{set:'h',noU:1,vx:0,vy:20,g:420,die:1.6,floor:1420,s:1.15,k:2})}
+ mir8.to(de-.36,{x:968,y:936,rot:-58},.32,'soft').to(de+.02,{x:944,y:950},.07,'in').to(de+.1,{x:972,y:930},.22,'out');S.sfx(de+.05,'tick',.9);run8(de+.1,838,1030,{s:1.15,k:3})}
 
-// ================= picture 9: after the storm. Four heart groups under gold; knee, pacemaker and stent out in the open =================
-const P9=grp({order:40}),H9X=298,H9Y=1084,H9S=.93,K9X=850,K9Y=1108,K9S=.84,T9X=818,SX9=630,SY9=1270;
+// ================= picture 9: the opening again. Four heart groups get the capsule; knee, pacemaker and stent usually do not =================
+const P9=grp({order:40}),H9X=286,H9Y=1100,H9S=.8,K9X=884,K9Y=1100,K9S=.8;
 const stamp=(c,n,o={},m)=>{const p=m!==undefined?n.bakeAt(m):n.bake(),L=o.lift??6;c.save();c.imageSmoothingQuality='high';c.translate(o.x||0,o.y||0);if(o.rot)c.rotate(o.rot*PI/180);c.scale(o.s||1,o.s||1);const sh=p.sh[0];if(sh&&L){c.save();c.globalAlpha*=.55;c.translate(L*.5,L);c.drawImage(sh.c,p.x-sh.p,p.y-sh.p,sh.w,sh.h);c.restore()}c.drawImage(p.face,p.x,p.y,p.w,p.h);c.restore()};
-const sky9=free([-120,430,1200,1520],c=>{const g=c.createLinearGradient(0,430,0,1330);for(const[o,k]of[[0,'#1a3268'],[.26,'#3464a6'],[.5,'#7ea9d6'],[.72,'#ffd99a'],[1,'#ffae5e']])g.addColorStop(o,k);c.fillStyle=g;c.fillRect(-130,420,1340,1110);
- // rays of cut paper: gold at the sun, sky-blue where they end
- for(let i=0;i<21;i++){const a=PI+(i+.5)/21*PI,b=i%2?.030:.050,R=1250;cut(c,[[[SX9+150*cos(a-b*.5),SY9+150*sin(a-b*.5)],[SX9+R*cos(a-b),SY9+R*sin(a-b)],[SX9+R*cos(a+b),SY9+R*sin(a+b)],[SX9+150*cos(a+b*.5),SY9+150*sin(a+b*.5)]]],{rad:[SX9,SY9,i%2?760:900],color:'#fff0bf',to:i%2?'#4f82c2':'#5c8fcb',lift:6,free:1,th:1.6,rough:.7,rim:1,hi:.5,a:.62,lit:0})}
- // the sun, stacked like a rosette
- pool(c,SX9,SY9,620,'255,214,130',.7,'screen');for(let i=0;i<5;i++){const R=262-i*46,s=[];for(let k=0;k<180;k++){const an=k/180*TAU,q=R+(i<3?5-i:0)*cos(an*28+i);s.push([SX9+q*cos(an),SY9+q*sin(an)])}cut(c,[s],{color:['#ffb85c','#ffc877','#ffd892','#ffe7b0','#fff6da'][i],to:['#f29a3c','#ffb75c','#ffcb7c','#ffdc9c','#ffedc4'][i],lift:9,free:1,th:3,rough:.4,rim:1.3})}
- cloud(c,[[-50,860,84],[60,880,70],[140,900,52]],-160,220,930,{a:'#6f9bd0',b:'#eef4fb',n:4,step:11,seed:5,lift:10});cloud(c,[[960,900,56],[1040,872,80],[1150,880,84]],890,1230,930,{a:'#86aeda',b:'#fff3d8',n:4,step:11,seed:9,lift:10});
- for(const[x,y,r]of[[-60,480,420],[1140,480,420]])pool(c,x,y,r,'8,14,44',.6)},{key:'sky9',lift:0,shadow:0,z:-200,s:1.1,px:540,py:960});
-const bank9=free([-140,430,1220,760],c=>{cloud(c,[[-40,470,130],[110,500,120],[270,470,130],[430,480,120],[560,470,100]],-140,650,450,{a:'#1d3565',b:'#6c90c6',n:5,step:14,up:false,seed:12,lift:14});cloud(c,[[980,470,120],[1110,480,130],[1200,460,110]],880,1240,450,{a:'#1d3565',b:'#7d9fd0',n:5,step:13,up:false,seed:15,lift:14,free1:1})},{key:'bank9',lift:22,z:-80}).sway({x:8,period:9});
-const hill9=free([-140,1190,1220,1660],c=>hills(c,-140,1220,{y:1262,a:'#3f7f86',b:'#17324f',seed:6,glow:'#ffd58a'}),{key:'hill9',lift:20,z:-20});
 const heart4=free(HBOX,c=>{c.save();c.scale(1/HK,1/HK);c.translate(-HCX,-HCY);stamp(c,bare,{x:HCX,y:HCY,s:HK,lift:0});W.forEach((w,i)=>{c.save();c.translate(...WC[i]);stamp(c,w.back,{lift:4});
   if(i===0){c.save();c.translate(-85,-6);c.scale(.77,.77);stamp(c,w.valve.kids[0],{lift:2},0);stamp(c,w.valve.kids[1]);c.restore();stamp(c,w.ring);stamp(c,w.clip)}
   if(i===2){for(let j=0;j<13;j++){const x=-62+(j*47)%136,y=52+(j*29)%34;oval(c,x+2,y+3,9,6,0,'#050818',.5);oval(c,x,y,9,6,0,j%3?'#e2474b':'#ff8a78');oval(c,x-3,y-2,3,1.4,0,'#ffe2d2',.8)}stamp(c,w.patch)}
   if(i===3){c.save();c.translate(-74,22);c.scale(.4,.4);stamp(c,w.hrt);w.st.forEach(q=>stamp(c,q));c.restore();stamp(c,w.lens.kids[0],{x:92,y:8,s:.84})}
   const r=goldRim.bake();stamp(c,{bake:()=>r});c.restore()});c.restore()},{lift:18,res:1.9});
 const h9=beating(grp({x:H9X,y:H9Y,s:H9S}),.022),glow9=S.dyn((c,t)=>{const k=GET.call(glow9,'m',t);if(k<=.01)return;for(const[x,y]of WC)pool(c,(x-HCX)/HK,(y-HCY)/HK,104,'255,214,110',.55*k*(.6+.4*pulse(t)),'screen')},{});glow9.set(-1e8,{m:0});h9.add(heart4,glow9);
-const U9=umbrella({x:H9X+4,y:890,s:1.2}),N9=knee({x:K9X,y:K9Y,s:K9S});N9.g.sway({rot:.5,period:5.4});
-const T9=grp({x:T9X,y:744});T9.add(K.tooth(S,{x:0,y:0,s:.36,pulp:'orange'}));const puff9=free([-220,-120,230,50],c=>{cloud(c,[[-150,-10,48],[-92,-32,58],[-44,0,36]],-212,-8,22,{a:'#7f9fce',b:'#f1f5fb',n:4,step:9,seed:3,lift:7});cloud(c,[[54,0,36],[106,-28,56],[168,-6,46]],16,222,26,{a:'#7593c4',b:'#e6eef8',n:4,step:9,seed:4,lift:7,free1:1})},{key:'puff9',lift:13,y:34}).sway({x:5,period:6.2});T9.add(puff9);T9.kids[0].sway({rot:1.6,period:4.8});
-// a pacemaker stands on the hill with a stent lying in front of it
-const pc9=grp({x:622,y:1146,s:.37,rot:-7});pc9.add(free([-210,-205,215,190],paintPace,{key:'pace',lift:30,res:1.7}));
-const lp9=free([-96,-46,96,46],c=>{const h=29,L=80;for(const back of[1,0])for(const dir of[-1,1])for(let k=0;k<7;k++){let seg=[];const fl=()=>{if(seg.length>1){if(back)line(c,seg,3.2,'#4d6188',1);else{line(c,seg.map(([x,y])=>[x+1,y+2.4]),5.6,'#1c2746',.7);line(c,seg,5,'#c9d5e6');line(c,seg.map(([x,y])=>[x-.7,y-1.2]),1.9,'#ffffff',.95)}}seg=[]};for(let x=-L;x<=L;x+=3){const th=dir*x/25+k*TAU/7,z=sin(th);if((z>0)===!back)seg.push([x+4*sin(th)*(back?-1:1),h*cos(th)]);else fl()}fl()}},{x:626,y:1246,rot:-5,lift:16,res:1.9});
-const p9a=plate('Four heart groups',{size:46,color:'#ffd873',x:H9X,y:1290,res:1.5}),p9b=plate('Not routinely',{size:46,color:'#cfe0f5',x:868,y:1290,res:1.5});
-const rain9=drawRain('k'),near9=free([-190,1300,1270,1600],c=>{cloud(c,[[-90,1430,110],[40,1480,96]],-180,150,1590,{a:'#0a1430',b:'#1d3560',n:4,step:12,seed:31,lift:12});cloud(c,[[1050,1480,96],[1180,1430,110]],940,1260,1590,{a:'#0a1430',b:'#1d3560',n:4,step:12,seed:32,lift:12})},{key:'near9',lift:20,blur:4,res:.7,z:130,tex:.1});
-const beam9=S.dyn((c,t)=>{const k=GET.call(beam9,'m',t);if(k<=0)return;pool(c,740,1150,640,'255,226,150',.34*k,'screen')},{});beam9.set(-1e8,{m:0});
-P9.add(sky9,bank9,hill9,beam9,U9.b,N9.g,pc9,lp9,h9,T9,U9.f,rain9,near9,p9a,p9b);US.push(U9);
-{const t=B.b9.t0-.46,pr=A('b9','precaution')-.1,hs=A('b9','hearts')-.06,le=A('b9','least')-.06,inf=A('b9','infection')-.05,kn=A('b9','knee')-.12,us=A('b9','usually')-.07,dn=A('b9',"doesn't")-.04;
- // the canopy opens toward us, covers the page, and settles over the heart
- P9.show(t);for(const n of[sky9,bank9,hill9,beam9,N9.g,pc9,lp9,h9,T9,rain9,near9,p9a,p9b])n.show(Math.max(n.t0,t+.42));
- U9.set(-1e8,{s:.4,x:1240,y:1560,rot:-30});U9.can.set(-1e8,{m:.2});U9.lin.set(-1e8,{m:.2});U9.m(t,1,.3,'out');U9.to(t,{s:6.4,x:560,y:1560,rot:0},.43,'in').to(t+.48,{s:1.32,x:H9X+4,y:836},.6,'out');S.sfx(t,'whoosh',.9);P8.hide(t+.44);
- U9.to(pr,{s:1.2,y:890},.5,'spring');S.sfx(pr+.06,'thud',.5);
- glow9.to(hs,{m:1},.3).to(le,{m:1.5},.2).to(le+1.6,{m:.35},.8);p9a.from(hs+.02,{y:'+=90',a:0,rot:-6},.42,'soft').sfx(hs+.14,'tap',.6);
- h9.to(le,{amp:.06},.08).to(le+1.4,{amp:.022},.4);S.sfx(le,'thud',.6);U9.cap.to(inf,{s:1.3},.16,'out').to(inf+.18,{s:.98},.5,'spring');
- // it is pulled toward the knee, strains, and lets go
- N9.glint(kn);U9.m(kn,1.94,us-kn,'out');U9.f.to(kn,{rot:3},us-kn,'out').to(us,{rot:0},.7,'spring');U9.b.to(kn,{rot:3},us-kn,'out').to(us,{rot:0},.7,'spring');S.sfx(kn,'slide',.7);
- U9.m(us,1,.55,'spring');S.sfx(us,'snip',.8);S.sfx(us+.06,'whoosh',.6);
- p9b.from(dn,{y:'+=90',a:0,rot:6},.42,'soft').sfx(dn+.12,'tap',.6);beam9.to(us+.2,{m:1},1.2,'io');
- rain(t+.3,inf+.9,30,560,690,7,{set:'k'});rain(inf-.35,inf+.5,60,540,690,16,{set:'k'});for(const d of[-38,42])for(let q=t+.5;q<us;q+=.62)drop(q,T9X+d,744+122,{set:'k',vy:30,g:520,die:.5,s:.6,noU:1})}
+const chest9=free([-620,420,1330,1520],c=>chestArt(c,HX,-640,1350),{key:'chest1',lift:0,shadow:0,res:.9}),HG9=grp(),KG9=grp();HG9.add(chest9,h9);
+const N9=knee({x:K9X,y:K9Y,s:K9S});N9.g.sway({rot:.4,period:5.4});
+const pc9=grp({x:640,y:1000,s:.36,rot:-6});pc9.add(free([-210,-205,215,190],paintPace,{key:'pace',lift:30,res:1.7}));
+const lp9=free([-96,-46,96,46],c=>{const h=29,L=80;for(const back of[1,0])for(const dir of[-1,1])for(let k=0;k<7;k++){let seg=[];const fl=()=>{if(seg.length>1){if(back)line(c,seg,3.2,'#4d6188',1);else{line(c,seg.map(([x,y])=>[x+1,y+2.4]),5.6,'#1c2746',.7);line(c,seg,5,'#c9d5e6');line(c,seg.map(([x,y])=>[x-.7,y-1.2]),1.9,'#ffffff',.95)}}seg=[]};for(let x=-L;x<=L;x+=3){const th=dir*x/25+k*TAU/7,z=sin(th);if((z>0)===!back)seg.push([x+4*sin(th)*(back?-1:1),h*cos(th)]);else fl()}fl()}},{x:646,y:1150,rot:-5,s:.95,lift:16,res:1.9});
+KG9.add(free([534,420,1330,1520],c=>{blueGround(c,534,1330,846,1010)},{key:'ground1',lift:30,res:.9}),N9.g,pc9,lp9,free([526,396,554,1545],strip38(540),{key:'strip',lift:16}));
+const v9a=verdict(true,{x:286,y:ROW}),v9b=verdict(false,{x:812,y:ROW});
+const p9a=plate('Four heart groups',{size:46,color:'#ffd873',x:286,y:1294,res:1.5}),p9b=plate('Not routinely',{size:46,color:'#cfe0f5',x:812,y:1294,res:1.5});
+P9.add(HG9,KG9,v9a,v9b,p9a,p9b);
+{const t=B.b9.t0-.46,pr=A('b9','precaution')-.12,hs=A('b9','hearts')-.06,le=A('b9','least')-.06,inf=A('b9','infection')-.05,kn=A('b9','knee')-.10,us=A('b9','usually')-.07,dn=A('b9',"doesn't")-.06;
+ P9.from(t,{y:-1000},.52,'soft').sfx(t,'slide',.8);P8.hide(t+.54);
+ v9a.drop(pr);v9a.mark(hs+.1);glow9.to(hs,{m:1},.3).to(le,{m:1.5},.2).to(le+1.6,{m:.35},.8);p9a.from(hs+.02,{y:'+=90',a:0,rot:-6},.42,'soft').sfx(hs+.14,'tap',.6);
+ h9.to(le,{amp:.06},.08).to(le+1.4,{amp:.022},.4);S.sfx(le,'thud',.6);v9a.cap.to(inf,{s:1.75},.16,'out').to(inf+.18,{s:1.45},.5,'spring');
+ N9.glint(kn);N9.g.to(kn,{y:K9Y-16},.18,'out').to(kn+.2,{y:K9Y},.4,'bounce');v9b.drop(us);v9b.mark(dn);p9b.from(dn+.05,{y:'+=90',a:0,rot:6},.42,'soft').sfx(dn+.17,'tap',.6)}
 
-// ================= rain of the opening =================
-U1.hide(B.b2.t0+.4);U3.hide(B.b5.t0+.3);
-{const n=B.b2.t0+.3;rain(-1.6,n,20,560,720,13,{floor:(x,t)=>1330});
- for(const[a,b]of[[TX-47,-1.2],[TX+52,-.9]])for(let q=b;q<n;q+=.5)drop(q,a,770+146,{vy:30,g:520,die:.56});
- rain(-1.2,A('b1','Usually')-.2,640,1040,770,3.4,{die:.44})}
-S.coverAt=A('b1','not')+.1;S.coverCam={s:1.05,x:14,y:74};
-settle();
+S.coverAt=B.b2.t0-.46;S.coverCam={s:1.0,x:0,y:86};
 };
