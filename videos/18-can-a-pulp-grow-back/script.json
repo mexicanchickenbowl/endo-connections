@@ -49,7 +49,7 @@
    "say": "The name promises pulp. The few human histology studies show repair, sometimes mixed with regeneration.",
    "tts": "The name promises pulp. The few human histology studies show repair, sometimes mixed with regeneration.",
    "headline": "Repair, or a mix",
-   "visual": "The canal filling lifts out of the tooth as one tall patchwork strip and stands front left, the tooth sliding back. On 'pulp' a clean red pulp-shaped sheet swings in beside it at the same height, so the two can be compared. On 'histology' 12 identical cream glass-slide cards flip down behind them in two rows of six. On 'repair' the patchwork strip steps forward and the red sheet dims. On 'mixed' a second patchwork strip slides out from behind the first with one small red scrap among the cream and tan. Leave the 12 cards blank: the abstract gives no split.",
+   "visual": "A young premolar in its jaw, labelled 'Regenerative endodontics'. On 'promises pulp' a whole red pulp rises in its canal and gets the label 'Pulp'. On 'few' it slides away and a rack of 12 stained slides stands there with '12 human histology studies'. On 'repair' a round microscope field shows fibrous tissue, bone-like islands and cementum-like bands: 'Repair'. On 'mixed' a second field shows the same with one patch of pulp-like tissue: 'Mixed'.",
    "number": "12",
    "number_label": "human histology studies",
    "source": "Digka 2020, Aust Endod J",
@@ -89,7 +89,7 @@
    "say": "But in injured incisors, a longer 2023 cohort linked apexification to fewer lost teeth. It wasn't randomized.",
    "tts": "But in injured incisors, a longer twenty twenty-three cohort linked apexification to fewer lost teeth. It wasn't randomized.",
    "headline": "Longer follow-up disagrees",
-   "visual": "On 'incisors' both premolars flip like cards and land as two upper incisors, roots up in bone, same cream cap and same patchwork. On 'longer' the ground line unrolls to the right as a paper tape with seven year marks, ending just past the seventh, camera gliding along it. On 'fewer' the regeneration incisor loosens, tilts about 12 degrees and slips a little from its socket while the apexification incisor only sways. On 'randomized' the backing sheet tears softly between them and the halves drift apart. No bars and no counts of lost teeth.",
+   "visual": "Two chipped upper front teeth from the front, the gum opened over the roots: one filled after apexification, one with regrown tissue. On 'longer' the number runs up to 7.3 years, median follow-up. On 'fewer lost teeth' the regeneration incisor loosens and tips. On 'randomized' the words 'Not randomized' land beside the number. No counts of lost teeth.",
    "number": "7.3 years",
    "number_label": "median follow-up",
    "source": "Van Gorp 2023, J Endod",
@@ -102,7 +102,7 @@
    "say": "And a 2026 Cochrane review couldn't name a best treatment.",
    "tts": "And a twenty twenty-six Cochrane review couldn't name a best treatment.",
    "headline": "No best treatment yet",
-   "visual": "The torn halves slide back together and both teeth settle level. On 'Cochrane' 30 small trial cards fan out in an arc behind them. On 'best' a gold paper rosette drops from above, swings left, swings right, stops between the teeth, then folds shut and lifts away unawarded as the cards close into one stack.",
+   "visual": "The two treated premolars side by side in one jaw, labelled Apexification and Regeneration. Thirty trial reports drop on one pile between them as the count runs to '30 randomized trials'. On \"couldn't\" the words 'No clear winner' land between the roots; the light tries the left tooth, then the right, and stays on neither.",
    "number": "30",
    "number_label": "randomized trials",
    "source": "Khanna 2026, Cochrane",
@@ -148,7 +148,8 @@
   "Van Gorp 2023 is abstract only and observational: 24 of 183 teeth lost across three treatments including pulpotomy, so the estimate is imprecise. Casey 2022 found 96% vs 97% survival, and a 2026 matched cohort favored revascularization at 12 months. Casey is in the caption; the 2026 cohort is not.",
   "Cochrane 2026 was read as abstract and plain language summary only. It did not grade regeneration against apexification; its main comparison was scaffold additions versus a plain blood clot. 'Couldn't name a best treatment' means unable to conclude, not proven equal.",
   "The AAE goals come from the 5/18/2021 revision. A November 2022 file exists but could not be opened. The AAE Winter 2026 newsletter prints the same three goals. The second goal, a thicker or longer root, is skipped in the narration and given in the caption.",
-  "'Don't promise a new pulp' refers to the blood-clot procedure. One small 2018 trial with transplanted baby-tooth stem cells reported pulp regeneration (Xuan 2018, abstract only). That is experimental and left out of the narration."
+  "'Don't promise a new pulp' refers to the blood-clot procedure. One small 2018 trial with transplanted baby-tooth stem cells reported pulp regeneration (Xuan 2018, abstract only). That is experimental and left out of the narration.",
+  "b8: 'No clear winner' stands for the review's key message, 'We do not know if any one treatment is better than another'. It does not mean the two treatments were shown to be equal."
  ],
  "cover_sub": "What grows in the canal after treatment"
 }
