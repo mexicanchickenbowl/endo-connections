@@ -7,9 +7,9 @@ ORDER=[('41','sequel to the obturation reel, your best performer'),('13','an eme
 ('36','a wisdom tooth in place of an implant'),('39','perforation is not an automatic extraction'),('12','ninja access tested'),('09','cold or EPT'),('27','pain after a good root canal'),('14','the tooth under a cloudy sinus'),('23','1% or 5% hypochlorite'),('33','the 94% figure in context'),('20','who gets a flare-up'),('22','treatment in pregnancy'),
 ('04','how long the crown can wait'),('01','where the canal ends'),('32','patency'),('35','apical size'),('18','what regeneration really grows'),('17','intentional replantation'),('16','when a lesion that remains is still healing'),('19','cold saline'),('08','are root-filled teeth brittle'),('29','cyst or granuloma'),
 ('31','calcified yellow tooth'),('25','crown against root filling'),('34','calcium hydroxide and root strength'),('28','E. faecalis'),('30','lateral canals'),('15','apical lesions and the heart')]
-# status.json: {"41": "ready"}: the finished file was checked and sent. Everything else still has open picture fixes in REVIEW.md
+# status.json: {"41": "ready"}: the finished file was checked and sent. "older": checked and sent, but drawn before the rule to show the real thing. Everything else still has open picture fixes in REVIEW.md
 ST=json.load(open(R+'/kit2/status.json')) if os.path.exists(R+'/kit2/status.json') else {}
-MARK={'ready':'Ready to post.','next':'Being finished: do not post an older copy.'};st=lambda k:MARK.get(ST.get(k),'Not ready: pictures still need fixes.')
+MARK={'ready':'Ready to post.','older':'Facts and sound checked, but several pictures still use stand-in objects.','next':'Being finished: do not post an older copy.'};st=lambda k:MARK.get(ST.get(k),'Not ready: pictures still need fixes.')
 N={}
 for f in sorted(glob.glob(R+'/*/script.json')):
     d=os.path.dirname(f)

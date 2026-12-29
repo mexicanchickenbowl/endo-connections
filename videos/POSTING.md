@@ -9,28 +9,28 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 1. How dry is dry? (`41-how-dry-before-obturation`): sequel to the obturation reel, your best performer. Ready to post.
 2. Rinse or draw back? (`13-hypochlorite-accident`): an emergency every dentist fears, with the first steps. Not ready: pictures still need fixes.
 3. Pulpotomy or root canal? (`02-pulpotomy-or-root-canal`): guideline against trial, like the deep caries reel. Being finished: do not post an older copy.
-4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Ready to post.
-5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Ready to post.
+4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Facts and sound checked, but several pictures still use stand-in objects.
+5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Facts and sound checked, but several pictures still use stand-in objects.
 6. Bioceramic or resin? (`21-bioceramic-or-resin`): bioceramic against resin, another obturation debate. Not ready: pictures still need fixes.
 7. Missed canal. Guilty? (`11-the-missed-canal`): MB2 and what missing it really costs. Being finished: do not post an older copy.
-8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Ready to post.
+8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Facts and sound checked, but several pictures still use stand-in objects.
 9. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers. Not ready: pictures still need fixes.
 10. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument. Not ready: pictures still need fixes.
 11. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans. Not ready: pictures still need fixes.
 12. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis. Ready to post.
 13. Retreat or implant? (`05-retreat-or-implant`): retreat or implant. Not ready: pictures still need fixes.
 14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Ready to post.
-15. One visit or two? (`07-one-visit-or-two`): one visit or two. Ready to post.
-16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Ready to post.
+15. One visit or two? (`07-one-visit-or-two`): one visit or two. Facts and sound checked, but several pictures still use stand-in objects.
+16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Facts and sound checked, but several pictures still use stand-in objects.
 17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Ready to post.
 18. Tiny access, stronger tooth? (`12-small-access-stronger-tooth`): ninja access tested. Not ready: pictures still need fixes.
 19. Cold or EPT? (`09-cold-or-ept`): cold or EPT. Being finished: do not post an older copy.
 20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
 21. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus. Not ready: pictures still need fixes.
 22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Ready to post.
-23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Ready to post.
+23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Facts and sound checked, but several pictures still use stand-in objects.
 24. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up. Being finished: do not post an older copy.
-25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Ready to post.
+25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Facts and sound checked, but several pictures still use stand-in objects.
 26. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait. Not ready: pictures still need fixes.
 27. Looks short. Already through. (`01-where-canal-ends`): where the canal ends. Not ready: pictures still need fixes.
 28. Patency: help or harm? (`32-patency-or-not`): patency. Not ready: pictures still need fixes.
@@ -38,12 +38,12 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Ready to post.
 31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
 32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
-33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Ready to post.
+33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Facts and sound checked, but several pictures still use stand-in objects.
 34. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle. Ready to post.
 35. Cyst or granuloma? (`29-cyst-or-granuloma`): cyst or granuloma. Not ready: pictures still need fixes.
 36. Yellow. Closed. Probably alive. (`31-yellow-tooth-closed-canal`): calcified yellow tooth. Not ready: pictures still need fixes.
 37. Can a crown save it? (`25-good-crown-or-good-root-canal`): crown against root filling. Not ready: pictures still need fixes.
-38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Ready to post.
+38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Facts and sound checked, but several pictures still use stand-in objects.
 39. Villain or bystander? (`28-faecalis-villain-or-bystander`): E. faecalis. Not ready: pictures still need fixes.
 40. Filled lateral canal? Look inside. (`30-do-lateral-canals-matter`): lateral canals. Not ready: pictures still need fixes.
 41. Can lesions hurt the heart? (`15-apical-lesion-and-the-heart`): apical lesions and the heart. Not ready: pictures still need fixes.
@@ -431,7 +431,7 @@ Davis, Shariff, J Endod 2019
 
 ## 07-one-visit-or-two: One visit or two?
 
-**Ready to post.** 57 seconds. Caption 1758 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 57 seconds. Caption 1758 of 2,200 characters.
 
 ### Caption
 
@@ -529,7 +529,7 @@ Abu-Awwad et al. J Dent 2025
 - b5 and b6: the 1.05 and 2.7 times cusp spread are drawing choices computed from 95% and 37% remaining stiffness under equal load. Reeh does not report them in the abstract.
 - b7: 1,639 is spoken as 'about 1,600'. Hansen 1990 is retrospective and covers amalgam without cusp coverage, so the MOD difference is an association. In the sister study of 190 teeth with bonded resin, MOD teeth did as well as MO/DO teeth. The lingual cusp is drawn breaking because the abstract reports it as the one most prone to fracture.
 - b8: 'European guidance' is the 2021 ESE position statement. It says 'in most cases', applies to root-filled premolars and molars, and allows exceptions.
-- b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The small tilt toward the crown on screen must not read as a proven result.
+- b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The picture shows the two groups and no winner.
 
 ### Sources
 
@@ -619,7 +619,7 @@ Afkhami, J Dent 2026
 
 ## 10-ibuprofen-or-opioid: Ibuprofen or opioid?
 
-**Ready to post.** 63 seconds. Caption 1711 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 63 seconds. Caption 1711 of 2,200 characters.
 
 ### Caption
 
@@ -1172,6 +1172,7 @@ Refs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence
 - Cochrane 2026 was read as abstract and plain language summary only. It did not grade regeneration against apexification; its main comparison was scaffold additions versus a plain blood clot. 'Couldn't name a best treatment' means unable to conclude, not proven equal.
 - The AAE goals come from the 5/18/2021 revision. A November 2022 file exists but could not be opened. The AAE Winter 2026 newsletter prints the same three goals. The second goal, a thicker or longer root, is skipped in the narration and given in the caption.
 - 'Don't promise a new pulp' refers to the blood-clot procedure. One small 2018 trial with transplanted baby-tooth stem cells reported pulp regeneration (Xuan 2018, abstract only). That is experimental and left out of the narration.
+- b8: 'No clear winner' stands for the review's key message, 'We do not know if any one treatment is better than another'. It does not mean the two treatments were shown to be equal.
 
 ### Sources
 
@@ -1194,7 +1195,7 @@ Refs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence
 
 ## 19-ice-cold-saline: Ice-cold rinse, less pain?
 
-**Ready to post.** 55 seconds. Caption 1641 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 55 seconds. Caption 1641 of 2,200 characters.
 
 ### Caption
 
@@ -1391,7 +1392,7 @@ Spinelli et al., Odontology 2026
 
 ## 22-root-canal-while-pregnant: Root canal while pregnant?
 
-**Ready to post.** 57 seconds. Caption 1819 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 57 seconds. Caption 1819 of 2,200 characters.
 
 ### Caption
 
@@ -2130,7 +2131,7 @@ Sabeti, Restor Dent Endod 2026
 
 ## 33-old-surgery-or-microsurgery: 59% vs 94%. Fair fight?
 
-**Ready to post.** 65 seconds. Caption 1862 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 65 seconds. Caption 1862 of 2,200 characters.
 
 ### Caption
 
@@ -2192,7 +2193,7 @@ Ko et al., Restor Dent Endod 2025
 
 ## 34-does-calcium-hydroxide-weaken-roots: Does calcium hydroxide weaken roots?
 
-**Ready to post.** 56 seconds. Caption 1635 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 56 seconds. Caption 1635 of 2,200 characters.
 
 ### Caption
 
@@ -2319,7 +2320,7 @@ AAE Treatment Standards
 
 ## 36-move-a-wisdom-tooth: Move a wisdom tooth?
 
-**Ready to post.** 58 seconds. Caption 1611 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 58 seconds. Caption 1611 of 2,200 characters.
 
 ### Caption
 
@@ -2368,7 +2369,7 @@ Refs: Lin PY et al. Int Endod J 2020. Wong J et al. Restor Dent Endod 2026. Luca
 
 ## 37-root-canal-or-extraction-which-hurts: Which hurts more?
 
-**Ready to post.** 53 seconds. Caption 1669 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 53 seconds. Caption 1669 of 2,200 characters.
 
 ### Caption
 
@@ -2526,17 +2527,18 @@ Ang et al., J Endod 2026
 ### Check before posting
 
 - Read as abstracts only: Ang 2026 (90%), Kvinnsland 1989 (12 of 55), Gorni 2016, Pitt Ford 1995 and Pace 2008 (caption). Gorni 2022, Ng 2011 and the AAE guide page were read in full.
-- The hook is a floor (furcal) hole, but every spoken figure covers perforations at any level of the root. The 1989 abstract says mid-root was the most common area and 74.5% of the teeth were maxillary, so beats 2 and 3 must not show floor holes. Beat 2 says 'root perforations', the 90% label says 'any site', and the caption states it.
+- The hook is a floor (furcal) hole, but every spoken figure covers perforations at any level of the root. The 1989 abstract says mid-root was the most common area and 74.5% of the teeth were maxillary, so beats 2 and 3 show holes at varied sites and not only in the floor. Beat 2 says 'root perforations', the 90% label says 'any site', and the caption states it.
 - The AAE guide's location row rates a furcal hole with no sulcular communication or osseous defect 'questionable', and 'unfavorable' with them. That is in the caption, not the narration. Beat 8 uses only the time-of-repair row (immediate = favorable). The guide cites no evidence on that page.
 - 12 of 55 and 90% are not a before-and-after comparison. The 1989 series counts teeth that were given up on and the 2026 pooled figure does not. Material, magnification, case selection and success criteria also differ, so don't credit MTA for the gap. The 1989 repairs were gutta-percha with Kloro-percha, not amalgam.
 - 'Did well' is a favorable outcome at 12 months or more in low-certainty observational studies. It is not tooth survival.
 - Beat 4: 'rarely get worse' paraphrases 'the likelihood of progressing is very low' (teeth healed after MTA repair, analyzed at 8 years). The 2016 and 2022 papers follow one cohort for longer, so this is not two teams disagreeing.
 - 62% is a time-to-event estimate (95% CI 46 to 73%) from one operator's cohort. The raw count is 48 of 115, and only 30% of patients were still followed at 14 years. There was no unperforated comparison group.
 - 'Disease was back' shortens the paper's definition of reversal: signs or symptoms, loss of function, periradicular periodontitis, radiolucency at the site, or resorption. The study does not report how many of these teeth were extracted, so keep the on-screen 'not tooth loss'.
-- Beat 6 is association in one cohort: 23 of 29 against 25 of 86 for size, and 27 of 41 against 21 of 74 for a pocket. Small holes aren't safe either: about half were also estimated to have relapsed by 14 years. Don't let the left hourglass look dry.
+- Beat 6 is association in one cohort: 23 of 29 against 25 of 86 for size, and 27 of 41 against 21 of 74 for a pocket. Small holes aren't safe either: about half were also estimated to have relapsed by 14 years.
 - Beat 7 is one group's same-day protocol plus the AAE's immediate-repair row. No step has been tested in a comparison. Disinfection is in the caption without naming an irrigant, because published protocols use sodium hypochlorite and some experts advise against it here. MTA is named because the long follow-up is with MTA.
 - Beat 8: 'not human trials' reflects the evidence search, which found no randomized comparison of immediate and delayed repair in people. A human series of old infected perforations still healed in 48 of 51 (Mancino 2018), but it had no fresh perforations to compare with. No study defines a safe number of minutes.
 - Spoken statistics are 'more than one in five', 90% and 62%. Study years (1989, 2026, 2016) and the 14-year time point are extra spoken numbers.
+- b9: the three recall films mark the time points used in beat 5 (5, 10 and 14 years, Gorni 2022). They are drawn, not patient films, and they are not a recommended recall schedule.
 
 ### Sources
 
@@ -2557,7 +2559,7 @@ Ang et al., J Endod 2026
 
 ## 40-do-root-canals-cause-cancer: Do root canals cause cancer?
 
-**Ready to post.** 56 seconds. Caption 1895 of 2,200 characters.
+**Facts and sound checked, but several pictures still use stand-in objects.** 56 seconds. Caption 1895 of 2,200 characters.
 
 ### Caption
 
