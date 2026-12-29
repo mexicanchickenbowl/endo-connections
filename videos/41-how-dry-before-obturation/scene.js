@@ -218,38 +218,57 @@ module.exports=(S,T)=>{
   r4.add(mouthBg,bone,gm,pulse,can,mol,gd,teeth[0],teeth[1],d1,d2,d3,d4,pool(545,900,420,880,.6,'16,4,10'),cal,near('M-160 1200 C-50 1190 60 1260 110 1360 L130 1560 L-160 1560Z','#1a060c',24),near('M1250 1190 C1130 1200 1040 1270 1000 1370 L980 1560 L1250 1560Z','#1a060c',24));
   r4.set(-1,{s:1.0}).to(t4+.5,{s:1.05,y:-6},5.6,'sine')}
 
- // ================================================================== b5  a hundred tiles in each canal: 13 are empty on the left, 2 on the right
+ // ================================================================== b5  the same two canals up close. Left: one paper point, then the filling, then the gaps. Right: points until one comes out dry, the same filling, hardly any gaps
  const t5=B.b5.t0-.12,r5=room(t5,{tr:TR.up,d:.6});next(r5);S.sfx(t5,'slide',.8);S.headline('b5',{size:112});{
-  const ROW=[9,9,8,8,8,7,7,7,6,6,6,5,5,5,4],TH=30.6,Y0=866,CX=[282,798],W=y=>lerp(372,178,Math.pow(clamp((y-Y0)/(ROW.length*TH)),.92));
-  const tiles=cx=>{const a=[];ROW.forEach((n,j)=>{const y0=Y0+j*TH,y1=y0+TH,w0=W(y0),w1=W(y1);for(let i=0;i<n;i++){const X=(w,k)=>cx-w/2+w*k/n,u=Math.abs((i+.5)/n-.5)*2;a.push({q:[[X(w0,i)+1.6,y0+1.6],[X(w0,i+1)-1.6,y0+1.6],[X(w1,i+1)-1.6,y1-1.6],[X(w1,i)+1.6,y1-1.6]],gp:u<.52,row:j,i,x:(X(w0,i)+X(w0,i+1)+X(w1,i)+X(w1,i+1))/4,y:(y0+y1)/2,u:(i+.5)/n})}});return a};
-  const TL=tiles(CX[0]),TR0=tiles(CX[1]);if(TL.length!==100||TR0.length!==100)throw Error('100 tiles each');
-  // row, tile: 13 empty tiles on the left, 2 on the right, mostly in the sealer beside the cone
-  const VL=[[0,1],[1,7],[2,0],[3,6],[4,1],[5,5],[6,0],[7,6],[8,1],[9,4],[11,0],[12,4],[13,1]],VR=[[4,6],[10,0]],find=(a,v)=>v.map(([r,i])=>a.find(q=>q.row===r&&q.i===i)),vl=find(TL,VL),vr=find(TR0,VR);if(new Set(vl).size!==13||new Set(vr).size!==2||vl.concat(vr).some(q=>!q))throw Error('voids');
-  const col=(q,k)=>q.gp?[mix('#f9a263','#e07a37',q.u+k*.2),mix('#dd7432','#b5521c',q.u)]:[mix('#fffefa','#fbf5e6',k),mix('#fbf4e4','#eadfc6',q.u)];
-  const tilePaint=(c,q,r)=>{const[a,b]=col(q,r());Q.cut(c,[q.q],{color:a,to:b,lift:2.6,rough:.35,rim:1.1,th:1.4})};
+  const Y0=866,Y1=1395,CX=[282,798],W=y=>lerp(372,178,Math.pow(clamp((y-Y0)/459),.92));
+  // the canal you can see, in square pixels; the gaps drawn in it are 13% and 2% of that
+  let AREA=0;for(let y=Y0;y<Y1;y++)AREA+=W(y+.5);
   const bg=S.paper(G.rect(-90,470,1260,980),{color:'#1b2c52',to:'#0d1630',plies:0,lift:22,res:.7});
   const slab=(cx,sd,warm)=>{const n0=noise1(sd),x0=cx-262,x1=cx+262,ed=(x,d)=>y=>x+n0(y/52+d)*7,sh=band(ed(x0,0),ed(x1,50),560,1470,12);return S.paper(sh,{color:'#e6c48a',lift:26,thick:9,plies:0,res:1.15,tex:.35,rough:1,paint:c=>{
     const F=k=>band(y=>lerp(x0,cx-W(y)/2,k)+n0(y/44+k*20)*6,y=>lerp(x1,cx+W(y)/2,k)+n0(y/40+k*30+9)*6,540,1480,12);const g=c.createLinearGradient(0,560,0,1420);g.addColorStop(0,warm?'#e9c078':'#cbb793');g.addColorStop(1,warm?'#a9743a':'#8d7350');c.fillStyle=g;c.fillRect(x0-30,540,600,940);
     M.hole(c,F(.13),{color:warm?'#fbe6b4':'#ecdfc2',to:warm?'#e2b873':'#c4ab80',depth:9,rough:.7,lip:'rgba(255,250,232,.8)'});M.hole(c,F(.46),{color:warm?'#f0cb88':'#dccaa4',to:warm?'#cd9a52':'#a98c60',depth:10,rough:.8,lip:'rgba(255,246,220,.85)'});M.hole(c,F(.8),{color:warm?'#dca75c':'#c3a97c',to:warm?'#b17a38':'#8c6f48',depth:10,rough:.8,lip:'rgba(255,242,210,.85)'});
     const A1=[],A2=[];for(let y=560;y<1500;y+=8.5)for(const d of[-1,1]){const p=[];for(let i=0;i<=9;i++){const v=i/9,e=cx+d*(W(y)/2+10),f=d<0?x0+26:x1-26;p.push([lerp(e,f,v),y+18-38*v+7*Math.sin(v*TAU)])}A1.push(p);A2.push(p.map(([a,b])=>[a,b+2.4]))}M.lines(c,A1,{color:'#6f4218',w:1.4,a:.36});M.lines(c,A2,{color:'#fff6dc',w:1.3,a:.46});
-    // the stone the number is cut into
-    M.cut(c,G.rrect(cx-216,602,432,212,22),{color:warm?'#f6d58c':'#c9d3de',to:warm?'#c98f36':'#8398b6',lift:12,rough:.8});M.hole(c,G.rrect(cx-201,617,402,182,15),{color:warm?'#5f3a12':'#20365f',to:warm?'#3a220b':'#101d3c',depth:12,rough:.6});
-    // the canal: a dark bed with the tiles set into it
-    M.cut(c,band(y=>cx-W(y)/2-17,y=>cx+W(y)/2+17,Y0-16,1480),{color:'#fff1cd',to:'#e2bf82',lift:7,rough:.6,rim:1.5});M.hole(c,band(y=>cx-W(y)/2-3,y=>cx+W(y)/2+3,Y0-4,1480),{color:'#54311c',to:'#2a150d',depth:12,rough:.3});const r=rng(sd+5);for(const q of cx===CX[0]?TL:TR0)tilePaint(c,q,r);
-    c.save();trace(c,band(y=>cx-W(y)/2,y=>cx+W(y)/2,Y0,1330));c.clip();const s=c.createLinearGradient(cx-190,0,cx+190,0);s.addColorStop(0,'rgba(60,34,10,.16)');s.addColorStop(.3,'rgba(255,255,255,.14)');s.addColorStop(.62,'rgba(60,34,10,0)');s.addColorStop(1,'rgba(60,34,10,.22)');c.fillStyle=s;c.fillRect(cx-200,Y0,400,500);c.restore()}})};
+    // the empty canal: its back wall curves away into shade, dotted with the mouths of the tubules
+    M.cut(c,band(y=>cx-W(y)/2-17,y=>cx+W(y)/2+17,Y0-60,1480),{color:'#fff1cd',to:'#e2bf82',lift:7,rough:.6,rim:1.5});M.hole(c,band(y=>cx-W(y)/2-2,y=>cx+W(y)/2+2,Y0-54,1480),{color:'#8a5528',to:'#6b3f1c',depth:13,rough:.3,paint:q=>{
+     for(let y=Y0-60;y<1490;y+=3){const w=W(y)/2+4,h=q.createLinearGradient(cx-w,0,cx+w,0);[[0,'#3a1d0c'],[.14,'#7d4a22'],[.4,'#d9a262'],[.58,'#c08a4b'],[.86,'#6b3d1a'],[1,'#33190a']].forEach(v=>h.addColorStop(...v));q.fillStyle=h;q.fillRect(cx-w,y,2*w,3.6)}
+     const r=rng(sd+2);let j=0;for(let y=Y0-40;y<1480;y+=25,j++)for(let i=-6;i<=6;i++){const u=(i+(j%2)*.5)/6.4;if(Math.abs(u)>.93)continue;const k=Math.cos(u*1.45),x=cx+Math.sin(u*1.45)/Math.sin(1.45)*(W(y)/2-4);mouth(q,x+(r()-.5)*4,y+(r()-.5)*5,5.4*k+.8,4.6,.5+.4*k)}}})}})};
   const sl=slab(CX[0],31,false),sr=slab(CX[1],37,true);
-  const punch=(list,times,cx,sd)=>list.flatMap((q,k)=>{const t=times[k],r=rng(sd+k),c0=[q.q.map(([x,y])=>[x-q.x,y-q.y])],h=S.paper(c0,{x:q.x,y:q.y,...flat,res:2,rough:.3,rich:false,color:'#120a12',paint:c=>{M.hole(c,c0,{color:'#2b1820',to:'#0a0508',depth:11,rough:.3,sh:.95,lip:'rgba(255,238,204,.95)',paint:z=>{z.fillStyle='rgba(70,130,220,.34)';z.beginPath();z.ellipse(4,12,20,7,0,0,7);z.fill()}})}}).show(t);
-   const f=S.paper(c0,{x:q.x,y:q.y,color:col(q,.5)[0],to:col(q,.5)[1],lift:6,thick:4,plies:0,res:1.6,rough:.35}),dx=(q.x<cx?-1:1)*(40+r()*70);f.show(t).to(t,{s:1.75,lift:44},.2,'out').to(t,{x:q.x+dx,rot:(r()-.5)*260},.8,'out').to(t+.2,{y:q.y+620,s:1.5},.62,'in').hide(t+.82);S.sfx(t,'tick',.5);return[h,f]});
-  const ta=A('b5','about'),t13=A('b5','13%'),e13=Math.max(t13+.5,ta+.6),ti=vl.map((_,k)=>lerp(ta-.15,e13,k/12)),o1=vl.map((_,i)=>i).sort((a,b)=>((a*5)%13)-((b*5)%13)),t2p=A('b5','2%'),tj=[t2p-.12,t2p+.12];
-  const hL=punch(o1.map(i=>vl[i]),ti,CX[0],3),hR=punch(vr,tj,CX[1],40),tu=Math.max(e13+.25,A('b5','unfilled'));hL.filter((_,i)=>i%2===0).forEach((h,k)=>h.to(tu+k*.035,{s:1.34},.12,'out').to(tu+.12+k*.035,{s:1},.4,'spring'));S.sfx(tu,'tick',.5);S.sfx(tu+.2,'tick',.4);
-  const num=(cx,n,ts,c0,c1)=>{const q=S.counter({x:cx+4,y:684,size:150,suffix:'%',color:c0,to:c1,lift:9,thick:5,from:0,ls:-.04});ts.forEach((t,k)=>q.set(t,{v:k+1}).to(t,{s:1.05},.05,'out').to(t+.05,{s:1},.12,'out'));return q};
-  const n1=num(CX[0],13,ti,'#e9f2ff','#9dc4f6'),n2=num(CX[1],2,tj,'#fff0bd','#f0b93c');n1.from(ta-.35,{a:0,s:.6},.3,'back');n2.from(A('b5','about',1)-.1,{a:0,s:.6},.3,'back');
-  const l1=tag('One point',{x:CX[0],y:832,color:'#cfe2fb',size:42}).from(A('b5','one'),{s:.3,a:0},.4,'back'),l2=tag('Until dry',{x:CX[1],y:832,color:'gold',size:42}).from(A('b5','until'),{s:.3,a:0},.4,'back');S.sfx(A('b5','one'),'pop',.5);S.sfx(A('b5','until'),'pop',.5);
-  const e1=S.text('unfilled',{x:CX[0]+2,y:768,size:44,color:'#cfe2fb',lift:4,thick:2}).from(ta-.2,{a:0,y:'+=16'},.3,'out'),e2=S.text('unfilled',{x:CX[1]+2,y:768,size:44,color:'#ffe6a0',lift:4,thick:2}).from(A('b5','about',1)+.02,{a:0,y:'+=16'},.3,'out');
+  // the plate that carries the number: the points and the cone pass behind it
+  const plate=(cx,warm)=>S.paper(G.rrect(cx-216,602,432,212,22),{color:warm?'#f6d58c':'#c9d3de',to:warm?'#c98f36':'#8398b6',lift:18,thick:6,plies:0,rough:.8,res:1.1,paint:c=>M.hole(c,G.rrect(cx-201,617,402,182,15),{color:warm?'#5f3a12':'#20365f',to:warm?'#3a220b':'#101d3c',depth:12,rough:.6})});
+  const pl=plate(CX[0],false),pr=plate(CX[1],true);
+  // water: lv = how high it stands, film = how wet the wall still is
+  const liquid=(cx,sd)=>{const R=rng(sd),dr=[...Array(15)].map(()=>[R()*2-1,R(),R()]),q=S.dyn((c,t)=>{const lv=q.get('lv',t),f=q.get('film',t),wl=(y,d)=>cx+d*W(y)/2;
+    if(f>.01){c.save();c.globalAlpha*=Math.min(1,f*1.15);for(const d of[-1,1])for(const[w,col,o]of[[17,'#2a68c4',8],[5,'#a9d6ff',10]]){c.strokeStyle=col;c.lineWidth=w*(.55+.45*f);c.lineCap='round';c.beginPath();for(let y=Y0+6;y<=1480;y+=14){const x=wl(y,d)-d*(o+2.4*Math.sin(y/31+d));y===Y0+6?c.moveTo(x,y):c.lineTo(x,y)}c.stroke()}
+     for(const[u,v,k]of dr)if(k<.25+f*.8)bead(c,cx+u*.36*W(lerp(900,1340,v)),lerp(900,1340,v),(5+k*8)*(.6+.4*f),0,.12);c.restore()}
+    if(lv>.004){const yT=lerp(1484,Y0+34,lv)+2.5*Math.sin(t*3),a=[],b=[];for(let y=yT;y<=1484;y+=10){a.push([wl(y,-1)+1,y]);b.unshift([wl(y,1)-1,y])}const w=W(yT)/2-1,g=c.createLinearGradient(cx-186,0,cx+186,0);[[0,'#123c86'],[.22,'#4f97ee'],[.36,'#a6d4ff'],[.56,'#4a90e8'],[1,'#123a80']].forEach(z=>g.addColorStop(...z));c.save();c.globalAlpha*=.9;c.beginPath();[...a,...b].forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fillStyle=g;c.fill();c.restore();
+     c.fillStyle='#8cc4ff';c.beginPath();c.ellipse(cx,yT,w,w*.13,0,0,7);c.fill();c.strokeStyle='#eaf6ff';c.lineWidth=3.4;c.stroke();for(let i=0;i<6;i++){const y=yT+40+((i*83+t*26)%420);if(y<1400)bead(c,cx+Math.sin(i*2.3+t)*w*.45,y,4+i%3*2)}}});q.set(-1e7,{lv:1,film:0});return q};
+  const wL=liquid(CX[0],3),wR=liquid(CX[1],8);
+  const ONE=A('b5','one'),ta=A('b5','about'),t13=A('b5','13%'),tdr=A('b5','dried'),td=A('b5','dry'),ta2=A('b5','about',1),t2p=A('b5','2%');
+  // a paper point goes down behind the number, drinks, and comes back up: wet, less wet, dry
+  const dip=(cx,t0,h,down,hold)=>{const p=point({len:800,a:44,b:158,x:cx,y:1484,h:0,lift:18,seed:4,res:1.1,marks:[.62,.66,.7,.8]});p.from(t0,{y:1484-900},down,'out').soak(t0+down*.55,h,hold+down*.3,'out').to(t0+down+hold,{y:1484-900},.36,'in').hide(t0+down+hold+.37);S.sfx(t0+.04,'slide',.45);return p};
+  const p0=ONE-.2,pL=dip(CX[0],p0,.62,.34,.36),fL=p0+1.0;wL.to(p0+.2,{lv:0},.42,'io').set(p0+.2,{film:0}).to(p0+.2,{film:.85},.3,'out');
+  const q1=tdr-.42,step=(td-.02-q1)/2.62,pR=[[0,.62],[1,.34],[2,0]].map(([i,h])=>dip(CX[1],q1+i*step,h,.24,i===2?.3:Math.max(.05,step-.62))),fR=q1+2*step+.62;
+  wR.to(q1+.12,{lv:0},.32,'io').set(q1+.12,{film:0}).to(q1+.12,{film:.85},.24,'out').to(q1+step+.14,{film:.34},.24,'out').to(q1+2*step+.1,{film:0},.2,'out');
+  wL.hide(fL+.4);wR.hide(fR+.4);
+  // the filling: sealer rises, the cone goes down into it
+  const seal=(cx,t0,d)=>{const sh=band(y=>cx-W(y)/2,y=>cx+W(y)/2,Y0+3,1484),n=noise1(cx);sh[0]=roughen([sh[0]],.8,cx)[0];const q=S.paper(sh,{color:'#fffdf4',to:'#efe2c4',...flat,lift:3,res:1.3,rough:.3,rich:false,tex:.3,paint:c=>{const g=c.createLinearGradient(cx-186,0,cx+186,0);[[0,'#d3c19a'],[.12,'#fbf3dd'],[.5,'#fffef8'],[.88,'#f3e8cc'],[1,'#c9b58b']].forEach(z=>g.addColorStop(...z));c.fillStyle=g;c.fillRect(cx-200,840,400,660);const l=[],m=[];for(let y=Y0+16;y<1484;y+=21)for(const s of[-1,1]){const a=cx+s*W(y)*.5,b=cx+s*W(y)*.24;l.push([[a,y+4*n(y/9)],[(a+b)/2,y+9+5*n(y/13+3)],[b,y+18]]);m.push(l[l.length-1].map(([x,Y])=>[x,Y+2.6]))}M.lines(c,l,{color:'#b79f6c',w:1.6,a:.4});M.lines(c,m,{color:'#ffffff',w:1.6,a:.8})}});q.set(-1,{wipe:0}).to(t0,{wipe:1},d,'out');return q};
+  const cone=(cx,t0,d)=>{const q=gutta({len:800,a:30,b:104,x:cx,y:1484,lift:12,res:1.1,seed:9,marks:[]});q.from(t0,{y:1484-900},d,'out');S.sfx(t0+d-.06,'thud',.45);return q};
+  const sL=seal(CX[0],fL,.34),cL=cone(CX[0],fL+.05,.34),sR=seal(CX[1],fR,.26),cR=cone(CX[1],fR+.03,.26);
+  // gaps: [side, height, size, how much taller than wide, 0 at the cone .. 1 at the wall]; some are slivers along the wall, some are bubbles
+  const poly=p=>p.reduce((a,[x,y],i)=>{const[u,v]=p[(i+1)%p.length];return a+x*v-u*y},0)/2;
+  const gaps=(cx,list,share,times,sd)=>{const sum=list.reduce((a,v)=>a+v[2],0);return list.map(([s,y,k,asp,hug],i)=>{const shp=G.blob(0,0,100,100*asp,{seed:sd+i*3,amp:asp>2?.13:.07,lobes:asp>2?7:4}),z=Math.sqrt(AREA*share*k/sum/Math.abs(poly(shp[0]))),loc=G.tf(shp,{s:z}),b=G.bbox(loc),half=W(y)/2,w=b.w,x=cx+s*lerp(half*.5+w/2+3,half-w/2+3,hug),rot=s*Math.atan((W(y-20)-W(y+20))/80)*57.3;
+    const q=S.paper(loc,{x,y,rot,...flat,res:1.9,rough:.3,rich:false,color:'#120a12',paint:c=>M.hole(c,loc,{color:'#3a2118',to:'#0a0508',depth:12,rough:.2,sh:.95,lip:'rgba(255,238,204,.95)'})});q.show(times[i]).from(times[i],{s:.08},.26,'back');S.sfx(times[i],'tick',.45);return q})};
+  const VL=[[-1,1000,2.7,4.0,1],[1,926,.95,1.15,.2],[1,1062,2.2,3.1,1],[-1,903,.5,1.0,.55],[-1,1158,.8,1.35,.1],[-1,1250,1.25,3.2,1],[1,1186,.7,1.2,.45],[1,1286,1.0,2.7,.95],[1,972,.22,1.0,.8]],VR=[[1,1000,1.15,1.35,.85],[-1,1180,.85,1.9,1]];
+  const e13=Math.max(t13+.62,ta+.75),ti=VL.map((_,k)=>lerp(Math.max(ta-.02,fL+.42),e13,k/(VL.length-1))),tj=[Math.max(ta2+.02,fR+.3),t2p+.16],order=[1,0,5,3,8,2,6,7,4],hL=gaps(CX[0],VL,.13,VL.map((_,i)=>ti[order.indexOf(i)]),3),hR=gaps(CX[1],VR,.02,tj,40),tu=Math.max(e13+.25,A('b5','unfilled'));
+  hL.forEach((h,k)=>h.to(tu+k*.03,{s:1.12},.12,'out').to(tu+.12+k*.03,{s:1},.4,'spring'));S.sfx(tu,'tick',.5);
+  const num=(cx,n,a,b,c0,c1)=>{const q=S.counter({x:cx+4,y:684,size:150,suffix:'%',color:c0,to:c1,lift:9,thick:5,from:0,ls:-.04});for(let k=1;k<=n;k++){const t=lerp(a,b,n>1?(k-1)/(n-1):1);q.set(t,{v:k})}q.to(b,{s:1.08},.07,'out').to(b+.07,{s:1},.3,'spring');return q};
+  const n1=num(CX[0],13,ti[0],e13,'#e9f2ff','#9dc4f6'),n2=num(CX[1],2,tj[0],tj[1],'#fff0bd','#f0b93c');n1.show(ti[0]).from(ti[0],{a:0,s:.6},.2,'back');n2.show(tj[0]).from(tj[0],{a:0,s:.6},.2,'back');
+  const l1=tag('One point',{x:CX[0],y:832,color:'#cfe2fb',size:42}).from(ONE,{s:.3,a:0},.4,'back'),l2=tag('Until dry',{x:CX[1],y:832,color:'gold',size:42}).from(A('b5','until'),{s:.3,a:0},.4,'back');S.sfx(ONE,'pop',.5);S.sfx(A('b5','until'),'pop',.5);
+  const e1=S.text('unfilled',{x:CX[0]+2,y:768,size:44,color:'#cfe2fb',lift:4,thick:2}).from(ti[0]+.05,{a:0,y:'+=16'},.3,'out'),e2=S.text('unfilled',{x:CX[1]+2,y:768,size:44,color:'#ffe6a0',lift:4,thick:2}).from(tj[0]+.05,{a:0,y:'+=16'},.3,'out');
   // light: first on the left, then warm on the right
-  const tdr=A('b5','dried'),shL=S.dyn((c,t)=>{const k=.42*clamp((t-tdr)/.5)*(1-clamp((t-t2p-.1)/.4)),j=.5*(1-clamp((t-tdr)/.5));const a=[[-90,k],[540,j]];for(const[x,v]of a){c.fillStyle=`rgba(8,10,30,${v})`;c.fillRect(x,480,630,980)}}),gR=S.glow({x:CX[1],y:960,r:520,color:'gold',a:0}).to(tdr+.1,{a:.42},.6);
-  r5.add(bg,sl,sr,...hL.filter((_,i)=>i%2===0),...hR.filter((_,i)=>i%2===0),n1,n2,e1,e2,shL,gR,l1,l2,pool(540,930,520,980,.5),...hL.filter((_,i)=>i%2),...hR.filter((_,i)=>i%2),near('M500 1330 C515 1240 525 1100 540 1010 C555 1100 565 1240 580 1330 L600 1560 L480 1560Z','#070b1a',14));
-  r5.set(-1,{s:1.0}).to(ta-.2,{s:1.035,x:16},1.6,'sine').to(tdr,{x:-16},1.2,'io')}
+  const shL=S.dyn((c,t)=>{const k=.36*clamp((t-tdr+.4)/.5)*(1-clamp((t-t2p-.1)/.4)),j=.42*(1-clamp((t-tdr+.5)/.5));const a=[[-90,k],[540,j]];for(const[x,v]of a){c.fillStyle=`rgba(8,10,30,${v})`;c.fillRect(x,480,630,980)}}),gR=S.glow({x:CX[1],y:960,r:520,color:'gold',a:0}).to(tdr+.1,{a:.3},.6);
+  r5.add(bg,sl,sr,wL,wR,sL,sR,pL,...pR,cL,cR,...hL,...hR,pl,pr,n1,n2,e1,e2,shL,gR,l1,l2,pool(540,930,520,980,.5),near('M500 1330 C515 1240 525 1100 540 1010 C555 1100 565 1240 580 1330 L600 1560 L480 1560Z','#070b1a',14));
+  r5.set(-1,{s:1.0}).to(ta-.2,{s:1.025,x:10},1.6,'sine').to(tdr-.4,{x:-10},1.2,'io')}
 
  // ================================================================== b6  where sealer meets dentin: water comes up every tubule, crystals grow
  const t6=B.b6.t0+.1,r6=room(t6,{tr:TR.iris(798,1040),d:.55});next(r6);S.sfx(t6,'whoosh',.7);{

@@ -26,7 +26,7 @@
    "say": "A 1992 lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
    "tts": "A nineteen ninety-two lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
    "headline": "Same mouth, one treated",
-   "visual": "The broken hero sinks into shadow. A horseshoe paper arch seen from above slides up, about 800 px wide. On 'root-filled' a premolar on the right lifts out with an orange canal dot; on 'twins' its mirror image on the left lifts out with a red pulp dot. They stand upright side by side, identical outlines, and each slides out one dentin slab of the same size and color. On 'Strength' two gold hole punches come down on the same frame, a literal version of the 1992 punch shear test, and each pushes out one identical round disc.",
+   "visual": "One arch seen from above; the two second premolars rise out of it as twins, one root-filled. Then the 1992 punch shear test itself: a disc of vital dentin and a disc of root-filled dentin, one steel punch on each, and the two plugs drop into the tray. The finding stands between them: 'No significant difference'.",
    "number": "23 pairs",
    "number_label": "of extracted teeth",
    "source": "Sedgley 1992, J Endod",
@@ -117,7 +117,7 @@
    "say": "That's expert consensus, and crown trials are still small.",
    "tts": "That's expert consensus, and crown trials are still small.",
    "headline": "Small trials so far",
-   "visual": "The hero and its hovering lid sink back into soft shadow. A gold paper balance rises in front with a cream molar crown in the left pan and a pale composite block in the right. The beam rocks, leans about 3 degrees toward the crown and keeps moving, never locking. On 'small' exactly 60 mini teeth in two groups of 30 gather under the pans.",
+   "visual": "Raised hands of a panel round the covered premolar on 'expert consensus'. Then the trial itself: a molar with a gold crown on the left, the same molar with a composite filling on the right, 'patients' counting up to 60 between them, and thirty small teeth filling in under each: 30 crowns, 30 composites. Neither side is drawn as the winner.",
    "number": "60",
    "number_label": "patients in a 2025 trial",
    "source": "Abu-Awwad 2025, J Dent",
@@ -131,7 +131,7 @@
    "say": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
    "tts": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
    "headline": "Keep walls, cover cusps",
-   "visual": "The balance sinks away and the hero comes forward. On 'dentin' the two punched slabs drift past behind it as pale outlines, left unfilled. On 'keep' the three standing walls glow gold together. On 'cover' the onlay finally drops the last 60 px and seats over both cusps with a tap, closing the box. The press foot lifts up and out of frame; do not show a loaded tooth surviving, because no source here tests that. Final still: the lidded premolar, walls edged in gold, held for at least 1.5 seconds.",
+   "visual": "The two lab results side by side: 1992, two punched discs with equal plugs, 'No significant difference'; 2019, one beam holds and one lies snapped, 'Treated dentin weaker'. They open like two doors on 'open'. Behind them stand two root-filled premolars in the jaw: on 'walls' the standing walls of the left one are edged in gold; on 'cusps' a gold onlay comes down over the cut-down cusps of the right one and seats on 'cover'. No loaded tooth is shown surviving, because no source here tests that.",
    "number": null,
    "number_label": null,
    "source": "Mannocci 2022; ESE 2021",
@@ -153,6 +153,6 @@
   "b5 and b6: the 1.05 and 2.7 times cusp spread are drawing choices computed from 95% and 37% remaining stiffness under equal load. Reeh does not report them in the abstract.",
   "b7: 1,639 is spoken as 'about 1,600'. Hansen 1990 is retrospective and covers amalgam without cusp coverage, so the MOD difference is an association. In the sister study of 190 teeth with bonded resin, MOD teeth did as well as MO/DO teeth. The lingual cusp is drawn breaking because the abstract reports it as the one most prone to fracture.",
   "b8: 'European guidance' is the 2021 ESE position statement. It says 'in most cases', applies to root-filled premolars and molars, and allows exceptions.",
-  "b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The small tilt toward the crown on screen must not read as a proven result."
+  "b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The picture shows the two groups and no winner."
  ]
 }
