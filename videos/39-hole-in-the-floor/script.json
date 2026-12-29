@@ -11,7 +11,7 @@
    "say": "You drilled through the floor. Is the tooth lost?",
    "tts": "You drilled through the floor. Is the tooth lost?",
    "headline": "Through the floor. Tooth lost?",
-   "visual": "At t=0 the hourglass molar already fills the stage and is still settling, with a gold round bur spinning down through the access opening. On 'through' the bur punches out of the chamber floor, a chip of dentin paper drops into the furcation and the tooth jolts about 3 degrees. On 'floor' the ragged hole is open and red grains start streaming through it into the hollow between the roots. On 'lost' two navy forceps beaks slide in from the left and right edges at crown level and stop just short of the tooth. The stream keeps running.",
+   "visual": "A lower molar in its jaw, cut open, with neighbours, gum and bone. A round bur spins in the chamber. On 'through' it breaks the chamber floor and a chip of dentin drops between the roots; on 'floor' the ragged hole is open and bleeding down into the bone. On 'lost' the beaks of the forceps close in on the neck of the tooth from both sides.",
    "number": null,
    "number_label": null,
    "source": null,
@@ -38,7 +38,7 @@
    "say": "A 2026 meta-analysis found about 90% of repaired teeth did well. But it only counts teeth chosen for repair.",
    "tts": "A twenty twenty-six meta-analysis found about ninety percent of repaired teeth did well. But it only counts teeth chosen for repair.",
    "headline": "Most repairs did well",
-   "visual": "The grid sheet flips over. Its back is a cream tray holding exactly 10 small teeth in two rows of 5, each with a pale plug in its root, at varied heights. On '90%' nine of them turn gold and one stays steel, and the big 90% lands beside the tray. On 'only counts' the camera slides left and a low paper fence comes into view along the tray's edge. Behind it lies the dim heap of pulled teeth from the last beat, cropped by the frame. A small tag on the fence reads 'not counted'. No number goes on the heap.",
+   "visual": "A display case of exactly 10 repaired teeth, each with a pale plug at the site of its perforation, over the words '7 studies pooled'. On '90%' nine of them light up and one stays dark and bleeding, with the big 90% between the shelves. On 'only counts' the picture moves down to the heap of pulled teeth from the last beat, tagged 'Not counted'. No number goes on the heap.",
    "number": "90%",
    "number_label": "favorable at 12+ months, any site",
    "source": "Ang 2026, J Endod (low certainty)",
@@ -104,7 +104,7 @@
    "say": "The AAE guide rates immediate repair favorable, but the case for speed rests mainly on dog studies, not human trials.",
    "tts": "The American Association of Endodontists' guide rates immediate repair favorable, but the case for speed rests mainly on dog studies, not human trials.",
    "headline": "Thin proof for speed",
-   "visual": "The camera pulls back out to the whole hourglass, plug in place. On 'guide' a small closed paper booklet slides in low on the left as a support block. On 'speed' the entire frame tips over and comes to rest on its side at about 0.7 scale, one end on the booklet, so the grains can't measure time either way. On 'dog studies' a second, thicker block carrying a simple dog silhouette slides under the middle and takes the weight. On 'human trials' the third support is revealed as only a dashed outline of a person with nothing solid behind it, and that end of the hourglass sags a few degrees over the gap.",
+   "visual": "The AAE guide's page on time of repair fills the stage: immediate repair favorable, delayed questionable, none unfavorable. On 'favorable' the first line gets a gold check. Then the page hangs smaller on the wall. On 'dog studies' the beagle under it is lit and tagged 'Dog studies'; on 'not human trials' the person beside it is only a dashed, empty outline tagged 'No human trials'.",
    "number": null,
    "number_label": null,
    "source": "AAE decision guide; Pitt Ford 1995 (dogs)",
@@ -119,7 +119,7 @@
    "say": "A hole in the floor isn't an automatic extraction. A healed one still needs checking for years.",
    "tts": "A hole in the floor isn't an automatic extraction. A healed one still needs checking for years.",
    "headline": "Repair, then keep checking",
-   "visual": "The blocks drop away and the hourglass swings upright at full size. The two forceps beaks from the opening are back at the edges of the stage, and on 'automatic extraction' they open and withdraw out of frame. On 'healed' new bone closes between the roots under the pale plug. On 'checking' the whole hourglass makes one slow full turn, the way you turn over a timer, and lands upright with a soft bounce. On 'years' the gold notches on the right post light up again one at a time, all 14. Hold on that: whole molar, pale plug, gold frame, slow sway.",
+   "visual": "The molar of the first shot, now repaired: core in the chamber, pale plug in the floor, canals filled, a red lesion still between the roots. On 'isn't' the forceps open and on 'extraction' they leave. On 'healed' sound bone fills the space between the roots. On 'still needs checking for years' three recall films of the same tooth land one by one: 5, 10 and 14 years. Two tags stay up: 'Seal it right away' and '> 3 mm or gum pocket: more relapse'.",
    "number": null,
    "number_label": null,
    "source": "Ang 2026; Ng 2011; Gorni 2022",
@@ -143,6 +143,7 @@
   "Beat 6 is association in one cohort: 23 of 29 against 25 of 86 for size, and 27 of 41 against 21 of 74 for a pocket. Small holes aren't safe either: about half were also estimated to have relapsed by 14 years. Don't let the left hourglass look dry.",
   "Beat 7 is one group's same-day protocol plus the AAE's immediate-repair row. No step has been tested in a comparison. Disinfection is in the caption without naming an irrigant, because published protocols use sodium hypochlorite and some experts advise against it here. MTA is named because the long follow-up is with MTA.",
   "Beat 8: 'not human trials' reflects the evidence search, which found no randomized comparison of immediate and delayed repair in people. A human series of old infected perforations still healed in 48 of 51 (Mancino 2018), but it had no fresh perforations to compare with. No study defines a safe number of minutes.",
-  "Spoken statistics are 'more than one in five', 90% and 62%. Study years (1989, 2026, 2016) and the 14-year time point are extra spoken numbers."
+  "Spoken statistics are 'more than one in five', 90% and 62%. Study years (1989, 2026, 2016) and the 14-year time point are extra spoken numbers.",
+  "b9: the three recall films mark the time points used in beat 5 (5, 10 and 14 years, Gorni 2022). They are drawn, not patient films, and they are not a recommended recall schedule."
  ]
 }
