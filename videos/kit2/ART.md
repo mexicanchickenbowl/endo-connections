@@ -11,6 +11,7 @@ colour shifting from sheet to sheet, crisp hand-cut detail, a little gold foil, 
   the sentence is about, doing what the sentence says, with the number large beside it. **No stand-ins:** no castles, umbrellas, scales, courtrooms, theatres, hedges, bridges, gears, hourglasses,
   flames, mountains, drawers, sheep or skylines. Test every beat with the sound off: could a resident name the clinical step from the picture alone? If not, redraw it.
   What it looks like when it works: 35 (real root tips filed one, two, three sizes wider), 38 (heart valve, knee, capsule, tooth), 23 (all 86 molars of the trial), 41 (wet point, filled canal, real gaps).
+- 30 December: "I want you to improve the quality of the images and the illustrations generally throughout the videos." So every picture gets another round: finer anatomy, more depth and light, cleaner lettering, nothing flat, small or generic. And "Use Night" (twice): navy header, blue depth, gold caption band; no brown, bronze, maroon or green surroundings.
 - Look at every frame once the way a stranger would: does anything read as something silly it is not meant to be (hair, legs, fingers, food, a face)? If so, redraw it.
 - "It's a bit too basic. I want you to make the images really good, and I want multiple iterations." "Really high quality, likely to get a lot of views, very useful."
 
