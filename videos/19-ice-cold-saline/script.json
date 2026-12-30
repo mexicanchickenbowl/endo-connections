@@ -3,107 +3,132 @@
  "title": "Can ice-cold saline cut post-op pain?",
  "cover_headline": "Ice-cold rinse, less pain?",
  "cover_sub": "Maybe, for about a day",
- "cover_visual": "A large paper molar frozen inside a faceted block of pale blue ice, slightly tilted, filling the stage. Its two root tips glow red through the ice. A big gold paper sun is half risen behind the block's right shoulder, and one drip hangs from the lower edge. No numbers.",
- "hero": "A molar frozen in a block of ice, with a gold paper sun that keeps coming up behind it. The ice is the cold rinse and the sun is time. The block locks around the tooth in the first second, faces a twin tooth without ice, closes over a painful tooth and a painless one, melts to a puddle as the suns pass, and comes back at the end as a thin frost shell on a painful tooth only. Build: ice = three flat facets (front face an irregular six-sided polygon about 620 wide by 560 tall, a lighter top facet, a darker right facet) in pale and sky at roughly half opacity over the tooth, white edge strips, a few small bubbles, blob-shaped drips. Sun = gold disc about 300 wide with a ring of short cut rays.",
+ "cover_visual": "A lower molar in bone, cut open and isolated with a clamp and blue rubber dam. A frosted syringe labeled ICE-COLD SALINE has its side-vented needle in the mesial canal, the canals are full of ice-blue saline, and the two root tips sit in small red inflamed areas. No numbers.",
+ "hero": "The isolated lower molar with open, shaped canals and inflamed root tips, rinsed from a syringe. Colour code throughout: ice blue and a frosted barrel for cold saline, clear water and a gold label for room temperature, red for inflamed tissue. The 0 to 10 pain line is drawn to one scale (60 px = 1 point) in b3 and b5. No ice block, sun, scales or other stand-ins.",
  "beats": [
   {
    "id": "b1",
    "say": "Ice-cold saline may ease root canal pain, for about a day.",
    "tts": "Ice-cold saline may ease root canal pain, for about a day.",
    "headline": "Ice-cold rinse, less pain?",
-   "visual": "At t=0 the molar is already on stage, large and centered, with red glowing root tips, and the three ice facets are already sliding in from left, top and right. They lock around it with a soft thud on 'saline'. On 'ease' the red glow dims behind the ice without going out. On 'day' the gold sun rises from behind the block's right shoulder and the first drip forms on the lower edge.",
+   "visual": "Isolated lower molar in bone, access open, red inflamed tissue at both root tips. The frosted syringe labeled ICE-COLD SALINE empties through a side-vented needle and ice-blue saline fills both canals. On 'ease' the red calms but stays. On 'about' a gold plate reads 'About 1 day'.",
    "number": null,
    "number_label": null,
    "source": "Zamparini 2026, J Clin Med",
-   "claims": ["c14", "c2"]
+   "claims": [
+    "c14",
+    "c2"
+   ]
   },
   {
    "id": "b2",
    "say": "In a large randomized trial, painful necrotic molars got a final saline rinse, ice-cold or room temperature.",
    "tts": "In a large randomized trial, painful necrotic molars got a final saline rinse, ice-cold or room temperature.",
    "headline": "Cold versus room temperature",
-   "visual": "The sun drops out of view. The frozen molar shrinks and slides to the left half while an identical molar without ice slides in from the right. Both have a dark necrotic pulp and the same red glow at the root tips. On 'rinse' two syringes lower into the two crowns: the left one frosted pale blue with a snowflake cutout, the right one cream and gold. The left plunger presses on 'ice-cold' and the right one on 'room', and each canal fills with its own color.",
+   "visual": "302 small molars are dealt into two trays, 151 on each side, under the number 302. On 'painful' two isolated molars slide up, both with dark necrotic canals and red root tips. On 'rinse' a needle enters each; the left canal fills ice blue on 'ice-cold', the right fills with clear saline on 'room'.",
    "number": "302",
    "number_label": "molars",
    "source": "Ahmad 2025, Front Dent Med",
-   "claims": ["c5"]
+   "claims": [
+    "c5"
+   ]
   },
   {
    "id": "b3",
    "say": "Hours later, pain averaged more than three out of ten at room temperature. With ice-cold saline, half a point.",
    "tts": "Hours later, pain averaged more than three out of ten at room temperature. With ice-cold saline, half a point.",
    "headline": "Six hours later",
-   "visual": "The syringes lift away. The two teeth shrink into small markers under two tall ten-notch pain scales that share one zero baseline (500 px = 10 points, so 50 px per notch). On 'three' the right column grows in red to 3.33 notches (167 px). On 'half' the left column grows in sky blue to 0.47 of a notch (24 px), barely above the baseline. The empty notches stay visible as pale outlines so both results read against the full scale.",
+   "visual": "One patient per group, each beside a 0 to 10 pain line. The room-temperature line fills to 3.33 with 3.3 beside it on 'three'; that patient holds a cheek. The ice-cold line fills to 0.47 with 0.5 beside it on 'half'. Both are labeled 'Average pain'.",
    "number": "0.5 vs 3.3",
    "number_label": "mean pain out of 10",
    "source": "Ahmad 2025, Front Dent Med",
-   "claims": ["c5"]
+   "claims": [
+    "c5"
+   ]
   },
   {
    "id": "b4",
    "say": "But the operator knew which rinse was cold. A small trial in painful pulpitis hid that, and found no clear difference.",
    "tts": "But the operator knew which rinse was cold. A small trial in painful pulpitis hid that, and found no clear difference.",
    "headline": "Did the operator know?",
-   "visual": "The scales sink away and the two syringes swing back in, large, side by side. On 'knew' a gold ring lands on the snowflake cutout of the frosted one, so anyone can see which is cold. On 'hid' two identical navy paper sleeves drop over both syringes and they become impossible to tell apart. On 'no clear difference' the sleeved pair settles onto the two pans of a paper balance, which rocks and comes to rest close to level. It keeps a slight sway and never locks, because a trial this small can't prove the rinses are equal. No bars and no pain values here.",
+   "visual": "The operator stands between two syringes, one frosted and labeled ICE-COLD SALINE, one labeled ROOM TEMP SALINE. On 'small' a molar with an inflamed red pulp comes in. On 'hid' identical navy sleeves cover both syringes. On 'found' the 32 patients appear, 16 on each side, and a plate reads 'No clear difference'.",
    "number": "16 vs 16",
    "number_label": "patients per group",
    "source": "Ezzat 2025, BMC Oral Health",
-   "claims": ["c5", "c8"]
+   "claims": [
+    "c5",
+    "c8"
+   ]
   },
   {
    "id": "b5",
    "say": "A 2021 meta-analysis sits in between: about one point less pain the next day, with low certainty.",
    "tts": "A twenty twenty-one meta-analysis sits in between: about one point less pain the next day, with low certainty.",
    "headline": "Pooled: a smaller gap",
-   "visual": "The balance folds flat and becomes one upright ten-notch scale at the same 50 px per notch as before. Nine small study cards fan in from both sides and tuck behind it on 'meta-analysis'. On 'one point' a single gold block 1.08 notches tall (54 px) slides out in front with a bracket around it. The other notches stay empty, because only the difference is known and no group averages may be drawn. On 'low certainty' the gold block turns slightly transparent and wobbles.",
+   "visual": "Nine cards slide into a row, one per trial, each showing a cold-rinsed molar beside a room-temperature one, labeled '9 trials'. Below, a patient and a 0 to 10 line that starts at zero difference: a gold bar 1.08 points long with '1 point less pain'. 'Next day' and 'Low certainty' land on their words.",
    "number": "1 point",
    "number_label": "of 10, average difference at 24 h",
    "source": "Almohaimede 2021, Int J Environ Res Public Health",
-   "claims": ["c2"]
+   "claims": [
+    "c2"
+   ]
   },
   {
    "id": "b6",
    "say": "Diagnosis may matter. A 2022 review found less pain with symptomatic apical periodontitis, but not with normal periapical tissue.",
    "tts": "Diagnosis may matter. A twenty twenty-two review found less pain with symptomatic apical periodontitis, but not with normal periapical tissue.",
    "headline": "Does the diagnosis matter?",
-   "visual": "The scale turns edge-on and becomes a thin divider. Two molars in bone stand either side, seen low so the root tips are the subject. Left: red inflamed halos around the root tips. Right: clean bone and a thin, even ligament line. On 'less pain' a block of ice closes over the left tooth and its red halos soften without disappearing (no amount implied, the pooled size is too imprecise to draw). On 'not' the same block closes over the right tooth and nothing about that tooth changes.",
+   "visual": "Two molars in bone, tapped with a mirror handle: the left, with red root tips, gives 'Pain', the right 'No pain'. The view dives to the root tips. The same cold rinse fills the left canals and its red calms, 'Less pain'; then the right canals, where nothing changes, 'No clear difference'. Diagnosis plates sit under each.",
    "number": null,
    "number_label": null,
    "source": "Hespanhol 2022, Restor Dent Endod",
-   "claims": ["c3", "c4"]
+   "claims": [
+    "c3",
+    "c4"
+   ]
   },
   {
    "id": "b7",
    "say": "Across reviews, any difference tends to fade after a day or two.",
    "tts": "Across reviews, any difference tends to fade after a day or two.",
    "headline": "Faded by day three",
-   "visual": "The painful tooth in its ice moves to center and grows as the other one leaves. The gold sun crosses the sky behind it: the first pass leaves the block a little thinner and dripping, the second melts it to half. On 'two' a third sun starts to rise, the last sliver of ice slides off, and the bare molar stands in a flat blue paper puddle.",
+   "visual": "The two patients in their chairs, 'Ice-cold' and 'Room temp'. At '6 to 24 h' the room-temperature patient holds a sore cheek. On 'fade' the hand drops and the redness goes, the sign turns to '48 to 72 h', and the two look the same.",
    "number": "48 to 72 h",
    "number_label": "difference tends to disappear",
    "source": "Zamparini 2026, J Clin Med",
-   "claims": ["c14"]
+   "claims": [
+    "c14"
+   ]
   },
   {
    "id": "b8",
    "say": "Whether the rinse changes periapical healing is still untested.",
    "tts": "Whether the rinse changes periapical healing is still untested.",
    "headline": "Healing: not tested",
-   "visual": "The camera sinks past the puddle into the bone and pushes in on one root tip, where a dark periapical lesion sits in the marrow. On 'healing' a blank cream film card slides over the lesion with its corners taped down. It stays empty, with a small dashed outline where a result would be.",
+   "visual": "Close-up of a root-filled root tip with a lesion in the bone, then a lightbox. Left: the periapical film at treatment, canals filled, lesion at one root tip. Right, under 'Healed?': an empty dashed frame where the follow-up film would hang. On 'untested' a plate reads 'Not tested'.",
    "number": null,
    "number_label": null,
    "source": "Bashir 2025, Aust Endod J",
-   "claims": ["c11"]
+   "claims": [
+    "c11"
+   ]
   },
   {
    "id": "b9",
    "say": "So consider a cold rinse for teeth that already hurt, on top of your usual pain control.",
    "tts": "So consider a cold rinse for teeth that already hurt, on top of your usual pain control.",
    "headline": "For teeth that already hurt",
-   "visual": "The camera pulls back up to the molar in bone with red at its root tips. On 'cold rinse' the frosted syringe lowers from the upper right and a thin shell of frost, much smaller than the opening block, forms around the tooth. On 'hurt' the red glow softens a little. On 'pain control' a paper pill lands beside the tooth on the left, larger than the syringe, so the rinse reads as the smaller partner. One low gold sun sits behind. Hold this picture to the end.",
+   "visual": "Chairside picture in three frames: a patient whose tooth 'Already hurts', the isolated molar getting its 'Cold final rinse', and a bottle and capsules as 'Usual pain control'. Red at the root tips calms but stays. Hold to the end.",
    "number": null,
    "number_label": null,
    "source": null,
-   "claims": ["c3", "c5", "c8", "c13", "c14"]
+   "claims": [
+    "c3",
+    "c5",
+    "c8",
+    "c13",
+    "c14"
+   ]
   }
  ],
  "ig_caption": "Ice-cold saline as the final rinse may make the first day after a root canal a little easier. The evidence is low certainty, and the trials disagree.\n\nThe striking result: 302 molars with necrotic pulps, symptomatic apical periodontitis and severe pain. At 6 hours, mean pain was 0.5 out of 10 with cold saline and 3.3 at room temperature. The one operator could not be blinded.\n\nThe opposite result: in painful molars with irreversible pulpitis, a trial that did blind the treating operator found no significant difference. With 16 patients per group, it could have missed a smaller one.\n\nPooled: a 2021 meta-analysis (9 trials, mixed diagnoses, some using chilled hypochlorite) found about 1 point less out of 10 at 24 hours.\n\nWhich teeth: a 2022 review found less pain at 24 hours with symptomatic apical periodontitis, and no detectable difference with normal periapical tissue. Each result rests on two trials, and painless teeth leave little pain to reduce.\n\nHow long: the difference tends to disappear by 48 to 72 hours.\n\nLab data: in extracted teeth, 20 mL of 2.5 °C saline over 5 minutes cooled the outer root surface by more than 10 °C. Clinical protocols vary, and none is proven best.\n\nNot shown: any effect on periapical healing, or that it can replace routine pain control.\n\nRefs\nAhmad MZ. Front Dent Med 2025\nEzzat YK et al. BMC Oral Health 2025\nAlmohaimede A, Al-Madi E. Int J Environ Res Public Health 2021\nHespanhol FG et al. Restor Dent Endod 2022\nZamparini F et al. J Clin Med 2026\nVera J et al. J Endod 2015\nBashir AF et al. Aust Endod J 2025\n\n#endodontics #rootcanal #dentalresident #evidencebaseddentistry #cryotherapy",
