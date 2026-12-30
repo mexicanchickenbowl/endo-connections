@@ -409,7 +409,7 @@ const cortex=(c,x0,y0,x1,y1,{seed=5,n=700,juga=[],k=1}={})=>{const r=rng(seed);c
  const statCard=(cx,n,lines,A,Z,t0,t1,d)=>{const g=S.group({z:10}),w=218,x=cx-w/2,y=634,h=688,sy=1302,sh=13.6;
   g.add(free([x-8,y-8,x+w+8,y+h+12],c=>{card(c,x,y,w,h,{lift:9});word(c,'of 27',cx,y+170,40,'#fff3d6',{w:700});lines.forEach((l,i)=>word(c,l,cx,y+218+i*40,36,'#ffd98c',{w:800}));
     M.hole(c,G.rrect(cx-86,sy-27*sh-7,172,27*sh+12,6),{color:'#0a1430',to:'#040817',depth:8,rough:.2});for(let i=0;i<27;i++){c.fillStyle='rgba(130,160,220,.14)';c.fillRect(cx-76,sy-(i+1)*sh+2,152,sh-4)}},{lift:22,res:1.3}));
-  const k=S.counter({x:cx,y:y+82,size:128,weight:800,color:'#ffe08a',to:'#e0a030',z:1,lift:6});k.to(t1-d,{v:n},d+.1,'sine');k.to(t1+.12,{s:1.1},.1,'out').to(t1+.22,{s:1},.35,'spring');g.add(k);
+  const k=S.counter({x:cx,y:y+82,size:128,weight:800,color:'#ffe08a',to:'#e0a030',z:1,lift:6});k.set(-9,{v:n});k.to(t1+.12,{s:1.1},.1,'out').to(t1+.22,{s:1},.35,'spring');g.add(k);
   g.add(S.dyn((c,t)=>{for(let i=0;i<n;i++){const u=clamp((t-(t1-d+d*i/n))/.16);if(u<=0)break;const yy=sy-(i+1)*sh+2;c.save();c.globalAlpha*=u;c.fillStyle='rgba(0,2,14,.6)';c.fillRect(cx-74,yy+2,152,sh-4);c.fillStyle=lin(c,cx-76,0,cx+76,0,[[0,A],[.25,'#ffffff'],[.4,A],[1,Z]]);c.fillRect(cx-76,yy,152,sh-4);c.fillStyle='rgba(255,255,255,.6)';c.fillRect(cx-76,yy,152,1.4);c.restore()}},{z:2}));
   V4.add(g);g.from(t0,{y:'+=80',a:0},.45,'soft');S.sfx(t0,'slide',.5);return g};
  statCard(716,9,['Line'],'#b9d6fb','#4e86cf',ln-.5,th+.12,.5);statCard(942,25,['Vertical','bone loss'],'#ffd878','#d08e1e',ve-.25,nr+.3,.95);

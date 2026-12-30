@@ -415,7 +415,7 @@ module.exports=(S,T)=>{
   const all=S.group({px:640,py:1120});g.add(all);all.from(t0,{y:900},.42,'out').to(t0+.55,{s:1.02},t1-t0-.6,'sine').to(t1-.06,{s:3.4},.5,'in');
   // every tooth is in the tray from the first frame; they light up in reading order as the count runs
   all.add(layer(()=>shadowOf(trayB(),18),{x:10,y:20,a:.7}),layer(()=>trayB()),layer(()=>TRD()),S.dyn((c,t)=>{const v=Math.round(k.get('v',t));if(v<=0)return;const r=Math.floor(v/TC),m=v%TC,y0=TY0-11;c.save();c.beginPath();c.rect(40,y0-4,1000,r*TDY+4);if(m)c.rect(40,y0+r*TDY,TX0-40+m*TDX-TDX/2,TDY);c.clip();put(c,TRL());c.restore();if(v<NT){const q=TRAYN[Math.min(NT-1,v)];halo(c,q.x,q.y,46,'255,226,150',.8)}}));
-  const cn=S.counter({from:0,x:318,y:742,size:128,color:'yellow',lift:16}),cc={};cn.bakeV=v=>{const s=Math.round(v).toLocaleString('en-US');if(!cc[s]){const q=S.text(s,{size:128,color:'yellow'});S.nodes.pop();cc[s]=q.bake()}return cc[s]};cn.to(ta,{v:NT},tn-ta,'io');
+  const cn=S.counter({from:0,x:318,y:742,size:128,color:'yellow',lift:16}),cc={};cn.bakeV=v=>{const s=Math.round(v).toLocaleString('en-US');if(!cc[s]){const q=S.text(s,{size:128,color:'yellow'});S.nodes.pop();cc[s]=q.bake()}return cc[s]};cn.set(-9,{v:NT});
   const lb=S.text('root-filled teeth',{x:748,y:734,size:56,color:'enamel',lift:9});all.add(cn,lb);
   S.sfx(t0,'whoosh',.8).sfx(ta,'tick',.5).sfx(ta+.5,'tick',.5).sfx(tn,'thud',.8)}
 

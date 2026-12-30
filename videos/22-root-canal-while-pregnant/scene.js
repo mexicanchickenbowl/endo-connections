@@ -501,8 +501,8 @@ L3.gl=S.glow({x:CX3[0],y:CTY-50,r:260,color:'#ffd35a',a:0,z:-4});
 const LK=cr([[326,716],[236,712],[172,776],[166,896]],12);
 L3.link=S.dyn((c,t)=>{const u=prog(t,t3.l-.05,.4,'io');if(u<=0)return;const n=Math.max(2,Math.round(LK.length*u)),p=LK.slice(0,n);c.save();c.lineCap=c.lineJoin='round';for(const[d,k,w]of[[5,'rgba(3,8,24,.45)',11],[0,'#a8701c',11],[-1.5,'#ffe29a',5]]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y+d):c.moveTo(x,y+d));c.stroke()}for(const q of[LK[0],p[n-1]]){c.fillStyle='#a8701c';c.beginPath();c.arc(q[0],q[1],14,0,7);c.fill();c.fillStyle='#ffe29a';c.beginPath();c.arc(q[0]-1,q[1]-1,9,0,7);c.fill()}
  const g=prog(t,t3.x-.05,.55,'io');if(g>0&&g<1){const q=LK[Math.min(LK.length-1,Math.round(g*(LK.length-1)))],z=c.createRadialGradient(q[0],q[1],0,q[0],q[1],34);z.addColorStop(0,'rgba(255,255,240,1)');z.addColorStop(.4,'rgba(255,236,170,.7)');z.addColorStop(1,'rgba(255,220,120,0)');c.globalCompositeOperation='screen';c.fillStyle=z;c.fillRect(q[0]-36,q[1]-36,72,72)}c.restore()},{z:30});
-L3.p1=art([-268,-14,536,214],orArt('gold','2.27','2004 JAMA study','case-control','95% CI 1.11 to 4.66'),{res:1.3,lift:22,x:274,y:1146,z:24});L3.p1.from(t3.l-.02,{y:'+=330'},.4,'back');
-L3.p2=art([-268,-14,536,214],orArt('steel','1.9','British cohort','term births only','95% CI 1.0 to 3.4'),{res:1.3,lift:22,x:806,y:1146,z:24});L3.p2.from(t3.br-.04,{y:'+=330'},.4,'back');
+L3.p1=art([-268,-14,536,214],orArt('gold','2.27','2004 JAMA study','case-control','95% CI 1.11 to 4.66'),{res:1.3,lift:22,x:274,y:1124,z:24});L3.p1.from(t3.l-.02,{y:'+=330'},.4,'back');
+L3.p2=art([-268,-14,536,214],orArt('steel','1.9','British cohort','term births only','95% CI 1.0 to 3.4'),{res:1.3,lift:22,x:806,y:1124,z:24});L3.p2.from(t3.br-.04,{y:'+=330'},.4,'back');
 L3.rail=art([-140,960,1360,540],railArt,{res:.5,blur:5,shadow:0,lift:0,z:70});
 // the film: arrives full stage, then hangs on the left
 const film=art([-630,-510,1260,1030],filmArt(false),{res:1,x:540,y:962,z:20,lift:30,sh:.65});

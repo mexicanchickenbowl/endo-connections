@@ -135,7 +135,7 @@ class Scene{
  // number that counts up in cut paper; animate prop v
  counter(o={}){const n=this._n(new Node(this,{lift:8,...o}));n.px=n.py=0;const c={};n.k.v=[{t:-1e9,d:0,a:o.from??0,b:o.from??0,e:E.lin}];n.bakeV=v=>{const s=(o.prefix||'')+v.toFixed(o.dp||0)+(o.suffix||'');return c[s]||(c[s]=bakeText(s,o))};
   // a counter never shows an in-between value: a paused frame must not state a number that is not in the source
-  n.to=function(t,props,d,e){if(props&&'v' in props){const{v,...rest}=props;Node.prototype.to.call(this,t,{v},.001,'lin');return Object.keys(rest).length?Node.prototype.to.call(this,t,rest,d,e):this}return Node.prototype.to.call(this,t,props,d,e)};return n}
+  n.to=function(t,props,d,e){if(props&&'v' in props){const{v,...rest}=props;if(!this._v1&&typeof v==='number'){this._v1=1;this.k.v[0].a=this.k.v[0].b=v}Node.prototype.to.call(this,t,{v},.001,'lin');return Object.keys(rest).length?Node.prototype.to.call(this,t,rest,d,e):this}return Node.prototype.to.call(this,t,props,d,e)};return n}
  group(o={}){const n=this._n(new Node(this,o));n.kids=[];n.px=o.px??0;n.py=o.py??0;return n}
  glow(o={}){const n=this._n(new Node(this,{x:540,y:900,...o}));n.px=n.py=0;const r=o.r||400,cv=createCanvas(256,256),c=cv.getContext('2d'),g=c.createRadialGradient(128,128,0,128,128,128),q=hex(o.color||'gold');g.addColorStop(0,rgb(q,.95));g.addColorStop(.35,rgb(q,.45));g.addColorStop(.7,rgb(q,.12));g.addColorStop(1,rgb(q,0));c.fillStyle=g;c.fillRect(0,0,256,256);n.draw=(x)=>{x.globalCompositeOperation=o.blend||'screen';x.drawImage(cv,-r,-r,2*r,2*r);x.globalCompositeOperation='source-over'};return n}
  // free drawing in local coordinates: fn(ctx, t, node)
