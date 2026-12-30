@@ -1,158 +1,158 @@
 {
- "slug": "08-do-root-canals-make-teeth-brittle",
- "title": "Do root canals make teeth brittle?",
- "cover_headline": "Brittle after a root canal?",
- "cover_sub": "Check the walls before blaming the dentin",
- "cover_visual": "The hero premolar large and centered, crown up in a navy bench block under a gold press foot, seen from its proximal side. An MOD slot is open straight through it with an orange gutta-percha dot in the floor. The left (lingual) cusp is caught mid-break, tipping away along a jagged crack, and the empty slot glows gold.",
- "hero": "A premolar built like a folded paper box, seen from its proximal side. The two cusps are the side panels (lingual on the left, facial on the right). The mesial and distal walls are the end panels, one loose sheet in front and one behind, so depth does the explaining. First the dentin is tested on its own (punched, checked for water, bent). Then the end panels come off and the cusps go from barely moving to splaying wide under the same gold press. At the end one wall is still missing, the walls that remain light up, and an onlay closes the box like a lid. Base it on the D.premolar outline with a slot cut between the cusps.",
- "beats": [
-  {
-   "id": "b1",
-   "say": "Root-filled teeth break. Missing walls explain it better than brittle dentin.",
-   "tts": "Root-filled teeth break. Missing walls explain it better than brittle dentin.",
-   "headline": "Brittle after a root canal?",
-   "visual": "At t=0 the hero premolar already fills the stage, about 650 px tall, crown up, root set in a navy bench block. Two tall cusps stand either side of an empty MOD slot, backdrop visible straight through it, a small orange gutta-percha dot in the floor. The gold press foot is already moving down. On 'break' a jagged crack runs from the lower left corner of the slot out to gum-line level and the lingual cusp tips off (about 18 degrees, 90 px left). On 'Missing walls' two dashed gold outlines flash where the front and back walls should be and the slot glows gold. On 'brittle dentin' the loose cusp turns to show its plain dentin face, unlit.",
-   "number": null,
-   "number_label": null,
-   "source": "Mannocci 2022, Int Endod J",
-   "claims": [
-    "c10",
-    "c8",
-    "c11"
-   ]
-  },
-  {
-   "id": "b2",
-   "say": "A 1992 lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
-   "tts": "A nineteen ninety-two lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
-   "headline": "Same mouth, one treated",
-   "visual": "One arch seen from above; the two second premolars rise out of it as twins, one root-filled. Then the 1992 punch shear test itself: a disc of vital dentin and a disc of root-filled dentin, one steel punch on each, and the two plugs drop into the tray. The finding stands between them: 'No significant difference'.",
-   "number": "23 pairs",
-   "number_label": "of extracted teeth",
-   "source": "Sedgley 1992, J Endod",
-   "claims": [
-    "c2"
-   ]
-  },
-  {
-   "id": "b3",
-   "say": "As for drying out, a 1994 study found nearly the same moisture.",
-   "tts": "As for drying out, a nineteen ninety-four study found nearly the same moisture.",
-   "headline": "Did the dentin dry out?",
-   "visual": "The two punched slabs stand up and become two gauges on one zero baseline. On 'drying out' both are empty. On 'same moisture' blue paper water rises in both together, drawn to scale at 30 px per percent: 12.35 in the vital slab (370 px) and 12.10 in the root-filled slab (363 px). A single gold line across both tops shows how small the gap is.",
-   "number": "12.35% vs 12.10%",
-   "number_label": "water, vital vs root-filled",
-   "source": "Papa 1994, Endod Dent Traumatol",
-   "claims": [
-    "c3"
-   ]
-  },
-  {
-   "id": "b4",
-   "say": "Newer lab work disagrees. In 2019, treated root dentin tested weaker than matched controls.",
-   "tts": "Newer lab work disagrees. In twenty nineteen, treated root dentin tested weaker than matched controls.",
-   "headline": "2019 found it weaker",
-   "visual": "On 'disagrees' the water gauges tip over and clear the stage. The camera drops from crown to root, and one thin dentin beam slides out of each root of a new matched pair onto paired supports, one above the other. The same two-point loader presses both beams. On 'weaker' the treated beam, marked by an orange edge, snaps first while the untreated beam is still bowing. Show the order of breaking only and no value, because the abstract gives none.",
-   "number": null,
-   "number_label": "root dentin, bending test",
-   "source": "Yan 2019, J Endod",
-   "claims": [
-    "c5"
-   ]
-  },
-  {
-   "id": "b5",
-   "say": "Now the walls. In extracted premolars, the root canal itself cost 5% of cusp stiffness.",
-   "tts": "Now the walls. In extracted premolars, the root canal itself cost five percent of cusp stiffness.",
-   "headline": "The root canal's share",
-   "visual": "The hero returns whole, left of center (x about 360), a closed box with both end panels on. On 'walls' the front and back panels lift a few pixels and settle, so the viewer sees they are separate sheets. The front panel turns to vellum; on 'root canal' a small access opens between the cusps, a file dips down the canal and an orange cone follows. The gold press comes down and the cusps barely spread (1.05 times the intact spread). At right, a paper column 500 px tall labeled intact loses a 25 px strip from its top on '5%'.",
-   "number": "5%",
-   "number_label": "of cusp stiffness lost, lab",
-   "source": "Reeh 1989, J Endod",
-   "claims": [
-    "c7"
-   ]
-  },
-  {
-   "id": "b6",
-   "say": "An MOD cavity, with both marginal ridges gone, cost 63%.",
-   "tts": "An M O D cavity, with both marginal ridges gone, cost sixty-three percent.",
-   "headline": "Both ridges gone",
-   "visual": "The front panel turns solid again. On 'MOD' it slides toward the viewer and drops away; on 'ridges' the back panel falls too and light shines straight through the slot. The same press comes down with the same force and the cusps splay 2.7 times as far as in the intact tooth, which is what 37% of the stiffness gives. A second 500 px column stands beside the first on the same baseline, and on '63%' its top 315 px tears off and tumbles.",
-   "number": "63%",
-   "number_label": "average cusp stiffness lost, lab",
-   "source": "Reeh 1989, J Endod",
-   "claims": [
-    "c8"
-   ]
-  },
-  {
-   "id": "b7",
-   "say": "A 1990 patient study agreed. In about 1,600 root-filled teeth, cusps broke more often around MOD amalgams than MO or DO.",
-   "tts": "A nineteen ninety patient study agreed. In about sixteen hundred root-filled teeth, cusps broke more often around M O D amalgams than M O or D O.",
-   "headline": "MOD broke more often",
-   "visual": "The bench block becomes bone and gum. On '1,600' a dark panel fills with exactly 1,639 tiny paper dots, one per tooth, all one color (60 columns, 27 full rows and a last row of 19), then dims and slides back. In front stand two root-filled premolars with steel-gray amalgam and no cusp coverage: the left, tagged MOD, open at both ends; the right, tagged MO or DO, open at one end. On 'broke' the MOD tooth sheds its lingual cusp along the same crack line as the opening shot. On 'MO or DO' a second, thinner crack starts in the other tooth and stops, because those teeth broke too, less often. No percentages for this comparison.",
-   "number": "1,639",
-   "number_label": "root-filled back teeth, retrospective",
-   "source": "Hansen 1990, Endod Dent Traumatol",
-   "claims": [
-    "c11"
-   ]
-  },
-  {
-   "id": "b8",
-   "say": "So count the walls. With a proximal wall gone, European guidance usually advises covering the cusps.",
-   "tts": "So count the walls. With a proximal wall gone, European guidance usually advises covering the cusps.",
-   "headline": "One wall missing?",
-   "visual": "The camera pushes in on the bench hero, now with its back panel in place and only the front one missing. On 'count' the three standing walls light up gold one after another. On 'gone' a dashed gold outline lands on the open front. On 'covering' a cream onlay swings in above both cusps, hinged like the lid of a box, and stops about 60 px short of the tooth.",
-   "number": null,
-   "number_label": "premolars and molars",
-   "source": "ESE 2021, Int Endod J",
-   "claims": [
-    "c14"
-   ]
-  },
-  {
-   "id": "b9",
-   "say": "That's expert consensus, and crown trials are still small.",
-   "tts": "That's expert consensus, and crown trials are still small.",
-   "headline": "Small trials so far",
-   "visual": "Raised hands of a panel round the covered premolar on 'expert consensus'. Then the trial itself: a molar with a gold crown on the left, the same molar with a composite filling on the right, 'patients' counting up to 60 between them, and thirty small teeth filling in under each: 30 crowns, 30 composites. Neither side is drawn as the winner.",
-   "number": "60",
-   "number_label": "patients in a 2025 trial",
-   "source": "Abu-Awwad 2025, J Dent",
-   "claims": [
-    "c14",
-    "c15"
-   ]
-  },
-  {
-   "id": "b10",
-   "say": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
-   "tts": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
-   "headline": "Keep walls, cover cusps",
-   "visual": "The two lab results side by side: 1992, two punched discs with equal plugs, 'No significant difference'; 2019, one beam holds and one lies snapped, 'Treated dentin weaker'. They open like two doors on 'open'. Behind them stand two root-filled premolars in the jaw: on 'walls' the standing walls of the left one are edged in gold; on 'cusps' a gold onlay comes down over the cut-down cusps of the right one and seats on 'cover'. No loaded tooth is shown surviving, because no source here tests that.",
-   "number": null,
-   "number_label": null,
-   "source": "Mannocci 2022; ESE 2021",
-   "claims": [
-    "c5",
-    "c10",
-    "c14"
-   ]
-  }
- ],
- "ig_caption": "Root-filled teeth break. Missing walls explain it better than brittle dentin, though the dentin question isn't closed.\n\nThe dentin: a 1992 lab study tested 23 root-filled teeth against the vital tooth on the other side of the same mouth. Shear strength, toughness and load to fracture were not significantly different, though vital dentin was 3.5% harder. In 1994, moisture was 12.35% in vital and 12.10% in root-filled dentin. Reviewers note that the 1992 root-filled teeth sat in saline, which may have put water back. A 2019 donor-matched lab study found root dentin from treated teeth weaker in bending.\n\nThe structure: in extracted premolars, root canal steps lowered cusp stiffness by 5% and an MOD cavity by an average of 63%. That is stiffness in unrestored teeth, a different thing from fracture risk. In a retrospective study of 1,639 root-filled back teeth with amalgams and no cusp coverage, MOD teeth kept their cusps less often than MO/DO teeth.\n\nAt the chair: the 2021 European statement, an expert consensus, advises cuspal coverage for most root-filled premolars and molars missing at least one proximal wall. In a 2025 trial of 60 molars with three or four walls left, 2 crowns and 7 composites failed by 3 years. The difference was not significant, and the trial was small.\n\nRefs\nSedgley, Messer. J Endod 1992\nPapa, Cain, Messer. Endod Dent Traumatol 1994\nYan et al. J Endod 2019\nReeh, Messer, Douglas. J Endod 1989\nHansen, Asmussen, Christiansen. Endod Dent Traumatol 1990\nMannocci et al. Int Endod J 2022\nESE position statement. Int Endod J 2021\nAbu-Awwad et al. J Dent 2025\n\n#endodontics #rootcanal #restorativedentistry #dentalresident #dentistry",
- "check_before_posting": [
-  "Sedgley 1992, Papa 1994, Yan 2019, Reeh 1989 and Hansen 1990 were read as abstracts only. Open the full texts before posting if possible.",
-  "b1: 'explain it better' is a judgment. It rests on the 2022 narrative review (loss of sound structure 'appears' to be the most critical factor, and the share of each factor can't be quantified) plus Reeh and Hansen. No study has measured the two causes against each other in patients.",
-  "b2: 'weren't significantly different' covers punch shear strength, toughness and load to fracture in 23 pairs. Hardness did differ (vital dentin 3.5% harder, p = 0.002). A nonsignificant result in a small sample is not proof of equivalence. The caption gives the hardness result.",
-  "b3: the number of tooth pairs in Papa 1994 is not in the abstract, so it is not shown. The teeth were extracted and foil-wrapped, and storage may have hidden a real difference.",
-  "b4: Yan 2019 tested root dentin in bending. 'Matched controls' means unrestored teeth matched for donor and age. The abstract gives no sample size or effect size, so the size of the difference is neither spoken nor drawn.",
-  "b5 and b6: 5% and 63% are losses of cusp stiffness in extracted upper second premolars with unrestored cavities. They are not strength or fracture risk. Pooled lab fracture tests in molars show a larger effect of access than 5% suggests (Motiwala 2022). The abstract does not say whether the 5% comes from teeth that were still intact, already cut, or both; the drawing shows an intact tooth.",
-  "b5 and b6: the 1.05 and 2.7 times cusp spread are drawing choices computed from 95% and 37% remaining stiffness under equal load. Reeh does not report them in the abstract.",
-  "b7: 1,639 is spoken as 'about 1,600'. Hansen 1990 is retrospective and covers amalgam without cusp coverage, so the MOD difference is an association. In the sister study of 190 teeth with bonded resin, MOD teeth did as well as MO/DO teeth. The lingual cusp is drawn breaking because the abstract reports it as the one most prone to fracture.",
-  "b8: 'European guidance' is the 2021 ESE position statement. It says 'in most cases', applies to root-filled premolars and molars, and allows exceptions.",
-  "b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The picture shows the two groups and no winner."
- ]
+  "slug": "08-do-root-canals-make-teeth-brittle",
+  "title": "Do root canals make teeth brittle?",
+  "cover_headline": "Brittle after a root canal?",
+  "cover_sub": "Check the walls before blaming the dentin",
+  "cover_visual": "The hero premolar large, crown up in a navy bench block under a gold press foot, seen from its proximal side with a white enamel cap and an orange gutta-percha canal. The moment just after the break: the left (lingual) cusp has tipped away as one piece along a jagged crack, the other cusp still stands, and dashed gold outlines mark the missing walls round the glowing slot.",
+  "hero": "A premolar built like a folded paper box, seen from its proximal side. The two cusps are the side panels (lingual on the left, facial on the right). The mesial and distal walls are the end panels, one loose sheet in front and one behind, so depth does the explaining. First the dentin is tested on its own (punched, checked for water, bent). Then the end panels come off and the cusps go from barely moving to splaying wide under the same gold press. At the end one wall is still missing, the walls that remain light up, and an onlay closes the box like a lid. Base it on the D.premolar outline with a slot cut between the cusps.",
+  "beats": [
+    {
+      "id": "b1",
+      "say": "Root-filled teeth break. Missing walls explain it better than brittle dentin.",
+      "tts": "Root-filled teeth break. Missing walls explain it better than brittle dentin.",
+      "headline": "Brittle after a root canal?",
+      "visual": "At t=0 the hero premolar already stands large in a navy bench block with brass trim, seen from its proximal side: an even white enamel cap, cream dentin, an orange gutta-percha canal, the crown and the first part of the root in frame. An MOD slot is open straight through it. The gold press foot is already moving down. On 'break' a jagged crack runs from the lower left corner of the slot out to gum-line level and the lingual cusp tips off as one solid piece (about 18 degrees) and comes to rest on the block. On 'Missing walls' two dashed gold outlines show where the front and back walls should be and the slot glows gold. On 'brittle dentin' the loose cusp shows its plain dentin face, unlit.",
+      "number": null,
+      "number_label": null,
+      "source": "Mannocci 2022, Int Endod J",
+      "claims": [
+        "c10",
+        "c8",
+        "c11"
+      ]
+    },
+    {
+      "id": "b2",
+      "say": "A 1992 lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
+      "tts": "A nineteen ninety-two lab study tested root-filled teeth against their vital twins. Strength and toughness weren't significantly different.",
+      "headline": "Same mouth, one treated",
+      "visual": "One arch seen from above on a navy ground. On '1992' a gold rim lights the two second premolars one after the other and the camera drifts toward the treated one; they rise out of shallow pink sockets as twins, whole from crown to apex, with a dashed gold midline and 'Vital' and 'Root-filled' tags. On 'Strength' the 1992 punch shear bench rises: a disc of vital dentin and a disc of root-filled dentin, one steel punch on each, and the two plugs drop into a navy tray under a '23 pairs' plate. The finding stands between them: 'No significant difference'.",
+      "number": "23 pairs",
+      "number_label": "of extracted teeth",
+      "source": "Sedgley 1992, J Endod",
+      "claims": [
+        "c2"
+      ]
+    },
+    {
+      "id": "b3",
+      "say": "As for drying out, a 1994 study found nearly the same moisture.",
+      "tts": "As for drying out, a nineteen ninety-four study found nearly the same moisture.",
+      "headline": "Did the dentin dry out?",
+      "visual": "Two solid cream dentin blocks with thin parallel tubules, each with a glass gauge strip, stand either side of one ruler marked 0, 5, 10 and '%'. On 'drying out' both gauges are empty. On 'same moisture' blue water rises in both together from zero, drawn to scale at 36 px per percent: 12.35 in the vital block and 12.10 in the root-filled block. A single gold line across both tops shows how small the gap is; a few small drops fall.",
+      "number": "12.35% vs 12.10%",
+      "number_label": "water, vital vs root-filled",
+      "source": "Papa 1994, Endod Dent Traumatol",
+      "claims": [
+        "c3"
+      ]
+    },
+    {
+      "id": "b4",
+      "say": "Newer lab work disagrees. In 2019, treated root dentin tested weaker than matched controls.",
+      "tts": "Newer lab work disagrees. In twenty nineteen, treated root dentin tested weaker than matched controls.",
+      "headline": "2019 found it weaker",
+      "visual": "On 'disagrees' the water gauges tip over and clear the stage. The camera drops from crown to root, and one thin dentin beam slides out of each root of a new matched pair onto paired supports, one above the other. The same two-point loader presses both beams. On 'weaker' the treated beam, marked by an orange edge, snaps first while the untreated beam is still bowing. Show the order of breaking only and no value, because the abstract gives none.",
+      "number": null,
+      "number_label": "root dentin, bending test",
+      "source": "Yan 2019, J Endod",
+      "claims": [
+        "c5"
+      ]
+    },
+    {
+      "id": "b5",
+      "say": "Now the walls. In extracted premolars, the root canal itself cost 5% of cusp stiffness.",
+      "tts": "Now the walls. In extracted premolars, the root canal itself cost five percent of cusp stiffness.",
+      "headline": "The root canal's share",
+      "visual": "The hero returns whole, left of center, in the navy bench block, drawn as a section with its pulp. On 'walls' the proximal wall, drawn as part of the tooth with its enamel and marginal ridge, lifts a few pixels with a gold outline and settles. On 'root canal' an access opens through it from the top, a K-file goes down the canal and an orange cone follows. The gold press comes down and the cusps barely spread. At right, in a navy niche with a gold rim labeled 'Cusp stiffness', a paper stack of 100 sheets loses its top 5 on '5%'.",
+      "number": "5%",
+      "number_label": "of cusp stiffness lost, lab",
+      "source": "Reeh 1989, J Endod",
+      "claims": [
+        "c7"
+      ]
+    },
+    {
+      "id": "b6",
+      "say": "An MOD cavity, with both marginal ridges gone, cost 63%.",
+      "tts": "An M O D cavity, with both marginal ridges gone, cost sixty-three percent.",
+      "headline": "Both ridges gone",
+      "visual": "The camera moves in on the tooth. On 'MOD' the front wall slides toward the viewer and drops away; on 'ridges' the back wall falls too and the slot is open straight through. The same press comes down and the cusps splay far wider than before. In the niche the same stack of 100 sheets loses 63 on '63%', leaving 37 under a dashed line at the full height.",
+      "number": "63%",
+      "number_label": "average cusp stiffness lost, lab",
+      "source": "Reeh 1989, J Endod",
+      "claims": [
+        "c8"
+      ]
+    },
+    {
+      "id": "b7",
+      "say": "A 1990 patient study agreed. In about 1,600 root-filled teeth, cusps broke more often around MOD amalgams than MO or DO.",
+      "tts": "A nineteen ninety patient study agreed. In about sixteen hundred root-filled teeth, cusps broke more often around M O D amalgams than M O or D O.",
+      "headline": "MOD broke more often",
+      "visual": "On '1,600' a flat navy specimen tray with a brass rim holds exactly 1,639 tiny paper teeth (60 columns, 27 full rows and a last row of 19), all there dimly from the first frame and lit in reading order while the counter above runs to 1,639 beside 'root-filled teeth'. Then two root-filled premolars in the same three-quarter view from above, set in pink gum on navy: the left, tagged MOD, with amalgam running edge to edge; the right, tagged MO or DO, with amalgam stopping at an intact enamel marginal ridge outlined in gold. On 'broke' the MOD tooth sheds its lingual cusp. On 'MO or DO' a dark hairline crack starts in the other tooth and stops, because those teeth broke too, less often. No percentages for this comparison.",
+      "number": "1,639",
+      "number_label": "root-filled back teeth, retrospective",
+      "source": "Hansen 1990, Endod Dent Traumatol",
+      "claims": [
+        "c11"
+      ]
+    },
+    {
+      "id": "b8",
+      "say": "So count the walls. With a proximal wall gone, European guidance usually advises covering the cusps.",
+      "tts": "So count the walls. With a proximal wall gone, European guidance usually advises covering the cusps.",
+      "headline": "One wall missing?",
+      "visual": "The premolar from above on a navy rubber-dam sheet, its back wall in place and only the front one missing. On 'count' the three standing walls light gold one after another, numbered 1, 2 (on the back wall) and 3. On 'gone' the front wall, numbered 4, drops away and a dashed gold outline marks the gap. On 'covering' a finished gold onlay, two cusps and one straight central groove, comes down tilted like a lid and seats over both cusps.",
+      "number": null,
+      "number_label": "premolars and molars",
+      "source": "ESE 2021, Int Endod J",
+      "claims": [
+        "c14"
+      ]
+    },
+    {
+      "id": "b9",
+      "say": "That's expert consensus, and crown trials are still small.",
+      "tts": "That's expert consensus, and crown trials are still small.",
+      "headline": "Small trials so far",
+      "visual": "A cream journal page headed 'Int Endod J 2021', ruled lines with one highlighted, tilted behind the covered premolar, with one tag: 'Expert consensus'. Then the trial itself: a large molar with a gold crown on the left, the same molar with a tooth-shaded composite on the right, a plate between them counting up to '60 patients', and thirty small teeth (6 by 5) under each: 30 crowns, 30 composites. Neither side is drawn as the winner.",
+      "number": "60",
+      "number_label": "patients in a 2025 trial",
+      "source": "Abu-Awwad 2025, J Dent",
+      "claims": [
+        "c14",
+        "c15"
+      ]
+    },
+    {
+      "id": "b10",
+      "say": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
+      "tts": "The dentin question stays open. You control the walls you keep and the cusps you cover.",
+      "headline": "Keep walls, cover cusps",
+      "visual": "The two lab results side by side: 1992, two punched discs with equal plugs, 'No significant difference'; 2019, one beam holds and one lies snapped, 'Treated dentin weaker'. They open like two doors on 'open'. Behind them stand two root-filled premolars in the jaw, in section: on 'walls' the standing proximal walls of the left one are edged in gold ('Walls standing'); on 'cusps' a gold onlay, an even layer with a short key over a pale core, comes down over the cut-down cusps of the right one ('Proximal wall gone') and seats on 'cover'. No loaded tooth is shown surviving, because no source here tests that.",
+      "number": null,
+      "number_label": null,
+      "source": "Mannocci 2022; ESE 2021",
+      "claims": [
+        "c5",
+        "c10",
+        "c14"
+      ]
+    }
+  ],
+  "ig_caption": "Root-filled teeth break. Missing walls explain it better than brittle dentin, though the dentin question isn't closed.\n\nThe dentin: a 1992 lab study tested 23 root-filled teeth against the vital tooth on the other side of the same mouth. Shear strength, toughness and load to fracture were not significantly different, though vital dentin was 3.5% harder. In 1994, moisture was 12.35% in vital and 12.10% in root-filled dentin. Reviewers note that the 1992 root-filled teeth sat in saline, which may have put water back. A 2019 donor-matched lab study found root dentin from treated teeth weaker in bending.\n\nThe structure: in extracted premolars, root canal steps lowered cusp stiffness by 5% and an MOD cavity by an average of 63%. That is stiffness in unrestored teeth, a different thing from fracture risk. In a retrospective study of 1,639 root-filled back teeth with amalgams and no cusp coverage, MOD teeth kept their cusps less often than MO/DO teeth.\n\nAt the chair: the 2021 European statement, an expert consensus, advises cuspal coverage for most root-filled premolars and molars missing at least one proximal wall. In a 2025 trial of 60 molars with three or four walls left, 2 crowns and 7 composites failed by 3 years. The difference was not significant, and the trial was small.\n\nRefs\nSedgley, Messer. J Endod 1992\nPapa, Cain, Messer. Endod Dent Traumatol 1994\nYan et al. J Endod 2019\nReeh, Messer, Douglas. J Endod 1989\nHansen, Asmussen, Christiansen. Endod Dent Traumatol 1990\nMannocci et al. Int Endod J 2022\nESE position statement. Int Endod J 2021\nAbu-Awwad et al. J Dent 2025\n\n#endodontics #rootcanal #restorativedentistry #dentalresident #dentistry",
+  "check_before_posting": [
+    "Sedgley 1992, Papa 1994, Yan 2019, Reeh 1989 and Hansen 1990 were read as abstracts only. Open the full texts before posting if possible.",
+    "b1: 'explain it better' is a judgment. It rests on the 2022 narrative review (loss of sound structure 'appears' to be the most critical factor, and the share of each factor can't be quantified) plus Reeh and Hansen. No study has measured the two causes against each other in patients.",
+    "b2: 'weren't significantly different' covers punch shear strength, toughness and load to fracture in 23 pairs. Hardness did differ (vital dentin 3.5% harder, p = 0.002). A nonsignificant result in a small sample is not proof of equivalence. The caption gives the hardness result.",
+    "b3: the number of tooth pairs in Papa 1994 is not in the abstract, so it is not shown. The teeth were extracted and foil-wrapped, and storage may have hidden a real difference.",
+    "b4: Yan 2019 tested root dentin in bending. 'Matched controls' means unrestored teeth matched for donor and age. The abstract gives no sample size or effect size, so the size of the difference is neither spoken nor drawn.",
+    "b5 and b6: 5% and 63% are losses of cusp stiffness in extracted upper second premolars with unrestored cavities. They are not strength or fracture risk. Pooled lab fracture tests in molars show a larger effect of access than 5% suggests (Motiwala 2022). The abstract does not say whether the 5% comes from teeth that were still intact, already cut, or both; the drawing shows an intact tooth.",
+    "b5 and b6: the 1.05 and 2.7 times cusp spread are drawing choices computed from 95% and 37% remaining stiffness under equal load. Reeh does not report them in the abstract.",
+    "b7: 1,639 is spoken as 'about 1,600'. Hansen 1990 is retrospective and covers amalgam without cusp coverage, so the MOD difference is an association. In the sister study of 190 teeth with bonded resin, MOD teeth did as well as MO/DO teeth. The lingual cusp is drawn breaking because the abstract reports it as the one most prone to fracture.",
+    "b8: 'European guidance' is the 2021 ESE position statement. It says 'in most cases', applies to root-filled premolars and molars, and allows exceptions.",
+    "b9: 'crown trials' means trials of crowns against direct fillings. The 60-patient trial leaned toward crowns (3-year restoration survival 93.3% vs 76.7%, P = 0.061), measured the restoration and not the tooth, and had no MOD cavities. The picture shows the two groups and no winner."
+  ]
 }
