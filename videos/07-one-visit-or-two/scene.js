@@ -242,7 +242,7 @@ S.headline('b3',{sub:'Teeth fully healed at five years'});
  for(let i=0;i<55;i++){const n=i?same(free(S,bx,()=>{},{lift:7}),base):base;n.set(-9,{x:TX(i),y:TY(i)});if(i>10)n.from(t55+(i-11)*dt,{s:.1,y:'+=46'},.34,'back');teeth.push(n)}pA.add(teeth);
  const fill0=at('b4','every')-.1;for(let r=0;r<5;r++){const f=free(S,[-258,-58,258,60],c=>{for(let k=0;k<11;k++)miniFill(c,TX(k),0,TH4)},{lift:0,shadow:0,tex:.2,res:1.6,dir:'right'});f.set(-9,{y:TY(r*11)});f.from(fill0+r*.12,{wipe:0},.42,'io');pA.add(f);if(r)S.sfx(t55+(r-1)*11*dt,'tick',.7)}
  S.sfx(fill0,'slide',.8);
- const n55=S.counter({x:86,y:-292,size:104,color:'#ffd563',lift:4});drive(n55,{v:t=>clamp(Math.floor((t-t55)/dt)+12,11,55)});const l55=S.text('teeth',{x:196,y:-280,size:40,color:'#ffffff'});n55.set(-9,{x:76});n55.show(t55);l55.show(t55);pA.add(n55,l55);
+ const n55=S.counter({x:86,y:-292,size:104,color:'#ffd563',lift:4});n55.set(-9,{v:55});const l55=S.text('teeth',{x:196,y:-280,size:40,color:'#ffffff'});n55.set(-9,{x:76});n55.show(t55);l55.show(t55);pA.add(n55,l55);
  // nobody was here: the same 55 places as dashed outlines, on the board from its first frame
  const em=free(S,[-258,-250,258,340],c=>{c.save();c.strokeStyle='#9cc0f4';c.lineWidth=2.4;c.setLineDash([7,5]);c.lineCap='round';for(let i=0;i<55;i++){T.trace(c,mtS(MT,TX(i),TY(i),TH4*.96));c.stroke()}c.restore()},{lift:0,shadow:0,tex:0,res:1.6});pB.add(em);
  const tz=at('b4','never')-.12,z0=S.text('0',{x:102,y:-292,size:104,color:'#ffd563'}),lz=S.text('teeth',{x:192,y:-280,size:40,color:'#ffffff'});z0.from(tz,{s:2.2,a:0},.26,'in');lz.from(tz+.1,{a:0},.25);pB.add(z0,lz);S.sfx(tz+.2,'thud',.9);
@@ -424,7 +424,7 @@ S.headline('b7',{sub:'Asymptomatic lesions only'});
    const b=free(S,[-124,-62,124,62],c=>{c.rotate(-.27);cut(c,G.rrect(-116,-25,232,50,5),{color:'#fffaf0',to:'#e6dcc4',lift:6,rough:.5,rim:1.2,th:1.6});txt(c,'High risk',0,12,35,{color:'#14224a',w:800})},{lift:10,res:1.3});b.set(-9,{y:8});b.from(u,{s:1.7,a:0,rot:-14},.2,'in');q.add(b);S.sfx(u+.16,'tap',.7)}
   BG.add(q)}
  const cn=S.group({x:540,y:1212,order:o0+.3});cn.add(boardS(960,210,{r:22,lift:22}));cn.from(m0-.2,{y:'+=420'},.4,'soft');live(null,tOut,cn);
- const nm=S.group({}),n7=S.counter({x:-262,y:0,size:170,color:'#ffd563',lift:6});n7.set(-9,{v:0});BAD.forEach((_,k)=>n7.set(ft(k)+.16,{v:k+1}));nm.from(m0+.05,{a:0,y:'+=40'},.35,'back');for(let k=0;k<7;k++)n7.to(ft(k)+.16,{s:1.12},.05,'out').to(ft(k)+.21,{s:1},.1);
+ const nm=S.group({}),n7=S.counter({x:-262,y:0,size:170,color:'#ffd563',lift:6});n7.set(-9,{v:7});nm.from(m0+.05,{a:0,y:'+=40'},.35,'back');for(let k=0;k<7;k++)n7.to(ft(k)+.16,{s:1.12},.05,'out').to(ft(k)+.21,{s:1},.1);
  nm.add(n7,S.text('of 10 trials',{x:70,y:-34,size:64,color:'#ffffff'}),S.text('high risk of bias',{x:98,y:42,size:58,color:'#ffd563'}));cn.add(nm);
  cn.exit(so,{a:0},.3);
  // the pooled result for failure, drawn to scale: a ratio of 1 means no difference

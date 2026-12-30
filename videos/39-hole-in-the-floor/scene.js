@@ -612,7 +612,7 @@ const slab=S.paper(G.rrect(-TW/2,-346,TW,TH+8,26),{z:4,color:'#f3ead8',to:'#c9b7
  c.fillStyle='#5a4a40';c.font=font(36,700);c.textAlign='left';c.fillText('Perforation: prognosis',-318,-293);
  carve(c,'Time of repair',-452,-218,68,{al:'left',color:'#2a1e1c',to:'#4d3a30',depth:4,lip:'rgba(255,255,255,.95)',w:800});
  M.lines(c,[[[-452,-200],[452,-200]]],{color:'#8a6a48',w:4,a:.7});M.lines(c,[[[-452,-280],[452,-280]]],{color:'#8a6a48',w:1.6,a:.4})}});top.add(slab);
-const ROWS=[['Favorable','Immediate repair','#5fb573','#1f6a3e'],['Questionable','Delayed repair','#f3bf4d','#a86c18'],['Unfavorable','No repair, or gross overfill','#e2565f','#8f1c32']];
+const ROWS=[['Favorable','Immediate repair','#5fb573','#1f6a3e'],['Questionable','Delayed repair','#f3bf4d','#a86c18'],['Unfavorable','No repair, or gross extrusion','#e2565f','#8f1c32']];
 const rows2=ROWS.map(([a,b,c0,c1],i)=>{const y=-186+i*176,h=162,n=S.paper(G.rrect(-452,y,904,h,20),{z:16,color:c0,to:c1,tex:.4,lift:16,thick:10,rough:.5,plies:0,px:0,py:y+h/2,res:1.15,paint:c=>{flood(c,lin(c,-446,y,200,y+h*1.6,[[0,mix(c0,'#ffffff',.42)],[.4,mix(c0,'#ffffff',.14)],[1,c0]]));M.plies(c,G.rrect(-452,y,904,h,20),{n:2,step:8,color:mix(c0,c1,.18),to:mix(c0,'#ffffff',.24),lift:4,rough:.4});
  // the tooth of this row, on its own tile
  const tx=-366,ty=y+h/2;M.cut(c,G.rrect(tx-72,ty-70,144,140,18),{color:'#1d3162',to:'#0e1836',lift:6,rough:.3});c.save();trace(c,G.rrect(tx-68,ty-66,136,132,15));c.clip();miniMolar(c,tx,ty+12,.2,i);
