@@ -3,3 +3,6 @@ node_modules
 **/out/*
 !**/out/cover.jpg
 __pycache__/
+**/out3/*
+!**/out3/cover.jpg
+/tmp-*

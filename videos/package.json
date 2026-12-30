@@ -14,6 +14,7 @@
     "@fontsource/archivo-narrow": "^6.0.1",
     "@fontsource/bricolage-grotesque": "^6.0.2",
     "@fontsource/newsreader": "^6.0.2",
-    "@napi-rs/canvas": "^1.2.1"
+    "@napi-rs/canvas": "^1.2.1",
+    "three": "^0.170.0"
   }
 }
