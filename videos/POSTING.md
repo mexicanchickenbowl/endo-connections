@@ -9,28 +9,28 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 1. How dry is dry? (`41-how-dry-before-obturation`): sequel to the obturation reel, your best performer. Ready to post.
 2. Rinse or draw back? (`13-hypochlorite-accident`): an emergency every dentist fears, with the first steps. Not ready: pictures still need fixes.
 3. Pulpotomy or root canal? (`02-pulpotomy-or-root-canal`): guideline against trial, like the deep caries reel. Being finished: do not post an older copy.
-4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Facts and sound checked, but several pictures still use stand-in objects.
-5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Facts and sound checked, but several pictures still use stand-in objects.
+4. Which hurts more? (`37-root-canal-or-extraction-which-hurts`): the question patients ask before every root canal. Ready to post.
+5. Ibuprofen or opioid? (`10-ibuprofen-or-opioid`): a prescription decision made every day. Ready to post.
 6. Bioceramic or resin? (`21-bioceramic-or-resin`): bioceramic against resin, another obturation debate. Not ready: pictures still need fixes.
 7. Missed canal. Guilty? (`11-the-missed-canal`): MB2 and what missing it really costs. Being finished: do not post an older copy.
-8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Facts and sound checked, but several pictures still use stand-in objects.
+8. Do root canals cause cancer? (`40-do-root-canals-cause-cancer`): a claim patients bring in from social media. Ready to post.
 9. One abscess, two answers (`03-antibiotics-or-not`): same abscess, two right answers. Not ready: pictures still need fixes.
 10. Sealer puff: badge of honor? (`26-sealer-puff`): the sealer puff argument. Not ready: pictures still need fixes.
 11. Craze, crack or split? (`06-craze-crack-or-split`): three cracks, three plans. Not ready: pictures still need fixes.
 12. Who needs the antibiotic? (`38-antibiotic-before-the-root-canal`): who still needs prophylaxis. Ready to post.
 13. Retreat or implant? (`05-retreat-or-implant`): retreat or implant. Not ready: pictures still need fixes.
 14. Fracture line. Intact root. (`24-vertical-root-fracture`): a CBCT line that is often not a fracture. Ready to post.
-15. One visit or two? (`07-one-visit-or-two`): one visit or two. Facts and sound checked, but several pictures still use stand-in objects.
-16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Facts and sound checked, but several pictures still use stand-in objects.
+15. One visit or two? (`07-one-visit-or-two`): one visit or two. Ready to post.
+16. Move a wisdom tooth? (`36-move-a-wisdom-tooth`): a wisdom tooth in place of an implant. Ready to post.
 17. Through the floor. Tooth lost? (`39-hole-in-the-floor`): perforation is not an automatic extraction. Ready to post.
 18. Tiny access, stronger tooth? (`12-small-access-stronger-tooth`): ninja access tested. Not ready: pictures still need fixes.
 19. Cold or EPT? (`09-cold-or-ept`): cold or EPT. Being finished: do not post an older copy.
 20. Perfect. Still hurts. (`27-perfect-root-canal-still-hurts`): pain after a good root canal. Not ready: pictures still need fixes.
 21. Sinus or tooth? (`14-tooth-or-sinus`): the tooth under a cloudy sinus. Not ready: pictures still need fixes.
 22. 1% or 5%? (`23-one-percent-or-five`): 1% or 5% hypochlorite. Ready to post.
-23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Facts and sound checked, but several pictures still use stand-in objects.
+23. 59% vs 94%. Fair fight? (`33-old-surgery-or-microsurgery`): the 94% figure in context. Ready to post.
 24. Who gets a flare-up? (`20-who-gets-a-flare-up`): who gets a flare-up. Being finished: do not post an older copy.
-25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Facts and sound checked, but several pictures still use stand-in objects.
+25. Root canal while pregnant? (`22-root-canal-while-pregnant`): treatment in pregnancy. Ready to post.
 26. Can the crown wait? (`04-how-long-can-the-crown-wait`): how long the crown can wait. Not ready: pictures still need fixes.
 27. Looks short. Already through. (`01-where-canal-ends`): where the canal ends. Not ready: pictures still need fixes.
 28. Patency: help or harm? (`32-patency-or-not`): patency. Not ready: pictures still need fixes.
@@ -38,12 +38,12 @@ Based on which of your November reels did best (deep caries, obturation). It is 
 30. Can a pulp grow back? (`18-can-a-pulp-grow-back`): what regeneration really grows. Ready to post.
 31. Pull it, put it back? (`17-pull-it-fix-it-put-it-back`): intentional replantation. Not ready: pictures still need fixes.
 32. Still there. Retreat? (`16-lesion-still-there`): when a lesion that remains is still healing. Not ready: pictures still need fixes.
-33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Facts and sound checked, but several pictures still use stand-in objects.
+33. Ice-cold rinse, less pain? (`19-ice-cold-saline`): cold saline. Ready to post.
 34. Brittle after a root canal? (`08-do-root-canals-make-teeth-brittle`): are root-filled teeth brittle. Ready to post.
 35. Cyst or granuloma? (`29-cyst-or-granuloma`): cyst or granuloma. Not ready: pictures still need fixes.
 36. Yellow. Closed. Probably alive. (`31-yellow-tooth-closed-canal`): calcified yellow tooth. Not ready: pictures still need fixes.
 37. Can a crown save it? (`25-good-crown-or-good-root-canal`): crown against root filling. Not ready: pictures still need fixes.
-38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Facts and sound checked, but several pictures still use stand-in objects.
+38. Does calcium hydroxide weaken roots? (`34-does-calcium-hydroxide-weaken-roots`): calcium hydroxide and root strength. Ready to post.
 39. Villain or bystander? (`28-faecalis-villain-or-bystander`): E. faecalis. Not ready: pictures still need fixes.
 40. Filled lateral canal? Look inside. (`30-do-lateral-canals-matter`): lateral canals. Not ready: pictures still need fixes.
 41. Can lesions hurt the heart? (`15-apical-lesion-and-the-heart`): apical lesions and the heart. Not ready: pictures still need fixes.
@@ -431,7 +431,7 @@ Davis, Shariff, J Endod 2019
 
 ## 07-one-visit-or-two: One visit or two?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 57 seconds. Caption 1758 of 2,200 characters.
+**Ready to post.** 57 seconds. Caption 1758 of 2,200 characters.
 
 ### Caption
 
@@ -619,7 +619,7 @@ Afkhami, J Dent 2026
 
 ## 10-ibuprofen-or-opioid: Ibuprofen or opioid?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 63 seconds. Caption 1711 of 2,200 characters.
+**Ready to post.** 63 seconds. Caption 1711 of 2,200 characters.
 
 ### Caption
 
@@ -1195,7 +1195,7 @@ Refs: Lei, J Endod 2015. Digka, Aust Endod J 2020. AAE Colleagues for Excellence
 
 ## 19-ice-cold-saline: Ice-cold rinse, less pain?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 55 seconds. Caption 1641 of 2,200 characters.
+**Ready to post.** 55 seconds. Caption 1641 of 2,200 characters.
 
 ### Caption
 
@@ -1392,7 +1392,7 @@ Spinelli et al., Odontology 2026
 
 ## 22-root-canal-while-pregnant: Root canal while pregnant?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 57 seconds. Caption 1819 of 2,200 characters.
+**Ready to post.** 57 seconds. Caption 1819 of 2,200 characters.
 
 ### Caption
 
@@ -2131,7 +2131,7 @@ Sabeti, Restor Dent Endod 2026
 
 ## 33-old-surgery-or-microsurgery: 59% vs 94%. Fair fight?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 65 seconds. Caption 1862 of 2,200 characters.
+**Ready to post.** 65 seconds. Caption 1862 of 2,200 characters.
 
 ### Caption
 
@@ -2193,7 +2193,7 @@ Ko et al., Restor Dent Endod 2025
 
 ## 34-does-calcium-hydroxide-weaken-roots: Does calcium hydroxide weaken roots?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 56 seconds. Caption 1635 of 2,200 characters.
+**Ready to post.** 56 seconds. Caption 1635 of 2,200 characters.
 
 ### Caption
 
@@ -2226,8 +2226,8 @@ Duggal et al. Eur Arch Paediatr Dent 2017
 
 - Read as abstracts only: Andreasen 2002, Cvek 1992, Kahler 2018, Sunlakawit 2024 and Zarei 2013. Open the full texts before posting if possible.
 - b1: 'months of it might' rests on lab data: the 2024 meta-analysis plus Zarei 2013 (100 human premolars, weaker than controls stored for the same time at 1, 3 and 6 months, but not at 1 week or 12 months). Hashim 2026 found no effect in human teeth at 1 or 12 months, 10 per group. Don't harden 'might' to 'does'. The caption's first line adds 'in the lab'; the narration labels the lab data from beat 2 on.
-- b2: the halving is the authors' projection for extracted immature sheep incisors. 'It' means calcium hydroxide from the line before. The folding block is schematic; no force values are in the abstract. The saline teeth were stored for 2 months only, so the 6 to 12 month teeth had no control stored as long. That is our reading of the abstract; it is in the caption, not the narration.
-- b3: 'no significant difference' is not proof of no effect, and the study stops at 9 months, so it does not test the one-year figure directly. Never say it debunked the 2002 study: the 2002 group's own 2006 study still found sheep teeth weaker than saline at 100 days. The level balance is schematic.
+- b2: the halving is the authors' projection for extracted immature sheep incisors. 'It' means calcium hydroxide from the line before. The falling bar shows a prediction and the breaking tooth is schematic; no force values are in the abstract. The saline teeth were stored for 2 months only, so the 6 to 12 month teeth had no control stored as long. That is our reading of the abstract; it is in the caption, not the narration.
+- b3: 'no significant difference' is not proof of no effect, and the study stops at 9 months, so it does not test the one-year figure directly. Never say it debunked the 2002 study: the 2002 group's own 2006 study still found sheep teeth weaker than saline at 100 days. The two teeth breaking alike are schematic.
 - b4: four weeks is where the pooled lab effect appears in mature teeth. It is not a clinical cut-off or a safe limit. The review's wording on immature teeth ('no specific time limitation') is ambiguous and its full text was blocked, so nothing is said about immature teeth here.
 - b5: 'every injured incisor got calcium hydroxide' is from the abstract (885 luxated, non-vital incisors treated with calcium hydroxide, then gutta-percha). With no untreated group, the series cannot clear the dressing. 'Suspect' is a figure of speech, not a finding of cause.
 - b6: 77% and 28% are cervical root fractures among IMMATURE teeth only; 28% is on screen and in the caption, not spoken. 885 is the whole series, mature teeth included, and the denominators per stage are not in the abstract. Never say 77% of 885. The abstract also links fractures to cervical defects left after healed resorption. The least developed roots may also have been dressed longest.
@@ -2235,7 +2235,7 @@ Duggal et al. Eur Arch Paediatr Dent 2017
 - b8: Lima Neto 2019 (bovine roots) found no significant difference from controls at 7, 14 or 21 days, yet its authors warn about short-term loss because strength fell between day 7 and day 21. Sobhnamayan 2026 (human premolars) contradicts itself at 1 week: lower in the Results, no difference in the abstract. For a lower value at 14 days see Ghosh 2024 (5 teeth per subgroup), not cited on screen. The meta-analysis itself concludes that short-term use does not compromise dentin strength.
 - b8: 'no patient study settles it' means none comparing a short dressing with no dressing was located in the searches for this video, through December 2026. Two weeks must not be described as proven safe.
 - b9: 'weeks, not months' is a chairside reading of the lab data and two guidelines, not a tested rule. The 1-month limit is expert consensus for injured MATURE teeth (accepted manuscript read) and is not stated as a fracture threshold, so its label must keep the word 'mature' beside a line about immature roots. For immature teeth, EAPD 2017 supports a short period. Calcium hydroxide apexification over many months is still listed as an option in some guidance. A 2017 correction to the EAPD paper exists and its content was not seen.
-- Art check: paste does not pour through a canal, and the waist and wall thicknesses are schematic. The incisor is drawn crown up for the hourglass, although the clinical teeth are upper incisors. The block in b2 (halved exactly), the podiums in b6 (4 px per percent) and the columns in b7 (20 px per month) are to scale.
+- Art check: teeth are cutaways with schematic wall thicknesses, cracks and breaks. The calendar months in b1 are an illustration, not a study's dates. In b4 each tooth stands for one lab study, not one specimen. The bars in b2 (half) and the paste columns in b7 (one scale per month) are to scale. The three outlines per panel in b8 are placeholders, not a count. '1 to 3 weeks' in b8 is the span tested in Lima Neto 2019 (7 to 21 days).
 
 ### Sources
 
@@ -2320,7 +2320,7 @@ AAE Treatment Standards
 
 ## 36-move-a-wisdom-tooth: Move a wisdom tooth?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 58 seconds. Caption 1611 of 2,200 characters.
+**Ready to post.** 58 seconds. Caption 1611 of 2,200 characters.
 
 ### Caption
 
@@ -2369,7 +2369,7 @@ Refs: Lin PY et al. Int Endod J 2020. Wong J et al. Restor Dent Endod 2026. Luca
 
 ## 37-root-canal-or-extraction-which-hurts: Which hurts more?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 53 seconds. Caption 1669 of 2,200 characters.
+**Ready to post.** 53 seconds. Caption 1669 of 2,200 characters.
 
 ### Caption
 
@@ -2400,10 +2400,10 @@ Wigsten E et al. Acta Odontol Scand 2024
 ### Check before posting
 
 - Abstract-only sources behind the narration: Rousseau 2002 (b4), Daly 2022 (b5) and Levin 2006 (b6). Walji 2026 was read as the accepted manuscript, not the typeset JADA article. Law 2014 (caption only) and Wigsten 2024 were read in full.
-- b1: 'may hurt more' is the ceiling, because every comparison is observational and one study points the other way. The clawed shadow stands for patients' expectations (Watkins 2002, abstract only: 43% of 333 patients anticipated high pain or unpleasantness before root canal treatment). It must not be captioned as the most feared procedure; a 1997 study ranked extraction higher for anxiety and expected pain.
-- b2: OR 2.1 (95% CI 1.10 to 4.11) is an adjusted odds ratio for severe pain (8 to 10) against no pain, so it must not be read or captioned as 'twice as likely' or 'twice as painful'. That is why it is drawn on an odds ruler and not as shadow height. The lower limit is close to 1 and no correction for multiple comparisons is described. The root canal group was single-visit only, which the narration doesn't say and the caption does. The model also adjusted for swelling and pain medication, which can be results of the procedure.
+- b1: 'may hurt more' is the ceiling, because every comparison is observational and one study points the other way. The red glow in the socket is illustrative. On patients' expectations (Watkins 2002, abstract only: 43% of 333 patients anticipated high pain or unpleasantness before root canal treatment), root canal treatment must not be captioned as the most feared procedure; a 1997 study ranked extraction higher for anxiety and expected pain.
+- b2: OR 2.1 (95% CI 1.10 to 4.11) is an adjusted odds ratio for severe pain (8 to 10) against no pain, so it must not be read or captioned as 'twice as likely' or 'twice as painful'. That is why it is drawn on an odds ratio scale and not on the 0 to 10 pain scale. The lower limit is close to 1 and no correction for multiple comparisons is described. The root canal group was single-visit only, which the narration doesn't say and the caption does. The model also adjusted for swelling and pain medication, which can be results of the procedure.
 - b3: 1.7 and 2.7 come from the study authors' slide deck (12 May 2026), not the peer-reviewed article. They are unadjusted, and which procedure sits at each end is read from the line graph. 2.7 is surgical extraction, the widest gap among these procedures; simple extraction plots at about 2.2. The article describes a 0 to 10 scale and the slide axis says 1 to 10.
-- b4: a nonrandomized survey of 250 patients (150 pulpectomy, 50 extraction). The abstract gives no effect size, so the shadows there are symbolic. 'Expected worse' was judged after treatment, so hindsight may play a part, and there is no matching figure for extraction. In a 451-patient study (Tickle 2012, abstract only), dental anxiety and local anesthetic use were the strongest predictors of pain during treatment once factors were combined.
+- b4: a nonrandomized survey of 250 patients (150 pulpectomy, 50 extraction). The abstract gives no effect size, so the two patients carry no number. 'Expected worse' was judged after treatment, so hindsight may play a part, and there is no matching figure for extraction. In a 451-patient study (Tickle 2012, abstract only), dental anxiety and local anesthetic use were the strongest predictors of pain during treatment once factors were combined.
 - b5: 1% to 5% is background stated in the Cochrane review, not a pooled result. A 2024 multicenter study found 1% (13 of 1,357 routine extraction patients). The often-quoted 30% applies to surgically removed third molars and isn't used here.
 - b6: Levin 2006 compared fillings, root canal instrumentation, root canal filling, posts and extractions at a single time point, and counted instrumentation and filling as separate visits. The extraction percentage isn't in the abstract, so no head-to-head number may be added to the picture.
 - b7: 'has turned up' is deliberate. It rests on the Wigsten 2024 authors' statement ('to our knowledge') plus PubMed and ClinicalTrials.gov searches in December 2026, which weren't a formal systematic search. The broken-down tooth against the sound one illustrates selection; it is not data from a study.
@@ -2559,7 +2559,7 @@ Ang et al., J Endod 2026
 
 ## 40-do-root-canals-cause-cancer: Do root canals cause cancer?
 
-**Facts and sound checked, but several pictures still use stand-in objects.** 56 seconds. Caption 1895 of 2,200 characters.
+**Ready to post.** 56 seconds. Caption 1895 of 2,200 characters.
 
 ### Caption
 
@@ -2605,7 +2605,7 @@ Ruan et al., BMC Med 2025
 - 'Can't separate infection from treatment' (beat 8) is a conclusion drawn from the Swedish code definition (code 3051), not a sentence from the papers. The papers' supplements label the code 'Root canal infection and treatment'.
 - 'Still treat the infected tooth' (beat 10) is the evidence file's bottom line for dental reasons and has no claim of its own. No study here shows that treating it lowers cancer risk, or that pulling it does.
 - Confounding by smoking, alcohol and income is only touched on in the caption, not in the narration.
-- Tone: the movie-set fronts poke at the two claims, never at the patient. Keep the patient figure calm and at eye level in the last beat.
+- Tone: the pictures question the two claims, never the patient. Keep the patient figure calm and at eye level in the last beat.
 
 ### Sources
 
